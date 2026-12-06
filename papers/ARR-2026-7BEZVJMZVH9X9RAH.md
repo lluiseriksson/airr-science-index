@@ -1,0 +1,37 @@
+# Exact Real, Complex, and Quaternionic Ky Fan Adjacency Laws: Delsarte-Bessel Proofs of (4/3)n - 2 and ((1+sqrt(3))/2)n - 2, SIC-POVM Rigidity, and Higher-k Quantum Separation
+
+- **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/](https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/versions/v1/paper.pdf)
+- **AIRR Identifier:** `ARR-2026-7BEZVJMZVH9X9RAH` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
+- **Authors:** Lluis Eriksson
+- **Subjects:** Mathematics
+- **Keywords:** Ky Fan eigenvalue sum, Delsarte linear programming, SIC-POVM, equiangular tight frames, Hermitian adjacency matrix, quaternionic Hermitian matrix, Lean 4 formalization
+- **AIRR-RATING-1.4 Screening:** 4.47/10 (4★, n=4 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267bezvjmzvh9x9rah.v1](https://n2t.net/ark:/77985/a1arr20267bezvjmzvh9x9rah.v1)
+
+## How to Cite
+
+> Lluis Eriksson (2026). Exact Real, Complex, and Quaternionic Ky Fan Adjacency Laws: Delsarte-Bessel Proofs of (4/3)n - 2 and ((1+sqrt(3))/2)n - 2, SIC-POVM Rigidity, and Higher-k Quantum Separation. AIRR.SCIENCE, ARR-2026-7BEZVJMZVH9X9RAH (v1). https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/
+
+```bibtex
+@article{arr_2026_7bezvjmzvh9x9rah,
+  author  = {Lluis Eriksson},
+  title   = {{Exact Real, Complex, and Quaternionic Ky Fan Adjacency Laws: Delsarte-Bessel Proofs of (4/3)n - 2 and ((1+sqrt(3))/2)n - 2, SIC-POVM Rigidity, and Higher-k Quantum Separation}},
+  journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
+  year    = {2026},
+  note    = {Identifier: ARR-2026-7BEZVJMZVH9X9RAH (v1)},
+  url     = {https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/},
+}
+```
+
+## Abstract
+
+Maximizing the sum of the two largest eigenvalues lambda_1(A) + lambda_2(A) over zero-diagonal symmetric matrices of order n (initiated by Ebrahimi, Mohar, Nikiforov, and Sheikh Ahmady, 2008, and resolved for [0,1] graphs by Paulin, 2026: lambda_1 + lambda_2 <= (8/7)n - 2) is extended across real symmetric, complex Hermitian, and quaternionic Hermitian zero-diagonal matrices with |A_ij| <= 1. We prove four completely self-contained theorems: (1) Universal Delsarte-Bessel Stability Theorem on S^{d-1} (Theorem 1.1): an explicit quadratic Delsarte majorant Q_d(2u^2 - 1) - u = (1-u)(u-u_0)^2(u+1+2u_0)/(2u_0(1+u_0)^2) >= 0 paired with a zero-division Bessel orthogonality bound S_0^2 + ||v_1||^2 <= 2n yields an exact 4-term nonnegative defect identity proving (1/n) sum c_u c_v sqrt((1+<q_u,q_v>)/2) <= (2+sqrt(2d(d-1)))/(d+1), with equality iff (d+1)|n and {q_u} forms a balanced regular (d+1)-simplex; (2) Exact Four-Tier Quantum/Field Separation and SIC-POVM Rigidity for k=2 (Theorem 1.2): for every n >= 2 and zero-diagonal A in Herm_n(F) with |A_ij| <= 1, lambda_1(A)+lambda_2(A) <= (4/3)n - 2 (F=R, equality iff 3|n and sign-switching equivalent to (I_3-A(K_3)) x J_{n/3} - I_n), <= ((1+sqrt(3))/2)n - 2 (F=C, equality iff 4|n and unitarily switching/conjugation equivalent to the Gaussian-integer Z[i] SIC-POVM tetrahedron blow-up A_sic^2 = 3 I_4), and <= ((1+sqrt(10))/3)n - 2 (F=H, sharp for 6|n via S^4 6-simplex), establishing strict separation 8/7 < 4/3 < (1+sqrt(3))/2 < (1+sqrt(10))/3 < sqrt(2); (3) Higher-k ETF and SIC-POVM Quantum Separation (Theorem 1.3): ETFs saturate sqrt(k(n-1)(n-k)) at n=n_0 and yield blow-ups (k + sqrt(k(n_0-1)(n_0-k)))/n_0 * n - k; at k=3, the 9-vertex Z[omega] Hesse SIC-POVM achieves (5/3)n - 3, strictly beating the 6-line real icosahedral conference ETF ((1+sqrt(5))/2)n - 3; (4) Constructive Lean 4.36.0 core (342 lines, 7 theorems, 0 Classical.choice, 0 sorry) and AST-audited zero-float Z/Q certification across all 33,864 signed K_n^+- (n=3..6) and exact Z[i]/Z[omega] SIC-POVM identities (Theorem 1.4).
+
+## Full Text
+
+Exact Real, Complex, and Quaternionic Ky Fan Adjacency Laws: Delsarte-Bessel Proofs of (4/3)n - 2 and ((1+sqrt(3))/2)n - 2, SIC-POVM Rigidity, and Higher-k Quantum Separation
+AIRR Record: ARR-2026-7BEZVJMZVH9X9RAH (v1)
+Author: Lluis Eriksson <editor@airr.science>
+
+Maximizing the sum of the two largest eigenvalues lambda_1(A) + lambda_2(A) over zero-diagonal symmetric matrices of order n (initiated by Ebrahimi, Mohar, Nikiforov, and Sheikh Ahmady, 2008, and resolved for [0,1] graphs by Paulin, 2026: lambda_1 + lambda_2 <= (8/7)n - 2) is extended across real symmetric, complex Hermitian, and quaternionic Hermitian zero-diagonal matrices with |A_ij| <= 1. We prove four completely self-contained theorems: (1) Universal Delsarte-Bessel Stability Theorem on S^{d-1} (Theorem 1.1): an explicit quadratic Delsarte majorant Q_d(2u^2 - 1) - u = (1-u)(u-u_0)^2(u+1+2u_0)/(2u_0(1+u_0)^2) >= 0 paired with a zero-division Bessel orthogonality bound S_0^2 + ||v_1||^2 <= 2n yields an exact 4-term nonnegative defect identity proving (1/n) sum c_u c_v sqrt((1+<q_u,q_v>)/2) <= (2+sqrt(2d(d-1)))/(d+1), with equality iff (d+1)|n and {q_u} forms a balanced regular (d+1)-simplex; (2) Exact Four-Tier Quantum/Field Separation and SIC-POVM Rigidity for k=2 (Theorem 1.2): for every n >= 2 and zero-diagonal A in Herm_n(F) with |A_ij| <= 1, lambda_1(A)+lambda_2(A) <= (4/3)n - 2 (F=R, equality iff 3|n and sign-switching equivalent to (I_3-A(K_3)) x J_{n/3} - I_n), <= ((1+sqrt(3))/2)n - 2 (F=C, equality iff 4|n and unitarily switching/conjugation equivalent to the Gaussian-integer Z[i] SIC-POVM tetrahedron blow-up A_sic^2 = 3 I_4), and <= ((1+sqrt(10))/3)n - 2 (F=H, sharp for 6|n via S^4 6-simplex), establishing strict separation 8/7 < 4/3 < (1+sqrt(3))/2 < (1+sqrt(10))/3 < sqrt(2); (3) Higher-k ETF and SIC-POVM Quantum Separation (Theorem 1.3): ETFs saturate sqrt(k(n-1)(n-k)) at n=n_0 and yield blow-ups (k + sqrt(k(n_0-1)(n_0-k)))/n_0 * n - k; at k=3, the 9-vertex Z[omega] Hesse SIC-POVM achieves (5/3)n - 3, strictly beating the 6-line real icosahedral conference ETF ((1+sqrt(5))/2)n - 3; (4) Constructive Lean 4.36.0 core (342 lines, 7 theorems, 0 Classical.choice, 0 sorry) and AST-audited zero-float Z/Q certification across all 33,864 signed K_n^+- (n=3..6) and exact Z[i]/Z[omega] SIC-POVM identities (Theorem 1.4).

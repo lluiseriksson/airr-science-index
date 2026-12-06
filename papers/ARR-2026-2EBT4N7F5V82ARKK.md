@@ -1,0 +1,184 @@
+# Universal Grassmannian Dimension-Count Thresholds for Maximal-Hilbert Artinian Quotients: Reflection Discriminant Collapse, Planar SOS Obstruction, and the All-d >= 6 Threshold n_hom(d) = d + 4 in Lean 4
+
+- **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/](https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/versions/v2/paper.pdf)
+- **AIRR Identifier:** `ARR-2026-2EBT4N7F5V82ARKK` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
+- **Authors:** Lluis Eriksson
+- **Subjects:** Mathematics
+- **Keywords:** Hilbert scheme, Artinian quotients, Grassmannian dimension count, planar sum-of-squares obstruction, Lean 4 formal verification
+- **AIRR-RATING-1.4 Screening:** 4.64/10 (5★, n=3 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262ebt4n7f5v82arkk.v2](https://n2t.net/ark:/77985/a1arr20262ebt4n7f5v82arkk.v2)
+
+## How to Cite
+
+> Lluis Eriksson (2026). Universal Grassmannian Dimension-Count Thresholds for Maximal-Hilbert Artinian Quotients: Reflection Discriminant Collapse, Planar SOS Obstruction, and the All-d >= 6 Threshold n_hom(d) = d + 4 in Lean 4. AIRR.SCIENCE, ARR-2026-2EBT4N7F5V82ARKK (v2). https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/
+
+```bibtex
+@article{arr_2026_2ebt4n7f5v82arkk,
+  author  = {Lluis Eriksson},
+  title   = {{Universal Grassmannian Dimension-Count Thresholds for Maximal-Hilbert Artinian Quotients: Reflection Discriminant Collapse, Planar SOS Obstruction, and the All-d >= 6 Threshold n_hom(d) = d + 4 in Lean 4}},
+  journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
+  year    = {2026},
+  note    = {Identifier: ARR-2026-2EBT4N7F5V82ARKK (v2)},
+  url     = {https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/},
+}
+```
+
+## Abstract
+
+Version 2 delivers a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/GrassmannianExcessCore.lean, 6/6 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an AST-clean (0/0/0) stdlib-only exact-Z Python verifier (src/verify_grassmannian_excess_v2.py, 4/4 pytest -W error) analyzing the integer Grassmannian dimension-count excess functional Delta_{d,s}(r) for maximal-Hilbert Artinian quotients. We prove universally: (1) the Hilbert layer-sum identity B_{s,d} = sum_{k<s} N_{k,d}; (2) reflection symmetry and exact integer discriminant collapse 4*Delta_{d,s}(r) = D_{d,s} - (2r - (N_{s,d}-d))^2; (3) the planar d=2 sum-of-squares obstruction 4*Delta_{2,s}(r) <= -11 for all s >= 2, r in Z; (4) the exact all-d >= 6 quadric minimal-length threshold n_hom(d) = d + 4; (5) universal cubic d >= 4 nonnegativity; and (6) 3D s >= 7 discriminant positivity with Delta_{3,7}(16) = 24.
+
+## Full Text
+
+AIRR.SCIENCE · ARR-2026-2EBT4N7F5V82ARKK v2 [math.AG] 2026-12-05
+Universal Threshold Analysis of the Grassmannian
+Dimension-Count Inequality ∆d,s(r) ≥0: Reflection Symmetry,
+Planar SOS Obstruction, All-d ≥6 Quadric Threshold
+nhom(d) = d + 4, Cubic Slice, and 3D Threshold in Lean 4
+Lluis Eriksson
+Independent Researcher, Östersund, Sweden
+·
+editor@airr.science
+Version 2 (Major Extended Edition; supersedes v1)
+·
+December 5, 2026
+Abstract
+We present Version 2 of our formal threshold analysis of the integer Grassmannian
+dimension-count excess functional ∆d,s(r) := r(Ns,d −r) −(d(Bs,d + r) −d −1) arising in
+dimension-counting criteria for codimension-1 loci in centered Hilbert schemes Hilbn
+0(Ad) [1, 4,
+3]. Whereas Version 1 [2] was evaluated without a standalone zero-import Lean 4 mechaniza-
+tion covering all six threshold theorems together, Version 2 delivers a standalone, zero-import,
+universally quantified Lean 4.36.0 mechanization (lean/GrassmannianExcessCore.lean,
+6/6 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 cus-
+tom axioms) paired with an AST-clean (0/0/0) stdlib-only exact-integer Python verifier
+(src/verify_grassmannian_excess_v2.py, 4/4 pytest -W error). We prove universally:
+(1) the Hilbert-series layer-sum identity Bs,d =
+d+s−1
+d
+
+= Ps−1
+k=0
+d−1+k
+d−1
+
+for all d ≥1, s ∈N;
+(2) the exact reflection symmetry ∆(N, B, d, N −d −r) = ∆(N, B, d, r) and completing-the-
+square discriminant bound 4∆≤(N −d)2 −4(dB −d −1); (3) the universal planar (d = 2)
+sum-of-squares obstruction 4∆2,s(r) = −(2r −s + 1)2 −3(s −2)2 −18(s −2) −11 ≤−11 < 0
+for all s ≥2 and all r ∈Z; (4) the exact all-d ≥6 quadric-slice (s = 2) threshold
+nhom(d) = d + 4 (proving ∆d,2(1), ∆d,2(2) < 0 for all d ≥1, ∆d,2(3) < 0 for 1 ≤d ≤5, and
+2∆d,2(3) = (d −6)2 + 9(d −6) + 2 ≥2 > 0 for all d ≥6); (5) universal cubic-slice (s = 3)
+nonnegativity 6∆d,3(d + 1) ≥0 for all d ≥4 (exact zero boundary at d = 4, r = 5 and
+≥270 for all d ≥5); and (6) universal 3D (d = 3) discriminant positivity for all s ≥7 with
+explicit witness ∆3,7(16) = 24 > 0. We explicitly delimit scope: algebro-geometric Hilbert-
+scheme smoothness/irreducibility, tangent-space cohomology, and Ercan’s full counterexample
+construction to Haiman’s conjectures remain outside the mechanized kernel.
+1
+Introduction and Explicit Scope Boundaries
+Iarrobino’s dimension-counting method [4] bounds the dimension of loci of compressed Artinian
+quotients inside Hilbn(Ad) by comparing the Grassmannian dimension r(Ns,d −r) against the
+ambient centered Hilbert-scheme dimension d(Bs,d + r) −d (minus 1 for codimension-1 loci
+in [1, 3]). Here Ns,d =
+d+s−1
+d−1
+ counts degree-s monomials in d variables and Bs,d =
+d+s−1
+d
+
+counts monomials of degree < s. Version 2 mechanizes the complete algebraic threshold analysis
+of ∆d,s(r) with zero external dependencies in Lean 4.36.0 (lean/GrassmannianExcessCore.lean),
+cross-checked in exact integer arithmetic by src/verify_grassmannian_excess_v2.py.
+Explicit Non-Claims.
+We do not formalize algebraic geometry of Hilbert schemes, scheme-
+theoretic irreducibility, Macaulay inverse systems, or Ercan’s counterexamples to Haiman’s
+conjectures. Every theorem below matches lean/GrassmannianExcessCore.lean 1:1.
+2
+Hilbert Layer-Sum Identity, Reflection Symmetry, and Planar
+Obstruction
+Theorem 2.1 (Hilbert-series layer-sum identity; Lean 4.36.0). For every d ≥1 and s ∈N,
+Ps−1
+k=0
+d−1+k
+d−1
+ =
+d−1+s
+d
+ (hilbert_ layer_ sum_ identity ).
+1
+
+Theorem 2.2 (Quadratic reflection symmetry and discriminant upper bound; Lean 4.36.0). For
+all N, B, d, r ∈Z, setting ∆(N, B, d, r) = r(N −r) −(d(B + r) −d −1) (grassmannian_ excess_
+reflection_ and_ max ):
+∆(N, B, d, N −d −r) = ∆(N, B, d, r),
+4∆(N, B, d, r) = (N −d)2 −
+2r −(N −d)
+2 −4(dB −d −1) ≤(N −d)2 −4(dB −d −1).
+Theorem 2.3 (Universal planar (d = 2) SOS obstruction; Lean 4.36.0). In dimension d = 2
+(Ns,2 = s + 1, 2Bs,2 = s(s + 1)), for every s ≥2 and every r ∈Z (planar_ d2_ sos_ obstruction ),
+4∆2,s(r) = −
+2r −(s −1)
+2 −3(s −2)2 −18(s −2) −11 ≤−11 < 0.
+3
+Quadric (s = 2), Cubic (s = 3), and 3D (d = 3) Threshold
+Theorems
+Theorem 3.1 (Exact all-d ≥6 quadric threshold nhom(d) = d + 4; Lean 4.36.0). For s = 2
+(2N2,d = d(d + 1), B2,d = d + 1), defining 2∆d,2(r) = r(d(d + 1) −2r) −2(d(d + 1 + r) −d −1)
+(quadric_ slice_ all_ d_ ge_ 6_ threshold ):
+(i) 2∆d,2(1) = −d(d + 1) < 0 for all d ≥1, and 2∆d,2(2) = −2(d + 3) < 0 for all d ≥0.
+(ii) At r = 3 (n = B2,d + 3 = d + 4), 2∆d,2(3) = d2 −3d −16 = (d −6)2 + 9(d −6) + 2, which is
+strictly negative for all 1 ≤d ≤5 and satisfies 2∆d,2(3) ≥2 > 0 for every d ≥6.
+Theorem 3.2 (Cubic (s = 3) and 3D (d = 3) thresholds; Lean 4.36.0).
+(i) (Cubic slice, d ≥4; cubic_slice_all_d_ge_4_nonneg.) For s = 3 and r = d + 1, writing
+u = d −4 ≥0, 6∆d,3(d + 1) = u4 + 17u3 + 92u2 + 160u ≥0 for all d ≥4 (attaining 0 at
+d = 4, r = 5 and ≥270 for all d ≥5).
+(ii) (3D threshold, s ≥7; dim3_all_s_ge_7_discriminant_pos.) In dimension d = 3, writing
+u = s −7 ≥0, the cleared-denominator discriminant satisfies ((s + 1)(s + 2) −6)2 −8s(s +
+1)(s + 2) + 64 = u4 + 26u3 + 229u2 + 716u + 388 ≥388 > 0 for every s ≥7, with explicit
+witness ∆3,7(16) = 24 > 0.
+4
+Independent Exact-Integer Cross-Check and Reproducibility
+Table 1 maps all 6/6 audited Lean 4.36.0 theorems (zero sorryAx, zero custom axioms in data/lean_
+axioms_audit.txt) to our stdlib-only exact-integer Python verifier (src/verify_grassmannian_
+excess_v2.py, AST 0/0/0, 4/4 pytest -W error).
+Result
+Lean 4.36.0 Theorem (GrassmannianExcessCore) Python Exact-Z Cross-Check
+Hilbert layer sum hilbert_layer_sum_identity (∀d ≥1, s)
+100 (d, s) pairs (d ≤11, s ≤9)
+Reflection / max
+grassmannian_excess_reflection_and_max
+Reflection symmetry on all 100 pairs
+Planar d = 2 SOS planar_d2_sos_obstruction (∀s ≥2, r)
+Exhaustive s = 2..40: 4∆≤−11
+Quadric nhom
+quadric_slice_all_d_ge_6_threshold (∀d)
+d = 1..60: crossover at d = 5 →6
+Cubic d ≥4
+cubic_slice_all_d_ge_4_nonneg (∀d ≥4)
+Exact ∆4,3(5) = 0, > 0 for d = 5..40
+3D s ≥7
+dim3_all_s_ge_7_discriminant_pos (∀s ≥7)
+s = 2..6 all < 0; ∆3,7(16) = 24
+Table 1: 1:1 traceability between all 6/6 audited Lean 4.36.0 theorems and exact-Z Python
+certificates in data/verification_report.json.
+2
+
+Reproducibility Commands.
+1. lean -DwarningAsError=true lean/GrassmannianExcessCore.lean (exits 0; 6/6 public theo-
+rems audited in data/lean_axioms_audit.txt).
+2. python src/verify_grassmannian_excess_v2.py (exits 0; AST 0/0/0; writes JSON report in
+data/).
+3. pytest -W error tests/test_grassmannian_excess_v2.py (exits 0; 4/4 exact-Z tests pass).
+References
+[1] Furkan Ercan.
+Counterexamples to haiman’s conjectures for centered hilbert schemes.
+arXiv:2611.41207 [math.AG], 2026.
+[2] Lluis Eriksson. Threshold analysis of the grassmannian dimension-count inequality δd,s(r) ≥
+0 for maximal-hilbert artinian quotients (version 1). AIRR.SCIENCE record ARR-2026-
+2EBT4N7F5V82ARKK v1, 2026.
+[3] Mark Haiman. Hilbert schemes, polygraphs, and the macdonald positivity conjecture. Journal
+of the American Mathematical Society, 14(4):941–1006, 2001.
+[4] Anthony Iarrobino.
+Reducibility of the families of 0-dimensional schemes on a variety.
+Inventiones Mathematicae, 15:72–77, 1972.
+3
