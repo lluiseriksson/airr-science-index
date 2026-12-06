@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this catalogue or cite the collected volume, please cite it as below."
+title: "AIRR.SCIENCE Collected Research Papers, Volume 1 (2025-2026)"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+date-released: "2026-12-06"
+url: "https://airr.science/"
+repository-code: "https://github.com/lluiseriksson/airr-science-index"
+license: "CC-BY-4.0"
