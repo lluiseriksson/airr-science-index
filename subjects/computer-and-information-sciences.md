@@ -1,6 +1,6 @@
 # Computer and information sciences — AIRR.SCIENCE Open Catalogue (42 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/computer-and-information-sciences/](https://airr.science/subjects/computer-and-information-sciences/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/computer-and-information-sciences/](https://airr.science/subjects/computer-and-information-sciences/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Relativizable Lean 4 Mechanization of Input-Oblivious Unambiguous Hierarchies: Witness-Length Collapses, Exact Loose-Tower Round Tightness, Guardedness Boundaries, and Oracle Separations](https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/)
 - `ARR-2026-55XADDGK3Q8TES2E v2` · 2026-12-04 · Lluis Eriksson · **AIRR 5.90/10 (6★)** · [DOI](https://doi.org/10.5281/zenodo.24651596) · [PDF](https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/versions/v2/paper.pdf)

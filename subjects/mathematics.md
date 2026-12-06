@@ -1,10 +1,6 @@
-# Mathematics — AIRR.SCIENCE Open Catalogue (367 Papers)
+# Mathematics — AIRR.SCIENCE Open Catalogue (377 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/mathematics/](https://airr.science/subjects/mathematics/) · Updated `2026-12-06`
-
-### [Exact Entropic Ricci Curvature of Non-Abelian Fourier Multipliers: Amenable Bezout Cocycle Rigidity, Universal Coxeter Wall-Hypercube Curvature, Rank-2 Plane Additivity, and the Kleinian SU(2)-SO(3) Dichotomy](https://airr.science/papers/ARR-2026-0Q3GXEYZ2G8W0991/)
-- `ARR-2026-0Q3GXEYZ2G8W0991 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 7.50/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-0Q3GXEYZ2G8W0991/versions/v1/paper.pdf)
-- Let G be a discrete group and L_psi(lambda_g) = -psi(g) lambda_g a symmetric Fourier (Herz-Schur) multiplier generator on C^*_r(G) and L(G), associated via Schoenberg's theorem with a conditionally negative definite function psi(g) = ||b(g)||^2 and orthogonal …
+> Canonical open-access archive: [https://airr.science/subjects/mathematics/](https://airr.science/subjects/mathematics/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Exact Complete Entropic Ricci Curvature of All Finite-Dimensional Conditional Expectations, Entanglement-Drop Dichotomy, and Bound-Entanglement Breaking of PPT Collapse](https://airr.science/papers/ARR-2026-162R2GHEFM9ZG8S4/)
 - `ARR-2026-162R2GHEFM9ZG8S4 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 6.77/10 (7★)** · [PDF](https://airr.science/papers/ARR-2026-162R2GHEFM9ZG8S4/versions/v1/paper.pdf)
@@ -13,6 +9,10 @@
 ### [A transfer theorem and an effective series for the restricted sparse-ruler constant](https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/)
 - `ARR-2026-3Y19VD63TP8SHBP5 v1` · 2026-12-03 · Anonymous · **AIRR 6.53/10 (7★)** · [PDF](https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/versions/v1/paper.pdf)
 - For the minimum number F(N) of marks in a complete restricted ruler of span N, we prove a forward transfer theorem and exact variational characterization identifying the Erdős Problem 170 constant c = lim_{N->inf} F(N)/sqrt(N) with the least mass of a nonnegat…
+
+### [Exact Entropic Ricci Curvature of Non-Abelian Fourier Multipliers: Amenable Bezout Cocycle Rigidity, Universal Coxeter Wall-Hypercube Curvature, Rank-2 Plane Additivity, and the Kleinian SU(2)-SO(3) Dichotomy](https://airr.science/papers/ARR-2026-0Q3GXEYZ2G8W0991/)
+- `ARR-2026-0Q3GXEYZ2G8W0991 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 6.43/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-0Q3GXEYZ2G8W0991/versions/v1/paper.pdf)
+- Let G be a discrete group and L_psi(lambda_g) = -psi(g) lambda_g a symmetric Fourier (Herz-Schur) multiplier generator on C^*_r(G) and L(G), associated via Schoenberg's theorem with a conditionally negative definite function psi(g) = ||b(g)||^2 and orthogonal …
 
 ### [Projective Invariance, Cayley-Bacharach Moduli, and Two-Sided SOS Rigidity for Entropic Ricci Curvature of Schur Multiplier Semigroups](https://airr.science/papers/ARR-2026-0DH9B5MBAB8R5AY7/)
 - `ARR-2026-0DH9B5MBAB8R5AY7 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 6.33/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-0DH9B5MBAB8R5AY7/versions/v1/paper.pdf)
@@ -26,9 +26,17 @@
 - `ARR-2026-509WYBT8PJ953AWW v1` · 2026-12-05 · Lluis Eriksson · **AIRR 6.30/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-509WYBT8PJ953AWW/versions/v1/paper.pdf)
 - By Schoenberg's theorem, every symmetric Schur-multiplier quantum Markov semigroup (QMS) on M_d(C) takes the form P_t(X) = e^{-tA} o X with generator L_A(X) = -A o X and squared Euclidean distance matrix A_{ij} = ||v_i - v_j||^2 for a finite point configuratio…
 
+### [Two-Moment Log-Determinant Sandwiches, Fourth-Order Loewner Operator-Mean Enclosures, Maclaurin-Schur Resolvent Bounds, and Rebalanced Perron-Root Brackets](https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/)
+- `ARR-2026-5YYY4EJ9RR8XNRWF v2` · 2026-12-06 · Lluis Eriksson · **AIRR 6.15/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/versions/v2/paper.pdf)
+- We present a unified framework of algebraic spectral certificate enclosures that bound four fundamental matrix functionals---symmetric positive definite (SPD) log-determinants and inverse traces, geometric operator means A # B, non-normal Schur nilpotent power…
+
 ### [Bidirectional Divergent (-infinity vs. +infinity) Representation Curvature Chasms on Finite Heisenberg Groups, Exact Divisor-Class and Pillai GCD-Sum Laws, Matrix-Pencil Stabilization of Complete Bakry-Emery Curvature, and Entanglement-Witness Chasms Across the Miller-Blichfeldt-Dickson SU(3) Subgroups](https://airr.science/papers/ARR-2026-6SJDZXK0NV96MVZ6/)
 - `ARR-2026-6SJDZXK0NV96MVZ6 v1` · 2026-12-04 · Lluis Eriksson · **AIRR 6.13/10 (6★)** · [DOI](https://doi.org/10.5281/zenodo.24827674) · [PDF](https://airr.science/papers/ARR-2026-6SJDZXK0NV96MVZ6/versions/v1/paper.pdf)
 - We resolve four structural problems at the interface of discrete Ricci curvature, non-commutative optimal transport, finite non-abelian representation theory, and quantum entanglement. First, on the finite Heisenberg groups H_3(Z/dZ) (d >= 2, order d^3) equipp…
+
+### [Exact Complete Bakry-Emery Curvature of Compact Lie-Algebra Lindbladians: The Quantum Milnor Law, Spin-Parity Boson-Fermion Dichotomy on Berger Spheres, Qubit Symmetric-Cubic Law, All-N su(N) Cartan-Free Survival, and the j >= 3/2 Entanglement-Gap Threshold](https://airr.science/papers/ARR-2026-7E41QKWH3P83BB30/)
+- `ARR-2026-7E41QKWH3P83BB30 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 6.10/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-7E41QKWH3P83BB30/versions/v1/paper.pdf)
+- While exact Bakry-Emery and complete entropic Ricci curvature laws were recently established for Schur multipliers and non-abelian Fourier multipliers--where the generators are diagonal in an operator basis and exhibit zero entanglement gap (kappa_BE^(1) = kap…
 
 ### [Unimodular Möbius Factorization, Exact Prime-Power vs. Composite F_q-Rank Dichotomy, Lucas Parity Jumps, and Real-Corank Laws for Mod-m Boolean Set-Intersection Matrices](https://airr.science/papers/ARR-2026-4CYZJP0KT69XTVB3/)
 - `ARR-2026-4CYZJP0KT69XTVB3 v2` · 2026-12-06 · Lluis Eriksson · **AIRR 6.10/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-4CYZJP0KT69XTVB3/versions/v2/paper.pdf)
@@ -50,9 +58,21 @@
 - `ARR-2026-22F89RHN339RRRCD v1` · 2026-12-04 · Lluis Eriksson · **AIRR 5.98/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-22F89RHN339RRRCD/versions/v1/paper.pdf)
 - Determining exact complete entropic Ricci curvature constants kappa_CM^cb(L) for quantum Markov semigroups (QMS)—which govern tensorization of modified logarithmic Sobolev inequalities (CMLSI), complete Talagrand transport inequalities, and exponential noncomm…
 
+### [Rank-1 Kummer Perturbation Theory, Exact All-K 3-Adic Valuation Law, Universal 2-Adic Frobenius-Kummer Sharpening, and Multi-Opponent Tangent-Number Prime Suppression for Continuous IAC Condorcet Probabilities](https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/)
+- `ARR-2026-45T3ASHJ3R9RAVHB v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.97/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/versions/v2/paper.pdf)
+- Let I_{K,m} denote the exact rational probability that a fixed candidate defeats m specified opponents pairwise in a K-candidate continuous Impartial Anonymous Culture (IAC) election (K >= m + 1). For m = 4 (K >= 5, M:= K!/120), the simplex-triangulation bound…
+
+### [Exact Tropical Kleene-Star Metric Geometry, Non-Asymptotic Maslov Dequantization Sandwiches, Critical-Edge Thresholds, and Assignment-Cycle Duality](https://airr.science/papers/ARR-2026-33RNAF4XQY9CXVXA/)
+- `ARR-2026-33RNAF4XQY9CXVXA v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.85/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-33RNAF4XQY9CXVXA/versions/v2/paper.pdf)
+- We establish a unified, self-contained, and machine-verified certificate framework for finite-dimensional max-plus (tropical) spectral theory over any linearly ordered abelian group (G,+,0,<=) (instantiated on Z, Q, and R) and its exact rational Maslov dequant…
+
 ### [Non-Commutative Baudoin-Garofalo Curvature-Dimension Theory for Compact Symmetric-Space Quantum Sub-Laplacians: Exact All-theta Complete CD_theta^cb(rho_1, rho_2, kappa), Dimension-Free Sub-Riemannian Hypocoercivity, Multi-Weight CP^n Enhancement, Exact d >= 3 Sharpness with PPT Ancilla Drop, and SU(3) Adjoint Depth-3 Collapse](https://airr.science/papers/ARR-2026-4CS3XH1KG58WZ82S/)
 - `ARR-2026-4CS3XH1KG58WZ82S v1` · 2026-12-04 · Lluis Eriksson · **AIRR 5.80/10 (6★)** · [DOI](https://doi.org/10.5281/zenodo.24827713) · [PDF](https://airr.science/papers/ARR-2026-4CS3XH1KG58WZ82S/versions/v1/paper.pdf)
 - In finite-dimensional matrix algebras M_d(C), canonical sub-Riemannian quantum Markov semigroups (QMS) such as the two-generator spin-j sub-Laplacian L_0^(d)(X) = -[J_x,[J_x,X]] - [J_z,[J_z,X]] suffer complete Carlen-Maas and Bakry-Emery Ricci curvature collap…
+
+### [Universal Integral Smith Normal Forms of Conference Matrices, Prime-Power Paley Graphs and Tournaments, Complete Multipartite Switching Classes, and General Graph Joins](https://airr.science/papers/ARR-2026-24AJCN7QTT81ER12/)
+- `ARR-2026-24AJCN7QTT81ER12 v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.72/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-24AJCN7QTT81ER12/versions/v2/paper.pdf)
+- We establish a unified, constructive integral Smith normal form (SNF) theory over Z for four interrelated families of combinatorial matrices: Seidel adjacency matrices S(G) = J_n - I_n - 2A(G), symmetric and skew-symmetric conference matrices (including prime-…
 
 ### [Universal Rank-2 Bilinear Sign-Refinement of Elliptic Quadric Graphons and a New Upper Bound for the Ramsey Multiplicity Constant of K_6 (C_89c)](https://airr.science/papers/ARR-2026-017CHMFJMS9YM9BG/)
 - `ARR-2026-017CHMFJMS9YM9BG v1` · 2026-12-04 · Lluis Eriksson · **AIRR 5.72/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-017CHMFJMS9YM9BG/versions/v1/paper.pdf)
@@ -78,6 +98,10 @@
 - `ARR-2026-2PYB1D74ZA82NV1H v2` · 2026-12-04 · Lluis Eriksson · **AIRR 5.53/10 (6★)** · [DOI](https://doi.org/10.5281/zenodo.24652472) · [PDF](https://airr.science/papers/ARR-2026-2PYB1D74ZA82NV1H/versions/v2/paper.pdf)
 - Version 2 delivers a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/PauliFourierCore.lean, 12/12 audited public theorems: 5 core theorems + 7 integer-sum/linearity lemmas, 0 sorry, 0 warnings under -DwarningAsError=true, 0 cust…
 
+### [Universal Zero-Mathlib Lean 4 Certificates for Multi-Directional Tomography Switching, Polynomial Quotient Norms, Legendre Orthogonality, and Cyclotomic Factorization](https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/)
+- `ARR-2026-79HZHAG1VW8AKTS6 v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.50/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/versions/v2/paper.pdf)
+- We present a standalone, zero-Mathlib Lean 4.36.0 formalization (PolyDecompV2.lean, 4,930 lines, 20 universally quantified theorems compiled with -DwarningAsError=true, zero sorryAx, zero Lean.ofReduceBool; AuditAxioms.lean: 13 constructive [propext, Quot.soun…
+
 ### [Centered-Moment Parity Decoupling, Vandermonde Minimal-Support Rigidity, Adjacent-Pair 4-Weight Palindromic Deficit-3 Classification, and Mod-p and Mod-2 Binomial Congruences for the von zur Gathen--Roche Conjecture](https://airr.science/papers/ARR-2026-6KF6QNTQSA8GE8WM/)
 - `ARR-2026-6KF6QNTQSA8GE8WM v2` · 2026-12-05 · Lluis Eriksson · **AIRR 5.47/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-6KF6QNTQSA8GE8WM/versions/v2/paper.pdf)
 - Upgrades ARR-2026-6KF6QNTQSA8GE8WM v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/OV82_VonZurGathenRoche.lean, 39/39 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with…
@@ -93,6 +117,10 @@
 ### [The Cartan Symmetric Space Synchronization Dichotomy: Universal Hermitian Benignness, Master beta-Grassmannian Identities, and Simply-Connected Central Obstructions](https://airr.science/papers/ARR-2026-3X1X7GYZDN96TTSF/)
 - `ARR-2026-3X1X7GYZDN96TTSF v1` · 2026-12-02 · Lluis Eriksson · **AIRR 5.44/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-3X1X7GYZDN96TTSF/versions/v1/paper.pdf)
 - We map the nonconvex optimization landscape of pairwise synchronization across compact Riemannian symmetric spaces M = G/K in Elie Cartan's classification, establishing when every non-synchronized critical point of E_phi(x) = (1/2) sum_{i,j} w_{ij} phi(<x_i, x…
+
+### [Exact Quantum Measurement Incompatibility Geometry: Multi-Phase Clifford Soft-Thresholding, Jordan-Lemma Universal Ratios, Second-Order Weight Transitions, Planar Polygons, and MUB Submultiplicativity](https://airr.science/papers/ARR-2026-1BPQVSPEG19QF9D4/)
+- `ARR-2026-1BPQVSPEG19QF9D4 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.33/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-1BPQVSPEG19QF9D4/versions/v1/paper.pdf)
+- Quantum measurement incompatibility--the impossibility of realizing a tuple of positive operator-valued measures (POVMs) as marginals of a single parent POVM--is a fundamental resource underlying Bell nonlocality, Einstein-Podolsky-Rosen steering, and quantum …
 
 ### [Bellman-Lyapunov Potentials for the Fourier Entropy-Influence Conjecture: Near-Tight Read-Once Formula and Decision-Tree Bounds, Golden-Ratio Obstruction, and Product-Measure Extensions](https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/)
 - `ARR-2026-65BYD2V21B97SAMY v1` · 2026-12-01 · Lluis Eriksson · **AIRR 5.30/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/versions/v1/paper.pdf)
@@ -126,6 +154,10 @@
 - `ARR-2026-462CJ3QN079CHS3H v1` · 2026-11-28 · Lluis Eriksson · **AIRR 5.22/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24641788) · [PDF](https://airr.science/papers/ARR-2026-462CJ3QN079CHS3H/versions/v1/paper.pdf)
 - Debiased Sinkhorn divergences S_eps(alpha, beta) = OT_eps(alpha, beta) - 1/2 OT_eps(alpha, alpha) - 1/2 OT_eps(beta, beta) interpolate between optimal transport (eps -> 0+) and maximum mean discrepancies (eps -> infinity). A foundational theorem of Feydy, Sejo…
 
+### [Nonlinear Choi-Jamiolkowski Duality, Projective Unitary d-Designs, and Exponential Growth of the k-Positivity Threshold](https://airr.science/papers/ARR-2026-5B0SSE6BHG8F3AVS/)
+- `ARR-2026-5B0SSE6BHG8F3AVS v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.20/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-5B0SSE6BHG8F3AVS/versions/v1/paper.pdf)
+- By Choi's classical theorem (1975), a linear map Phi: M_n(C) -> M_m(C) is completely positive if and only if it is min(n,m)-positive; in particular, every positive linear functional (m=1) is automatically completely positive (K_Lin(n,1,1)=1). For nonlinear com…
+
 ### [Walsh-Hadamard Hyperplane Separators and Sub-Volume Collapse of Scramble Number and Screewidth on Hypercubes and Cartesian Powers](https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/)
 - `ARR-2026-0F6MXGVEAH9YJ8AT v1` · 2026-11-28 · Lluis Eriksson · **AIRR 5.20/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24641733) · [PDF](https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/versions/v1/paper.pdf)
 - In tropical graph theory and chip-firing, the scramble number sn(G) and its tree-cut upper bound, the screewidth scw(G), satisfy tw(G) <= sn(G) <= scw(G) and sn(G) <= dgon(G), where dgon(G) denotes divisorial gonality. For the n-dimensional hypercube Q_n, the …
@@ -133,6 +165,10 @@
 ### [The Universal Positive-Grassmannian Plucker Conditioning Theorem, Trilogarithmic Scaling, the Balan-Wang Stability Bound on Gr_{>0}(M, 2M-1), and the Super-Exponential Real-vs-Positive Chasm](https://airr.science/papers/ARR-2026-6XZABKR3RX9MJBEQ/)
 - `ARR-2026-6XZABKR3RX9MJBEQ v1` · 2026-12-02 · Lluis Eriksson · **AIRR 5.15/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-6XZABKR3RX9MJBEQ/versions/v1/paper.pdf)
 - For a k-dimensional subspace W in Gr_R(k, N) with Plucker coordinates {p_S(W)}_{|S|=k}, the Plucker conditioning ratio rho(W):= min_{|S|=k}|p_S(W)| / max_{|S|=k}|p_S(W)| measures how uniformly the maximal minors distribute across all C(N, k) coordinate project…
+
+### [Exact Quantum k-Extendibility Geometry: Pure-State Fidelity and Multi-Phase Robustness Diagrams, Second-Order Trace-Distance Transitions, Bose-Symmetric Separations, and Channel Thresholds](https://airr.science/papers/ARR-2026-22A49K073S94EVV0/)
+- `ARR-2026-22A49K073S94EVV0 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.10/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-22A49K073S94EVV0/versions/v1/paper.pdf)
+- The hierarchy of k-extendible bipartite quantum states EXT_k and its Bose-symmetric refinement EXT_k^{Bose} provide the canonical outer approximation to separability via the Doherty-Parrilo-Spedalieri (DPS) semidefinite hierarchy, as well as the operational ba…
 
 ### [The Jordan-Dyson Synchronization Dichotomy: Universal Conformal-Hessian Global Synchronization across Simple Euclidean Jordan Grassmannians (beta >= 2), Nonlinear Phase Diagrams, and Dimension-Persistent Multistability Collapse on Real Grassmannians (beta = 1)](https://airr.science/papers/ARR-2026-6YSRCP21FJ9MQ8WP/)
 - `ARR-2026-6YSRCP21FJ9MQ8WP v1` · 2026-12-02 · Lluis Eriksson · **AIRR 5.10/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-6YSRCP21FJ9MQ8WP/versions/v1/paper.pdf)
@@ -178,6 +214,10 @@
 - `ARR-2026-0M50Y891ZT9MZR7P v1` · 2026-11-29 · Lluis Eriksson · **AIRR 4.98/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24641782) · [PDF](https://airr.science/papers/ARR-2026-0M50Y891ZT9MZR7P/versions/v1/paper.pdf)
 - For a monic degree-d real-rooted polynomial p in R_d (d >= 2), the forward heat flow p_t = exp(-(t/2) d^2/dx^2) p = p boxplus_d He_d^(t) preserves real-rootedness for all t >= 0, whereas the backward heat flow p_{-tau} = exp(+(tau/2) d^2/dx^2) p (tau >= 0) los…
 
+### [Exact Quantum Wasserstein-1 Geometry: Error-Correcting Code Distance Laws, Stabilizer Krylov Equalities, Schmidt-Entanglement Formulas, and Entanglement-Assisted Channel Contraction](https://airr.science/papers/ARR-2026-3GCNVM2FFH8Q888V/)
+- `ARR-2026-3GCNVM2FFH8Q888V v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.90/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-3GCNVM2FFH8Q888V/versions/v1/paper.pdf)
+- We establish five exact, non-asymptotic structural theorems governing the quantum Wasserstein-1 (W_1) distance of De Palma, Marvian, Trevisan, and Lloyd on finite-dimensional multipartite qudit systems (C^d)^{otimes n}. First, we prove a universal quantum erro…
+
 ### [Coplanar-Axis Dichotomy in SU(2), Non-Abelian Equivariant Transference, Complete ADE Finite Gauge-Subgroup Curvature Chasms, Exact Complete Curvature of K_{n,n}, and Minimal Regular K_3/Qutrit Separation](https://airr.science/papers/ARR-2026-4VYMTGKXKQ9H3T5C/)
 - `ARR-2026-4VYMTGKXKQ9H3T5C v1` · 2026-12-03 · Lluis Eriksson · **AIRR 4.90/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-4VYMTGKXKQ9H3T5C/versions/v1/paper.pdf)
 - For abelian Pauli and Weyl-Heisenberg quantum Markov semigroups (QMS), exact dual transference equates complete Carlen-Maas entropic Ricci curvature kappa_CM^cb(L_S) to that of the classical phase-space Cayley graph G_S (ARR-2026-6RQ26PJ1H997STG2), while singl…
@@ -185,6 +225,10 @@
 ### [Unconditional Stoimenow Log-Concavity and Sharp Hirasawa-Murasugi Plateau Bounds for Two-Block Alternating Closed 3-Braids, with Twist-Concentrated Reductions](https://airr.science/papers/ARR-2026-5ZPFJFNXYV9PVBDN/)
 - `ARR-2026-5ZPFJFNXYV9PVBDN v1` · 2026-11-29 · Lluis Eriksson · **AIRR 4.90/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24647841) · [PDF](https://airr.science/papers/ARR-2026-5ZPFJFNXYV9PVBDN/versions/v1/paper.pdf)
 - We settle Stoimenow's log-concavity conjecture (2005) - and hence Fox's trapezoidal conjecture (1962) - together with the sharp Hirasawa-Murasugi signature plateau inequality for the complete four-parameter family of two-block alternating closed 3-braids sigma…
+
+### [Universal Degree-d Nonlinear Choi-Jamiolkowski Equivalence, Sharp k-Positivity Staircases, and Cubic Schur-Weyl Thresholds](https://airr.science/papers/ARR-2026-1S5Q3AY1B588JV9H/)
+- `ARR-2026-1S5Q3AY1B588JV9H v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.88/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-1S5Q3AY1B588JV9H/versions/v1/paper.pdf)
+- For linear maps between matrix algebras, Choi's theorem establishes that n-positivity implies complete positivity and equates complete positivity with positivity of the Choi matrix. For nonlinear polynomial maps, Ando and Choi (1986) initiated the study of non…
 
 ### [Complete Universal Chromatic Realization of Arbitrary Integer Polynomials via Path-Clique Graphs and Gauss-Routh-Wall Continuants](https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/)
 - `ARR-2026-63A0BQ2WPB8Y7B0N v1` · 2026-12-01 · Lluis Eriksson · **AIRR 4.88/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/versions/v1/paper.pdf)
@@ -201,6 +245,10 @@
 ### [Complete Classification of Positive-Slope Relative-Bound Equiangular Line Families, Exact Fixed-Angle Thresholds, Consecutive-Dimension Extensions, and Unconditional Leech d_4(C) = 204](https://airr.science/papers/ARR-2026-58TN0DDHG58SC8QX/)
 - `ARR-2026-58TN0DDHG58SC8QX v2` · 2026-11-27 · Lluis Eriksson · **AIRR 4.88/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24642252) · [PDF](https://airr.science/papers/ARR-2026-58TN0DDHG58SC8QX/versions/v2/paper.pdf)
 - Djaljapayan, Liao, and Yu (arXiv:2611.34855v1) determined N(18) = 57, N(19) = 72, and N(20) = 90, computed the first three generalized Hamming weights (100, 150, 186) of the Co_3-invariant Leech [276, 23, 100] binary evaluation code C, and combined repeated-Se…
+
+### [Exact Stabilizer Extent and Fidelity Geometry: Multi-Phase Weight-1 Diagrams, Affine-Fiber Multiplicativity, Dicke-State Quadratic-Phase Separation, and the Complete Qudit Strange-Norrell Dichotomy](https://airr.science/papers/ARR-2026-1QCYDHC8HD83JB5A/)
+- `ARR-2026-1QCYDHC8HD83JB5A v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.87/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-1QCYDHC8HD83JB5A/versions/v1/paper.pdf)
+- We establish five exact all-n and all-prime-d structural theorems for pure stabilizer extent xi(|psi>) and stabilizer fidelity F_stab(|psi>) on prime-qudit systems (C^d)^{otimes n}. First, we determine the complete primal-dual phase diagram of xi(|psi_a>) and …
 
 ### [Standalone Lean 4 Mechanization of Kelly's Edge Lemma, Lovasz's 1972 Edge Reconstruction Theorem, Formal n=4 Threshold Sharpness, and Exact Prime Legendre Valuation](https://airr.science/papers/ARR-2026-01PYB3Q92196PV85/)
 - `ARR-2026-01PYB3Q92196PV85 v2` · 2026-12-04 · Lluis Eriksson · **AIRR 4.87/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24646463) · [PDF](https://airr.science/papers/ARR-2026-01PYB3Q92196PV85/versions/v2/paper.pdf)
@@ -229,6 +277,10 @@
 ### [Edmonds-Majorana hbar-Perfection, Symplectic Sym^2 Conservation Laws, Clifford-Square Self-Duality, and Exact Forbidden-Subgraph Anatomy for Pauli Frustration Graphs](https://airr.science/papers/ARR-2026-22QX3K79HR8H0V3H/)
 - `ARR-2026-22QX3K79HR8H0V3H v1` · 2026-12-01 · Lluis Eriksson · **AIRR 4.84/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-22QX3K79HR8H0V3H/versions/v1/paper.pdf)
 - Xu, Schwonnek, and Winter (PRX Quantum 5, 020318, 2024) and Xu, Wang, Ye, Kossmann, Schwonnek, and Winter (arXiv:2511.13531, Nov. 2025) introduced the Pauli frustration-graph parameter beta(G,w) = sup_rho sum_v w_v Tr(rho S_v)^2, its convex corner BETA(G), and…
+
+### [Polynomial-Exponential Dichotomy, Universal Phase-Transition Scaling, and All-k Sylvester Resolution of Miyadera's Teacher-Habit Conjecture](https://airr.science/papers/ARR-2026-2QTQ7DZNHH9EN8MM/)
+- `ARR-2026-2QTQ7DZNHH9EN8MM v2` · 2026-12-06 · Lluis Eriksson · **AIRR 4.83/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-2QTQ7DZNHH9EN8MM/versions/v2/paper.pdf)
+- Let Adm_n^(k) subset {+1,-1}^n denote the set of binary answer keys of length n avoiding k consecutive equal entries, and for any positive weight w: N_{>=1} -> R_{>0} define the weighted position bias D_i^(k),w(n) = sum_{s in Adm_n^(k), d(s)>0} s_i w(d(s)), wh…
 
 ### [Hidden Negacyclic Symmetry and Exact Arithmetic Classification of Pretty Good State Transfer on Transitive Tournaments](https://airr.science/papers/ARR-2026-16KFYS68269MTVAE/)
 - `ARR-2026-16KFYS68269MTVAE v1` · 2026-12-05 · Lluis Eriksson · **AIRR 4.83/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-16KFYS68269MTVAE/versions/v1/paper.pdf)
@@ -345,6 +397,10 @@
 ### [Abelian Power-Anti-Power Ramsey Thresholds: Exact Christoffel Rigidity for 1-Balanced Words, Mirror-Christoffel Words, Multi-Letter Linear Collapse, and Prime Cubic Separation](https://airr.science/papers/ARR-2026-13X6JRZ7N49RGA7E/)
 - `ARR-2026-13X6JRZ7N49RGA7E v1` · 2026-11-28 · Lluis Eriksson · **AIRR 4.62/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24641744) · [PDF](https://airr.science/papers/ARR-2026-13X6JRZ7N49RGA7E/versions/v1/paper.pdf)
 - In combinatorics on words, an abelian r-power is a concatenation of r consecutive equal-length blocks sharing the same Parikh vector, while an abelian k-anti-power is a concatenation of k consecutive equal-length blocks with pairwise distinct Parikh vectors. W…
+
+### [Gauge-Twisted SU(d) Quantum Max-Cut: Non-Abelian Loop-Gas Dominance in Qubits, Bipartite Anti-Diamagnetic Breakdown in Qudits, and Chiral Flux Rigidity on K_4](https://airr.science/papers/ARR-2026-7237W7WBAV8XPS9F/)
+- `ARR-2026-7237W7WBAV8XPS9F v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.60/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-7237W7WBAV8XPS9F/versions/v1/paper.pdf)
+- We introduce and analyze Gauge-Twisted SU(d) Quantum Max-Cut: given a positively edge-weighted simple graph G=(V,E,w) and a unitary gauge connection U = {U_e in PSU(d)}_{e in E}, define the gauge-covariant antiferromagnetic swap Hamiltonian H_G^U:= sum_{e=(u,v…
 
 ### [Arbitrary-Dimension Z^m Behrend Sphere Rigidity and Shell Pigeonhole, Abbott-Hanson Sunflower-Free Supermultiplicativity over Real Set Families, and F_2^b XOR Two-Head Cancellation in Lean 4](https://airr.science/papers/ARR-2026-4D35ZWFDEB96WSSE/)
 - `ARR-2026-4D35ZWFDEB96WSSE v2` · 2026-12-04 · Lluis Eriksson · **AIRR 4.60/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24651519) · [PDF](https://airr.science/papers/ARR-2026-4D35ZWFDEB96WSSE/versions/v2/paper.pdf)
@@ -465,6 +521,10 @@
 ### [One Fold if and only if the Overlap Law is Right-Skewed: A Riccati Criterion for Tilted Beta Normalizers, with Consequences for Rank-One Projective Rate–Distortion](https://airr.science/papers/ARR-2026-1VY960RN4T9E0RSC/)
 - `ARR-2026-1VY960RN4T9E0RSC v1` · 2026-09-14 · Lluis Eriksson · **AIRR 4.41/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24648936) · [PDF](https://airr.science/papers/ARR-2026-1VY960RN4T9E0RSC/versions/v1/paper.pdf)
 - For M=₁F₁(a;c;κ), the moment generating function of X ~ Beta(a,c-a), the stationary multiplier λ(κ)=κ/(2b(κ)) of the Curie–Weiss-type radial problem max_(0 ≤ b ≤ 1){K(2λ b)-λ R²b²}, K=log M-(a/c)κ, folds where H=K'-κ K'' vanishes. We show that the logarithmic …
+
+### [Exact Topological Capacity, Unitarity Deficits, and Sharp Commutator-Gap Uncertainty Laws for Clifford and Odd Spectral Localisers](https://airr.science/papers/ARR-2026-0T8VR98ND49SJV2G/)
+- `ARR-2026-0T8VR98ND49SJV2G v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.40/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-0T8VR98ND49SJV2G/versions/v1/paper.pdf)
+- The spectral localiser of Loring and Schulz-Baldes translates noncommutative K-theoretic index pairings into the half-signature nu = (1/2) sig(L) of a finite-dimensional self-adjoint Dirac operator. While standard index-pairing theorems establish stability und…
 
 ### [Good Slopes of Permutations over Finite Commutative Rings: Universal Local Rigidity, Unit-Difference Clique Breakout, and Super-Totient Product Thresholds](https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/)
 - `ARR-2026-4A0ZVFDF8H8MWA0S v1` · 2026-12-01 · Lluis Eriksson · **AIRR 4.40/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/versions/v1/paper.pdf)
@@ -902,6 +962,10 @@
 - `ARR-2026-57BP7YTQM8956TRP v1` · 2026-12-01 · Lluis Eriksson · **AIRR 3.98/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/versions/v1/paper.pdf)
 - Hegarty and Ognissanti (arXiv:2611.41617v1) recently determined the asymptotic maximal density of k-sum-free subsets (kx = y + z) of {-n,...,n} for all k >= 1, obtaining F_4(n) = (33/32)n + O(n^{4/5}) and o(n) approximate stability via a one-sided sum-of-dilat…
 
+### [The Master Orbit-Scaling Law, Asymmetric Blocking-Prime Dichotomy, and Beal-Specific Level-9/Level-18 Modular Collapse for the Generalized Fermat-Beal Equation](https://airr.science/papers/ARR-2026-0182ZZAHR696AVKK/)
+- `ARR-2026-0182ZZAHR696AVKK v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.97/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-0182ZZAHR696AVKK/versions/v1/paper.pdf)
+- We investigate the Generalized Fermat-Beal equation A^p + B^q = C^r (gcd(A,B,C)=1, p,q,r >= 3) across three layers: (1) a constructive 3-modulus Generalized CRT Master Orbit-Scaling Theorem reducing N_l^{unit}(p,q,r) to a 1-variable intersection governed solel…
+
 ### [Universal Arbitrary-Dimension Weak Linear Programming Duality, Zero-Gap Global Optimality, Farkas Infeasibility Soundness, and Banach Max-Norm Contraction Uniqueness in Lean 4](https://airr.science/papers/ARR-2026-43WEM636W39TS8WZ/)
 - `ARR-2026-43WEM636W39TS8WZ v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.97/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-43WEM636W39TS8WZ/versions/v2/paper.pdf)
 - Upgrades ARR-2026-43WEM636W39TS8WZ v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/StrongPolyLPCore.lean, 17/17 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an AS…
@@ -1302,18 +1366,6 @@
 - `ARR-2026-0SV99Q90YJ8E0S7E v1` · 2026-12-01 · Lluis Eriksson · **AIRR 3.40/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-0SV99Q90YJ8E0S7E/versions/v1/paper.pdf)
 - In recent work on the irrationality exponent of logarithms of algebraic numbers (Chudnovsky, arXiv:2611.35134v1), it is proved that for any real algebraic number a > 0 (a != 1) with conjugates a_1,..., a_d and conjugate-ratio rank r(a) = rank <a_i / a_j> <= d …
 
-### [Universal Integral Smith Normal Forms of Seidel Adjacency Matrices, Paley/Conference Graphs, Complete Multipartite Switching Classes, and r-Cone/r-Suspension Laplacians](https://airr.science/papers/ARR-2026-24AJCN7QTT81ER12/)
-- `ARR-2026-24AJCN7QTT81ER12 v1` · 2026-12-04 · Lluis Eriksson · **AIRR 3.39/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-24AJCN7QTT81ER12/versions/v1/paper.pdf)
-- We establish an exact integral Smith normal form (SNF) theory over Z for Seidel adjacency matrices S(G) = J_n - I_n - 2A(G), symmetric conference matrices, complete multipartite switching classes, and r-cone/r-suspension Laplacians L(G v K_r) and L(G v Kbar_r)…
-
-### [A Universal p-Adic Laurent-Xu Denominator Bound, F_p-Cokernel Classification, and Perturbation Rigidity for Continuous IAC Condorcet Probabilities](https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/)
-- `ARR-2026-45T3ASHJ3R9RAVHB v1` · 2026-12-04 · Lluis Eriksson · **AIRR 3.38/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/versions/v1/paper.pdf)
-- Let I_(K,4) denote the exact rational probability that a fixed candidate defeats four specified opponents pairwise in a K-candidate continuous Impartial Anonymous Culture (IAC) election (K ≥ 5, M coloneqq K!/120 ∈ Z_(≥ 1)). Recent modular computations of the s…
-
-### [Disproof of Miyadera's Conjecture 7.1, Certified Phase-Transition Cascade, General-k Order-k Identity A_k^k = I_{k-1}, and Complete k = 4 Tribonacci Resolution](https://airr.science/papers/ARR-2026-2QTQ7DZNHH9EN8MM/)
-- `ARR-2026-2QTQ7DZNHH9EN8MM v1` · 2026-12-03 · Lluis Eriksson · **AIRR 3.38/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-2QTQ7DZNHH9EN8MM/versions/v1/paper.pdf)
-- Miyadera (arXiv:2612.00079) analyzed the optimal guessing strategy against a teacher who writes n true/false answers with no k = 3 consecutive equal entries and strictly more T's than F's, proving that the optimal strategy is TTFT⋯TFTT for both the proportiona…
-
 ### [Universal Silver-Mean Extremality, Spectral Isolation, and Renyi-q Spectrum for Three-Gap Dispersion Measures](https://airr.science/papers/ARR-2026-4X7V0HX1P584ERK0/)
 - `ARR-2026-4X7V0HX1P584ERK0 v1` · 2026-12-02 · Lluis Eriksson · **AIRR 3.38/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-4X7V0HX1P584ERK0/versions/v1/paper.pdf)
 - Ridley studied five asymptotic dispersion measures of the Three-Gap Theorem for irrational α ∈ R ∖ Q---Sarnak's discrepancy D, normalized range R, variance V, Shannon entropy shortfall E, and hyperbolic packing imaginary part im(z)---and summarized their α not…
@@ -1410,10 +1462,6 @@
 - `ARR-2026-52ZZ2YZ1SE89RRDX v1` · 2026-11-25 · Lluis Eriksson · **AIRR 3.12/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24644598) · [PDF](https://airr.science/papers/ARR-2026-52ZZ2YZ1SE89RRDX/versions/v1/paper.pdf)
 - The ninety-two-year-old Reinhardt conjecture---asserting that the smoothed regular octagon K_oct uniquely minimizes maximal packing density among centrally symmetric planar convex disks, delta(K) >= delta_oct = (8 - 4*sqrt(2) - ln 2)/(2*sqrt(2) - 1)---was rece…
 
-### [Exact Tropical Kleene-Star Metric Geometry, Non-Asymptotic Maslov Dequantization Sandwiches, Critical-Edge Thresholds, and Assignment-Cycle Duality](https://airr.science/papers/ARR-2026-33RNAF4XQY9CXVXA/)
-- `ARR-2026-33RNAF4XQY9CXVXA v1` · 2026-11-29 · Lluis Eriksson · **AIRR 3.10/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24653427) · [PDF](https://airr.science/papers/ARR-2026-33RNAF4XQY9CXVXA/versions/v1/paper.pdf)
-- We establish four non-asymptotic algebraic, metric, and perturbation theorems for irreducible max-plus (tropical) matrices A with maximum cycle mean mu(A), shifted matrix barA = A - mu(A), Kleene star barA*, and critical digraph G^c(A). First, alongside Karp-C…
-
 ### [Non-Asymptotic PAC-Bayes KL-Inversion, Ridge Excess-Risk Transfer, Matrix Bennett Concentration, and Self-Bounding Rademacher Envelopes](https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/)
 - `ARR-2026-2KSEW48E6B8E1B6R v1` · 2026-11-29 · Lluis Eriksson · **AIRR 3.10/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/versions/v1/paper.pdf)
 - We establish four self-contained, explicit, non-asymptotic quantitative theorems unifying PAC-Bayes generalization, fixed- and random-design ridge regression, matrix concentration, and empirical Rademacher complexity. First, we prove a sharp two-sided, three-r…
@@ -1421,10 +1469,6 @@
 ### [Non-Asymptotic Spectral Graph Theory and Extremal Combinatorics: Asymmetric Irregular Expander Mixing, Three-Node Shorting Effective Resistance, Finite-Diameter Alon-Boppana, and Spectral Triangle Supersaturation](https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/)
 - `ARR-2026-2GVXNKYE599V2RQR v1` · 2026-11-29 · Lluis Eriksson · **AIRR 3.08/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/versions/v1/paper.pdf)
 - We establish four self-contained, explicit, non-asymptotic quantitative theorems across spectral graph theory, electrical network geometry, expansion, and extremal combinatorics: an asymmetric two-sided irregular Expander Mixing Lemma yielding a volume-weighte…
-
-### [Two-Moment Log-Determinant Sandwiches, Fourth-Order Loewner Operator-Mean Enclosures, Maclaurin-Schur Resolvent Bounds, and Rebalanced Perron-Root Brackets](https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/)
-- `ARR-2026-5YYY4EJ9RR8XNRWF v1` · 2026-11-30 · Lluis Eriksson · **AIRR 3.05/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/versions/v1/paper.pdf)
-- We establish four self-contained, non-asymptotic theorems in matrix analysis, positive-definite operator geometry, and non-normal perturbation theory: (1) a four-line Hermite-interpolation proof of the two-point Gauss-Radau log-determinant sandwich with Taylor…
 
 ### [Universal Commutative-Ring Strassen Identity, Arbitrary-Dimension Freivalds Binary-Cube Pairing Soundness, Strict Border-Rank vs. Exact-Rank Separation, and Trilinear Matrix Verification in Lean 4](https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/)
 - `ARR-2026-4M59J8XSTN81VSWP v2` · 2026-12-04 · Lluis Eriksson · **AIRR 3.00/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/versions/v2/paper.pdf)
@@ -1457,10 +1501,6 @@
 ### [Arithmetic-Step and Exact-Rational Finite-Witness Certification for Hitting Time Index Bounds, the Degree Threshold, and Lollipop Counterexamples](https://airr.science/papers/ARR-2026-05T59Z1S1H880ATK/)
 - `ARR-2026-05T59Z1S1H880ATK v1` · 2026-11-26 · Lluis Eriksson · **AIRR 2.52/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24651591) · [PDF](https://airr.science/papers/ARR-2026-05T59Z1S1H880ATK/versions/v1/paper.pdf)
 - We present a machine-checked arithmetic kernel and zero-float exact rational finite-witness certificate suite (HT-INDEX-CERT-1.0) auditing key algebraic steps and concrete graph witnesses from Palacios, Tamura, Wiberg, and Petojevic (arXiv:2611.34295v1). Our a…
-
-### [Certified Verification of Polynomial Decompositions, Discrete Tomography Reconfiguration, and Legendre Cross-Polytope Slice Integrals](https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/)
-- `ARR-2026-79HZHAG1VW8AKTS6 v1` · 2026-11-25 · Lluis Eriksson · **AIRR 2.50/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24648086) · [PDF](https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/versions/v1/paper.pdf)
-- We construct a standalone zero-dependency Lean 4.35.0 formalization of 18 core discrete-tomography, integer-polynomial-ring, Proposition 3.7 Cramer-elimination, Legendre/Murphy, Theorem 1.6 global cross-polytope slice-integral, and cyclotomic-factorization the…
 
 ### [Constructive Lean 4 Kernel and Exact Zero-Float Certificates for Unconditional L_N[1/3, 105] Las Vegas Integer Factorization](https://airr.science/papers/ARR-2026-5WM59DHC7V9J3R1D/)
 - `ARR-2026-5WM59DHC7V9J3R1D v1` · 2026-11-25 · Lluis Eriksson · **AIRR 2.50/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24648107) · [PDF](https://airr.science/papers/ARR-2026-5WM59DHC7V9J3R1D/versions/v1/paper.pdf)

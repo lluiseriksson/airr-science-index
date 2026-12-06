@@ -1,6 +1,6 @@
 # Number theory — AIRR.SCIENCE Open Catalogue (4 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/number-theory/](https://airr.science/subjects/number-theory/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/number-theory/](https://airr.science/subjects/number-theory/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Certified Localized Weil Positivity Through Support a = 0.90: Global-Legendre Telescoping Parseval-Schur Complements, Exact Directed-Rounding Intervals, and Standalone Lean 4 Verification](https://airr.science/papers/ARR-2026-7XT7AB8WJP9QPTGT/)
 - `ARR-2026-7XT7AB8WJP9QPTGT v2` · 2026-12-04 · Lluis Eriksson · **AIRR 5.60/10 (6★)** · [DOI](https://doi.org/10.5281/zenodo.24653437) · [PDF](https://airr.science/papers/ARR-2026-7XT7AB8WJP9QPTGT/versions/v2/paper.pdf)

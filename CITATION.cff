@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this catalogue or cite the collected volume, please cite it as below."
-title: "AIRR.SCIENCE Collected Research Papers, Volume 1 (2025-2026)"
+message: "If you use this catalogue or cite the weekly collected edition, please cite it as below."
+title: "AIRR.SCIENCE Collected Research Papers, Volume 1 (2025-2026), Issue 2026-W49"
+version: "2026-W49"
 authors:
   - family-names: "Eriksson"
     given-names: "Lluis"

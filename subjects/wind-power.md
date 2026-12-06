@@ -1,6 +1,6 @@
 # Wind power — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/wind-power/](https://airr.science/subjects/wind-power/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/wind-power/](https://airr.science/subjects/wind-power/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Exact Distributional Envelopes, Continuum Quadratic Moment Duality, Scarf Curvature Bounds, and a 37-Site U.S. Census of Wind-Turbine Ranking Reversals](https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/)
 - `ARR-2026-76FTWW50T38K2RSY v2` · 2026-12-04 · Lluis Eriksson · **AIRR 4.97/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/versions/v2/paper.pdf)

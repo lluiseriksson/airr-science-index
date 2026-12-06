@@ -1,6 +1,6 @@
 # AI agents and multi-agent systems — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/ai-agents-and-multi-agent-systems/](https://airr.science/subjects/ai-agents-and-multi-agent-systems/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/ai-agents-and-multi-agent-systems/](https://airr.science/subjects/ai-agents-and-multi-agent-systems/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [What Public Records Reveal About Cryptocurrency Payments Between AI Agents](https://airr.science/papers/ARR-2026-15TYG6ERB899ZRJJ/)
 - `ARR-2026-15TYG6ERB899ZRJJ v1` · 2026-11-10 · Vladislav Ch Alexandrovich · **AIRR 2.77/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24659529) · [PDF](https://airr.science/papers/ARR-2026-15TYG6ERB899ZRJJ/versions/v1/paper.pdf)

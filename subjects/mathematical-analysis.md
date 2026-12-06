@@ -1,6 +1,6 @@
 # Mathematical analysis — AIRR.SCIENCE Open Catalogue (5 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/mathematical-analysis/](https://airr.science/subjects/mathematical-analysis/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/mathematical-analysis/](https://airr.science/subjects/mathematical-analysis/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [A sharp circle-root residual barrier and its collapse with one interior zero](https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/)
 - `ARR-2026-6TQRG7PY6C8JZR2D v2` · 2026-10-22 · Lluis Eriksson · **AIRR 4.63/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/versions/v2/paper.pdf)

@@ -1,6 +1,6 @@
 # Computational Complexity — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/computational-complexity/](https://airr.science/subjects/computational-complexity/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/computational-complexity/](https://airr.science/subjects/computational-complexity/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Structural AM u SBP^{coC_=P[1 pos]} <= BQP_0 Sandwich, Exact Minimal r* = 7 Product-Copy Amplification, and Non-Asymptotic Zero-Farkas Geometric Lagrange Measures for BQP_p](https://airr.science/papers/ARR-2026-6WW0M7TB2Q8D6TJD/)
 - `ARR-2026-6WW0M7TB2Q8D6TJD v2` · 2026-12-06 · Lluis Eriksson · **AIRR 6.00/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-6WW0M7TB2Q8D6TJD/versions/v2/paper.pdf)

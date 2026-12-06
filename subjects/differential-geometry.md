@@ -1,6 +1,6 @@
 # Differential Geometry — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/differential-geometry/](https://airr.science/subjects/differential-geometry/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/differential-geometry/](https://airr.science/subjects/differential-geometry/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Formally Verified Fourier–Support Isoperimetric Deficits, Curvature-Radius Bonnesen Bounds, Curve-Shortening Deficit Contraction, and Discrete Wirtinger–Polygon Spectral Identities](https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/)
 - `ARR-2026-5RVFCS1PMA8Z4BR2 v2` · 2026-12-06 · Lluis Eriksson · **AIRR 4.66/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/versions/v2/paper.pdf)

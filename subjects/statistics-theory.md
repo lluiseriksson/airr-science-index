@@ -1,6 +1,6 @@
 # Statistics theory — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/statistics-theory/](https://airr.science/subjects/statistics-theory/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/statistics-theory/](https://airr.science/subjects/statistics-theory/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [What would establish a lower cost per surviving mangrove? A finite-population audit of a restoration plan](https://airr.science/papers/ARR-2026-6DPRKPKVYA9PN89M/)
 - `ARR-2026-6DPRKPKVYA9PN89M v1` · 2026-11-19 · Lluis Eriksson · **AIRR 3.52/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24657019) · [PDF](https://airr.science/papers/ARR-2026-6DPRKPKVYA9PN89M/versions/v1/paper.pdf)

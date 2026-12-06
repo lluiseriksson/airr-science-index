@@ -1,6 +1,6 @@
 # Quantum information theory — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/quantum-information-theory/](https://airr.science/subjects/quantum-information-theory/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/quantum-information-theory/](https://airr.science/subjects/quantum-information-theory/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [A finite geometry of low-rank three-list Weyl probes in ternary dimensions](https://airr.science/papers/ARR-2026-02AGP452839C09SH/)
 - `ARR-2026-02AGP452839C09SH v1` · 2026-09-06 · Lluis Eriksson · **AIRR 3.94/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24651568) · [PDF](https://airr.science/papers/ARR-2026-02AGP452839C09SH/versions/v1/paper.pdf)

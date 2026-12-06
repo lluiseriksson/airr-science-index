@@ -1,6 +1,6 @@
 # Machine learning theory — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/machine-learning-theory/](https://airr.science/subjects/machine-learning-theory/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/machine-learning-theory/](https://airr.science/subjects/machine-learning-theory/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [The Schwarzian Bridge in a Single Sigmoid Neuron: Oracle Gram Resolution, Joint Spectral Lexicography, and Spherical Saturation Phases](https://airr.science/papers/ARR-2026-53CTRKDSP685PT51/)
 - `ARR-2026-53CTRKDSP685PT51 v5` · 2026-08-30 · Lluis Eriksson · **AIRR 4.20/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24650415) · [PDF](https://airr.science/papers/ARR-2026-53CTRKDSP685PT51/versions/v5/paper.pdf)

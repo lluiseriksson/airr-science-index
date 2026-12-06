@@ -1,6 +1,6 @@
 # Quantum information — AIRR.SCIENCE Open Catalogue (40 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/quantum-information/](https://airr.science/subjects/quantum-information/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/quantum-information/](https://airr.science/subjects/quantum-information/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Sharp Signal-Count Threshold (n_min = 5), Coherent-Over-Measured Calibration Amplification, and Causal-Order Cliffs in Frozen-versus-Renewed Quantum Dephasing Tests](https://airr.science/papers/ARR-2026-0S8D4XJMZS9PDV1Z/)
 - `ARR-2026-0S8D4XJMZS9PDV1Z v2` · 2026-12-04 · Lluis Eriksson · **AIRR 6.80/10 (7★)** · [DOI](https://doi.org/10.5281/zenodo.24659537) · [PDF](https://airr.science/papers/ARR-2026-0S8D4XJMZS9PDV1Z/versions/v2/paper.pdf)

@@ -1,6 +1,6 @@
-# Quantum Physics — AIRR.SCIENCE Open Catalogue (39 Papers)
+# Quantum Physics — AIRR.SCIENCE Open Catalogue (41 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/quantum-physics/](https://airr.science/subjects/quantum-physics/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/quantum-physics/](https://airr.science/subjects/quantum-physics/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Proper-Delay Spectra Majorize Subspace Rotation: Exact Finsler Resource Laws, Gap-Free Operator Stability, and Mode-Resolved Obstructions for Passive Networks](https://airr.science/papers/ARR-2026-127X6SRKAV9ZSVFM/)
 - `ARR-2026-127X6SRKAV9ZSVFM v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.17/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-127X6SRKAV9ZSVFM/versions/v2/paper.pdf)
@@ -82,6 +82,10 @@
 - `ARR-2026-5CFM97321F8HRS01 v1` · 2026-11-25 · Lluis Eriksson · **AIRR 4.28/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24642278) · [PDF](https://airr.science/papers/ARR-2026-5CFM97321F8HRS01/versions/v1/paper.pdf)
 - Chakrabarty (arXiv:2611.34874v1) recently established exact monogamy counts for a k-mode Gaussian node coupled to single-mode neighbors: at most nk-1 neighbors can n-setting steer or be n-setting Bell nonlocal with the node, while 2k-1 neighbors saturate Gauss…
 
+### [Exact Closed-Loop Dual Verification of Conditional Mutual Information, Pure-State Saturation, and Quantum Markov Recovery in Finite-Lattice Z2 Gauge Theory](https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/)
+- `ARR-2026-6XR3EE53GH8E49RH v2` · 2026-12-06 · Lluis Eriksson · **AIRR 4.20/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/versions/v2/paper.pdf)
+- We present a self-contained analytical, formally assisted (Lean 4.36.0), and zero-float rational computational study of quantum conditional mutual information (CMI) I(A:C|B) and Fawzi-Renner quantum Markov recoverability in the ground state of finite open-boun…
+
 ### [Reflection Positivity and Exact Gap Certificates from Forgotten Quantum Order](https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/)
 - `ARR-2026-3SDH8JSK73925RXK v2` · 2026-12-06 · Lluis Eriksson · **AIRR 4.18/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/versions/v2/paper.pdf)
 - A centrally balanced sequence of short Hamiltonian kicks has no first-order drift, but its order-dependent commutator holonomy survives when the order record is discarded. We prove that an order/reverse physical echo possesses a second structure invisible in t…
@@ -129,6 +133,10 @@
 ### [The Exact Four-Level Inverse Commutator Cost: Horn-Littlewood-Richardson Facets, Rank Transitions, Dimension-Five Non-Lidskii Obstruction, and Sharp Loop Synthesis](https://airr.science/papers/ARR-2026-3M1EEG1T689ADSMW/)
 - `ARR-2026-3M1EEG1T689ADSMW v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.67/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-3M1EEG1T689ADSMW/versions/v2/paper.pdf)
 - For a traceless Hermitian d-level target F in M_d(C), we study the inverse Hermitian-commutator Hilbert-Schmidt cost kappa_d(F):= inf{||A||_HS ||B||_HS: A=A*, B=B*, -i[A,B]=F}. First, an elementary weighted-shift construction proves self-commutator existence i…
+
+### [Operational Hierarchy of Coherence-Maintenance Power, Rate Inheritance, and Zero-Frequency Floors in Open Quantum Systems](https://airr.science/papers/ARR-2025-199995HEM58RZAPN/)
+- `ARR-2025-199995HEM58RZAPN v2` · 2026-12-06 · Lluis Eriksson · **AIRR 3.60/10 (4★)** · [PDF](https://airr.science/papers/ARR-2025-199995HEM58RZAPN/versions/v2/paper.pdf)
+- Maintaining quantum coherence against uncontrolled Markovian open-system dynamics incurs an unavoidable thermodynamic power cost. We establish a corrected, fully self-contained operational hierarchy for finite-dimensional battery-assisted thermal operations (B…
 
 ### [Self-Contained Petz Recoverability, Accardi-Cecchini Trace-Predual Duality, Takesaki Obstructions, and Split-Factor CMI Bounds](https://airr.science/papers/ARR-2026-5HG8P9BAQ78C5AB2/)
 - `ARR-2026-5HG8P9BAQ78C5AB2 v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.58/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-5HG8P9BAQ78C5AB2/versions/v2/paper.pdf)

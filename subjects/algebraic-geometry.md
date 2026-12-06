@@ -1,6 +1,6 @@
 # Algebraic geometry — AIRR.SCIENCE Open Catalogue (8 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/algebraic-geometry/](https://airr.science/subjects/algebraic-geometry/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/algebraic-geometry/](https://airr.science/subjects/algebraic-geometry/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [The Grassmannian Degree Law for Passive k-Plane Spectral Routing](https://airr.science/papers/ARR-2026-19WV17S3599GS8JR/)
 - `ARR-2026-19WV17S3599GS8JR v1` · 2026-09-09 · Lluis Eriksson · **AIRR 4.83/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24648889) · [PDF](https://airr.science/papers/ARR-2026-19WV17S3599GS8JR/versions/v1/paper.pdf)

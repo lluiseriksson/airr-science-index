@@ -1,10 +1,14 @@
-# Mathematical physics — AIRR.SCIENCE Open Catalogue (233 Papers)
+# Mathematical physics — AIRR.SCIENCE Open Catalogue (253 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/mathematical-physics/](https://airr.science/subjects/mathematical-physics/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/mathematical-physics/](https://airr.science/subjects/mathematical-physics/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Circular-Convolution Kernel Representations, Sharp Total-Positivity Phase Transitions (beta_M* = 3/2, beta_K* = 6), and Complete Wronskian Monotonicity Theory for Antisymmetrized Modified-Bessel Sine Sums](https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/)
 - `ARR-2026-5FKM2GGK348CPTE9 v4` · 2026-12-05 · Lluis Eriksson · **AIRR 7.60/10 (8★)** · [DOI](https://doi.org/10.5281/zenodo.24659560) · [PDF](https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/versions/v4/paper.pdf)
 - We substantially expand version v3 of AIRR record ARR-2026-5FKM2GGK348CPTE9 from a denominator-positivity and counterexample note into a complete spatial circular-convolution and total-positivity (STP2) theory for the antisymmetrized sine-series Wronskian W(t)…
+
+### [Exact SU(N) Involution Grassmannian Vacua, Anticommuting Coset Lattice Higgs Spectrum, and Universal w_{K_3}=1/2 Gradient-Flow Phase Boundary on the 4D D_4 Lattice](https://airr.science/papers/ARR-2026-2S3H8DQ00G9MZ875/)
+- `ARR-2026-2S3H8DQ00G9MZ875 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 7.40/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-2S3H8DQ00G9MZ875/versions/v1/paper.pdf)
+- Tree-level O(a^2) Symanzik improvement of four-dimensional lattice Yang-Mills theory on the D_4 root lattice combines elementary triangles (K_3) and tetrahedral Petrie 4-cycles (P_tet), yet the pure Petrie action admits non-trivial zero-action vacua. Whereas f…
 
 ### [Exact Boundary-Dressed Transfer Bridges, Parity-Dependent Denominator Obstructions, and Constructive Schur-Harnack Contraction for the Spatial Z2 Lattice Slice](https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/)
 - `ARR-2026-2TTA0WSQBT89X964 v2` · 2026-12-05 · Lluis Eriksson · **AIRR 7.37/10 (7★)** · [PDF](https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/versions/v2/paper.pdf)
@@ -14,17 +18,57 @@
 - `ARR-2026-72G1SSCNNG8YDVC2 v3` · 2026-12-05 · Lluis Eriksson · **AIRR 7.13/10 (7★)** · [DOI](https://doi.org/10.5281/zenodo.24659578) · [PDF](https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/versions/v3/paper.pdf)
 - We resolve the principal analytic, structural, and pi-boundary open problems raised in version v2 of AIRR record ARR-2026-72G1SSCNNG8YDVC2 for the modified-Bessel Wronskian series W(t; beta) = sum_{1 <= m < n} (A_m B_n - A_n B_m)[(m - n) sin((m + n)t) + (m + n…
 
+### [Exact Non-Abelian Covariant Combes-Thomas Decay via Hyperbolic cosh/sinh Factorization, Universal W(F4) Four-Dimensional D4 Propagator-Mass Dominance, and All-SU(N) Gauge-Invariant Determinant-Ratio Bounds](https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/)
+- `ARR-2026-0BA895MCWC8Y0B2W v1` · 2026-12-05 · Lluis Eriksson · **AIRR 6.63/10 (7★)** · [PDF](https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/versions/v1/paper.pdf)
+- We establish three self-contained, non-Abelian, all-SU(N) (N >= 2) propagator-decay and one-loop determinant-stability theorems for four-dimensional lattice Yang-Mills theory, comparing the four-dimensional root lattice D4 against hypercubic Z4 at equal neares…
+
 ### [Elementary Dyadic Norm-Boost, Quantitative Finite-Time Spectral Gap Stability, and Sharp Counterexamples for the Dense-Family Transfer-Operator Clustering Criterion](https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/)
 - `ARR-2026-31ED4MTKC18JPSDE v3` · 2026-12-05 · Lluis Eriksson · **AIRR 6.60/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/versions/v3/paper.pdf)
 - We substantially expand version v2 of AIRR record ARR-2026-31ED4MTKC18JPSDE from a classical dense-family clustering note without a fresh Lean build into a self-contained, spectral-theorem-free operator-theoretic framework with quantitative finite-time stabili…
+
+### [Exact 16-Cell Bochner-Weitzenbock Dominance, Infinite-Volume 1D Landau-Slab IMS Eradication of the Savvidy Tachyon under b=2 Balaban Blocking, and m^2=0 IR-Finite All-SU(N) One-Loop RG Flow on 4D tilde-D4 vs. Z^4](https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/)
+- `ARR-2026-1FQBY2MRF589YTN6 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 6.43/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/versions/v1/paper.pdf)
+- In four-dimensional SU(N) lattice Yang-Mills theory around a constant chromomagnetic background B, the unblocked background-field gauge (BFG) Hessian possesses the Savvidy-Nielsen-Olesen tachyonic instability lambda_min = -|q_alpha B_phys| + O(B_phys^2) < 0 fo…
 
 ### [Finite-Dimensional Quantum Sub-Riemannian Curvature Collapse to -infinity, the Sharp Dimensional Phase Transition (d = 2, 3, 4, >= 5) of Non-Commutative Entropic Ricci Curvature, and Non-Commutative Berger-Sphere Sum-of-Squares Recovery](https://airr.science/papers/ARR-2026-38JKF29N1Z8SYSCW/)
 - `ARR-2026-38JKF29N1Z8SYSCW v1` · 2026-12-04 · Lluis Eriksson · **AIRR 6.40/10 (6★)** · [DOI](https://doi.org/10.5281/zenodo.24827694) · [PDF](https://airr.science/papers/ARR-2026-38JKF29N1Z8SYSCW/versions/v1/paper.pdf)
 - Every finite reversible Markov chain on a finite graph has a strictly finite discrete Bakry-Emery curvature kappa_BE > -infinity, whereas infinite-dimensional sub-Riemannian diffusions such as the Heisenberg sub-Laplacian fail every CD(K, infinity) lower bound…
 
+### [Exact All-SU(N) One-Loop Continuum-Matching Constants via 1D Modified-Bessel Reduction on Z^4, 12x12 Magnetic Weyl-Symbol Moyal Expansion on 4D tilde-D4, and Lambda_{tilde-D4}(N)/Lambda_{Z^4}(N) Scaling](https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/)
+- `ARR-2026-4T0VQ1KQ4H8SP9QR v1` · 2026-12-06 · Lluis Eriksson · **AIRR 6.33/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/versions/v1/paper.pdf)
+- We establish an exact, zero-float computer-assisted framework for one-loop background-field continuum-matching constants and Lambda-parameter ratios for all SU(N) (N >= 2) Wilson lattice gauge theories on the four-dimensional hypercubic lattice Z^4 and the uni…
+
+### [Topological Z_2 Vacuum Obstruction, 1-Loop Coleman-Weinberg Instability, and All-Lengths Symanzik-Positivity Rigidity on 4D D_4 Lattice Yang-Mills](https://airr.science/papers/ARR-2026-4E0Z96CF2294DSQJ/)
+- `ARR-2026-4E0Z96CF2294DSQJ v1` · 2026-12-06 · Lluis Eriksson · **AIRR 6.30/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-4E0Z96CF2294DSQJ/versions/v1/paper.pdf)
+- The Tetrahedral Petrie 4-Cycle action S_tet on the 4D D_4 root lattice combines unconditional zero-straddling Osterwalder-Schrader (OS) site-reflection positivity with exact non-Abelian O(a^2) on-shell Symanzik improvement (c_{B_4} = c_{F^3}^{comm} = 0, c_EOM …
+
+### [Exact Commutator-Difference Signless-Laplacian Gribov-Horizon Radii, Spanning-Tree Plaquette Tiling, and Geodesic-Convex All-SU(N) Discrete Landau Gauge on Four-Dimensional D4 vs. Z4 Balaban Blocks](https://airr.science/papers/ARR-2026-7AY14R954B9DVAC2/)
+- `ARR-2026-7AY14R954B9DVAC2 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 6.30/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-7AY14R954B9DVAC2/versions/v1/paper.pdf)
+- We establish three self-contained, non-Abelian, all-SU(N) (N >= 2) theorems governing spanning-tree gauge fixing, the first Gribov horizon, and geodesic-convex discrete Landau gauge on Balaban lattice blocks across d = 2, 3, 4, comparing four-dimensional D_4 a…
+
+### [Exact All-SU(N) Non-Abelian Background-Field Magnetic Plaquette Zeeman Factorization, Exact Rational Wilson Cosine-Softening, Savvidy Tachyon Dispersion, and One-Loop Asymptotic-Freedom Flow on 4D tilde-D4 vs. Z^4](https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/)
+- `ARR-2026-6XXQY9PF5F8CA8N6 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 6.20/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/versions/v1/paper.pdf)
+- We establish the exact one-loop non-Abelian background-field gauge (BFG) Hessian and magnetic vacuum-polarization framework around a constant chromomagnetic flux B for all SU(N) (N >= 2) Wilson lattice gauge theories on the four-dimensional unit-volume D_4 roo…
+
+### [Exact All-SU(N) Constructive Newton-Kantorovich Existence, Uniqueness, and Quantitative Frechet Regularity of the Balaban Landau-Gauge Classical Saddle-Point Minimizer on 4D tilde-D4/2*tilde-D4 vs. Z^4/2Z^4](https://airr.science/papers/ARR-2026-2ZAG430E1A932R35/)
+- `ARR-2026-2ZAG430E1A932R35 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 6.20/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-2ZAG430E1A932R35/versions/v1/paper.pdf)
+- We prove three self-contained, non-Abelian, all-SU(N) (N >= 2) constructive saddle-point theorems for the scale-b = 2 Balaban renormalization-group background-field problem on the unit-covolume four-dimensional root-lattice quotient T_2^{tilde-D4} = tilde-D4/2…
+
+### [Exact All-SU(N) Balaban Block-Dirichlet Faddeev-Popov Determinant Stability, Curved-Background Axial Wilson Hessian Coercivity, and Non-Gaussian Remainder Bounds on 4D D4 vs. Z^4](https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/)
+- `ARR-2026-50FTQHAK5S851T1K v1` · 2026-12-06 · Lluis Eriksson · **AIRR 6.10/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/versions/v1/paper.pdf)
+- We prove three self-contained, all-SU(N) (N >= 2) theorems governing the gauge-fixing and small-field fluctuation stability inside a scale-b = 2 (16-site) Balaban renormalization-group block on the four-dimensional root lattice D4 versus hypercubic Z^4. First,…
+
 ### [Exact All-SU(N) Determinant-Constrained Plaquette Action Floors, Non-Abelian 3-Simplex and 3-Octahedron Bianchi-Star Peierls Coercivity (17/7 vs. 9/5), and Fernandez-Procacci Clique-Cover Large-Field Polymer Thresholds on Four-Dimensional D4 vs. Z4](https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/)
 - `ARR-2026-6YFZ1AP9SR8HAB2F v1` · 2026-12-05 · Lluis Eriksson · **AIRR 6.00/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/versions/v1/paper.pdf)
 - We establish three self-contained, non-Abelian, all-SU(N) (N >= 2) large-field stability theorems for four-dimensional lattice Yang-Mills theory, comparing the four-dimensional root lattice D4 against hypercubic Z4. First, we determine the exact determinant-co…
+
+### [Exact All-SU(N) Wilson-Plaquette Lie-Derivative Hierarchy, 3-/4-Gluon BCH Square-Completion, Split-Basepoint Hessian-Lipschitz Background-Field Contraction, and Non-Gaussian Stability Radii on Four-Dimensional D4 vs. Z4](https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/)
+- `ARR-2026-0F0YCNK55F9ZN8EY v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.93/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/versions/v1/paper.pdf)
+- We establish three self-contained, dimension-free, all-SU(N) (N >= 2) nonlinear stability theorems for the non-Abelian Wilson lattice gauge action on arbitrary L-edge plaquettes, comparing four-dimensional D4 triangles (L = 3) against hypercubic Z4 squares (L …
+
+### [Exact All-SU(N) Schwinger-Dyson Riccati-Bessel Bounds, Edge-Peeling L^{N_p} Character-Positivity Collapse, and Certified Non-Perturbative Osterwalder-Seiler Area-Law and Glueball Mass-Gap Envelopes on Four-Dimensional D4 vs. Z4](https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/)
+- `ARR-2026-307BYMDH4J9TJVTH v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.83/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/versions/v1/paper.pdf)
+- We establish three self-contained, non-perturbative, all-SU(N) (N >= 2) theorems governing single-plaquette character weights, polymer cluster convergence, Wilson-loop area laws, and glueball mass gaps in pure four-dimensional lattice Yang-Mills theory, compar…
 
 ### [The Tetrahedral Petrie 4-Cycle Action on 4D D4 Lattice Yang-Mills: Exact Non-Abelian O(a^2) On-Shell Symanzik Improvement, Unconditional Osterwalder-Schrader Positivity, and the Spherical Bianchi Defect](https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/)
 - `ARR-2026-58SZXJ9RTC8KW88Z v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.80/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/versions/v1/paper.pdf)
@@ -34,9 +78,21 @@
 - `ARR-2026-4342F6H37V88P8B8 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.80/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-4342F6H37V88P8B8/versions/v1/paper.pdf)
 - We resolve the apparent rank-3 Schur-complement O(a^4) optical-backreaction obstruction for four-dimensional D_4 lattice gauge actions by proving an exact W(F_4) representation-theoretic super-decoupling theorem. First, computing exact characters over all |W(F…
 
+### [Exact All-SU(N) W(F4) Osterwalder-Schrader Reflection-Positivity Dichotomy, Self-Adjoint Slab Transfer Matrix, and Certified Non-Perturbative k-String Binding, Casimir-Scaling, and Sine-Law Envelopes on Four-Dimensional D4 vs. Z4](https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/)
+- `ARR-2026-5CZBRCBAWK9MBSZ3 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.73/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/versions/v1/paper.pdf)
+- We prove three self-contained, non-perturbative, all-SU(N) (N >= 2) theorems uniting Osterwalder-Schrader reflection positivity, transfer-matrix spectral positivity, and confining k-string tensions on four-dimensional D4 vs. hypercubic Z4. First, we establish …
+
 ### [Path-Weighted and In-Slice Spatial-Staple Blocking Kernels Q_OS^{pw}(alpha_s1, alpha_s2, f_diag_t2, alpha_t1) on Four-Dimensional D_4: Exact Spatial-Staple Factorization, Universal Composite Frobenius Law, and Complex-Strip Coercivity Enhancement under Strict Lattice OS Reflection Positivity](https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/)
 - `ARR-2026-7KXM0DEFQH9N58V6 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.67/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/versions/v1/paper.pdf)
 - We construct and analyze the path-weighted and in-slice spatial-staple blocking kernel family Q_OS^{pw}(alpha_s1, alpha_s2, f_diag_t2, alpha_t1) on four-dimensional D_4 -> 2D_4* -> 2D_4, enhancing discrete-probe complex-strip ultraviolet coercivity under stric…
+
+### [Exact All-SU(N) Scale-Matched (b = 2) Balaban Polar Blocking on Four-Dimensional D4 vs. Z^4: Sharp Unitary Polar-Angle Contraction, Constructive Van Kampen Curvature Envelopes, and Multi-Scale Inductive Small-Field Stability](https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/)
+- `ARR-2026-4HYBT2R9SQ9AJRYP v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.60/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/versions/v1/paper.pdf)
+- We prove three self-contained, non-Abelian, all-SU(N) (N >= 2) theorems closing the equal-scale (b = 2) Balaban polar-blocking comparison between the four-dimensional root lattice D4 -> 2D4 and hypercubic Z^4 -> 2Z^4. First, we establish an exact, sharp unitar…
+
+### [Exact All-SU(N) Non-Abelian Polar-Projection Blocking Maps on Four-Dimensional D4 vs. Z4: Center-Winding M=2 Zero-Phase Dichotomy, O(eps^3) Determinant-Phase Drift, Sharp Sylvester-Integral Frechet Bounds, and Coarse-Plaquette Curvature Envelopes](https://airr.science/papers/ARR-2026-000P1PK6C481HRBN/)
+- `ARR-2026-000P1PK6C481HRBN v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.58/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-000P1PK6C481HRBN/versions/v1/paper.pdf)
+- We establish three self-contained, non-Abelian, all-SU(N) (N >= 2) theorems governing polar-projection gauge-field blocking maps V_b = P_{SU(N)}(sum_r w_r U(Gamma_r)) in four-dimensional Balaban renormalization-group steps, comparing four-dimensional D4 agains…
 
 ### [Sharp All-SU(N) Bochner-Zeeman-Toeplitz Covariant Hessian Bounds, Exact D4 vs. Z4 Curvature Suppression, and Conditional All-Scale Geometric Tower Envelopes](https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/)
 - `ARR-2026-7CGHWPRQN19V3RX7 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.50/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/versions/v1/paper.pdf)
@@ -49,6 +105,10 @@
 ### [Hexagon-Free Zero-Propagator-Distortion O(a^4) Bent-Tetrahedron Symanzik Gauge Family on Four-Dimensional D_4: Exact Dispersion Invariance, Analytical Covariant Derivative Cancellation, and Record Zero-Seed V_24 Uniqueness Frontiers](https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/)
 - `ARR-2026-2R9HDNHC9C8HKV5Z v1` · 2026-12-04 · Lluis Eriksson · **AIRR 5.40/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/versions/v1/paper.pdf)
 - We analyze the one-parameter hexagon-free tree-level O(a^4)-improved lattice gauge action family S_Oa4(t) = (44/15 + 3t) S_Tri - (2/5) S_Rh + (7/240) S_{2x2} - t S_{Bent_Tetra} on the four-dimensional D_4 root lattice, including its two-loop-curvature-tuned ch…
+
+### [Frobenius-Schur RP^2 Selection Rules, Calibration-Dual Wilson Area Laws, Z_2-Parity Glueball Splitting, and Two-Species Kotecky-Preiss Convergence for 4D D_4 Lattice Yang-Mills](https://airr.science/papers/ARR-2026-4J58MGMZPX8F9AQ0/)
+- `ARR-2026-4J58MGMZPX8F9AQ0 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.31/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-4J58MGMZPX8F9AQ0/versions/v1/paper.pdf)
+- We establish the exact strong-coupling polymer topology, Wilson area-law geometry, transfer-matrix mass-gap spectrum, and Kotecky-Preiss cluster-expansion convergence domains for all reflection-positive four-dimensional D_4 lattice Yang-Mills actions (pure tri…
 
 ### [Sharp Birkhoff-Hopf Contraction, Exact Gap Infimum 1 - tanh(|beta|L), Sylvester Inertia, and Full-Spectrum Analysis of Source-Weighted Hypercube Kernels](https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/)
 - `ARR-2026-1A608PTGTC9XX9JZ v3` · 2026-12-04 · Lluis Eriksson · **AIRR 5.23/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/versions/v3/paper.pdf)
@@ -81,6 +141,10 @@
 ### [Orthogonal Measurements Maximize All-Degree Born Rigidity among Equal-Trace Rank-One POVM Orbits in Dimension Five and Above](https://airr.science/papers/ARR-2026-0DZQ2WNKPW8GCTPA/)
 - `ARR-2026-0DZQ2WNKPW8GCTPA v2` · 2026-12-06 · Lluis Eriksson · **AIRR 4.65/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-0DZQ2WNKPW8GCTPA/versions/v2/paper.pdf)
 - Under the noncontextual homogeneous-response ansatz p(wP_x) = w f(x), fix a finite rank-one POVM seed F = {(w_i, x_i)}_{i=1}^N in complex dimension d >= 2 and rotate it by every unitary in U(d). The orbit-normalization operator T_F diagonalizes on the projecti…
+
+### [Exact All-SU(N) Balaban Large-Field Wilson-Action Coercivity, Sharp Single-Plaquette Peierls Floors, and Certified Four-Dimensional D4 vs. Z^4 Connected-Contour Peierls Suppression](https://airr.science/papers/ARR-2026-65SSZVF5X69H3VM3/)
+- `ARR-2026-65SSZVF5X69H3VM3 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 4.65/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-65SSZVF5X69H3VM3/versions/v1/paper.pdf)
+- We prove three self-contained, non-perturbative, all-SU(N) (N >= 2) theorems establishing explicit large-field Peierls suppression and connected-contour convergence for pure four-dimensional lattice Yang-Mills theory on both hypercubic Z^4 and the root lattice…
 
 ### [The S3-Triality Square-Triangle Duality, Positive-Weight F^4 Isotropy, and Optical-Mode Kinematics in 4D D4 Lattice Yang-Mills](https://airr.science/papers/ARR-2026-4QXBFER5338X7V5N/)
 - `ARR-2026-4QXBFER5338X7V5N v1` · 2026-12-05 · Lluis Eriksson · **AIRR 4.65/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-4QXBFER5338X7V5N/versions/v1/paper.pdf)
@@ -237,6 +301,10 @@
 ### [Universal Even-Odd Coherent-Error Parity Dichotomy, Swap-Point Criticality, and Exact-Q Decoding Certificates for CSS Quantum Codes](https://airr.science/papers/ARR-2026-50FG4710VG9YXTQP/)
 - `ARR-2026-50FG4710VG9YXTQP v1` · 2026-11-25 · Lluis Eriksson · **AIRR 4.30/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24644559) · [PDF](https://airr.science/papers/ARR-2026-50FG4710VG9YXTQP/versions/v1/paper.pdf)
 - Uniform coherent Z-rotations U(theta) = bigotimes_{j=1}^n exp(i theta Z_j) induce non-Pauli logical channels whose optimal recovery and finite-size scaling differ sharply from Pauli-twirled stochastic phase-flip noise. Extending the recent surface-code parity …
+
+### [Exact All-Momentum Tree-Level Duality, K_4 Hodge-Complement Spectral Radius, O(a^2)-Isotropic Improvement, and Z_2 False-Vacuum Phase Boundary for the 4D D_4 Yang-Mills Gradient Flow](https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/)
+- `ARR-2026-2Q44JCGQ3Q81W8RN v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.29/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/versions/v1/paper.pdf)
+- We establish the exact spectral, tree-level perturbative, and non-perturbative theory of the four-dimensional Yang-Mills gradient flow on the D_4 root lattice for the triangular (K_3), tetrahedral Petrie (P_tet), and two-coupling Cure II gauge actions, compari…
 
 ### [Shattering the Two-Dimensional Douglas-Kazakov Barrier Across SU(4)--SU(10) Four-Dimensional D_4 Heat-Kernel Lattice Yang-Mills Theory via Vertex-Star W_{v16} Contraction](https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/)
 - `ARR-2026-60H3H37B2G8ZASFJ v1` · 2026-12-04 · Lluis Eriksson · **AIRR 4.28/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/versions/v1/paper.pdf)
@@ -566,6 +634,10 @@
 - `ARR-2026-3DZWZGWQZV9N681W v1` · 2026-12-02 · Lluis Eriksson · **AIRR 3.87/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/versions/v1/paper.pdf)
 - Passing from the unquotiented configuration space P = \mathrm{SU}(N)^{|E|} of lattice gauge theory on a finite graph \Gamma = (V, E) to the gauge-orbit quotient M = P / \mathcal{G} (weighted by the Faddeev-Popov fiber volume) enhances the Ricci curvature via O…
 
+### [Exact All-SU(N) 't Hooft Magnetic-Vortex Free Energy, Electric-Magnetic Z_N Fourier Duality via Transfer-Matrix Positivity, Exact Tomboulis-Yaffe Confinement Transfer, and Four-Dimensional D4 vs. Z4 Vortex-Condensation Envelopes](https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/)
+- `ARR-2026-2AEFVB7NTX8XVA1F v1` · 2026-12-05 · Lluis Eriksson · **AIRR 3.85/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/versions/v1/paper.pdf)
+- We prove three self-contained, non-perturbative, all-SU(N) (N >= 2) theorems connecting 't Hooft magnetic center-vortex free energies, Osterwalder-Schrader transfer-matrix positivity, and electric-flux confinement in pure four-dimensional lattice Yang-Mills th…
+
 ### [Ghost-Free O(a^4) Symanzik-Improved Square-Plaquette Yang-Mills Theory on Four-Dimensional D_4: Octahedral Walsh-Hadamard Sum-of-Squares Dominance, Cubic Zero-Cancellation Obstruction, and Certified Perturbative Identities](https://airr.science/papers/ARR-2026-7GGS5D5S809VDV91/)
 - `ARR-2026-7GGS5D5S809VDV91 v1` · 2026-12-03 · Lluis Eriksson · **AIRR 3.85/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-7GGS5D5S809VDV91/versions/v1/paper.pdf)
 - We analyze the single-plaquette Symanzik-improved lattice Yang-Mills action S_SymSq[U] = beta_D4 [2 sum_Delta (1 - P_Delta) - (1/3) sum_square (1 - P_square)] built from the 32 elementary 60-degree triangles and 18 planar 90-degree squares per site of the four…
@@ -661,6 +733,10 @@
 ### [Self-Similar Index-4 D_4 \to 2D_4^* Lattice Gauge Decimation: 24-Mirror W(F_4) Reflection-Positivity Duality, Exact Balaban Inverse-Hessian Hierarchy, O(p^4) SO(4) Bloch Isotropy, and Migdal-Kadanoff Obstructions](https://airr.science/papers/ARR-2026-375GV559RQ926BG3/)
 - `ARR-2026-375GV559RQ926BG3 v1` · 2026-12-01 · Lluis Eriksson · **AIRR 3.72/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-375GV559RQ926BG3/versions/v1/paper.pdf)
 - We establish four exact structural theorems for self-similar index-4 lattice gauge renormalization on the four-dimensional D_4 (body-centered hypercubic) root lattice via the similarity decimation D_4 \to 2D_4^* = M D_4, where M = \diag\bigl(\bigl(\begin{small…
+
+### [Exact Recursive Geodesic-Cone Topological Admissibility, Non-Abelian Petrie-Square Bootstrap, and Second Chern Number Reconstruction on the 4D D_4 16-Cell Honeycomb {3,3,4,3}](https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/)
+- `ARR-2026-60RBETQ7DM9Y3TP6 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.70/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/versions/v1/paper.pdf)
+- We construct an explicit, gauge-covariant, boundary-compatible, and cocycle-exact simplicial principal SU(N)-bundle reconstruction (N >= 2) on the four-dimensional D_4 lattice via its canonical Delaunay tessellation, the regular 16-cell honeycomb {3,3,4,3}. Su…
 
 ### [Zero-Box Constructive Infinite-Volume Mass Gap and Gibbs Uniqueness Beyond the Douglas-Kazakov Coupling gamma_DK = 1/pi^2 Simultaneously for SU(2) through SU(10) on Four-Dimensional D4](https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/)
 - `ARR-2026-6MD4VY7H669NKAS6 v1` · 2026-12-02 · Lluis Eriksson · **AIRR 3.70/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/versions/v1/paper.pdf)
@@ -793,6 +869,10 @@
 ### [Exact Non-Perturbative Bounds for SU(N) Lattice QCD with theta-Twisted Spatial Boundary Conditions: Persistent-Current and Pion Charge-Radius Curvature Ceilings, Exact 1D Twisted Stiffness, and 4D Momentum-Suppressed Bakry-Emery Concentration](https://airr.science/papers/ARR-2026-3P4VDX734691NRJ4/)
 - `ARR-2026-3P4VDX734691NRJ4 v1` · 2026-11-30 · Lluis Eriksson · **AIRR 3.52/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-3P4VDX734691NRJ4/versions/v1/paper.pdf)
 - We establish three cluster-expansion-free, rigorous non-perturbative theorems for SU(N) staggered lattice QCD (N >= 2, m > 0) subject to U(1)-twisted spatial boundary conditions psi(x + L e_1) = exp(i theta) psi(x) (theta in [-pi, pi]): (1) all-coupling zero-s…
+
+### [Exact All-SU(N) Balaban Single-Step (b = 2) Fluctuation-Covariance Spectrum, 4D Hubbard-Stratonovich Heat-Kernel Collapse, and Block-Commuting Combes-Thomas Decay on 4D tilde-D4 vs. Z^4](https://airr.science/papers/ARR-2026-49D4VSMGP3803T2B/)
+- `ARR-2026-49D4VSMGP3803T2B v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.50/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-49D4VSMGP3803T2B/versions/v1/paper.pdf)
+- We prove three self-contained theorems characterizing the massless single-step (b = 2) Balaban renormalization-group fluctuation covariance Gamma_Lambda = Pi_perp (Pi_perp (-Delta_phys^Lambda) Pi_perp)^{-1} Pi_perp on the unit-covolume four-dimensional root la…
 
 ### [Exact Twisted-Circulant Zeeman Spectra of Covariant SU(2) Plaquette Hessians, the Four-Dimensional D_4 Bochner-Weitzenbock Non-Cancellation Law, and Universal Plaquette-Transitive U(1) and 1/N^2 Two-Loop Plaquette Identities](https://airr.science/papers/ARR-2026-1Z85PPR07E81A8AZ/)
 - `ARR-2026-1Z85PPR07E81A8AZ v1` · 2026-12-02 · Lluis Eriksson · **AIRR 3.50/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-1Z85PPR07E81A8AZ/versions/v1/paper.pdf)

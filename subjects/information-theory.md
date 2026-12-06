@@ -1,6 +1,6 @@
 # Information theory — AIRR.SCIENCE Open Catalogue (3 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/information-theory/](https://airr.science/subjects/information-theory/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/information-theory/](https://airr.science/subjects/information-theory/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Quantum Entropic Metric Geometry: How Entanglement Reshapes Information Distance Cones](https://airr.science/papers/ARR-2026-4QVFJ65VWT9H5B8E/)
 - `ARR-2026-4QVFJ65VWT9H5B8E v1` · 2026-11-28 · Lluis Eriksson · **AIRR 4.60/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24641768) · [PDF](https://airr.science/papers/ARR-2026-4QVFJ65VWT9H5B8E/versions/v1/paper.pdf)

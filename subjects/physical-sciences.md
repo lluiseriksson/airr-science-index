@@ -1,6 +1,6 @@
 # Physical sciences — AIRR.SCIENCE Open Catalogue (14 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/physical-sciences/](https://airr.science/subjects/physical-sciences/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/physical-sciences/](https://airr.science/subjects/physical-sciences/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Non-Isotropic Multimode Symplectic Reduction, Thermal Monogamy Collapse, and Closed-Form Sparse Rational Projectors for Gaussian Steering and Remote Wigner Negativity](https://airr.science/papers/ARR-2026-4A8FSJ64DF9SNABH/)
 - `ARR-2026-4A8FSJ64DF9SNABH v2` · 2026-12-04 · Lluis Eriksson · **AIRR 6.63/10 (7★)** · [DOI](https://doi.org/10.5281/zenodo.24652439) · [PDF](https://airr.science/papers/ARR-2026-4A8FSJ64DF9SNABH/versions/v2/paper.pdf)

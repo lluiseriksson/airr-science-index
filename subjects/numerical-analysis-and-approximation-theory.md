@@ -1,6 +1,6 @@
 # Numerical Analysis and Approximation Theory — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/numerical-analysis-and-approximation-theory/](https://airr.science/subjects/numerical-analysis-and-approximation-theory/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/numerical-analysis-and-approximation-theory/](https://airr.science/subjects/numerical-analysis-and-approximation-theory/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Chebyshev T_n Equioscillation, Monic Minimax, Markov-Bernstein-Schur Derivative Extremals, Squared-Fejer Jackson Moduli, and Chebyshev Lebesgue Envelopes](https://airr.science/papers/ARR-2026-7RJ5DZ1J1E9GW944/)
 - `ARR-2026-7RJ5DZ1J1E9GW944 v2` · 2026-12-06 · Lluis Eriksson · **AIRR 4.73/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-7RJ5DZ1J1E9GW944/versions/v2/paper.pdf)

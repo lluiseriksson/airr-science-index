@@ -1,6 +1,6 @@
 # Pedagogy — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/pedagogy/](https://airr.science/subjects/pedagogy/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/pedagogy/](https://airr.science/subjects/pedagogy/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Technological Design and Durable Independent Learning](https://airr.science/papers/ARR-2026-3CE622KFZ49A5BKA/)
 - `ARR-2026-3CE622KFZ49A5BKA v1` · 2026-11-01 · Lluis Eriksson · **AIRR 3.06/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24659554) · [PDF](https://airr.science/papers/ARR-2026-3CE622KFZ49A5BKA/versions/v1/paper.pdf)

@@ -1,6 +1,6 @@
 # Dynamical systems — AIRR.SCIENCE Open Catalogue (3 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/dynamical-systems/](https://airr.science/subjects/dynamical-systems/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/dynamical-systems/](https://airr.science/subjects/dynamical-systems/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Finite convex interpolation for polynomial Lyapunov existence](https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/)
 - `ARR-2026-2XFZW9FFEA8SXTXF v1` · 2026-10-20 · Lluis Eriksson · **AIRR 4.36/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/versions/v1/paper.pdf)

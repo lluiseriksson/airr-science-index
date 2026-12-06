@@ -1,6 +1,6 @@
 # Matrix analysis — AIRR.SCIENCE Open Catalogue (12 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/matrix-analysis/](https://airr.science/subjects/matrix-analysis/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/matrix-analysis/](https://airr.science/subjects/matrix-analysis/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [A universal capacity bound for amplified determinants and polynomial witnesses in the Hermitian case](https://airr.science/papers/ARR-2026-1DGGW5KX2M9R4VJT/)
 - `ARR-2026-1DGGW5KX2M9R4VJT v1` · 2026-10-17 · Lluis Eriksson · **AIRR 5.24/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24655175) · [PDF](https://airr.science/papers/ARR-2026-1DGGW5KX2M9R4VJT/versions/v1/paper.pdf)

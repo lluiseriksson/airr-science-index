@@ -1,6 +1,6 @@
 # Algebraic combinatorics — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/algebraic-combinatorics/](https://airr.science/subjects/algebraic-combinatorics/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/algebraic-combinatorics/](https://airr.science/subjects/algebraic-combinatorics/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Explicit cocycles for graph Hall algebras](https://airr.science/papers/ARR-2026-52NQWHR7R28GX9PX/)
 - `ARR-2026-52NQWHR7R28GX9PX v1` · 2026-11-05 · Lluis Eriksson · **AIRR 4.60/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24657011) · [PDF](https://airr.science/papers/ARR-2026-52NQWHR7R28GX9PX/versions/v1/paper.pdf)

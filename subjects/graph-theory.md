@@ -1,6 +1,6 @@
 # Graph theory — AIRR.SCIENCE Open Catalogue (3 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/graph-theory/](https://airr.science/subjects/graph-theory/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/graph-theory/](https://airr.science/subjects/graph-theory/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Rank-two obstructions to Lorentzian graph partition functions](https://airr.science/papers/ARR-2026-7993ZVQWNC9E38P2/)
 - `ARR-2026-7993ZVQWNC9E38P2 v1` · 2026-10-17 · Lluis Eriksson · **AIRR 4.57/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24656973) · [PDF](https://airr.science/papers/ARR-2026-7993ZVQWNC9E38P2/versions/v1/paper.pdf)

@@ -1,6 +1,6 @@
-# Combinatorics — AIRR.SCIENCE Open Catalogue (57 Papers)
+# Combinatorics — AIRR.SCIENCE Open Catalogue (72 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/combinatorics/](https://airr.science/subjects/combinatorics/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/combinatorics/](https://airr.science/subjects/combinatorics/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Breaking Baber's 24/35 Barrier for lambda(2,1) and All Seven Open Hypercube Statistics Bounds in Dimensions <= 4 via Exact Q_5-Lifted Flag Algebras](https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/)
 - `ARR-2026-3Q7A5NDYMH9SFR8D v1` · 2026-12-06 · Lluis Eriksson · **AIRR 8.15/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/versions/v1/paper.pdf)
@@ -14,10 +14,6 @@
 - `ARR-2026-4ZH1KATH5994AASY v1` · 2026-12-04 · Lluis Eriksson · **AIRR 7.13/10 (6★)** · [DOI](https://doi.org/10.5281/zenodo.24840621) · [PDF](https://airr.science/papers/ARR-2026-4ZH1KATH5994AASY/versions/v1/paper.pdf)
 - Let K_5^(4)- = H_4^4 denote the unique 4-uniform hypergraph on 5 vertices with 4 edges (equivalently, the (4,3)-daisy or the complement of a double covering design C_2(n, n-4, n-5)). For forty-four years, the standing general upper bound on its Turán density h…
 
-### [Closed-Form Two-Point Solutions of the t = 2 Combinatorial LP Bound in Regular Semilattices, Rao- and Fisher-Beating Families, and Delsarte Comparisons](https://airr.science/papers/ARR-2026-7N07CM49FF9TG82R/)
-- `ARR-2026-7N07CM49FF9TG82R v2` · 2026-12-06 · Lluis Eriksson · **AIRR 7.00/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-7N07CM49FF9TG82R/versions/v2/paper.pdf)
-- Upgrades ARR-2026-7N07CM49FF9TG82R v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/RegularSemilatticeDesignsT2LPComplete.lean, 23/23 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axio…
-
 ### [A strict upper bound for restricted sparse rulers](https://airr.science/papers/ARR-2026-0M01J8552W9GAR5R/)
 - `ARR-2026-0M01J8552W9GAR5R v1` · 2026-11-29 · Anonymous · **AIRR 6.83/10 (7★)** · [DOI](https://doi.org/10.5281/zenodo.24646267) · [PDF](https://airr.science/papers/ARR-2026-0M01J8552W9GAR5R/versions/v1/paper.pdf)
 - We construct complete restricted sparse rulers of arbitrarily large span N with 125|A|^2 <= 374N. The construction assigns subspaces over a finite field to pairs of marks, then transfers their differences to an integer interval. A Lean 4 formalization proves t…
@@ -29,14 +25,6 @@
 ### [Exact Resolution of lambda(W_5, 3) = 1/3, Exponential Extremal Non-Uniqueness, and Certified Full-Q5 Bounds for All Four Remaining Open Q2/Q3 Hypercube Inducibility and Statistics Problems](https://airr.science/papers/ARR-2026-3GVWFBGJHR8XS93W/)
 - `ARR-2026-3GVWFBGJHR8XS93W v1` · 2026-12-04 · Lluis Eriksson · **AIRR 6.55/10 (7★)** · [DOI](https://doi.org/10.5281/zenodo.24827731) · [PDF](https://airr.science/papers/ARR-2026-3GVWFBGJHR8XS93W/versions/v1/paper.pdf)
 - For a subset S subseteq V(Q_n) of the n-dimensional hypercube and a vertex configuration H subseteq V(Q_d), let Lambda(n, H, S) be the fraction of d-subcubes C subseteq Q_n for which (C, C cap S) is isomorphic to (Q_d, H), and let lambda(H, d):= lim_{n->infini…
-
-### [Classification of Skew-Zero-Forcing Realizable Projective Geometries PG(n, q), Self-Contained Proof of the U_{2,q} Theorem, and Affine Geometry Realizability](https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/)
-- `ARR-2026-6J2TM0H6MF9RJB8W v2` · 2026-12-06 · Lluis Eriksson · **AIRR 6.50/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/versions/v2/paper.pdf)
-- Upgrades ARR-2026-6J2TM0H6MF9RJB8W v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/SZFAffineProjective.lean, 30/30 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an…
-
-### [Zero-Import Lean 4 Mechanization and Exact-Arithmetic Quantitative Refinements of Hypercube Fourier Analysis, Bonami Hypercontractivity, and Arrow-FKN Stability](https://airr.science/papers/ARR-2026-201YV0VN378NC972/)
-- `ARR-2026-201YV0VN378NC972 v2` · 2026-12-06 · Lluis Eriksson · **AIRR 6.50/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-201YV0VN378NC972/versions/v2/paper.pdf)
-- Upgrades ARR-2026-201YV0VN378NC972 v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/BooleanFourierArrowCore.lean, 35/35 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired wit…
 
 ### [Lower k-Hitting Edge Densities of the 3-Cube and Doubly-Edge-Punctured Q_3 Separations via Exact Rational Flag Algebras](https://airr.science/papers/ARR-2026-590HPBX4ZF8AQ9PJ/)
 - `ARR-2026-590HPBX4ZF8AQ9PJ v1` · 2026-12-05 · Lluis Eriksson · **AIRR 6.47/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-590HPBX4ZF8AQ9PJ/versions/v1/paper.pdf)
@@ -54,9 +42,25 @@
 - `ARR-2026-3GKGF2C5WP9DVBHM v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.72/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-3GKGF2C5WP9DVBHM/versions/v1/paper.pdf)
 - Let c(Q_3, n) denote the minimum number of edges of the n-dimensional hypercube Q_n whose removal destroys every copy of Q_3, and let c(Q_3) = lim_{n->infty} c(Q_3, n)/|E(Q_n)| = 1 - pi_e(Q_3) denote the asymptotic edge-hitting density. Alon, Krech, and Szabo …
 
+### [Quadratic-Order Sharp Bounds for Even-Weight Affine Subspace Statistics in F_2^n via a Multi-Scale Bonferroni-Fourier Hierarchy](https://airr.science/papers/ARR-2026-6EXR6BCV149TARQD/)
+- `ARR-2026-6EXR6BCV149TARQD v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.68/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-6EXR6BCV149TARQD/versions/v1/paper.pdf)
+- For integers n >= d >= 2 and 0 <= s <= 2^d, let lambda*(n, d, s) denote the maximum over all subsets A of F_2^n of the fraction of affine d-flats intersecting A in exactly s points, and set lambda*(d, s):= lim_{n -> infinity} lambda*(n, d, s). For even weights…
+
 ### [Walsh-Hadamard Diagonalization over F_p, Exact Modular Haemers Minrank, and Exponential Lovasz-Theta Separation for Mod-p Hamming Graphs](https://airr.science/papers/ARR-2026-2DSFKCFZKS9KYBYH/)
 - `ARR-2026-2DSFKCFZKS9KYBYH v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.67/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-2DSFKCFZKS9KYBYH/versions/v2/paper.pdf)
 - Upgrades ARR-2026-2DSFKCFZKS9KYBYH v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/ModPHammingCapacity.lean, 15/15 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an…
+
+### [Affine Subspace Statistics over General Finite Fields F_q^n: Dual Bose-Burton Obstructions, Quadratic-Order q-Adic Bounds, Exact Ternary Line Statistics, and Refutation of the Poisson 1/e Law](https://airr.science/papers/ARR-2026-65ZC55MT378338BH/)
+- `ARR-2026-65ZC55MT378338BH v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.65/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-65ZC55MT378338BH/versions/v1/paper.pdf)
+- Let q >= 2 be a prime power, let n >= d >= 1 and 0 <= s <= q^d be integers, and for A subseteq F_q^n let lambda*_q(n, d, s, A) denote the fraction of d-dimensional affine subspaces (d-flats) F subseteq F_q^n satisfying |F cap A| = s. Define lambda*_q(n, d, s):…
+
+### [Closed-Form Two-Point Solutions of the t = 2 Combinatorial LP Bound in Regular Semilattices, Rao- and Fisher-Beating Families, and Delsarte Comparisons](https://airr.science/papers/ARR-2026-7N07CM49FF9TG82R/)
+- `ARR-2026-7N07CM49FF9TG82R v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.64/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-7N07CM49FF9TG82R/versions/v2/paper.pdf)
+- Upgrades ARR-2026-7N07CM49FF9TG82R v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/RegularSemilatticeDesignsT2LPComplete.lean, 23/23 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axio…
+
+### [Classification of Skew-Zero-Forcing Realizable Projective Geometries PG(n, q), Self-Contained Proof of the U_{2,q} Theorem, and Affine Geometry Realizability](https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/)
+- `ARR-2026-6J2TM0H6MF9RJB8W v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.57/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/versions/v2/paper.pdf)
+- Upgrades ARR-2026-6J2TM0H6MF9RJB8W v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/SZFAffineProjective.lean, 30/30 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an…
 
 ### [Method-of-Moments Impossibility Barriers, Multinomial-Cayley Partition Bounds, Dual-Code Lower Bounds, and Unified Even/Odd Pure-Q Krawtchouk Dual-LP for Derandomized Sunflowers](https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/)
 - `ARR-2026-4AFZZAA4FM8DCR4W v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.57/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/versions/v2/paper.pdf)
@@ -66,9 +70,17 @@
 - `ARR-2026-72FKGS4R7295H8B9 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 5.55/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-72FKGS4R7295H8B9/versions/v1/paper.pdf)
 - Let Q_n = {0,1}^n denote the n-dimensional hypercube. The vertex Turan density pi_v(Q_3) = lim_{n->inf} ex_v(Q_n, Q_3)/2^n is the maximum asymptotic density of a Q_3-free vertex subset of Q_n, equivalently pi_v(Q_3) = 1 - gamma_3 (minimum 3-cube hitting-set de…
 
+### [Breaking the 1 - 1/q Coprime Barrier for Affine Subspace Statistics over Finite Fields F_q^n: Cylinder Rigidity, Dual Projective-Pair Obstructions, and Universal Polynomial-Moment Bounds](https://airr.science/papers/ARR-2026-681SBF3WQX9MTSW6/)
+- `ARR-2026-681SBF3WQX9MTSW6 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.53/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-681SBF3WQX9MTSW6/versions/v1/paper.pdf)
+- Let q = p^e >= 2 be a prime power, let n >= d >= 1 and 0 <= s <= q^d be integers, and for A subseteq F_q^n let lambda*_q(n, d, s, A) denote the fraction of d-dimensional affine subspaces (d-flats) F subseteq F_q^n with |F cap A| = s. Define lambda*_q(n, d, s):…
+
 ### [Single-Coset Z_{q^2} Anomaly Classification, Formalized Half-Square Cyclic Bounds, Coordinate-Lifting Davenport Families, and Exact Olson Constants for All Abelian Groups of Order |G| <= 36](https://airr.science/papers/ARR-2026-442MK6HWZA8EFS4G/)
 - `ARR-2026-442MK6HWZA8EFS4G v2` · 2026-12-05 · Lluis Eriksson · **AIRR 5.53/10 (6★)** · [PDF](https://airr.science/papers/ARR-2026-442MK6HWZA8EFS4G/versions/v2/paper.pdf)
 - Upgrades ARR-2026-442MK6HWZA8EFS4G v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/OlsonEggletonErdos.lean, 19/19 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an …
+
+### [Zero-Import Lean 4 Mechanization and Exact-Arithmetic Quantitative Refinements of Hypercube Fourier Analysis, Bonami Hypercontractivity, and Arrow-FKN Stability](https://airr.science/papers/ARR-2026-201YV0VN378NC972/)
+- `ARR-2026-201YV0VN378NC972 v2` · 2026-12-06 · Lluis Eriksson · **AIRR 5.47/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-201YV0VN378NC972/versions/v2/paper.pdf)
+- Upgrades ARR-2026-201YV0VN378NC972 v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/BooleanFourierArrowCore.lean, 35/35 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired wit…
 
 ### [Sparse Halves in Triangle-Free Graphs Below 1/40: The 4-Seed 2K2 Matching-Intersection Decomposition, Mantel-Bipartite Universal Partition Sharpening, and Complete Resolution of the Clebsch Barrier](https://airr.science/papers/ARR-2026-29E9M584AC9CT82C/)
 - `ARR-2026-29E9M584AC9CT82C v1` · 2026-12-04 · Lluis Eriksson · **AIRR 5.40/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24827789) · [PDF](https://airr.science/papers/ARR-2026-29E9M584AC9CT82C/versions/v1/paper.pdf)
@@ -81,6 +93,10 @@
 ### [Small-Difference Diameter Compression, Complete Pure-RUP LRAT Certification of m(N,3) (N <= 15) and m(N,4) (N <= 11) in Z, and Standalone Lean 4 Verification for Green's Problem 37](https://airr.science/papers/ARR-2026-0P0HZ24A6Z9A1A20/)
 - `ARR-2026-0P0HZ24A6Z9A1A20 v2` · 2026-12-04 · Lluis Eriksson · **AIRR 5.38/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-0P0HZ24A6Z9A1A20/versions/v2/paper.pdf)
 - For positive integers N and k >= 2, let m(N,k) denote the minimum cardinality of a finite set A subset Z containing, for every common difference d in {1,...,N}, a k-term arithmetic progression {a, a+d,..., a+(k-1)d} subset A (Green's Problem 37, equivalent via…
+
+### [Breaking the 1/2 Barrier for Odd-Weight Affine Subspace Statistics in F_2^n via Parity-Sum Obstructions and Self-Convolution](https://airr.science/papers/ARR-2026-0EY32WXTVW8NN8NZ/)
+- `ARR-2026-0EY32WXTVW8NN8NZ v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.35/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-0EY32WXTVW8NN8NZ/versions/v1/paper.pdf)
+- For integers n >= d >= 2 and 1 <= s <= 2^d - 1, let lambda*(n, d, s) denote the maximum fraction of affine d-flats F in F_2^n intersecting a subset A in exactly s points, and let lambda*(d, s) = lim_{n -> infinity} lambda*(n, d, s). While even weights s = j * …
 
 ### [Exponential Improvement Over Lu and Zhao (2009) on Turan's Clique Problem pi(K_{r+1}^{(r)}) for Even r == 2 (mod 6) via a Mod-3 Handshaking Obstruction](https://airr.science/papers/ARR-2026-4VWV24SCDF84AVKX/)
 - `ARR-2026-4VWV24SCDF84AVKX v1` · 2026-12-04 · Lluis Eriksson · **AIRR 5.32/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-4VWV24SCDF84AVKX/versions/v1/paper.pdf)
@@ -102,6 +118,10 @@
 - `ARR-2026-7XGSB2R0M69XZARR v2` · 2026-12-05 · Lluis Eriksson · **AIRR 5.18/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-7XGSB2R0M69XZARR/versions/v2/paper.pdf)
 - Upgrades ARR-2026-7XGSB2R0M69XZARR v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/SetColoringErdosGyarfasSharpComplete.lean, 40/40 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axiom…
 
+### [Refuting the c_d(1 + o(1)) Infimum Question for Hypercube and Affine Subspace Statistics via Fiber-Thinned Syndrome Codes](https://airr.science/papers/ARR-2026-1DF89RMWTV9JKSMS/)
+- `ARR-2026-1DF89RMWTV9JKSMS v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.15/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-1DF89RMWTV9JKSMS/versions/v1/paper.pdf)
+- For integers d >= 2 and 1 <= s <= 2^d - 1, let lambda(d, s) denote the asymptotic maximum fraction of axis-aligned d-subcubes of the n-cube Q_n = {0,1}^n intersecting a subset S in exactly s vertices, and let lambda*(d, s) <= lambda(d, s) denote the analogous …
+
 ### [Higher-Dimensional Restricted Sparse Rulers: Exact Asymptotic Scaling, Strict Non-Tensorizability, Spectral Barriers, and Unrestricted Difference Bases](https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/)
 - `ARR-2026-4XQ0BJWKA39NQRY9 v1` · 2026-12-04 · Lluis Eriksson · **AIRR 5.15/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/versions/v1/paper.pdf)
 - Building on the 1D continuous transfer framework for Erdos Problem 170 (ARR-2026-3Y19VD63TP8SHBP5 v1), we establish a self-contained higher-dimensional theory for d-dimensional restricted sparse rulers A subseteq {0,...,N}^d satisfying [-N,N]^d cap Z^d subsete…
@@ -113,6 +133,10 @@
 ### [Complete Resolution of Goldwasser and Hansen's Conjecture on the Hypercube Inducibility of Two-Parity Configurations E(d,i)](https://airr.science/papers/ARR-2026-4FE2QCMEJY9JV9VJ/)
 - `ARR-2026-4FE2QCMEJY9JV9VJ v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.05/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-4FE2QCMEJY9JV9VJ/versions/v1/paper.pdf)
 - For integers 1 <= i < d, Goldwasser and Hansen (J. Graph Theory 105(4):501-522, 2024) introduced the infinite family of two-parity hypercube configurations E(d, i) = {(x_1,...,x_d) in {0,1}^d: sum_{j=1}^i x_j = 0 mod 2 and sum_{j=i+1}^d x_j = 0 mod 2}, determi…
+
+### [Exact Affine Subspace Statistics lambda*_q(d, 1) = c_q(d, 0) over Large Finite Fields F_q^n, Local Subspace Stability, and Optimal Theta(q^{-2}) Breaking of the 1 - 1/q Coprime Barrier](https://airr.science/papers/ARR-2026-12NAJK3WHW9HJVBS/)
+- `ARR-2026-12NAJK3WHW9HJVBS v1` · 2026-12-06 · Lluis Eriksson · **AIRR 5.05/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-12NAJK3WHW9HJVBS/versions/v1/paper.pdf)
+- For a prime power q = p^e >= 3 and integers n >= d >= 1, let lambda*_q(n, d, 1, A) denote the fraction of d-dimensional affine subspaces (d-flats) F subseteq F_q^n satisfying |F cap A| = 1, and define lambda*_q(d, 1):= lim_{n -> infinity} max_{A subseteq F_q^n…
 
 ### [Breaking Sidorenko's 1982 Barrier Across an Infinite Two-Parameter Cone: A Closed-Form Parity-Obstruction Upper Bound for pi(H_k^r)](https://airr.science/papers/ARR-2026-6MPJ184EQF95YV6W/)
 - `ARR-2026-6MPJ184EQF95YV6W v1` · 2026-12-04 · Lluis Eriksson · **AIRR 5.05/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-6MPJ184EQF95YV6W/versions/v1/paper.pdf)
@@ -158,9 +182,17 @@
 - `ARR-2026-1KRA77DF9582H98H v2` · 2026-12-05 · Lluis Eriksson · **AIRR 4.84/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-1KRA77DF9582H98H/versions/v2/paper.pdf)
 - Upgrades ARR-2026-1KRA77DF9582H98H v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/GrahamRearrangementSymmetry.lean, 24/24 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired…
 
+### [Disproving Goldwasser-Hansen Conjecture 9.5, Separating Hypercube from Affine Subspace Inducibility, and Breaking the 1/2 and 2/5 Modular Barriers](https://airr.science/papers/ARR-2026-5PQDQNK5EZ9498D9/)
+- `ARR-2026-5PQDQNK5EZ9498D9 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.82/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-5PQDQNK5EZ9498D9/versions/v1/paper.pdf)
+- Let lambda(n, d, 1) denote the maximum fraction of d-dimensional subcubes of the n-dimensional hypercube Q_n = {0,1}^n that intersect a vertex subset S in exactly one vertex, and let lambda(d, 1) = lim_{n -> infinity} lambda(n, d, 1). Goldwasser and Hansen (J.…
+
 ### [Breaking Sidorenko's 44-Year 2/5 Barrier for pi(H_4^5) and 3-Fold Covering Designs C_3(n, n-5, n-6) via an Exact 1.25 KB Flag-Algebra Certificate](https://airr.science/papers/ARR-2026-3B5569H22A8N791S/)
 - `ARR-2026-3B5569H22A8N791S v1` · 2026-12-04 · Lluis Eriksson · **AIRR 4.63/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-3B5569H22A8N791S/versions/v1/paper.pdf)
 - We certify the first strict improvement in 44 years over Sidorenko (1982) for the 5-uniform hypergraph H_4^5 = K_6^(5) - 2e (four 5-edges on six vertices), proving pi(H_4^5) <= 9,744,221/25,000,000 = 0.38976884 < 39/100 < 2/5 via a compact 1,253-byte zero-floa…
+
+### [Breaking Baber's 32/105 Barrier for Single-Edge 3-Cube Inducibility lambda(W_4) via Exact Q_5-Lifted Flag Algebras and a Universal Free-Coordinate Transfer Law](https://airr.science/papers/ARR-2026-2SY6VB6WKR8A58Y4/)
+- `ARR-2026-2SY6VB6WKR8A58Y4 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.55/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-2SY6VB6WKR8A58Y4/versions/v1/paper.pdf)
+- For a configuration H subset {0,1}^d, the hypercube inducibility lambda(H) is the maximum asymptotic fraction of d-subcubes of Q_n whose intersection with a vertex coloring S subset {0,1}^n is isomorphic to H under the hyperoctahedral group B_d. Among the 14 n…
 
 ### [Breaking the 4/5 Barrier for Punctured 4-Cubes: Exact Rational Flag-Algebra Bounds on pi_v(Q_4 \ v) and the 2-Hitting Constant gamma_4^(2)](https://airr.science/papers/ARR-2026-4WZMPNYRE788QV34/)
 - `ARR-2026-4WZMPNYRE788QV34 v1` · 2026-12-05 · Lluis Eriksson · **AIRR 4.53/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-4WZMPNYRE788QV34/versions/v1/paper.pdf)
@@ -210,9 +242,17 @@
 - `ARR-2026-0BQ1X4SGFJ8AJ8N1 v2` · 2026-10-27 · Lluis Eriksson · **AIRR 3.90/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-0BQ1X4SGFJ8AJ8N1/versions/v2/paper.pdf)
 - We characterize the full-row-rank integer matrices whose lattice-point counts satisfy midpoint log-concavity in every fixed integer coordinate box. Under the promise that all three integer fibers are nonempty, the property holds exactly for equimodular matrice…
 
+### [A 14-Vertex Fano Biplane Disproof of Teschner's Bondage-Number Conjecture, Girth-Driven Bondage Phase Transition, and Minimum-Order Bipartite Uniqueness](https://airr.science/papers/ARR-2026-1AFHW7KN5Q8MBRSX/)
+- `ARR-2026-1AFHW7KN5Q8MBRSX v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.80/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-1AFHW7KN5Q8MBRSX/versions/v1/paper.pdf)
+- The bondage number b(G) of a nonempty finite simple graph G is the minimum number of edges whose deletion strictly increases the domination number γ(G). Following the refutation of Fink--Jacobson--Kinch--Roberts's Δ(G)+1 conjecture, Ulrich Teschner conjectured…
+
 ### [Improved Upper Bounds and Complete Lean 4 Formalization for the Off-Diagonal Ramsey Multiplicity c_{4,5} via Elliptic Orthogonal Graphons](https://airr.science/papers/ARR-2026-5P6X8D80VJ80X8MM/)
 - `ARR-2026-5P6X8D80VJ80X8MM v1` · 2026-11-30 · Lluis Eriksson · **AIRR 3.77/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-5P6X8D80VJ80X8MM/versions/v1/paper.pdf)
 - For positive integers s, t >= 2, the off-diagonal Ramsey multiplicity constant introduced by Parczyk, Pokutta, Spiegel, and Szabo (Found. Comput. Math. 25, 2025) is c_{s,t}:= lim_{N->infty} min_{|V(G)|=N} (k_s(G)/C(N,s) + k_t(G^c)/C(N,t)), where k_r(G) counts …
+
+### [Attaining the Universal 2Delta-1 Bondage Bound at Delta=7 via PG(3,2), All-Dimension Projective Dichotomies, Global Minimum Order n=14, and All-v>=17 Cubic Rigidity](https://airr.science/papers/ARR-2026-4HYGPESHWV8R8BX4/)
+- `ARR-2026-4HYGPESHWV8R8BX4 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.73/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-4HYGPESHWV8R8BX4/versions/v1/paper.pdf)
+- The bondage number b(G) of a nonempty finite simple graph G is the minimum number of edges whose removal strictly increases its domination number γ(G). Ulrich Teschner conjectured in 1995 that b(G) ≤ 3/2Δ(G) for every graph G. Following Yavari's September 2026…
 
 ### [Cubelike Graph Duality, Exact Small-Complement Bounds, and Subspace Codimension for Ben Green's Open Problem 52](https://airr.science/papers/ARR-2026-0RCV4Y668A971V69/)
 - `ARR-2026-0RCV4Y668A971V69 v1` · 2026-12-02 · Lluis Eriksson · **AIRR 3.67/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-0RCV4Y668A971V69/versions/v1/paper.pdf)
@@ -222,9 +262,29 @@
 - `ARR-2026-0R6CSZ2QV88WT8SV v1` · 2026-12-03 · Lluis Eriksson · **AIRR 3.55/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-0R6CSZ2QV88WT8SV/versions/v1/paper.pdf)
 - For fixed graphs T and H, the generalized hypercube Turan density delta(Q_n, T, H) = ex(Q_n, T, H) / N(Q_n, T) measures the maximum fraction of copies of T contained in an H-free subgraph of the n-dimensional hypercube Q_n. Axenovich, Benz, Offner, and Tompkin…
 
+### [First Degree-8 Disproof of Teschner's Bondage Conjecture via comp(I(PG(3,2))), Exact 210 - 3(L_A + L_B) Phase Cliff, and the 13 -> 11 -> 9 -> 7 Bondage Staircase Across All Five Hall (15,7,3) Hadamard Designs](https://airr.science/papers/ARR-2026-70Y7GAAA0T9YZBDJ/)
+- `ARR-2026-70Y7GAAA0T9YZBDJ v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.53/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-70Y7GAAA0T9YZBDJ/versions/v1/paper.pdf)
+- Teschner's bondage conjecture asserts that every nonempty finite graph G satisfies b(G) ≤ 3/2Δ(G), where b(G) is the minimum number of edges whose deletion increases the domination number γ(G) and Δ(G) is the maximum degree. Following recent refutations at Δ=3…
+
+### [Bose-Mesner Hook-Immanant Blindness, the Exact -24 Delta N(K_4)(x-mu) Separation Law for Strongly Regular Graphs, Unconditional Self-Conjugate Determination, and the Sharp n <= 8 Co-Immanantal Hierarchy](https://airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/)
+- `ARR-2026-6KEQVHJ0DK9H3832 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.53/10 (4★)** · [PDF](https://airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/versions/v1/paper.pdf)
+- For an n-vertex simple graph G and matrix M(G) ∈ {L(G), A(G), Q(G)} (Laplacian, adjacency, or signless Laplacian), the k-th hook immanantal polynomial is Φ_k(M(G), x):= d_(k,1^(n-k))(xI - M(G)) (1 ≤ k ≤ n), interpolating between the characteristic polynomial Φ…
+
+### [All-Diameter Doob Linearity and Universal Degree-(n-2m) Pole-Rank Collapse for Distance-Regular Graphs, Bipartite 4-Regular 1-Factorization Parity, Complete e(G^c)=6 Hook-Immanant Determination, and the Unique n=9 Self-Conjugate Phi_5-Co-Immanantal Pair](https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/)
+- `ARR-2026-5JTSMHBYSY8F2AXW v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.45/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/versions/v1/paper.pdf)
+- We resolve four open structural problems governing the hook-immanantal polynomials Φ_k(M, x):= d_(k,1^(n-k))(xI - M) = ∑_(r=0)ⁿ (-1)^r c_r^(n,k)(M) x^(n-r) (M ∈ {L, A, Q}, 1 ≤ k ≤ n) posed in the companion preprints ARR-2026-6KEQVHJ0DK9H3832 and ARR-2026-10P0H…
+
+### [Universal Derivative Collapse of Higher Hook Immanants on Symmetric Association Schemes, the Two-Integer Separation Law for Strongly Regular Graphs, Critical 4-Regular 2-Factor Obstructions, and Exact Phi_6/Phi_7 Resolutions](https://airr.science/papers/ARR-2026-10P0H93CS38VEVKG/)
+- `ARR-2026-10P0H93CS38VEVKG v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.40/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-10P0H93CS38VEVKG/versions/v1/paper.pdf)
+- For an n-vertex simple graph G and matrix M(G) ∈ {L(G), A(G), Q(G)}, the k-th hook immanantal polynomial is Φ_k(M(G),x):=d_(k,1^(n-k))(xI_n-M(G)). Earlier work (\id{ARR-2026-6KEQVHJ0DK9H3832}) proved that every pair of co-parameter strongly regular graphs (SRG…
+
 ### [A New Upper Bound and First Complete Lean 4 Formalization for the K_7 Ramsey Multiplicity Constant c_7 via a Unified (W, F, beta_{K_3}) Boundary Refinement of VO^-(10,2)](https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/)
 - `ARR-2026-7GJ0VS11DY8C7RZZ v1` · 2026-12-01 · Lluis Eriksson · **AIRR 3.33/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/versions/v1/paper.pdf)
 - The Ramsey multiplicity constant of the complete graph K_t is c_t:= lim_{N->infty} min_{|V(G)|=N} (k_t(G) + k_t(G^c)) / C(N, t), where k_t(G) counts t-cliques in a simple graph G. For t = 7, Erdos's random baseline is 2^{1 - C(7,2)} = 2^{-20}, and successive u…
+
+### [Universal Non-Criticality and Teschner Bondage Phase Diagrams for Projective Spaces PG(d,q), Affine Planes A_q, Biplanes, and Triplanes](https://airr.science/papers/ARR-2026-50NMBM8HFX98FR60/)
+- `ARR-2026-50NMBM8HFX98FR60 v1` · 2026-12-06 · Lluis Eriksson · **AIRR 3.28/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-50NMBM8HFX98FR60/versions/v1/paper.pdf)
+- Teschner's bondage conjecture asserts that every nonempty finite graph G satisfies b(G) ≤ 3/2Δ(G), where b(G) is the minimum number of edges whose deletion strictly increases the domination number γ(G) and Δ(G) is the maximum degree. Recent counterexamples ari…
 
 ### [Improved Upper Bounds and First Lean 4 Formalization for the Ramsey Multiplicity of K_4 and K_5 via Orthogonal Graphons](https://airr.science/papers/ARR-2026-2C4QWMJXCK971VNZ/)
 - `ARR-2026-2C4QWMJXCK971VNZ v1` · 2026-11-30 · Lluis Eriksson · **AIRR 3.20/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-2C4QWMJXCK971VNZ/versions/v1/paper.pdf)

@@ -1,6 +1,6 @@
 # Particle physics — AIRR.SCIENCE Open Catalogue (2 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/particle-physics/](https://airr.science/subjects/particle-physics/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/particle-physics/](https://airr.science/subjects/particle-physics/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [From SU(5)^2 Block Decompositions to an Extended Pati-Salam Structure: The Common Origin of Three U(1) Factors and the E8 Embedding](https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/)
 - `ARR-2026-05RYMADJS59QMTYC v1` · 2026-11-29 · Abel Liu · **AIRR 3.22/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/versions/v1/paper.pdf)

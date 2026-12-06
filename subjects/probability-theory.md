@@ -1,6 +1,6 @@
 # Probability theory — AIRR.SCIENCE Open Catalogue (9 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/probability-theory/](https://airr.science/subjects/probability-theory/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/probability-theory/](https://airr.science/subjects/probability-theory/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Exact Spectral, Entropic, and Linear-Code Tensorization Theory for Parity-Perturbed Boolean Laws: Strict Entropy-LSI Separation and Marginal Obstructions](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/)
 - `ARR-2026-5HRC3PS9HZ9WDAA5 v3` · 2026-12-04 · Lluis Eriksson · **AIRR 5.33/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/versions/v3/paper.pdf)

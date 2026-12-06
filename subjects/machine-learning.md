@@ -1,6 +1,6 @@
 # Machine learning — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/machine-learning/](https://airr.science/subjects/machine-learning/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/machine-learning/](https://airr.science/subjects/machine-learning/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [What does a materials prediction target cost? Distinct labels and error certificates on a common test population](https://airr.science/papers/ARR-2026-2FDKAKD7CC9G4BNQ/)
 - `ARR-2026-2FDKAKD7CC9G4BNQ v1` · 2026-11-19 · Lluis Eriksson · **AIRR 3.10/10 (3★)** · [PDF](https://airr.science/papers/ARR-2026-2FDKAKD7CC9G4BNQ/versions/v1/paper.pdf)

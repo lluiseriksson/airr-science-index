@@ -1,6 +1,6 @@
 # Functional Analysis — AIRR.SCIENCE Open Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/functional-analysis/](https://airr.science/subjects/functional-analysis/) · Updated `2026-12-06`
+> Canonical open-access archive: [https://airr.science/subjects/functional-analysis/](https://airr.science/subjects/functional-analysis/) · Weekly Issue `2026-W49` (2026-12-06)
 
 ### [Exact Nonlinear Choi-Jamiolkowski Equivalence, Schur-Weyl k-Positivity Staircases, and Shattering of Choi's k=n Barrier for U(n)-Covariant Quadratic Matrix Maps](https://airr.science/papers/ARR-2026-368ERR3S9M8Q1R3W/)
 - `ARR-2026-368ERR3S9M8Q1R3W v1` · 2026-12-06 · Lluis Eriksson · **AIRR 4.92/10 (5★)** · [PDF](https://airr.science/papers/ARR-2026-368ERR3S9M8Q1R3W/versions/v1/paper.pdf)
