@@ -1,7 +1,7 @@
 # Certified Full-Q4 Edge Flag-Algebra Bound for pi_e(C_6) and pi_e(C_10) via Two-Tier Opposite-Face Pigeonhole Reduction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6Z1E0GXZCQ8QB8EX/](https://airr.science/papers/ARR-2026-6Z1E0GXZCQ8QB8EX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6Z1E0GXZCQ8QB8EX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6Z1E0GXZCQ8QB8EX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6Z1E0GXZCQ8QB8EX/ARR-2026-6Z1E0GXZCQ8QB8EX-v1.pdf](https://airr.science/papers/ARR-2026-6Z1E0GXZCQ8QB8EX/ARR-2026-6Z1E0GXZCQ8QB8EX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6Z1E0GXZCQ8QB8EX` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory, Mathematics

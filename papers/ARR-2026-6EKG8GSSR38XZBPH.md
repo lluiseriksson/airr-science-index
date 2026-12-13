@@ -1,17 +1,17 @@
 # Universal Star-Clique Chromatic Galois Realization: Closing Morgan's Problem 2, All Finite Abelian Groups, Z/7Z, Z/8Z, Q_8, A_4, Non-Solvable A_5, and a Domination Lift to (Z/2Z)^5
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/](https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/ARR-2026-6EKG8GSSR38XZBPH-v1.pdf](https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/ARR-2026-6EKG8GSSR38XZBPH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6EKG8GSSR38XZBPH` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics
 - **Keywords:** chromatic polynomial, domination polynomial, inverse Galois problem, star-clique graphs, Lagrange interpolation, Morgan Problem 2, alternating groups, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.85/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266ekg8gssr38xzbph.v1](https://n2t.net/ark:/77985/a1arr20266ekg8gssr38xzbph.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731658](https://doi.org/10.5281/zenodo.24731658) · **ARK:** [ark:/77985/a1arr20266ekg8gssr38xzbph.v1](https://n2t.net/ark:/77985/a1arr20266ekg8gssr38xzbph.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Star-Clique Chromatic Galois Realization: Closing Morgan's Problem 2, All Finite Abelian Groups, Z/7Z, Z/8Z, Q_8, A_4, Non-Solvable A_5, and a Domination Lift to (Z/2Z)^5. AIRR.SCIENCE, ARR-2026-6EKG8GSSR38XZBPH (v1). https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/
+> Lluis Eriksson (2026). Universal Star-Clique Chromatic Galois Realization: Closing Morgan's Problem 2, All Finite Abelian Groups, Z/7Z, Z/8Z, Q_8, A_4, Non-Solvable A_5, and a Domination Lift to (Z/2Z)^5. AIRR.SCIENCE, ARR-2026-6EKG8GSSR38XZBPH (v1). https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/ https://doi.org/10.5281/zenodo.24731658
 
 ```bibtex
 @article{arr_2026_6ekg8gssr38xzbph,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6EKG8GSSR38XZBPH (v1)},
   url     = {https://airr.science/papers/ARR-2026-6EKG8GSSR38XZBPH/},
+  doi     = {10.5281/zenodo.24731658},
 }
 ```
 

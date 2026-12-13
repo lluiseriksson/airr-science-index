@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice Yang-Mills Rectangular Wilson Loops and Creutz Ratios: All-Coupling Reflection-Positivity Area Floors, Exact 2D SU(2) and SU(3) Benchmarks, and Isotropic 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/](https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/ARR-2026-7F4AQ1WAN58NQBDM-v1.pdf](https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/ARR-2026-7F4AQ1WAN58NQBDM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7F4AQ1WAN58NQBDM` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Wilson loop, Creutz ratio, reflection positivity, string tension, 2D SU(2) and SU(3) Yang-Mills, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.42/10 (3★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267f4aq1wan58nqbdm.v1](https://n2t.net/ark:/77985/a1arr20267f4aq1wan58nqbdm.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731457](https://doi.org/10.5281/zenodo.24731457) · **ARK:** [ark:/77985/a1arr20267f4aq1wan58nqbdm.v1](https://n2t.net/ark:/77985/a1arr20267f4aq1wan58nqbdm.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice Yang-Mills Rectangular Wilson Loops and Creutz Ratios: All-Coupling Reflection-Positivity Area Floors, Exact 2D SU(2) and SU(3) Benchmarks, and Isotropic 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-7F4AQ1WAN58NQBDM (v1). https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice Yang-Mills Rectangular Wilson Loops and Creutz Ratios: All-Coupling Reflection-Positivity Area Floors, Exact 2D SU(2) and SU(3) Benchmarks, and Isotropic 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-7F4AQ1WAN58NQBDM (v1). https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/ https://doi.org/10.5281/zenodo.24731457
 
 ```bibtex
 @article{arr_2026_7f4aq1wan58nqbdm,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7F4AQ1WAN58NQBDM (v1)},
   url     = {https://airr.science/papers/ARR-2026-7F4AQ1WAN58NQBDM/},
+  doi     = {10.5281/zenodo.24731457},
 }
 ```
 

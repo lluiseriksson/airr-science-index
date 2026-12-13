@@ -1,7 +1,7 @@
 # Universal Rank-2 Bilinear Sign-Refinement of Elliptic Quadric Graphons and a New Upper Bound for the Ramsey Multiplicity Constant of K_6 (C_89c)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-017CHMFJMS9YM9BG/](https://airr.science/papers/ARR-2026-017CHMFJMS9YM9BG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-017CHMFJMS9YM9BG/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-017CHMFJMS9YM9BG/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-017CHMFJMS9YM9BG/ARR-2026-017CHMFJMS9YM9BG-v1.pdf](https://airr.science/papers/ARR-2026-017CHMFJMS9YM9BG/ARR-2026-017CHMFJMS9YM9BG-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-017CHMFJMS9YM9BG` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics

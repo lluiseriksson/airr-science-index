@@ -1,7 +1,7 @@
 # Exact Graham-Pollak Distance Inertia Breakdown on k-Trees: The Turan Determinant Law for 2-Paths, Four-Band Toeplitz Spectral Density, and Adjacency-Distance Threshold Bifurcation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2AVPKYGCK28VPVGQ/](https://airr.science/papers/ARR-2026-2AVPKYGCK28VPVGQ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2AVPKYGCK28VPVGQ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2AVPKYGCK28VPVGQ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2AVPKYGCK28VPVGQ/ARR-2026-2AVPKYGCK28VPVGQ-v1.pdf](https://airr.science/papers/ARR-2026-2AVPKYGCK28VPVGQ/ARR-2026-2AVPKYGCK28VPVGQ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2AVPKYGCK28VPVGQ` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

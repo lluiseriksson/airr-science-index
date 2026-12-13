@@ -1,7 +1,7 @@
 # Four-Operator Integral Smith Normal Forms of Finite Generalized Quadrangles GQ(s,t): Coprime Eigenspace Splitting, Kirchhoff Torsion Drops, and 2-Adic Separation of Isospectral Quadrangles
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-54WZ4YFQV698YA0X/](https://airr.science/papers/ARR-2026-54WZ4YFQV698YA0X/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-54WZ4YFQV698YA0X/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-54WZ4YFQV698YA0X/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-54WZ4YFQV698YA0X/ARR-2026-54WZ4YFQV698YA0X-v1.pdf](https://airr.science/papers/ARR-2026-54WZ4YFQV698YA0X/ARR-2026-54WZ4YFQV698YA0X-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-54WZ4YFQV698YA0X` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Scaling on D_4 -> 2D_4* -> 2D_4, Exact Anisotropic 4D D_4 Speed-of-Light Conservation, and Temporal-Link Cancellation of 3D FCC Octahedral Anisotropy
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/](https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/ARR-2026-0HAB0CNTTX9TY816-v1.pdf](https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/ARR-2026-0HAB0CNTTX9TY816-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0HAB0CNTTX9TY816` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

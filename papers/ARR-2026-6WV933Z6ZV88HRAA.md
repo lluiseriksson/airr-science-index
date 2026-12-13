@@ -1,17 +1,17 @@
 # Curvature-Variance Isoperimetric Sandwiches, Harmonic-Resistance Spectral Enclosures, and Closed-Form Space-Form Ball Inequalities
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/](https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/ARR-2026-6WV933Z6ZV88HRAA-v1.pdf](https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/ARR-2026-6WV933Z6ZV88HRAA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6WV933Z6ZV88HRAA` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Geometry, Mathematical analysis
 - **Keywords:** isoperimetric deficit, Bonnesen inequality, weighted Laplacian, hyperbolic geodesic balls, Bishop-Gromov comparison, Dirichlet eigenvalue, Liouville transformation, Bessel zeros
 - **AIRR-RATING-1.4 Screening:** 3.67/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266wv933z6zv88hraa.v1](https://n2t.net/ark:/77985/a1arr20266wv933z6zv88hraa.v1)
+- **DataCite DOI:** [10.5281/zenodo.24670981](https://doi.org/10.5281/zenodo.24670981) · **ARK:** [ark:/77985/a1arr20266wv933z6zv88hraa.v1](https://n2t.net/ark:/77985/a1arr20266wv933z6zv88hraa.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Curvature-Variance Isoperimetric Sandwiches, Harmonic-Resistance Spectral Enclosures, and Closed-Form Space-Form Ball Inequalities. AIRR.SCIENCE, ARR-2026-6WV933Z6ZV88HRAA (v1). https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/
+> Lluis Eriksson (2026). Curvature-Variance Isoperimetric Sandwiches, Harmonic-Resistance Spectral Enclosures, and Closed-Form Space-Form Ball Inequalities. AIRR.SCIENCE, ARR-2026-6WV933Z6ZV88HRAA (v1). https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/ https://doi.org/10.5281/zenodo.24670981
 
 ```bibtex
 @article{arr_2026_6wv933z6zv88hraa,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6WV933Z6ZV88HRAA (v1)},
   url     = {https://airr.science/papers/ARR-2026-6WV933Z6ZV88HRAA/},
+  doi     = {10.5281/zenodo.24670981},
 }
 ```
 

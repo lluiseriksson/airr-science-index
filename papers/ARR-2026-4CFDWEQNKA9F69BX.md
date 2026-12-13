@@ -1,17 +1,17 @@
 # Certified Ramsey Thresholds, Closed-Form Exponential Lower Bounds, and Arithmetic Independent-Set Classifications for Green's Problem 22 ({x+y, xy})
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/](https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/ARR-2026-4CFDWEQNKA9F69BX-v2.pdf](https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/ARR-2026-4CFDWEQNKA9F69BX-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4CFDWEQNKA9F69BX` (`v2`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Green's Problem 22, Sum-product Ramsey theory, Monochromatic {x+y, xy}, LRAT proof certification, Lean 4 formalization, Quadratic non-residues, p-adic valuation
 - **AIRR-RATING-1.4 Screening:** 4.37/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264cfdweqnka9f69bx.v2](https://n2t.net/ark:/77985/a1arr20264cfdweqnka9f69bx.v2)
+- **DataCite DOI:** [10.5281/zenodo.24660056](https://doi.org/10.5281/zenodo.24660056) · **ARK:** [ark:/77985/a1arr20264cfdweqnka9f69bx.v2](https://n2t.net/ark:/77985/a1arr20264cfdweqnka9f69bx.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Certified Ramsey Thresholds, Closed-Form Exponential Lower Bounds, and Arithmetic Independent-Set Classifications for Green's Problem 22 ({x+y, xy}). AIRR.SCIENCE, ARR-2026-4CFDWEQNKA9F69BX (v2). https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/
+> Lluis Eriksson (2026). Certified Ramsey Thresholds, Closed-Form Exponential Lower Bounds, and Arithmetic Independent-Set Classifications for Green's Problem 22 ({x+y, xy}). AIRR.SCIENCE, ARR-2026-4CFDWEQNKA9F69BX (v2). https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/ https://doi.org/10.5281/zenodo.24660056
 
 ```bibtex
 @article{arr_2026_4cfdweqnka9f69bx,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4CFDWEQNKA9F69BX (v2)},
   url     = {https://airr.science/papers/ARR-2026-4CFDWEQNKA9F69BX/},
+  doi     = {10.5281/zenodo.24660056},
 }
 ```
 

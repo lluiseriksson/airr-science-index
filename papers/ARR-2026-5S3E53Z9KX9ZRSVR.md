@@ -1,7 +1,7 @@
 # Universal Low-Rank Primitive Metric Decoupling for Association Schemes: Exact Distance, Distance Laplacian, and Distance Signless Laplacian Smith Normal Forms of q-ary Hamming Graphs H(d,q) and Johnson Graphs J(n,k)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5S3E53Z9KX9ZRSVR/](https://airr.science/papers/ARR-2026-5S3E53Z9KX9ZRSVR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5S3E53Z9KX9ZRSVR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5S3E53Z9KX9ZRSVR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5S3E53Z9KX9ZRSVR/ARR-2026-5S3E53Z9KX9ZRSVR-v1.pdf](https://airr.science/papers/ARR-2026-5S3E53Z9KX9ZRSVR/ARR-2026-5S3E53Z9KX9ZRSVR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5S3E53Z9KX9ZRSVR` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

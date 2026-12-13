@@ -1,17 +1,17 @@
 # From SU(5)^2 Block Decompositions to an Extended Pati-Salam Structure: The Common Origin of Three U(1) Factors and the E8 Embedding
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/](https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/ARR-2026-05RYMADJS59QMTYC-v1.pdf](https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/ARR-2026-05RYMADJS59QMTYC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-05RYMADJS59QMTYC` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Abel Liu
 - **Subjects:** Particle physics
 - **Keywords:** SU(5)^2, block embedding, extended Pati-Salam, Abelian generators, E8, grand unified theories
 - **AIRR-RATING-1.4 Screening:** 3.22/10 (3★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202605rymadjs59qmtyc.v1](https://n2t.net/ark:/77985/a1arr202605rymadjs59qmtyc.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658558](https://doi.org/10.5281/zenodo.24658558) · **ARK:** [ark:/77985/a1arr202605rymadjs59qmtyc.v1](https://n2t.net/ark:/77985/a1arr202605rymadjs59qmtyc.v1)
 
 ## How to Cite
 
-> Abel Liu (2026). From SU(5)^2 Block Decompositions to an Extended Pati-Salam Structure: The Common Origin of Three U(1) Factors and the E8 Embedding. AIRR.SCIENCE, ARR-2026-05RYMADJS59QMTYC (v1). https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/
+> Abel Liu (2026). From SU(5)^2 Block Decompositions to an Extended Pati-Salam Structure: The Common Origin of Three U(1) Factors and the E8 Embedding. AIRR.SCIENCE, ARR-2026-05RYMADJS59QMTYC (v1). https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/ https://doi.org/10.5281/zenodo.24658558
 
 ```bibtex
 @article{arr_2026_05rymadjs59qmtyc,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-05RYMADJS59QMTYC (v1)},
   url     = {https://airr.science/papers/ARR-2026-05RYMADJS59QMTYC/},
+  doi     = {10.5281/zenodo.24658558},
 }
 ```
 

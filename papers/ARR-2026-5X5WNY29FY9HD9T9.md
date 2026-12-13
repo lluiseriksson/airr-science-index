@@ -1,7 +1,7 @@
 # Exact All-Coupling Static Potential Concavity, Plaquette-to-Tension Upper Bounds sigma_fund <= -ln P_d, and Universal Adjoint String Breaking sigma_adj = 0 in d-Dimensional SU(N) Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5X5WNY29FY9HD9T9/](https://airr.science/papers/ARR-2026-5X5WNY29FY9HD9T9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5X5WNY29FY9HD9T9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5X5WNY29FY9HD9T9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5X5WNY29FY9HD9T9/ARR-2026-5X5WNY29FY9HD9T9-v1.pdf](https://airr.science/papers/ARR-2026-5X5WNY29FY9HD9T9/ARR-2026-5X5WNY29FY9HD9T9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5X5WNY29FY9HD9T9` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

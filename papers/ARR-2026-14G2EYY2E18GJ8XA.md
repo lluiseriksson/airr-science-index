@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Quark-Number Susceptibilities and Baryon-Number Fluctuations: SU(2) Pseudoreality, Exact 2D and 1D SU(2)/SU(3) Confinement Cancellation, and O(m^-8) 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/](https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/ARR-2026-14G2EYY2E18GJ8XA-v1.pdf](https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/ARR-2026-14G2EYY2E18GJ8XA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-14G2EYY2E18GJ8XA` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** quark-number susceptibility, Hasenfratz-Karsch chemical potential, SU(2) pseudoreality, 1D SU(3) color confinement, staggered fermions, trace-cancellation gradient bounds, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.15/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202614g2eyy2e18gj8xa.v1](https://n2t.net/ark:/77985/a1arr202614g2eyy2e18gj8xa.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731255](https://doi.org/10.5281/zenodo.24731255) · **ARK:** [ark:/77985/a1arr202614g2eyy2e18gj8xa.v1](https://n2t.net/ark:/77985/a1arr202614g2eyy2e18gj8xa.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Quark-Number Susceptibilities and Baryon-Number Fluctuations: SU(2) Pseudoreality, Exact 2D and 1D SU(2)/SU(3) Confinement Cancellation, and O(m^-8) 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-14G2EYY2E18GJ8XA (v1). https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Quark-Number Susceptibilities and Baryon-Number Fluctuations: SU(2) Pseudoreality, Exact 2D and 1D SU(2)/SU(3) Confinement Cancellation, and O(m^-8) 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-14G2EYY2E18GJ8XA (v1). https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/ https://doi.org/10.5281/zenodo.24731255
 
 ```bibtex
 @article{arr_2026_14g2eyy2e18gj8xa,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-14G2EYY2E18GJ8XA (v1)},
   url     = {https://airr.science/papers/ARR-2026-14G2EYY2E18GJ8XA/},
+  doi     = {10.5281/zenodo.24731255},
 }
 ```
 

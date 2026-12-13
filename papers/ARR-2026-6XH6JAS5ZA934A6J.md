@@ -1,7 +1,7 @@
 # Exact Classical Rate–Distortion for Phase-Lifted Generalized Coherent States: Cartan-Product Laplace Rigidity, Universal Radial Envelopes, and Slater-Determinant Transitions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6XH6JAS5ZA934A6J/](https://airr.science/papers/ARR-2026-6XH6JAS5ZA934A6J/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6XH6JAS5ZA934A6J/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6XH6JAS5ZA934A6J/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6XH6JAS5ZA934A6J/ARR-2026-6XH6JAS5ZA934A6J-v1.pdf](https://airr.science/papers/ARR-2026-6XH6JAS5ZA934A6J/ARR-2026-6XH6JAS5ZA934A6J-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6XH6JAS5ZA934A6J` (`v1`) · **Date:** `2026-08-14` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Information theory, Representation theory

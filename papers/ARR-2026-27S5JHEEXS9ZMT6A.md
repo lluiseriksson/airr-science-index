@@ -1,7 +1,7 @@
 # Exact Non-Abelian Lattice Stokes--Bianchi Signed-Bundling Theorem, D_4-Root-Diagonal vs. Four-Triangle Pyramid Obstruction Dichotomy, and Skew-Matrix Singular-Value Cancellation on Four-Dimensional D_4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/](https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/ARR-2026-27S5JHEEXS9ZMT6A-v1.pdf](https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/ARR-2026-27S5JHEEXS9ZMT6A-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-27S5JHEEXS9ZMT6A` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

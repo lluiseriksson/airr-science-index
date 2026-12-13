@@ -1,7 +1,7 @@
 # Non-Abelian Sidon Sets in Finite Groups: Involution Obstructions, Generalized Dihedral Collapse, Dicyclic Separation, and Complete Classification of Strict Product-Sidon-Trivial Groups
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6FBAMYYPW39E3VW3/](https://airr.science/papers/ARR-2026-6FBAMYYPW39E3VW3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6FBAMYYPW39E3VW3/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-6FBAMYYPW39E3VW3/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6FBAMYYPW39E3VW3/ARR-2026-6FBAMYYPW39E3VW3-v2.pdf](https://airr.science/papers/ARR-2026-6FBAMYYPW39E3VW3/ARR-2026-6FBAMYYPW39E3VW3-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-6FBAMYYPW39E3VW3` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # On the Large Davenport Constant of the Finite Heisenberg Group
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-39K6N8BVAF8MG8J9/](https://airr.science/papers/ARR-2026-39K6N8BVAF8MG8J9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-39K6N8BVAF8MG8J9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-39K6N8BVAF8MG8J9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-39K6N8BVAF8MG8J9/ARR-2026-39K6N8BVAF8MG8J9-v1.pdf](https://airr.science/papers/ARR-2026-39K6N8BVAF8MG8J9/ARR-2026-39K6N8BVAF8MG8J9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-39K6N8BVAF8MG8J9` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Group theory, Algebraic combinatorics, Number theory

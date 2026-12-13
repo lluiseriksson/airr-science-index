@@ -1,7 +1,7 @@
 # Exact Plaquette Chromatic Number, Prefix-Free Surface Entropy, and Certified Volume-Uniform String-Tension Lower Bounds for d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-40EBAXYFYK903B6R/](https://airr.science/papers/ARR-2026-40EBAXYFYK903B6R/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-40EBAXYFYK903B6R/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-40EBAXYFYK903B6R/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-40EBAXYFYK903B6R/ARR-2026-40EBAXYFYK903B6R-v1.pdf](https://airr.science/papers/ARR-2026-40EBAXYFYK903B6R/ARR-2026-40EBAXYFYK903B6R-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-40EBAXYFYK903B6R` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

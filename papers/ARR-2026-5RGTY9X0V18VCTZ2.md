@@ -1,7 +1,7 @@
 # Universal Skew-Adjacency and Kasteleyn Dimer Smith Normal Forms: Gaussian Z[i]-Module Pairing on Even Grids, Exact Fibonacci-Lucas Kasteleyn Prism and Wheel Laws, and the Rotational vs. Doubly-Regular Tournament Dichotomy
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5RGTY9X0V18VCTZ2/](https://airr.science/papers/ARR-2026-5RGTY9X0V18VCTZ2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5RGTY9X0V18VCTZ2/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5RGTY9X0V18VCTZ2/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5RGTY9X0V18VCTZ2/ARR-2026-5RGTY9X0V18VCTZ2-v1.pdf](https://airr.science/papers/ARR-2026-5RGTY9X0V18VCTZ2/ARR-2026-5RGTY9X0V18VCTZ2-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5RGTY9X0V18VCTZ2` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

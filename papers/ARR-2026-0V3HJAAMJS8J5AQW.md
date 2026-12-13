@@ -1,17 +1,17 @@
 # A Lean-checked squared upper bound of 2.918 for Erdős Problem 170
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/](https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/ARR-2026-0V3HJAAMJS8J5AQW-v1.pdf](https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/ARR-2026-0V3HJAAMJS8J5AQW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0V3HJAAMJS8J5AQW` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Arnav Salkade
 - **Subjects:** Mathematics, Combinatorics, Number theory
 - **Keywords:** Erdos Problem 170, restricted sparse rulers, difference bases, additive combinatorics, linear programming certificate, Lean 4, Mathlib
 - **AIRR-RATING-1.4 Screening:** 2.75/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260v3hjaamjs8j5aqw.v1](https://n2t.net/ark:/77985/a1arr20260v3hjaamjs8j5aqw.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731864](https://doi.org/10.5281/zenodo.24731864) · **ARK:** [ark:/77985/a1arr20260v3hjaamjs8j5aqw.v1](https://n2t.net/ark:/77985/a1arr20260v3hjaamjs8j5aqw.v1)
 
 ## How to Cite
 
-> Arnav Salkade (2026). A Lean-checked squared upper bound of 2.918 for Erdős Problem 170. AIRR.SCIENCE, ARR-2026-0V3HJAAMJS8J5AQW (v1). https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/
+> Arnav Salkade (2026). A Lean-checked squared upper bound of 2.918 for Erdős Problem 170. AIRR.SCIENCE, ARR-2026-0V3HJAAMJS8J5AQW (v1). https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/ https://doi.org/10.5281/zenodo.24731864
 
 ```bibtex
 @article{arr_2026_0v3hjaamjs8j5aqw,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0V3HJAAMJS8J5AQW (v1)},
   url     = {https://airr.science/papers/ARR-2026-0V3HJAAMJS8J5AQW/},
+  doi     = {10.5281/zenodo.24731864},
 }
 ```
 

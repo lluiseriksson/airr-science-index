@@ -1,17 +1,17 @@
 # Optimal 2D-Strip and Confocal-Ellipse Planar Sunflower Surrogate Geometry (O(r^5) -> O(r^(8/3) log r) with Omega(r^(8/3)) Dyadic-Shell Barrier), Equality-Filter Trade-Offs, and Exact Parity-Split Integer and Prime-Power Thresholds for Majority-Differentiation Engines
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/](https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/ARR-2026-7Z5VMWEW9M92PT7F-v2.pdf](https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/ARR-2026-7Z5VMWEW9M92PT7F-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7Z5VMWEW9M92PT7F` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** sunflower conjecture, Erdos-Rado lemma, Euclidean spectral prices, confocal ellipse packing, majority differentiation, Behrend rigidity, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.20/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267z5vmwew9m92pt7f.v2](https://n2t.net/ark:/77985/a1arr20267z5vmwew9m92pt7f.v2)
+- **DataCite DOI:** [10.5281/zenodo.24731862](https://doi.org/10.5281/zenodo.24731862) · **ARK:** [ark:/77985/a1arr20267z5vmwew9m92pt7f.v2](https://n2t.net/ark:/77985/a1arr20267z5vmwew9m92pt7f.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Optimal 2D-Strip and Confocal-Ellipse Planar Sunflower Surrogate Geometry (O(r^5) -> O(r^(8/3) log r) with Omega(r^(8/3)) Dyadic-Shell Barrier), Equality-Filter Trade-Offs, and Exact Parity-Split Integer and Prime-Power Thresholds for Majority-Differentiation Engines. AIRR.SCIENCE, ARR-2026-7Z5VMWEW9M92PT7F (v2). https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/
+> Lluis Eriksson (2026). Optimal 2D-Strip and Confocal-Ellipse Planar Sunflower Surrogate Geometry (O(r^5) -> O(r^(8/3) log r) with Omega(r^(8/3)) Dyadic-Shell Barrier), Equality-Filter Trade-Offs, and Exact Parity-Split Integer and Prime-Power Thresholds for Majority-Differentiation Engines. AIRR.SCIENCE, ARR-2026-7Z5VMWEW9M92PT7F (v2). https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/ https://doi.org/10.5281/zenodo.24731862
 
 ```bibtex
 @article{arr_2026_7z5vmwew9m92pt7f,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7Z5VMWEW9M92PT7F (v2)},
   url     = {https://airr.science/papers/ARR-2026-7Z5VMWEW9M92PT7F/},
+  doi     = {10.5281/zenodo.24731862},
 }
 ```
 

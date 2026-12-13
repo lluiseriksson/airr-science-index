@@ -1,7 +1,7 @@
 # Exact Border-Rank and Rank Separations for Spin-Factor Jordan Algebras, Matrix Jordan Algebras, and Classical Lie Algebras via Koszul Flattenings and Diagonal-Slice Strassen Commutators
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/](https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/ARR-2026-0HEDT32KXD9S3S0N-v1.pdf](https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/ARR-2026-0HEDT32KXD9S3S0N-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0HEDT32KXD9S3S0N` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences

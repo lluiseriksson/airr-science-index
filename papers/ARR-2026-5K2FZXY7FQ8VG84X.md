@@ -1,17 +1,17 @@
 # Unconditional Uniqueness of Extremal Neighbourly Codes G_k (2 <= k <= 7), Unconditional Simplex and Based-Family Bounds (S_4 <= 23, b_4 <= 11), Sharp k = 8 Dichotomy, and Infinite-Dimension c_2^0 Dual-LP Barrier
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/](https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/ARR-2026-5K2FZXY7FQ8VG84X-v1.pdf](https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/ARR-2026-5K2FZXY7FQ8VG84X-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5K2FZXY7FQ8VG84X` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Geometry
 - **Keywords:** neighbourly simplices, neighbourly codes, Zaks's conjecture, extremal uniqueness, linear programming duality, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.21/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265k2fzxy7fq8vg84x.v1](https://n2t.net/ark:/77985/a1arr20265k2fzxy7fq8vg84x.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731706](https://doi.org/10.5281/zenodo.24731706) · **ARK:** [ark:/77985/a1arr20265k2fzxy7fq8vg84x.v1](https://n2t.net/ark:/77985/a1arr20265k2fzxy7fq8vg84x.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Unconditional Uniqueness of Extremal Neighbourly Codes G_k (2 <= k <= 7), Unconditional Simplex and Based-Family Bounds (S_4 <= 23, b_4 <= 11), Sharp k = 8 Dichotomy, and Infinite-Dimension c_2^0 Dual-LP Barrier. AIRR.SCIENCE, ARR-2026-5K2FZXY7FQ8VG84X (v1). https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/
+> Lluis Eriksson (2026). Unconditional Uniqueness of Extremal Neighbourly Codes G_k (2 <= k <= 7), Unconditional Simplex and Based-Family Bounds (S_4 <= 23, b_4 <= 11), Sharp k = 8 Dichotomy, and Infinite-Dimension c_2^0 Dual-LP Barrier. AIRR.SCIENCE, ARR-2026-5K2FZXY7FQ8VG84X (v1). https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/ https://doi.org/10.5281/zenodo.24731706
 
 ```bibtex
 @article{arr_2026_5k2fzxy7fq8vg84x,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5K2FZXY7FQ8VG84X (v1)},
   url     = {https://airr.science/papers/ARR-2026-5K2FZXY7FQ8VG84X/},
+  doi     = {10.5281/zenodo.24731706},
 }
 ```
 

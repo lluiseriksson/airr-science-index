@@ -1,7 +1,7 @@
 # Noncommuting Block Measurements Generate Quantum Diffusion: A Three-Obstruction Convergence Hierarchy, a Noncommutative Connectivity Gap, and Exact Algebraic Architectures
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3A3YP2CEH79D4RV0/](https://airr.science/papers/ARR-2026-3A3YP2CEH79D4RV0/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3A3YP2CEH79D4RV0/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-3A3YP2CEH79D4RV0/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3A3YP2CEH79D4RV0/ARR-2026-3A3YP2CEH79D4RV0-v2.pdf](https://airr.science/papers/ARR-2026-3A3YP2CEH79D4RV0/ARR-2026-3A3YP2CEH79D4RV0-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-3A3YP2CEH79D4RV0` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics

@@ -1,7 +1,7 @@
 # Sharp separable information contraction for reset dynamics
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0JN84GQ1MD8FW9WR/](https://airr.science/papers/ARR-2026-0JN84GQ1MD8FW9WR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0JN84GQ1MD8FW9WR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0JN84GQ1MD8FW9WR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0JN84GQ1MD8FW9WR/ARR-2026-0JN84GQ1MD8FW9WR-v1.pdf](https://airr.science/papers/ARR-2026-0JN84GQ1MD8FW9WR/ARR-2026-0JN84GQ1MD8FW9WR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0JN84GQ1MD8FW9WR` (`v1`) · **Date:** `2026-10-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information

@@ -1,7 +1,7 @@
 # A metastable Hamming shell with exactly matched stationary marginals
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2B2W1WQ7DF9N5VW7/](https://airr.science/papers/ARR-2026-2B2W1WQ7DF9N5VW7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2B2W1WQ7DF9N5VW7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2B2W1WQ7DF9N5VW7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2B2W1WQ7DF9N5VW7/ARR-2026-2B2W1WQ7DF9N5VW7-v1.pdf](https://airr.science/papers/ARR-2026-2B2W1WQ7DF9N5VW7/ARR-2026-2B2W1WQ7DF9N5VW7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2B2W1WQ7DF9N5VW7` (`v1`) · **Date:** `2026-11-18` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability theory, Matrix analysis, Information theory

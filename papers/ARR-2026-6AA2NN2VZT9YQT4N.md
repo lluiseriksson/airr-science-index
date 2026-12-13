@@ -1,7 +1,7 @@
 # Exact Four-Dimensional D_4 Color-0 Interaction-Graph Chromaticity (chi(G_1)=16), Universal Plaquette-Transitive Linearized Bianchi Defect-Energy Law with Non-Abelian K_4 Star Bounds, and Plaquette-Polymer Entropy vs. Hodge-1 Spectral Stiffness
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6AA2NN2VZT9YQT4N/](https://airr.science/papers/ARR-2026-6AA2NN2VZT9YQT4N/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6AA2NN2VZT9YQT4N/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6AA2NN2VZT9YQT4N/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6AA2NN2VZT9YQT4N/ARR-2026-6AA2NN2VZT9YQT4N-v1.pdf](https://airr.science/papers/ARR-2026-6AA2NN2VZT9YQT4N/ARR-2026-6AA2NN2VZT9YQT4N-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6AA2NN2VZT9YQT4N` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

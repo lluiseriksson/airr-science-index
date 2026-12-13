@@ -1,17 +1,17 @@
 # Exact Universal Metric and Kantorovich Energy Laws for the Normalized Distance Laplacian and Symplectic Polar Extremizers
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/](https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/ARR-2026-76AJ4D0BCG9N4TBM-v1.pdf](https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/ARR-2026-76AJ4D0BCG9N4TBM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-76AJ4D0BCG9N4TBM` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** normalized distance Laplacian, normalized distance Laplacian energy, quadratic energy, Kantorovich inequality, symplectic polar graphs, strongly regular graphs, negative type metric spaces, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.82/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202676aj4d0bcg9n4tbm.v1](https://n2t.net/ark:/77985/a1arr202676aj4d0bcg9n4tbm.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731596](https://doi.org/10.5281/zenodo.24731596) · **ARK:** [ark:/77985/a1arr202676aj4d0bcg9n4tbm.v1](https://n2t.net/ark:/77985/a1arr202676aj4d0bcg9n4tbm.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Universal Metric and Kantorovich Energy Laws for the Normalized Distance Laplacian and Symplectic Polar Extremizers. AIRR.SCIENCE, ARR-2026-76AJ4D0BCG9N4TBM (v1). https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/
+> Lluis Eriksson (2026). Exact Universal Metric and Kantorovich Energy Laws for the Normalized Distance Laplacian and Symplectic Polar Extremizers. AIRR.SCIENCE, ARR-2026-76AJ4D0BCG9N4TBM (v1). https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/ https://doi.org/10.5281/zenodo.24731596
 
 ```bibtex
 @article{arr_2026_76aj4d0bcg9n4tbm,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-76AJ4D0BCG9N4TBM (v1)},
   url     = {https://airr.science/papers/ARR-2026-76AJ4D0BCG9N4TBM/},
+  doi     = {10.5281/zenodo.24731596},
 }
 ```
 

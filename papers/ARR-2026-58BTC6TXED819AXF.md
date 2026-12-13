@@ -1,7 +1,7 @@
 # Unitary and Multiplicative Finite Free Information Theory: Heat Semigroups, Calogero-Moser Fisher Information, Schur-Cohn Superadditivity, Cramer-Rao Bounds, and Unitary Stam for n in {2, 3, 4}
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-58BTC6TXED819AXF/](https://airr.science/papers/ARR-2026-58BTC6TXED819AXF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58BTC6TXED819AXF/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-58BTC6TXED819AXF/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58BTC6TXED819AXF/ARR-2026-58BTC6TXED819AXF-v1.pdf](https://airr.science/papers/ARR-2026-58BTC6TXED819AXF/ARR-2026-58BTC6TXED819AXF-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-58BTC6TXED819AXF` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Probability Theory, Information Theory, Algebra

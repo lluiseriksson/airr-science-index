@@ -1,7 +1,7 @@
 # Complete Four-Operator Integral Smith Normal Forms of Wheel Graphs W_n = K_1 v C_n and Fan Graphs F_n = K_1 v P_n: Fibonacci-Lucas Alternation, Unitary Critical Groups, and Diameter-2 Parity Laws
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1TETTAZM3T90TVDN/](https://airr.science/papers/ARR-2026-1TETTAZM3T90TVDN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1TETTAZM3T90TVDN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1TETTAZM3T90TVDN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1TETTAZM3T90TVDN/ARR-2026-1TETTAZM3T90TVDN-v1.pdf](https://airr.science/papers/ARR-2026-1TETTAZM3T90TVDN/ARR-2026-1TETTAZM3T90TVDN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1TETTAZM3T90TVDN` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

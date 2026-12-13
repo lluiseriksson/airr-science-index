@@ -1,7 +1,7 @@
 # Refuting the c_d(1 + o(1)) Infimum Question for Hypercube and Affine Subspace Statistics via Fiber-Thinned Syndrome Codes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1DF89RMWTV9JKSMS/](https://airr.science/papers/ARR-2026-1DF89RMWTV9JKSMS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1DF89RMWTV9JKSMS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1DF89RMWTV9JKSMS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1DF89RMWTV9JKSMS/ARR-2026-1DF89RMWTV9JKSMS-v1.pdf](https://airr.science/papers/ARR-2026-1DF89RMWTV9JKSMS/ARR-2026-1DF89RMWTV9JKSMS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1DF89RMWTV9JKSMS` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

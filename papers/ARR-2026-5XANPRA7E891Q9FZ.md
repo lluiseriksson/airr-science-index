@@ -1,7 +1,7 @@
 # Canonical rectangle observations for matrix gradients: fixed weak spaces and checkerboard counterexamples
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5XANPRA7E891Q9FZ/](https://airr.science/papers/ARR-2026-5XANPRA7E891Q9FZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5XANPRA7E891Q9FZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5XANPRA7E891Q9FZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5XANPRA7E891Q9FZ/ARR-2026-5XANPRA7E891Q9FZ-v1.pdf](https://airr.science/papers/ARR-2026-5XANPRA7E891Q9FZ/ARR-2026-5XANPRA7E891Q9FZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5XANPRA7E891Q9FZ` (`v1`) · **Date:** `2026-11-11` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical analysis, Mathematical Physics

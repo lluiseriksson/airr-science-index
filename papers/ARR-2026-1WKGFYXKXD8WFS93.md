@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms of Graph Distance Matrices: Cartesian-Wedge Congruence Duality, Arbitrary Block-Cut Invariance, and Cyclic-Gromov Arrowhead Reduction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1WKGFYXKXD8WFS93/](https://airr.science/papers/ARR-2026-1WKGFYXKXD8WFS93/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1WKGFYXKXD8WFS93/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1WKGFYXKXD8WFS93/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1WKGFYXKXD8WFS93/ARR-2026-1WKGFYXKXD8WFS93-v1.pdf](https://airr.science/papers/ARR-2026-1WKGFYXKXD8WFS93/ARR-2026-1WKGFYXKXD8WFS93-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1WKGFYXKXD8WFS93` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

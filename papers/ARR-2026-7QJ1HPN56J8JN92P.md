@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice Yang-Mills Glueball Correlators and Plaquette Spectral Gaps: All-Coupling Reflection-Positivity Spectral Ceilings, Exact 2D SU(2) and SU(3) Character-Expansion Benchmarks, and Volume-Independent 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/](https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/ARR-2026-7QJ1HPN56J8JN92P-v1.pdf](https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/ARR-2026-7QJ1HPN56J8JN92P-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7QJ1HPN56J8JN92P` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills glueball correlator, plaquette susceptibility, Osterwalder-Seiler reflection positivity, Migdal-Rusakov character expansion, Gross-Witten-Wadia crossover, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267qj1hpn56j8jn92p.v1](https://n2t.net/ark:/77985/a1arr20267qj1hpn56j8jn92p.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731261](https://doi.org/10.5281/zenodo.24731261) · **ARK:** [ark:/77985/a1arr20267qj1hpn56j8jn92p.v1](https://n2t.net/ark:/77985/a1arr20267qj1hpn56j8jn92p.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice Yang-Mills Glueball Correlators and Plaquette Spectral Gaps: All-Coupling Reflection-Positivity Spectral Ceilings, Exact 2D SU(2) and SU(3) Character-Expansion Benchmarks, and Volume-Independent 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-7QJ1HPN56J8JN92P (v1). https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice Yang-Mills Glueball Correlators and Plaquette Spectral Gaps: All-Coupling Reflection-Positivity Spectral Ceilings, Exact 2D SU(2) and SU(3) Character-Expansion Benchmarks, and Volume-Independent 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-7QJ1HPN56J8JN92P (v1). https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/ https://doi.org/10.5281/zenodo.24731261
 
 ```bibtex
 @article{arr_2026_7qj1hpn56j8jn92p,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7QJ1HPN56J8JN92P (v1)},
   url     = {https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/},
+  doi     = {10.5281/zenodo.24731261},
 }
 ```
 

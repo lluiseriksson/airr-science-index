@@ -1,7 +1,7 @@
 # Higher-Dimensional Restricted Sparse Rulers: Exact Asymptotic Scaling, Strict Non-Tensorizability, Spectral Barriers, and Unrestricted Difference Bases
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/](https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/ARR-2026-4XQ0BJWKA39NQRY9-v1.pdf](https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/ARR-2026-4XQ0BJWKA39NQRY9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4XQ0BJWKA39NQRY9` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Harmonic analysis, Number theory

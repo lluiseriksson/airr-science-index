@@ -1,7 +1,7 @@
 # Exact Bakry-Emery and Lin-Lu-Yau Curvatures, Erbar-Maas Entropic Lower Bounds, and the Lichnerowicz Chasm Across All Five q-Deformed Classical Association Schemes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2FM5E5PEK29KRRG5/](https://airr.science/papers/ARR-2026-2FM5E5PEK29KRRG5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2FM5E5PEK29KRRG5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2FM5E5PEK29KRRG5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2FM5E5PEK29KRRG5/ARR-2026-2FM5E5PEK29KRRG5-v1.pdf](https://airr.science/papers/ARR-2026-2FM5E5PEK29KRRG5/ARR-2026-2FM5E5PEK29KRRG5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2FM5E5PEK29KRRG5` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Probability Theory, Differential Geometry

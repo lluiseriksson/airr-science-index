@@ -1,17 +1,17 @@
 # Complete Universal Chromatic Realization of Arbitrary Integer Polynomials via Path-Clique Graphs and Gauss-Routh-Wall Continuants
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/](https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/ARR-2026-63A0BQ2WPB8Y7B0N-v1.pdf](https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/ARR-2026-63A0BQ2WPB8Y7B0N-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-63A0BQ2WPB8Y7B0N` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics
 - **Keywords:** chromatic polynomial, inverse Galois problem, path-clique graphs, tridiagonal continuants, Routh-Hurwitz-Wall continued fractions, transfer matrices, Shafarevich theorem, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.88/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202663a0bq2wpb8y7b0n.v1](https://n2t.net/ark:/77985/a1arr202663a0bq2wpb8y7b0n.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731579](https://doi.org/10.5281/zenodo.24731579) · **ARK:** [ark:/77985/a1arr202663a0bq2wpb8y7b0n.v1](https://n2t.net/ark:/77985/a1arr202663a0bq2wpb8y7b0n.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Complete Universal Chromatic Realization of Arbitrary Integer Polynomials via Path-Clique Graphs and Gauss-Routh-Wall Continuants. AIRR.SCIENCE, ARR-2026-63A0BQ2WPB8Y7B0N (v1). https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/
+> Lluis Eriksson (2026). Complete Universal Chromatic Realization of Arbitrary Integer Polynomials via Path-Clique Graphs and Gauss-Routh-Wall Continuants. AIRR.SCIENCE, ARR-2026-63A0BQ2WPB8Y7B0N (v1). https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/ https://doi.org/10.5281/zenodo.24731579
 
 ```bibtex
 @article{arr_2026_63a0bq2wpb8y7b0n,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-63A0BQ2WPB8Y7B0N (v1)},
   url     = {https://airr.science/papers/ARR-2026-63A0BQ2WPB8Y7B0N/},
+  doi     = {10.5281/zenodo.24731579},
 }
 ```
 

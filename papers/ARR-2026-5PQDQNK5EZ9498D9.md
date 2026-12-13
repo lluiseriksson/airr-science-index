@@ -1,7 +1,7 @@
 # Disproving Goldwasser-Hansen Conjecture 9.5, Separating Hypercube from Affine Subspace Inducibility, and Breaking the 1/2 and 2/5 Modular Barriers
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5PQDQNK5EZ9498D9/](https://airr.science/papers/ARR-2026-5PQDQNK5EZ9498D9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5PQDQNK5EZ9498D9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5PQDQNK5EZ9498D9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5PQDQNK5EZ9498D9/ARR-2026-5PQDQNK5EZ9498D9-v1.pdf](https://airr.science/papers/ARR-2026-5PQDQNK5EZ9498D9/ARR-2026-5PQDQNK5EZ9498D9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5PQDQNK5EZ9498D9` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

@@ -1,12 +1,12 @@
 # Sharp Stage Compression, Universal 5-Prime Witness Optimality, and Exact Per-Job Cut Thresholds for Pinwheel Scheduling PSPACE-Completeness
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0EE0G0SPWC9Z4BWB/](https://airr.science/papers/ARR-2026-0EE0G0SPWC9Z4BWB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0EE0G0SPWC9Z4BWB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0EE0G0SPWC9Z4BWB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0EE0G0SPWC9Z4BWB/ARR-2026-0EE0G0SPWC9Z4BWB-v1.pdf](https://airr.science/papers/ARR-2026-0EE0G0SPWC9Z4BWB/ARR-2026-0EE0G0SPWC9Z4BWB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0EE0G0SPWC9Z4BWB` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Computer and information sciences
-- **AIRR-RATING-1.4 Screening:** 3.65/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.63/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24642233](https://doi.org/10.5281/zenodo.24642233) · **ARK:** [ark:/77985/a1arr20260ee0g0spwc9z4bwb.v1](https://n2t.net/ark:/77985/a1arr20260ee0g0spwc9z4bwb.v1)
 
 ## How to Cite

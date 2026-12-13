@@ -1,17 +1,17 @@
 # A sharp circle-root residual barrier and its collapse with one interior zero
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/](https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/ARR-2026-6TQRG7PY6C8JZR2D-v2.pdf](https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/ARR-2026-6TQRG7PY6C8JZR2D-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-6TQRG7PY6C8JZR2D` (`v2`) · **Date:** `2026-10-22` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical analysis, Complex analysis, Approximation theory
 - **Keywords:** circle-root polynomial residual, Mathieu ground state, residual barrier, interior zero, Schur-type residuals
 - **AIRR-RATING-1.4 Screening:** 4.63/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266tqrg7py6c8jzr2d.v2](https://n2t.net/ark:/77985/a1arr20266tqrg7py6c8jzr2d.v2)
+- **DataCite DOI:** [10.5281/zenodo.24659542](https://doi.org/10.5281/zenodo.24659542) · **ARK:** [ark:/77985/a1arr20266tqrg7py6c8jzr2d.v2](https://n2t.net/ark:/77985/a1arr20266tqrg7py6c8jzr2d.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). A sharp circle-root residual barrier and its collapse with one interior zero. AIRR.SCIENCE, ARR-2026-6TQRG7PY6C8JZR2D (v2). https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/
+> Lluis Eriksson (2026). A sharp circle-root residual barrier and its collapse with one interior zero. AIRR.SCIENCE, ARR-2026-6TQRG7PY6C8JZR2D (v2). https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/ https://doi.org/10.5281/zenodo.24659542
 
 ```bibtex
 @article{arr_2026_6tqrg7py6c8jzr2d,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6TQRG7PY6C8JZR2D (v2)},
   url     = {https://airr.science/papers/ARR-2026-6TQRG7PY6C8JZR2D/},
+  doi     = {10.5281/zenodo.24659542},
 }
 ```
 

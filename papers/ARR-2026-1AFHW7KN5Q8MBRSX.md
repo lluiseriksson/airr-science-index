@@ -1,7 +1,7 @@
 # A 14-Vertex Fano Biplane Disproof of Teschner's Bondage-Number Conjecture, Girth-Driven Bondage Phase Transition, and Minimum-Order Bipartite Uniqueness
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1AFHW7KN5Q8MBRSX/](https://airr.science/papers/ARR-2026-1AFHW7KN5Q8MBRSX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1AFHW7KN5Q8MBRSX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1AFHW7KN5Q8MBRSX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1AFHW7KN5Q8MBRSX/ARR-2026-1AFHW7KN5Q8MBRSX-v1.pdf](https://airr.science/papers/ARR-2026-1AFHW7KN5Q8MBRSX/ARR-2026-1AFHW7KN5Q8MBRSX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1AFHW7KN5Q8MBRSX` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory

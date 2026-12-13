@@ -1,7 +1,7 @@
 # Constructive Lean 4 Formalization and Exact-Rational Certificates for Dynamic-Streaming Euclidean Diameter Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/](https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/ARR-2026-7CGNY373NA8DBBMT-v1.pdf](https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/ARR-2026-7CGNY373NA8DBBMT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7CGNY373NA8DBBMT` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences

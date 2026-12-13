@@ -1,17 +1,17 @@
 # Square-Root-of-Unity GCD Divisor Extraction, Conditional CRT Recovery, Euler QNR Certificates, Arbitrary-Dimension 2^k Walsh-Hadamard Parseval Theory, and SL_2(Z) Generator Discriminant Invariance in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/](https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/ARR-2026-4RHFZFBVBA886AX3-v2.pdf](https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/ARR-2026-4RHFZFBVBA886AX3-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4RHFZFBVBA886AX3` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences
 - **Keywords:** deterministic integer factoring, quadratic nonresidue, Walsh-Hadamard Parseval, binary quadratic forms, SL_2(Z) discriminant invariance, Lean 4 formal verification
 - **AIRR-RATING-1.4 Screening:** 3.82/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264rhfzfbvba886ax3.v2](https://n2t.net/ark:/77985/a1arr20264rhfzfbvba886ax3.v2)
+- **DataCite DOI:** [10.5281/zenodo.24646453](https://doi.org/10.5281/zenodo.24646453) · **ARK:** [ark:/77985/a1arr20264rhfzfbvba886ax3.v2](https://n2t.net/ark:/77985/a1arr20264rhfzfbvba886ax3.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Square-Root-of-Unity GCD Divisor Extraction, Conditional CRT Recovery, Euler QNR Certificates, Arbitrary-Dimension 2^k Walsh-Hadamard Parseval Theory, and SL_2(Z) Generator Discriminant Invariance in Lean 4. AIRR.SCIENCE, ARR-2026-4RHFZFBVBA886AX3 (v2). https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/
+> Lluis Eriksson (2026). Square-Root-of-Unity GCD Divisor Extraction, Conditional CRT Recovery, Euler QNR Certificates, Arbitrary-Dimension 2^k Walsh-Hadamard Parseval Theory, and SL_2(Z) Generator Discriminant Invariance in Lean 4. AIRR.SCIENCE, ARR-2026-4RHFZFBVBA886AX3 (v2). https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/ https://doi.org/10.5281/zenodo.24646453
 
 ```bibtex
 @article{arr_2026_4rhfzfbvba886ax3,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4RHFZFBVBA886AX3 (v2)},
   url     = {https://airr.science/papers/ARR-2026-4RHFZFBVBA886AX3/},
+  doi     = {10.5281/zenodo.24646453},
 }
 ```
 

@@ -1,17 +1,17 @@
 # Power-Law Pillai Sandwiches, Parity-Split Polya-Vinogradov Envelopes, Two-Step Continued-Fraction Sharpness, and Disjoint-Square Selberg Sieve Lower Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/](https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/ARR-2026-2A0R3J362Z9JZTYY-v1.pdf](https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/ARR-2026-2A0R3J362Z9JZTYY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2A0R3J362Z9JZTYY` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Number theory, Mathematical analysis
 - **Keywords:** Pillai arithmetic function, Euler totient, Polya-Vinogradov inequality, Dirichlet character sums, continued fractions, Markov-Hurwitz constant, Selberg sieve, Brun-Titchmarsh inequality
 - **AIRR-RATING-1.4 Screening:** 3.18/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262a0r3j362z9jztyy.v1](https://n2t.net/ark:/77985/a1arr20262a0r3j362z9jztyy.v1)
+- **DataCite DOI:** [10.5281/zenodo.24667804](https://doi.org/10.5281/zenodo.24667804) · **ARK:** [ark:/77985/a1arr20262a0r3j362z9jztyy.v1](https://n2t.net/ark:/77985/a1arr20262a0r3j362z9jztyy.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Power-Law Pillai Sandwiches, Parity-Split Polya-Vinogradov Envelopes, Two-Step Continued-Fraction Sharpness, and Disjoint-Square Selberg Sieve Lower Bounds. AIRR.SCIENCE, ARR-2026-2A0R3J362Z9JZTYY (v1). https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/
+> Lluis Eriksson (2026). Power-Law Pillai Sandwiches, Parity-Split Polya-Vinogradov Envelopes, Two-Step Continued-Fraction Sharpness, and Disjoint-Square Selberg Sieve Lower Bounds. AIRR.SCIENCE, ARR-2026-2A0R3J362Z9JZTYY (v1). https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/ https://doi.org/10.5281/zenodo.24667804
 
 ```bibtex
 @article{arr_2026_2a0r3j362z9jztyy,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2A0R3J362Z9JZTYY (v1)},
   url     = {https://airr.science/papers/ARR-2026-2A0R3J362Z9JZTYY/},
+  doi     = {10.5281/zenodo.24667804},
 }
 ```
 

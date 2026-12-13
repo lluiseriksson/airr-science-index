@@ -1,7 +1,7 @@
 # The inverse self-commutator cost at inertia (m,n): ordered-layering bounds, interlacing chains, and the Horn tiles that certify them
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4Q1WFSE5DW9728QY/](https://airr.science/papers/ARR-2026-4Q1WFSE5DW9728QY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4Q1WFSE5DW9728QY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4Q1WFSE5DW9728QY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4Q1WFSE5DW9728QY/ARR-2026-4Q1WFSE5DW9728QY-v1.pdf](https://airr.science/papers/ARR-2026-4Q1WFSE5DW9728QY/ARR-2026-4Q1WFSE5DW9728QY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4Q1WFSE5DW9728QY` (`v1`) · **Date:** `2026-09-14` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

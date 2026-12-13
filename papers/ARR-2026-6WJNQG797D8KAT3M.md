@@ -1,7 +1,7 @@
 # Breaking 14-Year Hypercube Vertex Turán Barriers: Certified Full-Q5 Bounds for pi_v(Q_3) and pi_v(C_6) via Two-Tier Opposite-Face Pigeonhole Flag Algebras
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6WJNQG797D8KAT3M/](https://airr.science/papers/ARR-2026-6WJNQG797D8KAT3M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WJNQG797D8KAT3M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6WJNQG797D8KAT3M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WJNQG797D8KAT3M/ARR-2026-6WJNQG797D8KAT3M-v1.pdf](https://airr.science/papers/ARR-2026-6WJNQG797D8KAT3M/ARR-2026-6WJNQG797D8KAT3M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6WJNQG797D8KAT3M` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory, Mathematics

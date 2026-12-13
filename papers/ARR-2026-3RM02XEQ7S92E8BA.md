@@ -1,7 +1,7 @@
 # Uniform All-N (forall N >= 11) Infinite-Family Zero-Seed Mass Gap Theorem for Four-Dimensional D_4 SU(N) Heat-Kernel Yang-Mills via Vertex-Star W_v16 Cancellation and One-Sided H_rem Jensen Tilt
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/](https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/ARR-2026-3RM02XEQ7S92E8BA-v1.pdf](https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/ARR-2026-3RM02XEQ7S92E8BA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3RM02XEQ7S92E8BA` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

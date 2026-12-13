@@ -1,17 +1,17 @@
 # Higher-Order MDS Codes Beyond Normal Rational Curves: Universal Characteristic-2 and Characteristic-3 Extensions (q+1 -> q+2), Twisted-Cubic Line No-Go, and Complete All-Odd-q Classification of the Normal-Quartic Infinity Point
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/](https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/ARR-2026-3ACJ2P2NV98WCT7Q-v1.pdf](https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/ARR-2026-3ACJ2P2NV98WCT7Q-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3ACJ2P2NV98WCT7Q` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Geometry
 - **Keywords:** higher-order MDS codes, general-position arcs, normal rational curves, twisted cubic, finite projective geometry, Hasse-Weil bound, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.05/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263acj2p2nv98wct7q.v1](https://n2t.net/ark:/77985/a1arr20263acj2p2nv98wct7q.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731827](https://doi.org/10.5281/zenodo.24731827) · **ARK:** [ark:/77985/a1arr20263acj2p2nv98wct7q.v1](https://n2t.net/ark:/77985/a1arr20263acj2p2nv98wct7q.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Higher-Order MDS Codes Beyond Normal Rational Curves: Universal Characteristic-2 and Characteristic-3 Extensions (q+1 -> q+2), Twisted-Cubic Line No-Go, and Complete All-Odd-q Classification of the Normal-Quartic Infinity Point. AIRR.SCIENCE, ARR-2026-3ACJ2P2NV98WCT7Q (v1). https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/
+> Lluis Eriksson (2026). Higher-Order MDS Codes Beyond Normal Rational Curves: Universal Characteristic-2 and Characteristic-3 Extensions (q+1 -> q+2), Twisted-Cubic Line No-Go, and Complete All-Odd-q Classification of the Normal-Quartic Infinity Point. AIRR.SCIENCE, ARR-2026-3ACJ2P2NV98WCT7Q (v1). https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/ https://doi.org/10.5281/zenodo.24731827
 
 ```bibtex
 @article{arr_2026_3acj2p2nv98wct7q,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3ACJ2P2NV98WCT7Q (v1)},
   url     = {https://airr.science/papers/ARR-2026-3ACJ2P2NV98WCT7Q/},
+  doi     = {10.5281/zenodo.24731827},
 }
 ```
 

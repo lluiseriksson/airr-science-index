@@ -1,7 +1,7 @@
 # Physical SU(3) Multi-Block (B_2, B_4, B_16) Heat-Bath Stein Certification on Four-Dimensional D_4: Exact L=2 Character Hypercontractivity, Integrated-Stein Operator-Norm Bounds, Linear-Leading Subtraction, and Breaking the Single-Link Ceiling for Wilson and Heat-Kernel Yang-Mills
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6YX4SVNST39FWRP4/](https://airr.science/papers/ARR-2026-6YX4SVNST39FWRP4/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6YX4SVNST39FWRP4/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6YX4SVNST39FWRP4/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6YX4SVNST39FWRP4/ARR-2026-6YX4SVNST39FWRP4-v1.pdf](https://airr.science/papers/ARR-2026-6YX4SVNST39FWRP4/ARR-2026-6YX4SVNST39FWRP4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6YX4SVNST39FWRP4` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

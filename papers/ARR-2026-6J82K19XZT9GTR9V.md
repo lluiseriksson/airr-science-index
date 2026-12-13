@@ -1,17 +1,17 @@
 # Universal Bootstrap Percolation Monotonicity, r-Closed Barrier Fixed-Point Invariance, Half-Space Entry Uniqueness on Z^d, and Exponential Tower Growth in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/](https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/ARR-2026-6J82K19XZT9GTR9V-v2.pdf](https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/ARR-2026-6J82K19XZT9GTR9V-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-6J82K19XZT9GTR9V` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Mathematics
 - **AIRR-RATING-1.4 Screening:** 4.03/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266j82k19xzt9gtr9v.v2](https://n2t.net/ark:/77985/a1arr20266j82k19xzt9gtr9v.v2)
+- **DataCite DOI:** [10.5281/zenodo.24651593](https://doi.org/10.5281/zenodo.24651593) · **ARK:** [ark:/77985/a1arr20266j82k19xzt9gtr9v.v2](https://n2t.net/ark:/77985/a1arr20266j82k19xzt9gtr9v.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Bootstrap Percolation Monotonicity, r-Closed Barrier Fixed-Point Invariance, Half-Space Entry Uniqueness on Z^d, and Exponential Tower Growth in Lean 4. AIRR.SCIENCE, ARR-2026-6J82K19XZT9GTR9V (v2). https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/
+> Lluis Eriksson (2026). Universal Bootstrap Percolation Monotonicity, r-Closed Barrier Fixed-Point Invariance, Half-Space Entry Uniqueness on Z^d, and Exponential Tower Growth in Lean 4. AIRR.SCIENCE, ARR-2026-6J82K19XZT9GTR9V (v2). https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/ https://doi.org/10.5281/zenodo.24651593
 
 ```bibtex
 @article{arr_2026_6j82k19xzt9gtr9v,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6J82K19XZT9GTR9V (v2)},
   url     = {https://airr.science/papers/ARR-2026-6J82K19XZT9GTR9V/},
+  doi     = {10.5281/zenodo.24651593},
 }
 ```
 

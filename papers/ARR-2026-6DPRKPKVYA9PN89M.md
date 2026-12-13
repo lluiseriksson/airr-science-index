@@ -1,7 +1,7 @@
 # What would establish a lower cost per surviving mangrove? A finite-population audit of a restoration plan
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6DPRKPKVYA9PN89M/](https://airr.science/papers/ARR-2026-6DPRKPKVYA9PN89M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6DPRKPKVYA9PN89M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6DPRKPKVYA9PN89M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6DPRKPKVYA9PN89M/ARR-2026-6DPRKPKVYA9PN89M-v1.pdf](https://airr.science/papers/ARR-2026-6DPRKPKVYA9PN89M/ARR-2026-6DPRKPKVYA9PN89M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6DPRKPKVYA9PN89M` (`v1`) · **Date:** `2026-11-19` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Statistics theory, Operations research

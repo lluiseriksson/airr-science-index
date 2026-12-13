@@ -1,7 +1,7 @@
 # Path-Weighted and In-Slice Spatial-Staple Blocking Kernels Q_OS^{pw}(alpha_s1, alpha_s2, f_diag_t2, alpha_t1) on Four-Dimensional D_4: Exact Spatial-Staple Factorization, Universal Composite Frobenius Law, and Complex-Strip Coercivity Enhancement under Strict Lattice OS Reflection Positivity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/](https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/ARR-2026-7KXM0DEFQH9N58V6-v1.pdf](https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/ARR-2026-7KXM0DEFQH9N58V6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7KXM0DEFQH9N58V6` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

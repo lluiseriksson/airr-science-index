@@ -1,17 +1,17 @@
 # Universal 2x2 Determinant Multiplicativity and Adjugate-Cofactor Identities, Arbitrary-Graph Cut-Edge Bounds, and Dyadic-Placement Subdivision in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/](https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/ARR-2026-0RD4KBMT418VAS9J-v2.pdf](https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/ARR-2026-0RD4KBMT418VAS9J-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-0RD4KBMT418VAS9J` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Valiant algebraic hierarchy, VP vs VNP, VBP vs VF, graph state sums, grid isoperimetry, algebraic branching programs, dyadic scale placement, weighted centroid graph minors
 - **AIRR-RATING-1.4 Screening:** 3.07/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260rd4kbmt418vas9j.v2](https://n2t.net/ark:/77985/a1arr20260rd4kbmt418vas9j.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648121](https://doi.org/10.5281/zenodo.24648121) · **ARK:** [ark:/77985/a1arr20260rd4kbmt418vas9j.v2](https://n2t.net/ark:/77985/a1arr20260rd4kbmt418vas9j.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal 2x2 Determinant Multiplicativity and Adjugate-Cofactor Identities, Arbitrary-Graph Cut-Edge Bounds, and Dyadic-Placement Subdivision in Lean 4. AIRR.SCIENCE, ARR-2026-0RD4KBMT418VAS9J (v2). https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/
+> Lluis Eriksson (2026). Universal 2x2 Determinant Multiplicativity and Adjugate-Cofactor Identities, Arbitrary-Graph Cut-Edge Bounds, and Dyadic-Placement Subdivision in Lean 4. AIRR.SCIENCE, ARR-2026-0RD4KBMT418VAS9J (v2). https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/ https://doi.org/10.5281/zenodo.24648121
 
 ```bibtex
 @article{arr_2026_0rd4kbmt418vas9j,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0RD4KBMT418VAS9J (v2)},
   url     = {https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/},
+  doi     = {10.5281/zenodo.24648121},
 }
 ```
 

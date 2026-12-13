@@ -1,7 +1,7 @@
 # Universal Seidel Matrix Smith Normal Forms: Switching Congruence Invariance, Universal F2-Parity Dichotomy, Complete Multipartite and Conference-Graph Laws, and Exact O_{Q(sqrt(-15))} Cycle and Wheel Classifications
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7X0PMES86C9BRRB1/](https://airr.science/papers/ARR-2026-7X0PMES86C9BRRB1/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7X0PMES86C9BRRB1/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7X0PMES86C9BRRB1/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7X0PMES86C9BRRB1/ARR-2026-7X0PMES86C9BRRB1-v1.pdf](https://airr.science/papers/ARR-2026-7X0PMES86C9BRRB1/ARR-2026-7X0PMES86C9BRRB1-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7X0PMES86C9BRRB1` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

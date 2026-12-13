@@ -1,7 +1,7 @@
 # A four-qubit criterion for entropy minimax duality: Minimality, sharp Renyi threshold and a W-state counterexample
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-68GTBBQT1T83QATJ/](https://airr.science/papers/ARR-2026-68GTBBQT1T83QATJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-68GTBBQT1T83QATJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-68GTBBQT1T83QATJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-68GTBBQT1T83QATJ/ARR-2026-68GTBBQT1T83QATJ-v1.pdf](https://airr.science/papers/ARR-2026-68GTBBQT1T83QATJ/ARR-2026-68GTBBQT1T83QATJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-68GTBBQT1T83QATJ` (`v1`) · **Date:** `2026-10-17` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Convex geometry, Mathematical physics

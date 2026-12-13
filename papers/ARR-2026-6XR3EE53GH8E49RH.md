@@ -1,7 +1,7 @@
 # Exact Closed-Loop Dual Verification of Conditional Mutual Information, Pure-State Saturation, and Quantum Markov Recovery in Finite-Lattice Z2 Gauge Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/](https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/ARR-2026-6XR3EE53GH8E49RH-v2.pdf](https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/ARR-2026-6XR3EE53GH8E49RH-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-6XR3EE53GH8E49RH` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics

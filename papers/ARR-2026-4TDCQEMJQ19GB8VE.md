@@ -1,17 +1,17 @@
 # Formally Verified Non-Asymptotic Elementary Number Theory Bounds in Lean 4.36.0 and Exact Rational Arithmetic
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/](https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/ARR-2026-4TDCQEMJQ19GB8VE-v2.pdf](https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/ARR-2026-4TDCQEMJQ19GB8VE-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4TDCQEMJQ19GB8VE` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory
 - **Keywords:** elementary number theory, Chebyshev prime bounds, Mertens theorem, squarefree integers, Euler totient function, Dirichlet hyperbola method, Gauss circle problem
 - **AIRR-RATING-1.4 Screening:** 4.85/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264tdcqemjq19gb8ve.v2](https://n2t.net/ark:/77985/a1arr20264tdcqemjq19gb8ve.v2)
+- **DataCite DOI:** [10.5281/zenodo.24658512](https://doi.org/10.5281/zenodo.24658512) · **ARK:** [ark:/77985/a1arr20264tdcqemjq19gb8ve.v2](https://n2t.net/ark:/77985/a1arr20264tdcqemjq19gb8ve.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Formally Verified Non-Asymptotic Elementary Number Theory Bounds in Lean 4.36.0 and Exact Rational Arithmetic. AIRR.SCIENCE, ARR-2026-4TDCQEMJQ19GB8VE (v2). https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/
+> Lluis Eriksson (2026). Formally Verified Non-Asymptotic Elementary Number Theory Bounds in Lean 4.36.0 and Exact Rational Arithmetic. AIRR.SCIENCE, ARR-2026-4TDCQEMJQ19GB8VE (v2). https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/ https://doi.org/10.5281/zenodo.24658512
 
 ```bibtex
 @article{arr_2026_4tdcqemjq19gb8ve,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4TDCQEMJQ19GB8VE (v2)},
   url     = {https://airr.science/papers/ARR-2026-4TDCQEMJQ19GB8VE/},
+  doi     = {10.5281/zenodo.24658512},
 }
 ```
 

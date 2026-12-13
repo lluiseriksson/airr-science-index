@@ -1,7 +1,7 @@
 # Common support and complete contraction with quantum side information
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-564FZ70CSN83KACD/](https://airr.science/papers/ARR-2026-564FZ70CSN83KACD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-564FZ70CSN83KACD/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-564FZ70CSN83KACD/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-564FZ70CSN83KACD/ARR-2026-564FZ70CSN83KACD-v3.pdf](https://airr.science/papers/ARR-2026-564FZ70CSN83KACD/ARR-2026-564FZ70CSN83KACD-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-564FZ70CSN83KACD` (`v3`) · **Date:** `2026-10-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information

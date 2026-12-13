@@ -1,7 +1,7 @@
 # Exact Modular Obstruction Sieves, Direct F_2[X] Kernel-Orbit Factorizations, and Certified Power-Substitution Towers for Binary Irreducible Trinomials
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-19HWH5MKYH8PBBTY/](https://airr.science/papers/ARR-2026-19HWH5MKYH8PBBTY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-19HWH5MKYH8PBBTY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-19HWH5MKYH8PBBTY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-19HWH5MKYH8PBBTY/ARR-2026-19HWH5MKYH8PBBTY-v1.pdf](https://airr.science/papers/ARR-2026-19HWH5MKYH8PBBTY/ARR-2026-19HWH5MKYH8PBBTY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-19HWH5MKYH8PBBTY` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

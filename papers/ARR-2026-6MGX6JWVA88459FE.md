@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms of k-Subdivision Graphs Across Adjacency, Laplacian, and Signless Laplacian Operators
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6MGX6JWVA88459FE/](https://airr.science/papers/ARR-2026-6MGX6JWVA88459FE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MGX6JWVA88459FE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6MGX6JWVA88459FE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MGX6JWVA88459FE/ARR-2026-6MGX6JWVA88459FE-v1.pdf](https://airr.science/papers/ARR-2026-6MGX6JWVA88459FE/ARR-2026-6MGX6JWVA88459FE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6MGX6JWVA88459FE` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

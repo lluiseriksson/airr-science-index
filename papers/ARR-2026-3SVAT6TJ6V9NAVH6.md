@@ -1,7 +1,7 @@
 # Sharp Non-Asymptotic Quantum Query Lower Bounds for k-Sum and Element Distinctness via Exact Tensor-Projector Adversary Duals and Stirling Spectral Multiplicities
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3SVAT6TJ6V9NAVH6/](https://airr.science/papers/ARR-2026-3SVAT6TJ6V9NAVH6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3SVAT6TJ6V9NAVH6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3SVAT6TJ6V9NAVH6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3SVAT6TJ6V9NAVH6/ARR-2026-3SVAT6TJ6V9NAVH6-v1.pdf](https://airr.science/papers/ARR-2026-3SVAT6TJ6V9NAVH6/ARR-2026-3SVAT6TJ6V9NAVH6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3SVAT6TJ6V9NAVH6` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics

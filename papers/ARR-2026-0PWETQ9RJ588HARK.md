@@ -1,7 +1,7 @@
 # Universal Casimir Specific-Heat Law gamma_1(S_R) = (N/2)(C_2(R) - N), the Second-Lowest Casimir Lemma on SU(N), and a Universal All-Irrep Farkas Impossibility Theorem for Character-Positive Link-RP Lattice Gauge Actions (N >= 5)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0PWETQ9RJ588HARK/](https://airr.science/papers/ARR-2026-0PWETQ9RJ588HARK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0PWETQ9RJ588HARK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0PWETQ9RJ588HARK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0PWETQ9RJ588HARK/ARR-2026-0PWETQ9RJ588HARK-v1.pdf](https://airr.science/papers/ARR-2026-0PWETQ9RJ588HARK/ARR-2026-0PWETQ9RJ588HARK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0PWETQ9RJ588HARK` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

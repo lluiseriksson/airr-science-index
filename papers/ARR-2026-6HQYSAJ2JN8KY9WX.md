@@ -1,7 +1,7 @@
 # Higher-Dimensional Hadwiger Covering Beyond Three Dimensions: Exact Illumination and Continuum Covering of the Self-Dual 4D 24-Cell, 4D Regular Polytope Radii, Factor-d Helly Collapse, and the Measure-1 Double-Shadow Obstruction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6HQYSAJ2JN8KY9WX/](https://airr.science/papers/ARR-2026-6HQYSAJ2JN8KY9WX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6HQYSAJ2JN8KY9WX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6HQYSAJ2JN8KY9WX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6HQYSAJ2JN8KY9WX/ARR-2026-6HQYSAJ2JN8KY9WX-v1.pdf](https://airr.science/papers/ARR-2026-6HQYSAJ2JN8KY9WX/ARR-2026-6HQYSAJ2JN8KY9WX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6HQYSAJ2JN8KY9WX` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics

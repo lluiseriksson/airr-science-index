@@ -1,7 +1,7 @@
 # Stationary concentration and local return in Boolean Doob chains
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2SH3CGGBHG9Q5BYN/](https://airr.science/papers/ARR-2026-2SH3CGGBHG9Q5BYN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2SH3CGGBHG9Q5BYN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2SH3CGGBHG9Q5BYN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2SH3CGGBHG9Q5BYN/ARR-2026-2SH3CGGBHG9Q5BYN-v1.pdf](https://airr.science/papers/ARR-2026-2SH3CGGBHG9Q5BYN/ARR-2026-2SH3CGGBHG9Q5BYN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2SH3CGGBHG9Q5BYN` (`v1`) · **Date:** `2026-11-19` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability theory, Matrix analysis, Information theory

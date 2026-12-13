@@ -1,7 +1,7 @@
 # Universal Algebraic, Guarded-Packing, Exact-Rational Newton/Brent, Chirp, Sunflower, and Barycenter Certificates for Tape Integer Multiplication in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2YH6P5DK508SAASF/](https://airr.science/papers/ARR-2026-2YH6P5DK508SAASF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2YH6P5DK508SAASF/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2YH6P5DK508SAASF/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2YH6P5DK508SAASF/ARR-2026-2YH6P5DK508SAASF-v2.pdf](https://airr.science/papers/ARR-2026-2YH6P5DK508SAASF/ARR-2026-2YH6P5DK508SAASF-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2YH6P5DK508SAASF` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics

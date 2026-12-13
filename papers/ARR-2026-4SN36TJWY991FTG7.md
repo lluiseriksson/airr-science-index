@@ -1,17 +1,17 @@
 # Exact All-Coupling Fradkin-Shenker Yang-Mills-Higgs Free-Energy Enclosures, Constructive Higgs-Phase Mass Gap, and beta-Independent Fundamental String Breaking in d-Dimensional SU(N) Lattice Gauge Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/](https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/ARR-2026-4SN36TJWY991FTG7-v1.pdf](https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/ARR-2026-4SN36TJWY991FTG7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4SN36TJWY991FTG7` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills-Higgs theory, Fradkin-Shenker model, string breaking, Higgs-phase mass gap, Dobrushin uniqueness, Bakry-Emery Ricci curvature, Schwinger-Dyson identity, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.32/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264sn36tjwy991ftg7.v1](https://n2t.net/ark:/77985/a1arr20264sn36tjwy991ftg7.v1)
+- **DataCite DOI:** [10.5281/zenodo.24656953](https://doi.org/10.5281/zenodo.24656953) · **ARK:** [ark:/77985/a1arr20264sn36tjwy991ftg7.v1](https://n2t.net/ark:/77985/a1arr20264sn36tjwy991ftg7.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact All-Coupling Fradkin-Shenker Yang-Mills-Higgs Free-Energy Enclosures, Constructive Higgs-Phase Mass Gap, and beta-Independent Fundamental String Breaking in d-Dimensional SU(N) Lattice Gauge Theory. AIRR.SCIENCE, ARR-2026-4SN36TJWY991FTG7 (v1). https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/
+> Lluis Eriksson (2026). Exact All-Coupling Fradkin-Shenker Yang-Mills-Higgs Free-Energy Enclosures, Constructive Higgs-Phase Mass Gap, and beta-Independent Fundamental String Breaking in d-Dimensional SU(N) Lattice Gauge Theory. AIRR.SCIENCE, ARR-2026-4SN36TJWY991FTG7 (v1). https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/ https://doi.org/10.5281/zenodo.24656953
 
 ```bibtex
 @article{arr_2026_4sn36tjwy991ftg7,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4SN36TJWY991FTG7 (v1)},
   url     = {https://airr.science/papers/ARR-2026-4SN36TJWY991FTG7/},
+  doi     = {10.5281/zenodo.24656953},
 }
 ```
 

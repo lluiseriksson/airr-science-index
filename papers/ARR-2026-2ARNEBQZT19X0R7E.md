@@ -1,17 +1,17 @@
 # Universal Factor-Two Metric Diameter Bounds, Arbitrary-Dimension Euclidean Parallelogram Laws, Exact Variance-Hull Identities, and Sqrt(3)-vs-2 Separation in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/](https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/ARR-2026-2ARNEBQZT19X0R7E-v2.pdf](https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/ARR-2026-2ARNEBQZT19X0R7E-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2ARNEBQZT19X0R7E` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Computer and information sciences
 - **AIRR-RATING-1.4 Screening:** 3.47/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262arnebqzt19x0r7e.v2](https://n2t.net/ark:/77985/a1arr20262arnebqzt19x0r7e.v2)
+- **DataCite DOI:** [10.5281/zenodo.24645657](https://doi.org/10.5281/zenodo.24645657) · **ARK:** [ark:/77985/a1arr20262arnebqzt19x0r7e.v2](https://n2t.net/ark:/77985/a1arr20262arnebqzt19x0r7e.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Factor-Two Metric Diameter Bounds, Arbitrary-Dimension Euclidean Parallelogram Laws, Exact Variance-Hull Identities, and Sqrt(3)-vs-2 Separation in Lean 4. AIRR.SCIENCE, ARR-2026-2ARNEBQZT19X0R7E (v2). https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/
+> Lluis Eriksson (2026). Universal Factor-Two Metric Diameter Bounds, Arbitrary-Dimension Euclidean Parallelogram Laws, Exact Variance-Hull Identities, and Sqrt(3)-vs-2 Separation in Lean 4. AIRR.SCIENCE, ARR-2026-2ARNEBQZT19X0R7E (v2). https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/ https://doi.org/10.5281/zenodo.24645657
 
 ```bibtex
 @article{arr_2026_2arnebqzt19x0r7e,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2ARNEBQZT19X0R7E (v2)},
   url     = {https://airr.science/papers/ARR-2026-2ARNEBQZT19X0R7E/},
+  doi     = {10.5281/zenodo.24645657},
 }
 ```
 

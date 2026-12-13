@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for the Baryon-Strangeness Correlation C_BS in Lattice QCD: All-Coupling SU(2) Locking and Degenerate Ceiling, Exact 1D SU(3) Rational Crossover, and 4D Bakry-Emery Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/](https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/ARR-2026-2JQ1YSQGSX8QK972-v1.pdf](https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/ARR-2026-2JQ1YSQGSX8QK972-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2JQ1YSQGSX8QK972` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** baryon-strangeness correlation, Koch-Majumder-Randrup diagnostic, finite-temperature lattice QCD, strangeness susceptibility, SU(2) pseudoreality locking, Weyl character integration, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.10/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262jq1ysqgsx8qk972.v1](https://n2t.net/ark:/77985/a1arr20262jq1ysqgsx8qk972.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731446](https://doi.org/10.5281/zenodo.24731446) · **ARK:** [ark:/77985/a1arr20262jq1ysqgsx8qk972.v1](https://n2t.net/ark:/77985/a1arr20262jq1ysqgsx8qk972.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for the Baryon-Strangeness Correlation C_BS in Lattice QCD: All-Coupling SU(2) Locking and Degenerate Ceiling, Exact 1D SU(3) Rational Crossover, and 4D Bakry-Emery Bounds. AIRR.SCIENCE, ARR-2026-2JQ1YSQGSX8QK972 (v1). https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for the Baryon-Strangeness Correlation C_BS in Lattice QCD: All-Coupling SU(2) Locking and Degenerate Ceiling, Exact 1D SU(3) Rational Crossover, and 4D Bakry-Emery Bounds. AIRR.SCIENCE, ARR-2026-2JQ1YSQGSX8QK972 (v1). https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/ https://doi.org/10.5281/zenodo.24731446
 
 ```bibtex
 @article{arr_2026_2jq1ysqgsx8qk972,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2JQ1YSQGSX8QK972 (v1)},
   url     = {https://airr.science/papers/ARR-2026-2JQ1YSQGSX8QK972/},
+  doi     = {10.5281/zenodo.24731446},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Exact Closed-Form Determination of Wojcik's Union-Closed Local Frequency Constant s_r for All r >= 1 via Logarithm-Free Top-Isolated Reimer Packing and Universal Fiber-Cap Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4Z5PJW5A438FPRNP/](https://airr.science/papers/ARR-2026-4Z5PJW5A438FPRNP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4Z5PJW5A438FPRNP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4Z5PJW5A438FPRNP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4Z5PJW5A438FPRNP/ARR-2026-4Z5PJW5A438FPRNP-v1.pdf](https://airr.science/papers/ARR-2026-4Z5PJW5A438FPRNP/ARR-2026-4Z5PJW5A438FPRNP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4Z5PJW5A438FPRNP` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

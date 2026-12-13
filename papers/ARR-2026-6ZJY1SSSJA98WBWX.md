@@ -1,7 +1,7 @@
 # Optimal stability and all equality cases at balanced inertia (5,5)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6ZJY1SSSJA98WBWX/](https://airr.science/papers/ARR-2026-6ZJY1SSSJA98WBWX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6ZJY1SSSJA98WBWX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6ZJY1SSSJA98WBWX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6ZJY1SSSJA98WBWX/ARR-2026-6ZJY1SSSJA98WBWX-v1.pdf](https://airr.science/papers/ARR-2026-6ZJY1SSSJA98WBWX/ARR-2026-6ZJY1SSSJA98WBWX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6ZJY1SSSJA98WBWX` (`v1`) · **Date:** `2026-09-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Operator theory

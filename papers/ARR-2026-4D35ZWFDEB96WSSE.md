@@ -1,7 +1,7 @@
 # Arbitrary-Dimension Z^m Behrend Sphere Rigidity and Shell Pigeonhole, Abbott-Hanson Sunflower-Free Supermultiplicativity over Real Set Families, and F_2^b XOR Two-Head Cancellation in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4D35ZWFDEB96WSSE/](https://airr.science/papers/ARR-2026-4D35ZWFDEB96WSSE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4D35ZWFDEB96WSSE/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4D35ZWFDEB96WSSE/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4D35ZWFDEB96WSSE/ARR-2026-4D35ZWFDEB96WSSE-v2.pdf](https://airr.science/papers/ARR-2026-4D35ZWFDEB96WSSE/ARR-2026-4D35ZWFDEB96WSSE-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4D35ZWFDEB96WSSE` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

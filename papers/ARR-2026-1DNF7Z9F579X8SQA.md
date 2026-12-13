@@ -1,7 +1,7 @@
 # Exact Two-Dimensional SU(2) Yang-Mills Theory: Weyl Integration, Heat-Kernel Positivity, Original-Edge Tree-Cotree Gauge Fixing, and the Exact Simple-Loop Area Law
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1DNF7Z9F579X8SQA/](https://airr.science/papers/ARR-2026-1DNF7Z9F579X8SQA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1DNF7Z9F579X8SQA/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-1DNF7Z9F579X8SQA/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1DNF7Z9F579X8SQA/ARR-2026-1DNF7Z9F579X8SQA-v2.pdf](https://airr.science/papers/ARR-2026-1DNF7Z9F579X8SQA/ARR-2026-1DNF7Z9F579X8SQA-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-1DNF7Z9F579X8SQA` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics

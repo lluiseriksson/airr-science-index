@@ -1,7 +1,7 @@
 # Set-Coloring Erdős–Gyárfás Functions: Fractional LP Collapse, Turán Plateau, Moon–Moser Breakpoints, Divisor Chord Bounds, Prime-Power Periodicity, and Exact F^(4) Families
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7XGSB2R0M69XZARR/](https://airr.science/papers/ARR-2026-7XGSB2R0M69XZARR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7XGSB2R0M69XZARR/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7XGSB2R0M69XZARR/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7XGSB2R0M69XZARR/ARR-2026-7XGSB2R0M69XZARR-v2.pdf](https://airr.science/papers/ARR-2026-7XGSB2R0M69XZARR/ARR-2026-7XGSB2R0M69XZARR-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7XGSB2R0M69XZARR` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

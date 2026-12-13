@@ -1,17 +1,17 @@
 # Universal SL_2(Z) Unimodular Multiplicativity and Inversion, Factoring-Free Bezout Solvability, Characteristic-2/3 Frobenius Additivity, and 2x2 Moore Determinant Factorization in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/](https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/ARR-2026-2J6J7BBBKX9V5R3K-v2.pdf](https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/ARR-2026-2J6J7BBBKX9V5R3K-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2J6J7BBBKX9V5R3K` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Discrete Logarithm Problem, finite fields of small characteristic, Lean 4 formal verification, ordinary elliptic curves, Lang isogeny, Moore determinant, sparse linearized Frobenius pencils, unimodular composite linear algebra
 - **AIRR-RATING-1.4 Screening:** 3.47/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262j6j7bbbkx9v5r3k.v2](https://n2t.net/ark:/77985/a1arr20262j6j7bbbkx9v5r3k.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648952](https://doi.org/10.5281/zenodo.24648952) · **ARK:** [ark:/77985/a1arr20262j6j7bbbkx9v5r3k.v2](https://n2t.net/ark:/77985/a1arr20262j6j7bbbkx9v5r3k.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal SL_2(Z) Unimodular Multiplicativity and Inversion, Factoring-Free Bezout Solvability, Characteristic-2/3 Frobenius Additivity, and 2x2 Moore Determinant Factorization in Lean 4. AIRR.SCIENCE, ARR-2026-2J6J7BBBKX9V5R3K (v2). https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/
+> Lluis Eriksson (2026). Universal SL_2(Z) Unimodular Multiplicativity and Inversion, Factoring-Free Bezout Solvability, Characteristic-2/3 Frobenius Additivity, and 2x2 Moore Determinant Factorization in Lean 4. AIRR.SCIENCE, ARR-2026-2J6J7BBBKX9V5R3K (v2). https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/ https://doi.org/10.5281/zenodo.24648952
 
 ```bibtex
 @article{arr_2026_2j6j7bbbkx9v5r3k,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2J6J7BBBKX9V5R3K (v2)},
   url     = {https://airr.science/papers/ARR-2026-2J6J7BBBKX9V5R3K/},
+  doi     = {10.5281/zenodo.24648952},
 }
 ```
 

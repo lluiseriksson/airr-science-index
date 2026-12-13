@@ -1,7 +1,7 @@
 # Exact All-Coupling 't Hooft Center-Vortex Free-Energy Bounds, Four-Line Ginibre Vortex Domination, and Constructive Electric-Flux Area Laws in d-Dimensional SU(N) Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-50TWRE67AJ9H78SM/](https://airr.science/papers/ARR-2026-50TWRE67AJ9H78SM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50TWRE67AJ9H78SM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-50TWRE67AJ9H78SM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50TWRE67AJ9H78SM/ARR-2026-50TWRE67AJ9H78SM-v1.pdf](https://airr.science/papers/ARR-2026-50TWRE67AJ9H78SM/ARR-2026-50TWRE67AJ9H78SM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-50TWRE67AJ9H78SM` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

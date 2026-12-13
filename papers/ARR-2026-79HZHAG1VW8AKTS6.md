@@ -1,17 +1,17 @@
 # Universal Zero-Mathlib Lean 4 Certificates for Multi-Directional Tomography Switching, Polynomial Quotient Norms, Legendre Orthogonality, and Cyclotomic Factorization
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/](https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/ARR-2026-79HZHAG1VW8AKTS6-v2.pdf](https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/ARR-2026-79HZHAG1VW8AKTS6-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-79HZHAG1VW8AKTS6` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics
 - **Keywords:** polynomial decompositions, discrete tomography, Hajdu-Tijdeman switching, Legendre polynomials, Sturm-Liouville orthogonality, moment uniqueness, cross-polytope slice integrals, cyclotomic polynomials, Lean 4, zero-float verification
 - **AIRR-RATING-1.4 Screening:** 5.50/10 (6★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202679hzhag1vw8akts6.v2](https://n2t.net/ark:/77985/a1arr202679hzhag1vw8akts6.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648086](https://doi.org/10.5281/zenodo.24648086) · **ARK:** [ark:/77985/a1arr202679hzhag1vw8akts6.v2](https://n2t.net/ark:/77985/a1arr202679hzhag1vw8akts6.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Zero-Mathlib Lean 4 Certificates for Multi-Directional Tomography Switching, Polynomial Quotient Norms, Legendre Orthogonality, and Cyclotomic Factorization. AIRR.SCIENCE, ARR-2026-79HZHAG1VW8AKTS6 (v2). https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/
+> Lluis Eriksson (2026). Universal Zero-Mathlib Lean 4 Certificates for Multi-Directional Tomography Switching, Polynomial Quotient Norms, Legendre Orthogonality, and Cyclotomic Factorization. AIRR.SCIENCE, ARR-2026-79HZHAG1VW8AKTS6 (v2). https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/ https://doi.org/10.5281/zenodo.24648086
 
 ```bibtex
 @article{arr_2026_79hzhag1vw8akts6,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-79HZHAG1VW8AKTS6 (v2)},
   url     = {https://airr.science/papers/ARR-2026-79HZHAG1VW8AKTS6/},
+  doi     = {10.5281/zenodo.24648086},
 }
 ```
 

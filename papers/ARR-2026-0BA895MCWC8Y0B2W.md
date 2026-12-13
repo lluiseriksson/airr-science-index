@@ -1,7 +1,7 @@
 # Exact Non-Abelian Covariant Combes-Thomas Decay via Hyperbolic cosh/sinh Factorization, Universal W(F4) Four-Dimensional D4 Propagator-Mass Dominance, and All-SU(N) Gauge-Invariant Determinant-Ratio Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/](https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/ARR-2026-0BA895MCWC8Y0B2W-v1.pdf](https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/ARR-2026-0BA895MCWC8Y0B2W-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0BA895MCWC8Y0B2W` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

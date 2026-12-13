@@ -1,7 +1,7 @@
 # A universal capacity bound for amplified determinants and polynomial witnesses in the Hermitian case
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1DGGW5KX2M9R4VJT/](https://airr.science/papers/ARR-2026-1DGGW5KX2M9R4VJT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1DGGW5KX2M9R4VJT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1DGGW5KX2M9R4VJT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1DGGW5KX2M9R4VJT/ARR-2026-1DGGW5KX2M9R4VJT-v1.pdf](https://airr.science/papers/ARR-2026-1DGGW5KX2M9R4VJT/ARR-2026-1DGGW5KX2M9R4VJT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1DGGW5KX2M9R4VJT` (`v1`) · **Date:** `2026-10-17` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Operator theory, Probability theory

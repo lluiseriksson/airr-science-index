@@ -1,17 +1,17 @@
 # Universal Integer Polynomial Factor Divisibility, Constant-Term Root Divisibility, Graeffe Root-Squaring Identity, and Pellet Dominant-Term Root Exclusion in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/](https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/ARR-2026-06KPNWVHZG9PVRQA-v2.pdf](https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/ARR-2026-06KPNWVHZG9PVRQA-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-06KPNWVHZG9PVRQA` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** integer roots of polynomials, leading truncation, Landau-Mahler inequality, Pellet test, Graeffe root squaring, multipoint evaluation, Lean 4 formal verification, zero-floating-point certificates
 - **AIRR-RATING-1.4 Screening:** 3.87/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202606kpnwvhzg9pvrqa.v2](https://n2t.net/ark:/77985/a1arr202606kpnwvhzg9pvrqa.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648111](https://doi.org/10.5281/zenodo.24648111) · **ARK:** [ark:/77985/a1arr202606kpnwvhzg9pvrqa.v2](https://n2t.net/ark:/77985/a1arr202606kpnwvhzg9pvrqa.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Integer Polynomial Factor Divisibility, Constant-Term Root Divisibility, Graeffe Root-Squaring Identity, and Pellet Dominant-Term Root Exclusion in Lean 4. AIRR.SCIENCE, ARR-2026-06KPNWVHZG9PVRQA (v2). https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/
+> Lluis Eriksson (2026). Universal Integer Polynomial Factor Divisibility, Constant-Term Root Divisibility, Graeffe Root-Squaring Identity, and Pellet Dominant-Term Root Exclusion in Lean 4. AIRR.SCIENCE, ARR-2026-06KPNWVHZG9PVRQA (v2). https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/ https://doi.org/10.5281/zenodo.24648111
 
 ```bibtex
 @article{arr_2026_06kpnwvhzg9pvrqa,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-06KPNWVHZG9PVRQA (v2)},
   url     = {https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/},
+  doi     = {10.5281/zenodo.24648111},
 }
 ```
 

@@ -1,17 +1,17 @@
 # Finite convex interpolation for polynomial Lyapunov existence
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/](https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/ARR-2026-2XFZW9FFEA8SXTXF-v1.pdf](https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/ARR-2026-2XFZW9FFEA8SXTXF-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2XFZW9FFEA8SXTXF` (`v1`) · **Date:** `2026-10-20` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Dynamical systems, Systems and control theory, Optimization and moment problems, Complex analysis
 - **Keywords:** polynomial Lyapunov function, homogeneous vector fields, confluent Nevanlinna-Pick interpolation, moment problem, semialgebraic decision
 - **AIRR-RATING-1.4 Screening:** 4.36/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262xfzw9ffea8sxtxf.v1](https://n2t.net/ark:/77985/a1arr20262xfzw9ffea8sxtxf.v1)
+- **DataCite DOI:** [10.5281/zenodo.24659564](https://doi.org/10.5281/zenodo.24659564) · **ARK:** [ark:/77985/a1arr20262xfzw9ffea8sxtxf.v1](https://n2t.net/ark:/77985/a1arr20262xfzw9ffea8sxtxf.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Finite convex interpolation for polynomial Lyapunov existence. AIRR.SCIENCE, ARR-2026-2XFZW9FFEA8SXTXF (v1). https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/
+> Lluis Eriksson (2026). Finite convex interpolation for polynomial Lyapunov existence. AIRR.SCIENCE, ARR-2026-2XFZW9FFEA8SXTXF (v1). https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/ https://doi.org/10.5281/zenodo.24659564
 
 ```bibtex
 @article{arr_2026_2xfzw9ffea8sxtxf,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2XFZW9FFEA8SXTXF (v1)},
   url     = {https://airr.science/papers/ARR-2026-2XFZW9FFEA8SXTXF/},
+  doi     = {10.5281/zenodo.24659564},
 }
 ```
 

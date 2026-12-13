@@ -1,7 +1,7 @@
 # The Master Orbit-Scaling Law, Asymmetric Blocking-Prime Dichotomy, and Beal-Specific Level-9/Level-18 Modular Collapse for the Generalized Fermat-Beal Equation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0182ZZAHR696AVKK/](https://airr.science/papers/ARR-2026-0182ZZAHR696AVKK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0182ZZAHR696AVKK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0182ZZAHR696AVKK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0182ZZAHR696AVKK/ARR-2026-0182ZZAHR696AVKK-v1.pdf](https://airr.science/papers/ARR-2026-0182ZZAHR696AVKK/ARR-2026-0182ZZAHR696AVKK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0182ZZAHR696AVKK` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Number theory

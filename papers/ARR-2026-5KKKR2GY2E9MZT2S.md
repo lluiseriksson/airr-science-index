@@ -1,17 +1,17 @@
 # The Exact Universal Signed and Hermitian Brouwer Constant 3/2^(7/3)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/](https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/ARR-2026-5KKKR2GY2E9MZT2S-v1.pdf](https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/ARR-2026-5KKKR2GY2E9MZT2S-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5KKKR2GY2E9MZT2S` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** signed Laplacian, Hermitian unit-gain graph, Brouwer conjecture, exact asymptotic constant, Taylor unitary two-graph, regular two-graph blowup, equiangular tight frame, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 5.07/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265kkkr2gy2e9mzt2s.v1](https://n2t.net/ark:/77985/a1arr20265kkkr2gy2e9mzt2s.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731141](https://doi.org/10.5281/zenodo.24731141) · **ARK:** [ark:/77985/a1arr20265kkkr2gy2e9mzt2s.v1](https://n2t.net/ark:/77985/a1arr20265kkkr2gy2e9mzt2s.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). The Exact Universal Signed and Hermitian Brouwer Constant 3/2^(7/3). AIRR.SCIENCE, ARR-2026-5KKKR2GY2E9MZT2S (v1). https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/
+> Lluis Eriksson (2026). The Exact Universal Signed and Hermitian Brouwer Constant 3/2^(7/3). AIRR.SCIENCE, ARR-2026-5KKKR2GY2E9MZT2S (v1). https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/ https://doi.org/10.5281/zenodo.24731141
 
 ```bibtex
 @article{arr_2026_5kkkr2gy2e9mzt2s,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5KKKR2GY2E9MZT2S (v1)},
   url     = {https://airr.science/papers/ARR-2026-5KKKR2GY2E9MZT2S/},
+  doi     = {10.5281/zenodo.24731141},
 }
 ```
 

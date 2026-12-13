@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms of Graph Products: Exact Corona Congruence, Edge-Corona Odd-Part Splitting, Block-Triangular Lexicographic Reduction, and Coprime Join Decomposition
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7BRYM59J4F8W4BZH/](https://airr.science/papers/ARR-2026-7BRYM59J4F8W4BZH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7BRYM59J4F8W4BZH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7BRYM59J4F8W4BZH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7BRYM59J4F8W4BZH/ARR-2026-7BRYM59J4F8W4BZH-v1.pdf](https://airr.science/papers/ARR-2026-7BRYM59J4F8W4BZH/ARR-2026-7BRYM59J4F8W4BZH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7BRYM59J4F8W4BZH` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

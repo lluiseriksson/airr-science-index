@@ -1,7 +1,7 @@
 # Universal O(1) Closed-Form Hypergraph Bounds, Dual Gap-Closing BIBD/RBIBD Families, and Even-t Residual-Degree Refinement for (n, t, w, w-2)-Cooling Codes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3Z52WEEHN48QF96M/](https://airr.science/papers/ARR-2026-3Z52WEEHN48QF96M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3Z52WEEHN48QF96M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3Z52WEEHN48QF96M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3Z52WEEHN48QF96M/ARR-2026-3Z52WEEHN48QF96M-v1.pdf](https://airr.science/papers/ARR-2026-3Z52WEEHN48QF96M/ARR-2026-3Z52WEEHN48QF96M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3Z52WEEHN48QF96M` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

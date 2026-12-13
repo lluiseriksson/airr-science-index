@@ -1,7 +1,7 @@
 # Large-N Douglas-Kazakov Character-Expansion Obstructions and Uniform All-N Heat-Kernel Envelopes, Plaquette-Transitive Two-Loop Projector Laws on D_4 vs. Z^4, and N-Independent Conditioned-Jensen Partition-Function Floors
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4BCX1JTCJG8BYSQH/](https://airr.science/papers/ARR-2026-4BCX1JTCJG8BYSQH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4BCX1JTCJG8BYSQH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4BCX1JTCJG8BYSQH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4BCX1JTCJG8BYSQH/ARR-2026-4BCX1JTCJG8BYSQH-v1.pdf](https://airr.science/papers/ARR-2026-4BCX1JTCJG8BYSQH/ARR-2026-4BCX1JTCJG8BYSQH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4BCX1JTCJG8BYSQH` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

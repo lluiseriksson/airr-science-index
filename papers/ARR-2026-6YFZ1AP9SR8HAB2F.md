@@ -1,7 +1,7 @@
 # Exact All-SU(N) Determinant-Constrained Plaquette Action Floors, Non-Abelian 3-Simplex and 3-Octahedron Bianchi-Star Peierls Coercivity (17/7 vs. 9/5), and Fernandez-Procacci Clique-Cover Large-Field Polymer Thresholds on Four-Dimensional D4 vs. Z4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/](https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/ARR-2026-6YFZ1AP9SR8HAB2F-v1.pdf](https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/ARR-2026-6YFZ1AP9SR8HAB2F-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6YFZ1AP9SR8HAB2F` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

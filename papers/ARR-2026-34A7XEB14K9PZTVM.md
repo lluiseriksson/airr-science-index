@@ -1,17 +1,17 @@
 # Universal Shadow Collapse and Exact Steiner Values for Set-Coloring Ramsey Numbers of Matchings with Multiple Intersections
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/](https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/ARR-2026-34A7XEB14K9PZTVM-v1.pdf](https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/ARR-2026-34A7XEB14K9PZTVM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-34A7XEB14K9PZTVM` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** set-coloring Ramsey numbers, multiple intersections, matchings, Steiner triple systems, hypergraph packings, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.33/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202634a7xeb14k9pztvm.v1](https://n2t.net/ark:/77985/a1arr202634a7xeb14k9pztvm.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731608](https://doi.org/10.5281/zenodo.24731608) · **ARK:** [ark:/77985/a1arr202634a7xeb14k9pztvm.v1](https://n2t.net/ark:/77985/a1arr202634a7xeb14k9pztvm.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Shadow Collapse and Exact Steiner Values for Set-Coloring Ramsey Numbers of Matchings with Multiple Intersections. AIRR.SCIENCE, ARR-2026-34A7XEB14K9PZTVM (v1). https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/
+> Lluis Eriksson (2026). Universal Shadow Collapse and Exact Steiner Values for Set-Coloring Ramsey Numbers of Matchings with Multiple Intersections. AIRR.SCIENCE, ARR-2026-34A7XEB14K9PZTVM (v1). https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/ https://doi.org/10.5281/zenodo.24731608
 
 ```bibtex
 @article{arr_2026_34a7xeb14k9pztvm,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-34A7XEB14K9PZTVM (v1)},
   url     = {https://airr.science/papers/ARR-2026-34A7XEB14K9PZTVM/},
+  doi     = {10.5281/zenodo.24731608},
 }
 ```
 

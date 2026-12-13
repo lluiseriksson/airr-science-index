@@ -1,7 +1,7 @@
 # Complete Unconditional Resolution of the Generalized Fermat-Beal Families x^{3r} +- y^{4m} = z^{17k} and x^{3r} +- y^{6m} = z^{17k} via X_ns^+(17)(Q), Complete gcd(z, 6) = 1 at p = 13, and Unconditional Zero-GRH Censuses at p = 11 (11/12) and p = 13 (17/18, 35/36 for r >= 2)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2VBSQVVEPW9CC9JR/](https://airr.science/papers/ARR-2026-2VBSQVVEPW9CC9JR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2VBSQVVEPW9CC9JR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2VBSQVVEPW9CC9JR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2VBSQVVEPW9CC9JR/ARR-2026-2VBSQVVEPW9CC9JR-v1.pdf](https://airr.science/papers/ARR-2026-2VBSQVVEPW9CC9JR/ARR-2026-2VBSQVVEPW9CC9JR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2VBSQVVEPW9CC9JR` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry

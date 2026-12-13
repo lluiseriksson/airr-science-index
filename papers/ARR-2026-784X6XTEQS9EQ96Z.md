@@ -1,7 +1,7 @@
 # Exact All-Coupling Variational Free-Energy Enclosures, (d-1)-Ladder Holder Upper Bounds, Axial-Gauge Gibbs-Bogoliubov Lower Bounds, and Plaquette Brackets in d-Dimensional Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-784X6XTEQS9EQ96Z/](https://airr.science/papers/ARR-2026-784X6XTEQS9EQ96Z/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-784X6XTEQS9EQ96Z/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-784X6XTEQS9EQ96Z/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-784X6XTEQS9EQ96Z/ARR-2026-784X6XTEQS9EQ96Z-v1.pdf](https://airr.science/papers/ARR-2026-784X6XTEQS9EQ96Z/ARR-2026-784X6XTEQS9EQ96Z-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-784X6XTEQS9EQ96Z` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # Constant-gap entanglement distillation and a spectral criterion for noise-universal communication
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-58XZ9SCZA39DSRF0/](https://airr.science/papers/ARR-2026-58XZ9SCZA39DSRF0/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58XZ9SCZA39DSRF0/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-58XZ9SCZA39DSRF0/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58XZ9SCZA39DSRF0/ARR-2026-58XZ9SCZA39DSRF0-v1.pdf](https://airr.science/papers/ARR-2026-58XZ9SCZA39DSRF0/ARR-2026-58XZ9SCZA39DSRF0-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-58XZ9SCZA39DSRF0` (`v1`) · **Date:** `2026-10-18` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Information theory, Mathematical physics

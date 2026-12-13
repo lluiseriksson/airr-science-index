@@ -1,7 +1,7 @@
 # Curved Gauge-Covariant Trickling-Down on Simplicial Complexes: Exact Holonomy-Twisted Garland Duality, Breaking Oppenheim's 1/2 Barrier, Equiangular Tight Frame Extremality, and Dimensional Contraction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6D5YJWNQWP8TSVGE/](https://airr.science/papers/ARR-2026-6D5YJWNQWP8TSVGE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6D5YJWNQWP8TSVGE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6D5YJWNQWP8TSVGE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6D5YJWNQWP8TSVGE/ARR-2026-6D5YJWNQWP8TSVGE-v1.pdf](https://airr.science/papers/ARR-2026-6D5YJWNQWP8TSVGE/ARR-2026-6D5YJWNQWP8TSVGE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6D5YJWNQWP8TSVGE` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Quantum Information, Mathematical Physics

@@ -1,7 +1,7 @@
 # Minkowski Light-Cone Obstructions, Four-Tier Division-Algebra Separation, and Quadratic Breakdown of the Tang-Elphick-Xu-Zhou Chromatic-Size-Eigenvalue Bound
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7A2WZF6ER18X3BT0/](https://airr.science/papers/ARR-2026-7A2WZF6ER18X3BT0/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7A2WZF6ER18X3BT0/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7A2WZF6ER18X3BT0/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7A2WZF6ER18X3BT0/ARR-2026-7A2WZF6ER18X3BT0-v1.pdf](https://airr.science/papers/ARR-2026-7A2WZF6ER18X3BT0/ARR-2026-7A2WZF6ER18X3BT0-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7A2WZF6ER18X3BT0` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

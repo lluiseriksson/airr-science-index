@@ -1,17 +1,17 @@
 # Exact Hive Certificates for the Balanced-Inertia Stability Constants (N = 3 to 12) in Every Dimension, the (A_N,B) Cost Law, and the Twenty-Two-Form Six-Level Cost Formula
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/](https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/ARR-2026-5B1F02F3EG9ZB9NN-v1.pdf](https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/ARR-2026-5B1F02F3EG9ZB9NN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5B1F02F3EG9ZB9NN` (`v1`) · **Date:** `2026-09-14` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Mathematics, exact certificates
 - **AIRR-RATING-1.4 Screening:** 4.25/10 (4★, n=5 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265b1f02f3eg9zb9nn.v1](https://n2t.net/ark:/77985/a1arr20265b1f02f3eg9zb9nn.v1)
+- **DataCite DOI:** [10.5281/zenodo.24650376](https://doi.org/10.5281/zenodo.24650376) · **ARK:** [ark:/77985/a1arr20265b1f02f3eg9zb9nn.v1](https://n2t.net/ark:/77985/a1arr20265b1f02f3eg9zb9nn.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Hive Certificates for the Balanced-Inertia Stability Constants (N = 3 to 12) in Every Dimension, the (A_N,B) Cost Law, and the Twenty-Two-Form Six-Level Cost Formula. AIRR.SCIENCE, ARR-2026-5B1F02F3EG9ZB9NN (v1). https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/
+> Lluis Eriksson (2026). Exact Hive Certificates for the Balanced-Inertia Stability Constants (N = 3 to 12) in Every Dimension, the (A_N,B) Cost Law, and the Twenty-Two-Form Six-Level Cost Formula. AIRR.SCIENCE, ARR-2026-5B1F02F3EG9ZB9NN (v1). https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/ https://doi.org/10.5281/zenodo.24650376
 
 ```bibtex
 @article{arr_2026_5b1f02f3eg9zb9nn,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5B1F02F3EG9ZB9NN (v1)},
   url     = {https://airr.science/papers/ARR-2026-5B1F02F3EG9ZB9NN/},
+  doi     = {10.5281/zenodo.24650376},
 }
 ```
 

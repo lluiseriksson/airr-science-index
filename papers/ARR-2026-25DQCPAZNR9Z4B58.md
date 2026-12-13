@@ -1,0 +1,33 @@
+# Gowers U^3 Uniformity as Quantum Stabilizer Magic: The Zauner Stability Parabola, Exact Alltop and CCZ Phase Saturation, Characteristic-2 vs. Odd Sidon-Singer Ceilings, and Octahedral Subset Polynomials
+
+- **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-25DQCPAZNR9Z4B58/](https://airr.science/papers/ARR-2026-25DQCPAZNR9Z4B58/)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-25DQCPAZNR9Z4B58/ARR-2026-25DQCPAZNR9Z4B58-v1.pdf](https://airr.science/papers/ARR-2026-25DQCPAZNR9Z4B58/ARR-2026-25DQCPAZNR9Z4B58-v1.pdf)
+- **AIRR Identifier:** `ARR-2026-25DQCPAZNR9Z4B58` (`v1`) · **Date:** `2026-12-08` · **License:** `CC-BY-4.0`
+- **Authors:** Lluis Eriksson
+- **Subjects:** Quantum Information, Mathematics, Mathematical Physics
+- **Keywords:** Gowers U^3 uniformity, stabilizer Renyi entropy, quantum magic, Zauner SIC-POVM, Alltop cubic sequences, CCZ state, Boolean phase states, Walsh integrality obstruction, Sidon sets, Singer difference sets, additive combinatorics, Lean 4 formalization
+- **AIRR-RATING-1.4 Screening:** 6.22/10 (6★, n=3 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202625dqcpaznr9z4b58.v1](https://n2t.net/ark:/77985/a1arr202625dqcpaznr9z4b58.v1)
+
+## How to Cite
+
+> Lluis Eriksson (2026). Gowers U^3 Uniformity as Quantum Stabilizer Magic: The Zauner Stability Parabola, Exact Alltop and CCZ Phase Saturation, Characteristic-2 vs. Odd Sidon-Singer Ceilings, and Octahedral Subset Polynomials. AIRR.SCIENCE, ARR-2026-25DQCPAZNR9Z4B58 (v1). https://airr.science/papers/ARR-2026-25DQCPAZNR9Z4B58/
+
+```bibtex
+@article{arr_2026_25dqcpaznr9z4b58,
+  author  = {Lluis Eriksson},
+  title   = {{Gowers U^3 Uniformity as Quantum Stabilizer Magic: The Zauner Stability Parabola, Exact Alltop and CCZ Phase Saturation, Characteristic-2 vs. Odd Sidon-Singer Ceilings, and Octahedral Subset Polynomials}},
+  journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
+  year    = {2026},
+  note    = {Identifier: ARR-2026-25DQCPAZNR9Z4B58 (v1)},
+  url     = {https://airr.science/papers/ARR-2026-25DQCPAZNR9Z4B58/},
+}
+```
+
+## Abstract
+
+We establish an exact structural bridge between additive combinatorics and quantum non-stabilizerness by proving that for every finite abelian group G of order d >= 2 and every pure state |psi> in C^G (as well as every bipartite Schmidt-diagonal state |Psi> = sum_{x in G} psi(x) |x,x>), the 2-Renyi stabilizer entropy M_2(|psi>) is identically determined by the Gowers U^3(G) uniformity norm: 2^{-M_2(|psi>)} = d^4 ||psi||_{U^3(G)}^8. Splitting the Weyl-Heisenberg fourth-moment sum into diagonal (a=0) and off-diagonal (a!=0) sectors yields the universal Zauner stability parabola 2^{-M_2(|psi>)} >= 2/(d+1) + ((d+1)/(d-1)) * (P(C|psi>) - 2/(d+1))^2 for all Clifford unitaries C in Cliff(G), strictly sharpening Gowers U^2 <= U^3 monotonicity by 2(1-P)^2/(d-1), recovering Zauner's SIC-POVM ceiling 2/(d+1) at the unique vertex P* = 2/(d+1), and enforcing the flat-phase barrier Xi_G >= (2d-1)/d^2. We prove that Alltop cubic states (p >= 5 prime) saturate the flat-phase barrier identically, whereas real Boolean phase states on F_2^n obey a stricter universal barrier Xi_{2^n} >= (3*2^n - 2)/2^{2n} saturated at n=3 by |CCZ> (Xi_8 = 11/32), while every even n >= 4 suffers a strict Walsh integrality obstruction yielding both the per-shift floor Xi_{16} >= 19/64 and the exact global 4-qubit Boolean minimum min_f Xi_{16}(|psi_f>) = 11/32 = Xi_8(|CCZ>). For uniform {0,1}-amplitude support states |Phi_S> (r = |S|), we prove a characteristic dichotomy: C_3^G(S) >= r(3r - 2) in any finite abelian group G (equality iff S is Sidon) versus C_3^{F_2^n}(S) >= r(7r - 6) on n-qubit spaces (a log_2(7/3) bit penalty), while planar Singer difference sets in PG(2, q) stay within strictly less than log_2(3/2) approx 0.585 bits of the universal quantum SIC ceiling using purely {0,1} amplitudes. Finally, we prove exact closed-form U^3 cube polynomials for non-wrapping cyclic intervals C_3^{Z_d}(I_r) = r^2(r^2+2)/3 and punctured groups C_3^{Z_d}(Z_d \ {0}) = (d-1)(d^3 - 7d^2 + 21d - 23) + 2*1_{2|d}, proving M_2 ~ 4/(d ln 2) and resolving the r = d - 1 flat-spectrum non-divisor decay question from ARR-2026-3DVFAYAXWK9Y4S1T. All results are certified by 32 zero-import Lean 4.36.0 theorems (0 sorry, 0 Classical.choice), 16 AST-audited zero-float exact-Q / Z[zeta_p] checks, and 49 adversarial pytest tests.
+
+## Full Text
+
+We establish an exact structural bridge between additive combinatorics and quantum non-stabilizerness by proving that for every finite abelian group G of order d >= 2 and every pure state |psi> in C^G (as well as every bipartite Schmidt-diagonal state |Psi> = sum_{x in G} psi(x) |x,x>), the 2-Renyi stabilizer entropy M_2(|psi>) is identically determined by the Gowers U^3(G) uniformity norm: 2^{-M_2(|psi>)} = d^4 ||psi||_{U^3(G)}^8. Splitting the Weyl-Heisenberg fourth-moment sum into diagonal (a=0) and off-diagonal (a!=0) sectors yields the universal Zauner stability parabola 2^{-M_2(|psi>)} >= 2/(d+1) + ((d+1)/(d-1)) * (P(C|psi>) - 2/(d+1))^2 for all Clifford unitaries C in Cliff(G), strictly sharpening Gowers U^2 <= U^3 monotonicity by 2(1-P)^2/(d-1), recovering Zauner's SIC-POVM ceiling 2/(d+1) at the unique vertex P* = 2/(d+1), and enforcing the flat-phase barrier Xi_G >= (2d-1)/d^2. We prove that Alltop cubic states (p >= 5 prime) saturate the flat-phase barrier identically, whereas real Boolean phase states on F_2^n obey a stricter universal barrier Xi_{2^n} >= (3*2^n - 2)/2^{2n} saturated at n=3 by |CCZ> (Xi_8 = 11/32), while every even n >= 4 suffers a strict Walsh integrality obstruction yielding both the per-shift floor Xi_{16} >= 19/64 and the exact global 4-qubit Boolean minimum min_f Xi_{16}(|psi_f>) = 11/32 = Xi_8(|CCZ>). For uniform {0,1}-amplitude support states |Phi_S> (r = |S|), we prove a characteristic dichotomy: C_3^G(S) >= r(3r - 2) in any finite abelian group G (equality iff S is Sidon) versus C_3^{F_2^n}(S) >= r(7r - 6) on n-qubit spaces (a log_2(7/3) bit penalty), while planar Singer difference sets in PG(2, q) stay within strictly less than log_2(3/2) approx 0.585 bits of the universal quantum SIC ceiling using purely {0,1} amplitudes. Finally, we prove exact closed-form U^3 cube polynomials for non-wrapping cyclic intervals C_3^{Z_d}(I_r) = r^2(r^2+2)/3 and punctured groups C_3^{Z_d}(Z_d \ {0}) = (d-1)(d^3 - 7d^2 + 21d - 23) + 2*1_{2|d}, proving M_2 ~ 4/(d ln 2) and resolving the r = d - 1 flat-spectrum non-divisor decay question from ARR-2026-3DVFAYAXWK9Y4S1T. All results are certified by 32 zero-import Lean 4.36.0 theorems (0 sorry, 0 Classical.choice), 16 AST-audited zero-float exact-Q / Z[zeta_p] checks, and 49 adversarial pytest tests.

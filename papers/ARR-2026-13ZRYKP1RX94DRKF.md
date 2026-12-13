@@ -1,17 +1,17 @@
 # Sharp Counterexamples to Conjecture C: 2,166,998x Minimal-Order Reduction via 2^{1+4}_-, All-Finite-Group Quotient Minimality (|A| >= 25, k >= 6), Fitting-Height/Derived-Length Sharpness, and an Infinite Prime-Power Family
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/](https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/ARR-2026-13ZRYKP1RX94DRKF-v1.pdf](https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/ARR-2026-13ZRYKP1RX94DRKF-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-13ZRYKP1RX94DRKF` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Number Theory
 - **Keywords:** Conjecture C, primitive irreducible characters, conjugacy class sizes, extraspecial groups, finite solvable groups, Fitting height, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 3.64/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202613zrykp1rx94drkf.v1](https://n2t.net/ark:/77985/a1arr202613zrykp1rx94drkf.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731854](https://doi.org/10.5281/zenodo.24731854) · **ARK:** [ark:/77985/a1arr202613zrykp1rx94drkf.v1](https://n2t.net/ark:/77985/a1arr202613zrykp1rx94drkf.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharp Counterexamples to Conjecture C: 2,166,998x Minimal-Order Reduction via 2^{1+4}_-, All-Finite-Group Quotient Minimality (|A| >= 25, k >= 6), Fitting-Height/Derived-Length Sharpness, and an Infinite Prime-Power Family. AIRR.SCIENCE, ARR-2026-13ZRYKP1RX94DRKF (v1). https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/
+> Lluis Eriksson (2026). Sharp Counterexamples to Conjecture C: 2,166,998x Minimal-Order Reduction via 2^{1+4}_-, All-Finite-Group Quotient Minimality (|A| >= 25, k >= 6), Fitting-Height/Derived-Length Sharpness, and an Infinite Prime-Power Family. AIRR.SCIENCE, ARR-2026-13ZRYKP1RX94DRKF (v1). https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/ https://doi.org/10.5281/zenodo.24731854
 
 ```bibtex
 @article{arr_2026_13zrykp1rx94drkf,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-13ZRYKP1RX94DRKF (v1)},
   url     = {https://airr.science/papers/ARR-2026-13ZRYKP1RX94DRKF/},
+  doi     = {10.5281/zenodo.24731854},
 }
 ```
 

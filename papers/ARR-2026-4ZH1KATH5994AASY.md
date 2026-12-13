@@ -1,7 +1,7 @@
 # Breaking the 1/2 Barrier for the 4-Uniform Turán Density pi(K_5^(4)-) = pi(H_4^4) and Double Covering Designs C_2(n, n-4, n-5)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4ZH1KATH5994AASY/](https://airr.science/papers/ARR-2026-4ZH1KATH5994AASY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4ZH1KATH5994AASY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4ZH1KATH5994AASY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4ZH1KATH5994AASY/ARR-2026-4ZH1KATH5994AASY-v1.pdf](https://airr.science/papers/ARR-2026-4ZH1KATH5994AASY/ARR-2026-4ZH1KATH5994AASY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4ZH1KATH5994AASY` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

@@ -1,7 +1,7 @@
 # Complete Resolution of Goldwasser and Hansen's Conjecture on the Hypercube Inducibility of Two-Parity Configurations E(d,i)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4FE2QCMEJY9JV9VJ/](https://airr.science/papers/ARR-2026-4FE2QCMEJY9JV9VJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4FE2QCMEJY9JV9VJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4FE2QCMEJY9JV9VJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4FE2QCMEJY9JV9VJ/ARR-2026-4FE2QCMEJY9JV9VJ-v1.pdf](https://airr.science/papers/ARR-2026-4FE2QCMEJY9JV9VJ/ARR-2026-4FE2QCMEJY9JV9VJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4FE2QCMEJY9JV9VJ` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

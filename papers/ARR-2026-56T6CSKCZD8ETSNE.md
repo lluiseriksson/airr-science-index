@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms of Combinatorial Hodge Laplacians on Simplicial Complexes: Exact Join Kunneth Splitting, m-Point Suspension Factorization, Complete Multipartite/Cross-Polytope Laws, and Simplex-Skeleton Duality
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-56T6CSKCZD8ETSNE/](https://airr.science/papers/ARR-2026-56T6CSKCZD8ETSNE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-56T6CSKCZD8ETSNE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-56T6CSKCZD8ETSNE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-56T6CSKCZD8ETSNE/ARR-2026-56T6CSKCZD8ETSNE-v1.pdf](https://airr.science/papers/ARR-2026-56T6CSKCZD8ETSNE/ARR-2026-56T6CSKCZD8ETSNE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-56T6CSKCZD8ETSNE` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

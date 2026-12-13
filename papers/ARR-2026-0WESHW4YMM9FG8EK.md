@@ -1,7 +1,7 @@
 # Three-term Weyl operators: central multiplicities, rank laws, and exact list decoding
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0WESHW4YMM9FG8EK/](https://airr.science/papers/ARR-2026-0WESHW4YMM9FG8EK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0WESHW4YMM9FG8EK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0WESHW4YMM9FG8EK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0WESHW4YMM9FG8EK/ARR-2026-0WESHW4YMM9FG8EK-v1.pdf](https://airr.science/papers/ARR-2026-0WESHW4YMM9FG8EK/ARR-2026-0WESHW4YMM9FG8EK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0WESHW4YMM9FG8EK` (`v1`) · **Date:** `2026-09-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Linear algebra, Operator theory

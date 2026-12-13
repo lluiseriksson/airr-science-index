@@ -1,7 +1,7 @@
 # Exact 5-Hitting Density gamma_4^(5) = 1/3 with Quantitative Stability and the Lower k-Hitting Hierarchy of the 4-Cube
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6VSCMMVKZY9EQARZ/](https://airr.science/papers/ARR-2026-6VSCMMVKZY9EQARZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6VSCMMVKZY9EQARZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6VSCMMVKZY9EQARZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6VSCMMVKZY9EQARZ/ARR-2026-6VSCMMVKZY9EQARZ-v1.pdf](https://airr.science/papers/ARR-2026-6VSCMMVKZY9EQARZ/ARR-2026-6VSCMMVKZY9EQARZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6VSCMMVKZY9EQARZ` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

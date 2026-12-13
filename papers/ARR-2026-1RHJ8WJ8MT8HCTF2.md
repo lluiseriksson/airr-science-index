@@ -1,7 +1,7 @@
 # Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for the Four-Dimensional D_4 O(a^2)-Improved Symanzik Square-Plaquette Action via Monochromatic Decimation Obstruction and Vertex-Star V_24 Haar-Invariance Cancellation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1RHJ8WJ8MT8HCTF2/](https://airr.science/papers/ARR-2026-1RHJ8WJ8MT8HCTF2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1RHJ8WJ8MT8HCTF2/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1RHJ8WJ8MT8HCTF2/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1RHJ8WJ8MT8HCTF2/ARR-2026-1RHJ8WJ8MT8HCTF2-v1.pdf](https://airr.science/papers/ARR-2026-1RHJ8WJ8MT8HCTF2/ARR-2026-1RHJ8WJ8MT8HCTF2-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1RHJ8WJ8MT8HCTF2` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

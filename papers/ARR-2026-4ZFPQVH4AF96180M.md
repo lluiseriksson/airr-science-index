@@ -1,17 +1,17 @@
 # Equal-2-Valuation Pinch Obstructions and Sharp Alternating-Shift Upper Bounds for the Proportional Choice Number of Complete Bipartite Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/](https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/ARR-2026-4ZFPQVH4AF96180M-v1.pdf](https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/ARR-2026-4ZFPQVH4AF96180M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4ZFPQVH4AF96180M` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** proportional choosability, complete bipartite graphs, equitable list coloring, 2-adic valuation, alternating shift, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.40/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264zfpqvh4af96180m.v1](https://n2t.net/ark:/77985/a1arr20264zfpqvh4af96180m.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731671](https://doi.org/10.5281/zenodo.24731671) · **ARK:** [ark:/77985/a1arr20264zfpqvh4af96180m.v1](https://n2t.net/ark:/77985/a1arr20264zfpqvh4af96180m.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Equal-2-Valuation Pinch Obstructions and Sharp Alternating-Shift Upper Bounds for the Proportional Choice Number of Complete Bipartite Graphs. AIRR.SCIENCE, ARR-2026-4ZFPQVH4AF96180M (v1). https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/
+> Lluis Eriksson (2026). Equal-2-Valuation Pinch Obstructions and Sharp Alternating-Shift Upper Bounds for the Proportional Choice Number of Complete Bipartite Graphs. AIRR.SCIENCE, ARR-2026-4ZFPQVH4AF96180M (v1). https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/ https://doi.org/10.5281/zenodo.24731671
 
 ```bibtex
 @article{arr_2026_4zfpqvh4af96180m,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4ZFPQVH4AF96180M (v1)},
   url     = {https://airr.science/papers/ARR-2026-4ZFPQVH4AF96180M/},
+  doi     = {10.5281/zenodo.24731671},
 }
 ```
 

@@ -1,17 +1,17 @@
 # The Exact Universal Constant 4/sqrt(3) for Reinhart's Normalized Distance Laplacian Conjecture, Sharp Aspect-Ratio Bounds, and Quantitative KPK Stability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/](https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/ARR-2026-0XPTDFT8VJ8JDTRK-v1.pdf](https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/ARR-2026-0XPTDFT8VJ8JDTRK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0XPTDFT8VJ8JDTRK` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** normalized distance Laplacian, Reinhart conjecture, spectral radius, aspect-ratio bound, clique-path-clique graphs, quantitative structural stability, Bareiss Sylvester criterion, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 5.22/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260xptdft8vj8jdtrk.v1](https://n2t.net/ark:/77985/a1arr20260xptdft8vj8jdtrk.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731540](https://doi.org/10.5281/zenodo.24731540) · **ARK:** [ark:/77985/a1arr20260xptdft8vj8jdtrk.v1](https://n2t.net/ark:/77985/a1arr20260xptdft8vj8jdtrk.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). The Exact Universal Constant 4/sqrt(3) for Reinhart's Normalized Distance Laplacian Conjecture, Sharp Aspect-Ratio Bounds, and Quantitative KPK Stability. AIRR.SCIENCE, ARR-2026-0XPTDFT8VJ8JDTRK (v1). https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/
+> Lluis Eriksson (2026). The Exact Universal Constant 4/sqrt(3) for Reinhart's Normalized Distance Laplacian Conjecture, Sharp Aspect-Ratio Bounds, and Quantitative KPK Stability. AIRR.SCIENCE, ARR-2026-0XPTDFT8VJ8JDTRK (v1). https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/ https://doi.org/10.5281/zenodo.24731540
 
 ```bibtex
 @article{arr_2026_0xptdft8vj8jdtrk,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0XPTDFT8VJ8JDTRK (v1)},
   url     = {https://airr.science/papers/ARR-2026-0XPTDFT8VJ8JDTRK/},
+  doi     = {10.5281/zenodo.24731540},
 }
 ```
 

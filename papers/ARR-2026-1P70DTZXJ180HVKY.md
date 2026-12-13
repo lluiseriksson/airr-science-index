@@ -1,7 +1,7 @@
 # Arbitrary-Dimension CAT(0) Hypercube Poincare Inequalities, Non-Euclidean Star Trees, Ring-Level Grassmann-Plucker Identities, and Non-Prime F_{p^r} Cartier Operators in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1P70DTZXJ180HVKY/](https://airr.science/papers/ARR-2026-1P70DTZXJ180HVKY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1P70DTZXJ180HVKY/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-1P70DTZXJ180HVKY/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1P70DTZXJ180HVKY/ARR-2026-1P70DTZXJ180HVKY-v2.pdf](https://airr.science/papers/ARR-2026-1P70DTZXJ180HVKY/ARR-2026-1P70DTZXJ180HVKY-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-1P70DTZXJ180HVKY` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

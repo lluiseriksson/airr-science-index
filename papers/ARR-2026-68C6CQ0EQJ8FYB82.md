@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Higher-Representation Polyakov Loops and Casimir Scaling in SU(N) Lattice Gauge Theory: Character Inequalities, Universal 2D Sub-Casimir Scaling via Riccati Comparison, and 4D Dynkin-Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/](https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/ARR-2026-68C6CQ0EQJ8FYB82-v1.pdf](https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/ARR-2026-68C6CQ0EQJ8FYB82-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-68C6CQ0EQJ8FYB82` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Polyakov loops, higher representations, Casimir scaling, 2D SU(2) Wilson gauge theory, Riccati differential inequality, Dynkin index, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.73/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202668c6cq0eqj8fyb82.v1](https://n2t.net/ark:/77985/a1arr202668c6cq0eqj8fyb82.v1)
+- **DataCite DOI:** [10.5281/zenodo.24669116](https://doi.org/10.5281/zenodo.24669116) · **ARK:** [ark:/77985/a1arr202668c6cq0eqj8fyb82.v1](https://n2t.net/ark:/77985/a1arr202668c6cq0eqj8fyb82.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Higher-Representation Polyakov Loops and Casimir Scaling in SU(N) Lattice Gauge Theory: Character Inequalities, Universal 2D Sub-Casimir Scaling via Riccati Comparison, and 4D Dynkin-Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-68C6CQ0EQJ8FYB82 (v1). https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Higher-Representation Polyakov Loops and Casimir Scaling in SU(N) Lattice Gauge Theory: Character Inequalities, Universal 2D Sub-Casimir Scaling via Riccati Comparison, and 4D Dynkin-Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-68C6CQ0EQJ8FYB82 (v1). https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/ https://doi.org/10.5281/zenodo.24669116
 
 ```bibtex
 @article{arr_2026_68c6cq0eqj8fyb82,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-68C6CQ0EQJ8FYB82 (v1)},
   url     = {https://airr.science/papers/ARR-2026-68C6CQ0EQJ8FYB82/},
+  doi     = {10.5281/zenodo.24669116},
 }
 ```
 

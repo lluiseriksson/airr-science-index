@@ -1,7 +1,7 @@
 # Schatten-q Crouzeix Constants and the Hilbert-Schmidt Phase Transition: Universal Conformal Majorization on M_2(C), Odd-Even Clifford Parity Staircases, and Double-Layer Trace Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0CWGGAA55A87XAZ9/](https://airr.science/papers/ARR-2026-0CWGGAA55A87XAZ9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0CWGGAA55A87XAZ9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0CWGGAA55A87XAZ9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0CWGGAA55A87XAZ9/ARR-2026-0CWGGAA55A87XAZ9-v1.pdf](https://airr.science/papers/ARR-2026-0CWGGAA55A87XAZ9/ARR-2026-0CWGGAA55A87XAZ9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0CWGGAA55A87XAZ9` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # Exact Zonotope Intrinsic-Volume Rényi-Entropy Identities, Leverage-Score Ellipsoid Sandwiches, Marginal Steiner-Gram Laws, and Mixed-Volume Spectral Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-07YK8GG6HH8RKRPT/](https://airr.science/papers/ARR-2026-07YK8GG6HH8RKRPT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-07YK8GG6HH8RKRPT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-07YK8GG6HH8RKRPT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-07YK8GG6HH8RKRPT/ARR-2026-07YK8GG6HH8RKRPT-v1.pdf](https://airr.science/papers/ARR-2026-07YK8GG6HH8RKRPT/ARR-2026-07YK8GG6HH8RKRPT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-07YK8GG6HH8RKRPT` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Geometry, Combinatorics

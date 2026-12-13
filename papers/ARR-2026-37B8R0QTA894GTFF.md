@@ -1,7 +1,7 @@
 # The Exact Five-Level Inverse Commutator Cost: Twelve Horn Chambers, Optimal Rank, and the Sharp 5/2 Resource Tax
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/](https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/ARR-2026-37B8R0QTA894GTFF-v2.pdf](https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/ARR-2026-37B8R0QTA894GTFF-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-37B8R0QTA894GTFF` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics, Quantum Physics

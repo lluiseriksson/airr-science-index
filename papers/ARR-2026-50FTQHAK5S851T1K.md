@@ -1,7 +1,7 @@
 # Exact All-SU(N) Balaban Block-Dirichlet Faddeev-Popov Determinant Stability, Curved-Background Axial Wilson Hessian Coercivity, and Non-Gaussian Remainder Bounds on 4D D4 vs. Z^4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/](https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/ARR-2026-50FTQHAK5S851T1K-v1.pdf](https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/ARR-2026-50FTQHAK5S851T1K-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-50FTQHAK5S851T1K` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # Universal Center-Vortex Invariance of O'Neill-Faddeev-Popov Bakry-Emery Curvature, Closed-Form Spectral Laws on Complete-Graph and 4D D_4 Quotient Tori, and Exact Non-Flat SU(2) Curvature Spectra on Elementary Simplices
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/](https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/ARR-2026-3DZWZGWQZV9N681W-v1.pdf](https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/ARR-2026-3DZWZGWQZV9N681W-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3DZWZGWQZV9N681W` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # Exact-Q Lorentzian Inertia Certificates, Coincident Down-Up Spectral-Gap Phase Transitions, and Machine-Checked Subgaussian Matrix Concentration for Matroids
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-71T01WWJSY8DWTFN/](https://airr.science/papers/ARR-2026-71T01WWJSY8DWTFN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-71T01WWJSY8DWTFN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-71T01WWJSY8DWTFN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-71T01WWJSY8DWTFN/ARR-2026-71T01WWJSY8DWTFN-v1.pdf](https://airr.science/papers/ARR-2026-71T01WWJSY8DWTFN/ARR-2026-71T01WWJSY8DWTFN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-71T01WWJSY8DWTFN` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Quantum physics, Quantum information

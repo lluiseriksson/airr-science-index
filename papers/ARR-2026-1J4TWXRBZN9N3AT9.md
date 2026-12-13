@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms of Signed-Graph Laplacians: Double-Cover Odd-Part Splitting, Complete Clique- and Biclique-Frustrated Laws, and Exact Antiperiodic Chebyshev Prism Classifications
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1J4TWXRBZN9N3AT9/](https://airr.science/papers/ARR-2026-1J4TWXRBZN9N3AT9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1J4TWXRBZN9N3AT9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1J4TWXRBZN9N3AT9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1J4TWXRBZN9N3AT9/ARR-2026-1J4TWXRBZN9N3AT9-v1.pdf](https://airr.science/papers/ARR-2026-1J4TWXRBZN9N3AT9/ARR-2026-1J4TWXRBZN9N3AT9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1J4TWXRBZN9N3AT9` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

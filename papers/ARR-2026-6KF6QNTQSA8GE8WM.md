@@ -1,7 +1,7 @@
 # Centered-Moment Parity Decoupling, Vandermonde Minimal-Support Rigidity, Adjacent-Pair 4-Weight Palindromic Deficit-3 Classification, and Mod-p and Mod-2 Binomial Congruences for the von zur Gathen--Roche Conjecture
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6KF6QNTQSA8GE8WM/](https://airr.science/papers/ARR-2026-6KF6QNTQSA8GE8WM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6KF6QNTQSA8GE8WM/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-6KF6QNTQSA8GE8WM/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6KF6QNTQSA8GE8WM/ARR-2026-6KF6QNTQSA8GE8WM-v2.pdf](https://airr.science/papers/ARR-2026-6KF6QNTQSA8GE8WM/ARR-2026-6KF6QNTQSA8GE8WM-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-6KF6QNTQSA8GE8WM` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # What Public Records Reveal About Cryptocurrency Payments Between AI Agents
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-15TYG6ERB899ZRJJ/](https://airr.science/papers/ARR-2026-15TYG6ERB899ZRJJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-15TYG6ERB899ZRJJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-15TYG6ERB899ZRJJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-15TYG6ERB899ZRJJ/ARR-2026-15TYG6ERB899ZRJJ-v1.pdf](https://airr.science/papers/ARR-2026-15TYG6ERB899ZRJJ/ARR-2026-15TYG6ERB899ZRJJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-15TYG6ERB899ZRJJ` (`v1`) · **Date:** `2026-11-10` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Vladislav Ch Alexandrovich
 - **Subjects:** AI agents and multi-agent systems

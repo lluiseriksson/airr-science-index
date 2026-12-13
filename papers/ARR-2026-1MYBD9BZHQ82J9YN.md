@@ -1,7 +1,7 @@
 # Exact Even-k Bordered Sylvester Congruence, Rank-1 h x h Kernel Shifts, and Arithmetic Classification of Sporadic Nullities of k-Path Distance Matrices D(P_n^k)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1MYBD9BZHQ82J9YN/](https://airr.science/papers/ARR-2026-1MYBD9BZHQ82J9YN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1MYBD9BZHQ82J9YN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1MYBD9BZHQ82J9YN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1MYBD9BZHQ82J9YN/ARR-2026-1MYBD9BZHQ82J9YN-v1.pdf](https://airr.science/papers/ARR-2026-1MYBD9BZHQ82J9YN/ARR-2026-1MYBD9BZHQ82J9YN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1MYBD9BZHQ82J9YN` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

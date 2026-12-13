@@ -1,7 +1,7 @@
 # Universal Two-Link BCH Zero-Cubic and Exact O(g^4) Commutator-Softening Laws for Charge-Conjugation-Even Class Functions, Exact O(Z^6) Multi-Trace Bernoulli-Cumulant Structure of V_ext(e^Z), and the K_4 Path-Tree Zero-Cubic vs. d-Hypercube Spanning-Tree Obstruction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4TYQPE37SK8SRB2A/](https://airr.science/papers/ARR-2026-4TYQPE37SK8SRB2A/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4TYQPE37SK8SRB2A/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4TYQPE37SK8SRB2A/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4TYQPE37SK8SRB2A/ARR-2026-4TYQPE37SK8SRB2A-v1.pdf](https://airr.science/papers/ARR-2026-4TYQPE37SK8SRB2A/ARR-2026-4TYQPE37SK8SRB2A-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4TYQPE37SK8SRB2A` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # The Jordan-Dyson Synchronization Dichotomy: Universal Conformal-Hessian Global Synchronization across Simple Euclidean Jordan Grassmannians (beta >= 2), Nonlinear Phase Diagrams, and Dimension-Persistent Multistability Collapse on Real Grassmannians (beta = 1)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6YSRCP21FJ9MQ8WP/](https://airr.science/papers/ARR-2026-6YSRCP21FJ9MQ8WP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6YSRCP21FJ9MQ8WP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6YSRCP21FJ9MQ8WP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6YSRCP21FJ9MQ8WP/ARR-2026-6YSRCP21FJ9MQ8WP-v1.pdf](https://airr.science/papers/ARR-2026-6YSRCP21FJ9MQ8WP/ARR-2026-6YSRCP21FJ9MQ8WP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6YSRCP21FJ9MQ8WP` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Dynamical Systems, Differential Geometry, Mathematical Physics

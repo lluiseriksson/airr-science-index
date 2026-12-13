@@ -1,17 +1,17 @@
 # A New Upper Bound and First Complete Lean 4 Formalization for the K_7 Ramsey Multiplicity Constant c_7 via a Unified (W, F, beta_{K_3}) Boundary Refinement of VO^-(10,2)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/](https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/ARR-2026-7GJ0VS11DY8C7RZZ-v1.pdf](https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/ARR-2026-7GJ0VS11DY8C7RZZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7GJ0VS11DY8C7RZZ` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Mathematics
 - **Keywords:** Ramsey multiplicity, monochromatic K_7, elliptic orthogonal graphon, VO^-(10,2), bilinear boundary refinement, orbit-stabilizer reduction, Kronecker packing, Lean 4, Mathlib
 - **AIRR-RATING-1.4 Screening:** 3.33/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267gj0vs11dy8c7rzz.v1](https://n2t.net/ark:/77985/a1arr20267gj0vs11dy8c7rzz.v1)
+- **DataCite DOI:** [10.5281/zenodo.24748327](https://doi.org/10.5281/zenodo.24748327) · **ARK:** [ark:/77985/a1arr20267gj0vs11dy8c7rzz.v1](https://n2t.net/ark:/77985/a1arr20267gj0vs11dy8c7rzz.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). A New Upper Bound and First Complete Lean 4 Formalization for the K_7 Ramsey Multiplicity Constant c_7 via a Unified (W, F, beta_{K_3}) Boundary Refinement of VO^-(10,2). AIRR.SCIENCE, ARR-2026-7GJ0VS11DY8C7RZZ (v1). https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/
+> Lluis Eriksson (2026). A New Upper Bound and First Complete Lean 4 Formalization for the K_7 Ramsey Multiplicity Constant c_7 via a Unified (W, F, beta_{K_3}) Boundary Refinement of VO^-(10,2). AIRR.SCIENCE, ARR-2026-7GJ0VS11DY8C7RZZ (v1). https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/ https://doi.org/10.5281/zenodo.24748327
 
 ```bibtex
 @article{arr_2026_7gj0vs11dy8c7rzz,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7GJ0VS11DY8C7RZZ (v1)},
   url     = {https://airr.science/papers/ARR-2026-7GJ0VS11DY8C7RZZ/},
+  doi     = {10.5281/zenodo.24748327},
 }
 ```
 

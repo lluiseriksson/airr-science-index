@@ -1,7 +1,7 @@
 # Abelianization Torsion, Universal All-n Distance Smith Normal Forms, and Laplacian Separation Across Latin Square and k-Net Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-64JGDXNGD9982R6P/](https://airr.science/papers/ARR-2026-64JGDXNGD9982R6P/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-64JGDXNGD9982R6P/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-64JGDXNGD9982R6P/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-64JGDXNGD9982R6P/ARR-2026-64JGDXNGD9982R6P-v1.pdf](https://airr.science/papers/ARR-2026-64JGDXNGD9982R6P/ARR-2026-64JGDXNGD9982R6P-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-64JGDXNGD9982R6P` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # Extremal Forward-Forest Gauge Fixing, Bakry-Emery-Weingarten Wasserstein Contraction, and Strong-Coupling Mass-Gap Thresholds for d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-641N51J0VR9NGAYK/](https://airr.science/papers/ARR-2026-641N51J0VR9NGAYK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-641N51J0VR9NGAYK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-641N51J0VR9NGAYK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-641N51J0VR9NGAYK/ARR-2026-641N51J0VR9NGAYK-v1.pdf](https://airr.science/papers/ARR-2026-641N51J0VR9NGAYK/ARR-2026-641N51J0VR9NGAYK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-641N51J0VR9NGAYK` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

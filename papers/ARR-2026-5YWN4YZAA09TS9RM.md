@@ -1,7 +1,7 @@
 # Universal Arbitrary-Ring Algebraic Branching Program Bisection, Exact Potts Path/Cycle and Rooted-Tree Dynamic Programming, and 2 x n Ladder Chromatic Transfer Matrices in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5YWN4YZAA09TS9RM/](https://airr.science/papers/ARR-2026-5YWN4YZAA09TS9RM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YWN4YZAA09TS9RM/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5YWN4YZAA09TS9RM/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YWN4YZAA09TS9RM/ARR-2026-5YWN4YZAA09TS9RM-v2.pdf](https://airr.science/papers/ARR-2026-5YWN4YZAA09TS9RM/ARR-2026-5YWN4YZAA09TS9RM-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5YWN4YZAA09TS9RM` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences

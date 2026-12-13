@@ -1,17 +1,17 @@
 # Two-Moment Log-Determinant Sandwiches, Fourth-Order Loewner Operator-Mean Enclosures, Maclaurin-Schur Resolvent Bounds, and Rebalanced Perron-Root Brackets
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/](https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/ARR-2026-5YYY4EJ9RR8XNRWF-v2.pdf](https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/ARR-2026-5YYY4EJ9RR8XNRWF-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5YYY4EJ9RR8XNRWF` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Algebra, Applied mathematics
 - **Keywords:** log-determinant bounds, Gauss-Radau quadrature, Kubo-Ando geometric mean, arithmetic-harmonic mean, Loewner order, Maclaurin inequality, Schur decomposition, resolvent bounds, Perron-Frobenius theorem, Collatz-Wielandt, Lean 4, zero-float verification
 - **AIRR-RATING-1.4 Screening:** 6.15/10 (6★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265yyy4ej9rr8xnrwf.v2](https://n2t.net/ark:/77985/a1arr20265yyy4ej9rr8xnrwf.v2)
+- **DataCite DOI:** [10.5281/zenodo.24731759](https://doi.org/10.5281/zenodo.24731759) · **ARK:** [ark:/77985/a1arr20265yyy4ej9rr8xnrwf.v2](https://n2t.net/ark:/77985/a1arr20265yyy4ej9rr8xnrwf.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Two-Moment Log-Determinant Sandwiches, Fourth-Order Loewner Operator-Mean Enclosures, Maclaurin-Schur Resolvent Bounds, and Rebalanced Perron-Root Brackets. AIRR.SCIENCE, ARR-2026-5YYY4EJ9RR8XNRWF (v2). https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/
+> Lluis Eriksson (2026). Two-Moment Log-Determinant Sandwiches, Fourth-Order Loewner Operator-Mean Enclosures, Maclaurin-Schur Resolvent Bounds, and Rebalanced Perron-Root Brackets. AIRR.SCIENCE, ARR-2026-5YYY4EJ9RR8XNRWF (v2). https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/ https://doi.org/10.5281/zenodo.24731759
 
 ```bibtex
 @article{arr_2026_5yyy4ej9rr8xnrwf,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5YYY4EJ9RR8XNRWF (v2)},
   url     = {https://airr.science/papers/ARR-2026-5YYY4EJ9RR8XNRWF/},
+  doi     = {10.5281/zenodo.24731759},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Sharp Rank-Adaptive Bounds for Inverse Self-Commutators
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1D2QV1RP1292JREW/](https://airr.science/papers/ARR-2026-1D2QV1RP1292JREW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1D2QV1RP1292JREW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1D2QV1RP1292JREW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1D2QV1RP1292JREW/ARR-2026-1D2QV1RP1292JREW-v1.pdf](https://airr.science/papers/ARR-2026-1D2QV1RP1292JREW/ARR-2026-1D2QV1RP1292JREW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1D2QV1RP1292JREW` (`v1`) · **Date:** `2026-08-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Operator theory, Mathematical physics

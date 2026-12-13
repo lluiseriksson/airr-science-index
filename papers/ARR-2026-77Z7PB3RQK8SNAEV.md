@@ -1,17 +1,17 @@
 # Exact 1D Polyakov-Chiral Anti-Correlation and Non-Perturbative 4D Bakry-Emery Cross-Covariance Bounds in Staggered Lattice QCD
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/](https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/ARR-2026-77Z7PB3RQK8SNAEV-v1.pdf](https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/ARR-2026-77Z7PB3RQK8SNAEV-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-77Z7PB3RQK8SNAEV` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Polyakov loop, chiral condensate, Polyakov-chiral anti-correlation, finite-temperature lattice QCD, Weyl character integration, Chebyshev inequality, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.77/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202677z7pb3rqk8snaev.v1](https://n2t.net/ark:/77985/a1arr202677z7pb3rqk8snaev.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731556](https://doi.org/10.5281/zenodo.24731556) · **ARK:** [ark:/77985/a1arr202677z7pb3rqk8snaev.v1](https://n2t.net/ark:/77985/a1arr202677z7pb3rqk8snaev.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact 1D Polyakov-Chiral Anti-Correlation and Non-Perturbative 4D Bakry-Emery Cross-Covariance Bounds in Staggered Lattice QCD. AIRR.SCIENCE, ARR-2026-77Z7PB3RQK8SNAEV (v1). https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/
+> Lluis Eriksson (2026). Exact 1D Polyakov-Chiral Anti-Correlation and Non-Perturbative 4D Bakry-Emery Cross-Covariance Bounds in Staggered Lattice QCD. AIRR.SCIENCE, ARR-2026-77Z7PB3RQK8SNAEV (v1). https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/ https://doi.org/10.5281/zenodo.24731556
 
 ```bibtex
 @article{arr_2026_77z7pb3rqk8snaev,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-77Z7PB3RQK8SNAEV (v1)},
   url     = {https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/},
+  doi     = {10.5281/zenodo.24731556},
 }
 ```
 

@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this full-text corpus or cite the weekly collected edition, please cite it as below."
-title: "AIRR.SCIENCE Collected Research Papers, Volume 1 (2025-2026), Issue 2026-W49"
-version: "2026-W49"
+title: "AIRR.SCIENCE Collected Research Papers, Volume 1 (2025-2026), Issue 2026-W50"
+version: "2026-W50"
 authors:
   - family-names: "Eriksson"
     given-names: "Lluis"
-date-released: "2026-12-06"
+date-released: "2026-12-13"
 url: "https://airr.science/"
 repository-code: "https://github.com/lluiseriksson/airr-science-index"
 license: "CC-BY-4.0"

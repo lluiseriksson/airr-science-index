@@ -1,7 +1,7 @@
 # Exponential witness size and undecidable saturation for amplified determinants
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-438PTRJA439VSRTW/](https://airr.science/papers/ARR-2026-438PTRJA439VSRTW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-438PTRJA439VSRTW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-438PTRJA439VSRTW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-438PTRJA439VSRTW/ARR-2026-438PTRJA439VSRTW-v1.pdf](https://airr.science/papers/ARR-2026-438PTRJA439VSRTW/ARR-2026-438PTRJA439VSRTW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-438PTRJA439VSRTW` (`v1`) · **Date:** `2026-10-17` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Algorithms and complexity, Mathematical physics

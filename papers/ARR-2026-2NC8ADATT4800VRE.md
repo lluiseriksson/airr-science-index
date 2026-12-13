@@ -1,17 +1,17 @@
 # Exact All-Mass, All-Coupling Free-Energy Enclosures, Chiral Condensate Bounds, and O(1/m_0^4) Bakry-Emery Veneziano Factorization for d-Dimensional SU(N) Lattice QCD with Staggered (Kogut-Susskind) Fermions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/](https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/ARR-2026-2NC8ADATT4800VRE-v1.pdf](https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/ARR-2026-2NC8ADATT4800VRE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2NC8ADATT4800VRE` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice QCD, staggered fermions, Kogut-Susskind quarks, chiral condensate, free-energy enclosures, Bakry-Emery Ricci curvature, Veneziano large-N limit, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.62/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262nc8adatt4800vre.v1](https://n2t.net/ark:/77985/a1arr20262nc8adatt4800vre.v1)
+- **DataCite DOI:** [10.5281/zenodo.24659507](https://doi.org/10.5281/zenodo.24659507) · **ARK:** [ark:/77985/a1arr20262nc8adatt4800vre.v1](https://n2t.net/ark:/77985/a1arr20262nc8adatt4800vre.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact All-Mass, All-Coupling Free-Energy Enclosures, Chiral Condensate Bounds, and O(1/m_0^4) Bakry-Emery Veneziano Factorization for d-Dimensional SU(N) Lattice QCD with Staggered (Kogut-Susskind) Fermions. AIRR.SCIENCE, ARR-2026-2NC8ADATT4800VRE (v1). https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/
+> Lluis Eriksson (2026). Exact All-Mass, All-Coupling Free-Energy Enclosures, Chiral Condensate Bounds, and O(1/m_0^4) Bakry-Emery Veneziano Factorization for d-Dimensional SU(N) Lattice QCD with Staggered (Kogut-Susskind) Fermions. AIRR.SCIENCE, ARR-2026-2NC8ADATT4800VRE (v1). https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/ https://doi.org/10.5281/zenodo.24659507
 
 ```bibtex
 @article{arr_2026_2nc8adatt4800vre,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2NC8ADATT4800VRE (v1)},
   url     = {https://airr.science/papers/ARR-2026-2NC8ADATT4800VRE/},
+  doi     = {10.5281/zenodo.24659507},
 }
 ```
 

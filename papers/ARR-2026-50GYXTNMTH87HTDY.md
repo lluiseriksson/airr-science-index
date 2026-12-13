@@ -1,7 +1,7 @@
 # Cartesian Ratio-Matching Closure, Kernel-Projection Obstructions, and E_r-Equitable Complex Seidel-Switching Families for Distance Spectrum {rho, 0, -c}
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/](https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf](https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-50GYXTNMTH87HTDY` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # The Schwarzian Bridge in a Single Sigmoid Neuron: Oracle Gram Resolution, Joint Spectral Lexicography, and Spherical Saturation Phases
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-53CTRKDSP685PT51/](https://airr.science/papers/ARR-2026-53CTRKDSP685PT51/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-53CTRKDSP685PT51/versions/v5/paper.pdf](https://airr.science/papers/ARR-2026-53CTRKDSP685PT51/versions/v5/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-53CTRKDSP685PT51/ARR-2026-53CTRKDSP685PT51-v5.pdf](https://airr.science/papers/ARR-2026-53CTRKDSP685PT51/ARR-2026-53CTRKDSP685PT51-v5.pdf)
 - **AIRR Identifier:** `ARR-2026-53CTRKDSP685PT51` (`v5`) · **Date:** `2026-08-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Machine learning theory, Matrix analysis, Information geometry

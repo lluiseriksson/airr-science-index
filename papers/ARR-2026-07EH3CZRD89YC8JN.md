@@ -1,7 +1,7 @@
 # Lossless Calibration Is Stored Memory: A Topological McMillan-Degree and Wigner–Smith Law for Passive Quantum Networks
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-07EH3CZRD89YC8JN/](https://airr.science/papers/ARR-2026-07EH3CZRD89YC8JN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-07EH3CZRD89YC8JN/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-07EH3CZRD89YC8JN/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-07EH3CZRD89YC8JN/ARR-2026-07EH3CZRD89YC8JN-v2.pdf](https://airr.science/papers/ARR-2026-07EH3CZRD89YC8JN/ARR-2026-07EH3CZRD89YC8JN-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-07EH3CZRD89YC8JN` (`v2`) · **Date:** `2026-09-14` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics, Mathematical Physics

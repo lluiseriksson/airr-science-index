@@ -1,7 +1,7 @@
 # Exact Resolution of the 3-Cube Cherry Inducibility lambda(W_5) = 1/3 via a Zero-Gap Rational Q_5-Lifted Flag-Algebra Certificate
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-11QVZC45VD9VWBW5/](https://airr.science/papers/ARR-2026-11QVZC45VD9VWBW5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-11QVZC45VD9VWBW5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-11QVZC45VD9VWBW5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-11QVZC45VD9VWBW5/ARR-2026-11QVZC45VD9VWBW5-v1.pdf](https://airr.science/papers/ARR-2026-11QVZC45VD9VWBW5/ARR-2026-11QVZC45VD9VWBW5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-11QVZC45VD9VWBW5` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

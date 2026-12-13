@@ -1,7 +1,7 @@
 # Unconditional Real-Rootedness of Ehrhart h*-Polynomials for Higher Hypersimplices Delta_{3,n}, Delta_{4,n}, Delta_{5,n} and Rank-k Sparse Paving Matroids
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-74QH2Q65AJ8JKS0W/](https://airr.science/papers/ARR-2026-74QH2Q65AJ8JKS0W/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-74QH2Q65AJ8JKS0W/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-74QH2Q65AJ8JKS0W/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-74QH2Q65AJ8JKS0W/ARR-2026-74QH2Q65AJ8JKS0W-v1.pdf](https://airr.science/papers/ARR-2026-74QH2Q65AJ8JKS0W/ARR-2026-74QH2Q65AJ8JKS0W-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-74QH2Q65AJ8JKS0W` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

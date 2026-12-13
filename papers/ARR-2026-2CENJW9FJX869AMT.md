@@ -1,7 +1,7 @@
 # Wild Density of SL_2- and SL_k-Tilings over Commutative Rings: Complete Classification for Finite Rings, Middle-Row Rank-Drop Obstructions, and the Rank-3 Phase Transition
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2CENJW9FJX869AMT/](https://airr.science/papers/ARR-2026-2CENJW9FJX869AMT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2CENJW9FJX869AMT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2CENJW9FJX869AMT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2CENJW9FJX869AMT/ARR-2026-2CENJW9FJX869AMT-v1.pdf](https://airr.science/papers/ARR-2026-2CENJW9FJX869AMT/ARR-2026-2CENJW9FJX869AMT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2CENJW9FJX869AMT` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

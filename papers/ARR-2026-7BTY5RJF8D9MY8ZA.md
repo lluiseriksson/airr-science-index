@@ -1,17 +1,17 @@
 # Non-Asymptotic Loewner Sensitivity of Discrete Lyapunov Equations, Concavity-Certified Riccati Contraction, Global Quadratic Kleinman--Hewer Policy Iteration, and Deadbeat Gramian DARE Ceilings
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/](https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/ARR-2026-7BTY5RJF8D9MY8ZA-v1.pdf](https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/ARR-2026-7BTY5RJF8D9MY8ZA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7BTY5RJF8D9MY8ZA` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Applied mathematics, Linear algebra
 - **Keywords:** discrete Lyapunov equation, discrete algebraic Riccati equation, linear-quadratic regulator, Kleinman-Hewer policy iteration, Loewner order, controllability Gramian
 - **AIRR-RATING-1.4 Screening:** 3.47/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267bty5rjf8d9my8za.v1](https://n2t.net/ark:/77985/a1arr20267bty5rjf8d9my8za.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658508](https://doi.org/10.5281/zenodo.24658508) · **ARK:** [ark:/77985/a1arr20267bty5rjf8d9my8za.v1](https://n2t.net/ark:/77985/a1arr20267bty5rjf8d9my8za.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Non-Asymptotic Loewner Sensitivity of Discrete Lyapunov Equations, Concavity-Certified Riccati Contraction, Global Quadratic Kleinman--Hewer Policy Iteration, and Deadbeat Gramian DARE Ceilings. AIRR.SCIENCE, ARR-2026-7BTY5RJF8D9MY8ZA (v1). https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/
+> Lluis Eriksson (2026). Non-Asymptotic Loewner Sensitivity of Discrete Lyapunov Equations, Concavity-Certified Riccati Contraction, Global Quadratic Kleinman--Hewer Policy Iteration, and Deadbeat Gramian DARE Ceilings. AIRR.SCIENCE, ARR-2026-7BTY5RJF8D9MY8ZA (v1). https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/ https://doi.org/10.5281/zenodo.24658508
 
 ```bibtex
 @article{arr_2026_7bty5rjf8d9my8za,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7BTY5RJF8D9MY8ZA (v1)},
   url     = {https://airr.science/papers/ARR-2026-7BTY5RJF8D9MY8ZA/},
+  doi     = {10.5281/zenodo.24658508},
 }
 ```
 

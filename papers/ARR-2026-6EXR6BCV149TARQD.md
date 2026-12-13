@@ -1,7 +1,7 @@
 # Quadratic-Order Sharp Bounds for Even-Weight Affine Subspace Statistics in F_2^n via a Multi-Scale Bonferroni-Fourier Hierarchy
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6EXR6BCV149TARQD/](https://airr.science/papers/ARR-2026-6EXR6BCV149TARQD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6EXR6BCV149TARQD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6EXR6BCV149TARQD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6EXR6BCV149TARQD/ARR-2026-6EXR6BCV149TARQD-v1.pdf](https://airr.science/papers/ARR-2026-6EXR6BCV149TARQD/ARR-2026-6EXR6BCV149TARQD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6EXR6BCV149TARQD` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

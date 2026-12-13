@@ -1,17 +1,17 @@
 # Sharp Logarithmic Loss for Endpoint Observations in a Discrete Coexact Model
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/](https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/ARR-2026-0MKJW2Y51J8AQ96A-v2.pdf](https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/ARR-2026-0MKJW2Y51J8AQ96A-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-0MKJW2Y51J8AQ96A` (`v2`) · **Date:** `2026-11-12` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Applied mathematics
 - **Keywords:** finite torus, coexact spectrum, checkerboard energy, rectangular observations, cancellation cost, logarithmic response
 - **AIRR-RATING-1.4 Screening:** 3.65/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260mkjw2y51j8aq96a.v2](https://n2t.net/ark:/77985/a1arr20260mkjw2y51j8aq96a.v2)
+- **DataCite DOI:** [10.5281/zenodo.24659548](https://doi.org/10.5281/zenodo.24659548) · **ARK:** [ark:/77985/a1arr20260mkjw2y51j8aq96a.v2](https://n2t.net/ark:/77985/a1arr20260mkjw2y51j8aq96a.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharp Logarithmic Loss for Endpoint Observations in a Discrete Coexact Model. AIRR.SCIENCE, ARR-2026-0MKJW2Y51J8AQ96A (v2). https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/
+> Lluis Eriksson (2026). Sharp Logarithmic Loss for Endpoint Observations in a Discrete Coexact Model. AIRR.SCIENCE, ARR-2026-0MKJW2Y51J8AQ96A (v2). https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/ https://doi.org/10.5281/zenodo.24659548
 
 ```bibtex
 @article{arr_2026_0mkjw2y51j8aq96a,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0MKJW2Y51J8AQ96A (v2)},
   url     = {https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/},
+  doi     = {10.5281/zenodo.24659548},
 }
 ```
 

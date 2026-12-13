@@ -1,17 +1,17 @@
 # Universal Ordered-Ring Spectral Profile Bounds, Parametric Determinant Filtrations, and Exact Degeneration Bijections in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/](https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/ARR-2026-5JHSRFTNKG8Z49RC-v2.pdf](https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/ARR-2026-5JHSRFTNKG8Z49RC-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5JHSRFTNKG8Z49RC` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences
 - **Keywords:** Strassen spectral profiles, ordered commutative rings, determinant filtration, unimodular conjugation, cyclic Fourier degeneration, three-sector bijection, Lean 4, zero-float verification
 - **AIRR-RATING-1.4 Screening:** 5.27/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265jhsrftnkg8z49rc.v2](https://n2t.net/ark:/77985/a1arr20265jhsrftnkg8z49rc.v2)
+- **DataCite DOI:** [10.5281/zenodo.24644602](https://doi.org/10.5281/zenodo.24644602) · **ARK:** [ark:/77985/a1arr20265jhsrftnkg8z49rc.v2](https://n2t.net/ark:/77985/a1arr20265jhsrftnkg8z49rc.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Ordered-Ring Spectral Profile Bounds, Parametric Determinant Filtrations, and Exact Degeneration Bijections in Lean 4. AIRR.SCIENCE, ARR-2026-5JHSRFTNKG8Z49RC (v2). https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/
+> Lluis Eriksson (2026). Universal Ordered-Ring Spectral Profile Bounds, Parametric Determinant Filtrations, and Exact Degeneration Bijections in Lean 4. AIRR.SCIENCE, ARR-2026-5JHSRFTNKG8Z49RC (v2). https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/ https://doi.org/10.5281/zenodo.24644602
 
 ```bibtex
 @article{arr_2026_5jhsrftnkg8z49rc,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5JHSRFTNKG8Z49RC (v2)},
   url     = {https://airr.science/papers/ARR-2026-5JHSRFTNKG8Z49RC/},
+  doi     = {10.5281/zenodo.24644602},
 }
 ```
 

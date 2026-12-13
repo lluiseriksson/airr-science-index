@@ -1,7 +1,7 @@
 # A dimension-independent capacity bound for amplified determinants of Hermitian matrix tuples
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4E4SJ328XF98BSCJ/](https://airr.science/papers/ARR-2026-4E4SJ328XF98BSCJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4E4SJ328XF98BSCJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4E4SJ328XF98BSCJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4E4SJ328XF98BSCJ/ARR-2026-4E4SJ328XF98BSCJ-v1.pdf](https://airr.science/papers/ARR-2026-4E4SJ328XF98BSCJ/ARR-2026-4E4SJ328XF98BSCJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4E4SJ328XF98BSCJ` (`v1`) · **Date:** `2026-10-16` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Operator theory, Probability theory

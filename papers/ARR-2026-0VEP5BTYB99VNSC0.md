@@ -1,7 +1,7 @@
 # Six-spin Lorentzian obstructions for clique blowups of independence-stable graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0VEP5BTYB99VNSC0/](https://airr.science/papers/ARR-2026-0VEP5BTYB99VNSC0/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0VEP5BTYB99VNSC0/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0VEP5BTYB99VNSC0/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0VEP5BTYB99VNSC0/ARR-2026-0VEP5BTYB99VNSC0-v1.pdf](https://airr.science/papers/ARR-2026-0VEP5BTYB99VNSC0/ARR-2026-0VEP5BTYB99VNSC0-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0VEP5BTYB99VNSC0` (`v1`) · **Date:** `2026-10-17` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Graph theory, Combinatorics, Mathematical physics

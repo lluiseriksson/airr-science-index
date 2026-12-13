@@ -1,7 +1,7 @@
 # Constructive Unimodular Reduction and Exact Integral Smith Normal Forms of Distance Matrices on Arbitrary Cycle Tori and Unified Tree-Cycle-Hamming Products
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1QX6JK9YYX952ACV/](https://airr.science/papers/ARR-2026-1QX6JK9YYX952ACV/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1QX6JK9YYX952ACV/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1QX6JK9YYX952ACV/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1QX6JK9YYX952ACV/ARR-2026-1QX6JK9YYX952ACV-v1.pdf](https://airr.science/papers/ARR-2026-1QX6JK9YYX952ACV/ARR-2026-1QX6JK9YYX952ACV-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1QX6JK9YYX952ACV` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

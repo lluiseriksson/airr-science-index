@@ -1,7 +1,7 @@
 # Endemic Markov Factorization, Sharp Thompson Contraction, Volterra-KL Lyapunov Laws, and Green-Kubo Perron-Centrality Control for Multigroup SIS Epidemic Networks
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-352ESGYHXQ9Y0VDJ/](https://airr.science/papers/ARR-2026-352ESGYHXQ9Y0VDJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-352ESGYHXQ9Y0VDJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-352ESGYHXQ9Y0VDJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-352ESGYHXQ9Y0VDJ/ARR-2026-352ESGYHXQ9Y0VDJ-v1.pdf](https://airr.science/papers/ARR-2026-352ESGYHXQ9Y0VDJ/ARR-2026-352ESGYHXQ9Y0VDJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-352ESGYHXQ9Y0VDJ` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

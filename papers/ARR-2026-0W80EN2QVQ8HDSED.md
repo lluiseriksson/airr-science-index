@@ -1,504 +1,1854 @@
-# Universal Average-Mixing Barriers, Conference-Graph Extremality, and Exact Diophantine Uniformization for Continuous-Time Quantum Walks on Strongly Regular Graphs
+# Universal Average-Mixing Barriers, Pell-Tower Diophantine Uniformization, and Universal UAM Obstructions for Continuous-Time Quantum Walks on Strongly Regular Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/](https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/versions/v1/paper.pdf)
-- **AIRR Identifier:** `ARR-2026-0W80EN2QVQ8HDSED` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/ARR-2026-0W80EN2QVQ8HDSED-v2.pdf](https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/ARR-2026-0W80EN2QVQ8HDSED-v2.pdf)
+- **AIRR Identifier:** `ARR-2026-0W80EN2QVQ8HDSED` (`v2`) · **Date:** `2026-12-12` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** continuous-time quantum walks, average mixing matrix, strongly regular graphs, conference graphs, uniform average mixing, instantaneous uniform mixing, ternary Golay graph, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.30/10 (3★, n=3 models)
-- **DataCite DOI:** [10.5281/zenodo.24643110](https://doi.org/10.5281/zenodo.24643110) · **ARK:** [ark:/77985/a1arr20260w80en2qvq8hdsed.v1](https://n2t.net/ark:/77985/a1arr20260w80en2qvq8hdsed.v1)
+- **AIRR-RATING-1.4 Screening:** 6.15/10 (6★, n=2 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260w80en2qvq8hdsed.v2](https://n2t.net/ark:/77985/a1arr20260w80en2qvq8hdsed.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Average-Mixing Barriers, Conference-Graph Extremality, and Exact Diophantine Uniformization for Continuous-Time Quantum Walks on Strongly Regular Graphs. AIRR.SCIENCE, ARR-2026-0W80EN2QVQ8HDSED (v1). https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/ https://doi.org/10.5281/zenodo.24643110
+> Lluis Eriksson (2026). Universal Average-Mixing Barriers, Pell-Tower Diophantine Uniformization, and Universal UAM Obstructions for Continuous-Time Quantum Walks on Strongly Regular Graphs. AIRR.SCIENCE, ARR-2026-0W80EN2QVQ8HDSED (v2). https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/
 
 ```bibtex
 @article{arr_2026_0w80en2qvq8hdsed,
   author  = {Lluis Eriksson},
-  title   = {{Universal Average-Mixing Barriers, Conference-Graph Extremality, and Exact Diophantine Uniformization for Continuous-Time Quantum Walks on Strongly Regular Graphs}},
+  title   = {{Universal Average-Mixing Barriers, Pell-Tower Diophantine Uniformization, and Universal UAM Obstructions for Continuous-Time Quantum Walks on Strongly Regular Graphs}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
-  note    = {Identifier: ARR-2026-0W80EN2QVQ8HDSED (v1)},
+  note    = {Identifier: ARR-2026-0W80EN2QVQ8HDSED (v2)},
   url     = {https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/},
-  doi     = {10.5281/zenodo.24643110},
 }
 ```
 
 ## Abstract
 
-We establish three exact structural theorems governing the Cesaro average mixing matrix and generalized uniform average mixing (UAM) of continuous-time quantum walks U(t) = exp(-itA) on primitive strongly regular graphs SRG(n, k, lambda, mu). First, we prove that the Cesaro average mixing matrix M_hat = sum_theta E_theta^{o 2} is strictly rational for every SRG (even for irrational conference spectra) and satisfies the unconditional return-probability barrier M_hat_{uu} = (1 + m_r^2 + m_s^2)/n^2 >= (n^2 - 2n + 3)/(2n^2) > 1/n for all n >= 4, attaining equality if and only if G is a conference graph (n = 4t + 1, k = 2t, lambda = t - 1, mu = t). Furthermore, the off-diagonal mixing imbalance satisfies the closed-form identity M_hat_adj - M_hat_nonadj = 2(n - 2k + lambda - mu)/(n Delta), which negates identically under graph complementation and vanishes if and only if the Seidel eigenvalue theta_0 = n - 1 - 2k equals the exact midpoint (theta_r + theta_s)/2. Second, solving the non-conference off-diagonal Cesaro uniformity Diophantine system (n - 1) Delta = n((2k - n + 1)^2 + (n - 1)), we discover an infinite polynomial parameter family n(t) = (t + 1)(4t + 1)^2, k(t) = t(2t + 1)(4t + 3), mu(t) = 2t(t + 1)(2t + 1), r = t, s = -(2t + 1)^2, m_s = t(4t + 3) whose Cesaro mixing matrix has constant off-diagonal probability; both Krein inequalities hold unconditionally for all t >= 1, while the absolute bound fails uniquely at t = 1 (50 > 35) and holds strictly for every t >= 2 (realized at t = 2 by the ternary Golay dual coset graph SRG(243, 110, 37, 60)). Exhaustive zero-float search up to n <= 1200 certifies that only t = 2 (n = 243) and t = 3 (n = 676) (and complements) survive Krein and absolute-bound filtering. Third, formulating generalized UAM over arbitrary observation-time distributions via exact rational affine moment lines c_1(c_3), c_2(c_3) in [-1, 1]^3, we prove unconditionally that every member t >= 1 of our off-diagonal Cesaro-uniform family obeys max c_1(c_3) = -(16t^3 + 8t^2 + t - 1)/2 <= -12 < -1 and hence admits NO UAM under any time law (separating off-diagonal Cesaro uniformity from UAM), alongside empty-polytope UAM obstructions on Schlafli and Higman-Sims, exact 16x16 Hadamard involution instantaneous uniform mixing at t = pi/4 on Clebsch, L_2(4), and Shrikhande, and a 16-graph zero-float mixing atlas. A two-layer verification artifact accompanies the paper: 20 constructive, axiom-free Lean 4.36.0 theorems formalizing the barrier, complement, t-family, Krein, absolute-bound, and moment-line kernel, paired with 16 zero-float Python certificates and 56 adversarial tests.
+Upgrades ARR-2026-0W80EN2QVQ8HDSED v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/SrgQuantumMixing.lean, 42/42 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an exact-Z/Q stdlib-only Python verifier (src/verify_srg_mixing_exact.py, pytest -W error).
 
 ## Full Text
 
---- Page 1 ---
-Universal Average-Mixing Barriers,
-Conference-Graph Extremality,
-and Exact Diophantine Uniformization for
-Continuous-Time
-Quantum Walks on Strongly Regular Graphs
-Lluis Eriksson∗
-November 27, 2026
-Abstract
-We establish three exact structural theorems governing the Cesàro average mixing
-matrix and generalized uniform average mixing (UAM) of continuous-time quantum walks
-U(t) = e−itA on primitive strongly regular graphsSRG(n,k,λ,µ ). First, we prove that the
-Cesàro average mixing matrixˆM := limT→∞ 1
-T
-∫T
-0 |U(t)|◦2 dt= ∑
-θE◦2
-θ is strictly rational
-for every SRG (including irrational conference spectra) and obeys the unconditional return-
-probability barrier ˆMuu = (1 + m2
-r + m2
-s)/n2 ≥(n2 −2n+ 3)/(2n2) >1/n for all primitive
-SRGs (n≥ 5, and algebraically for alln≥ 4), attaining equality if and only ifGis a conference
-graph (n= 4t+ 1, k= 2t, λ= t−1, µ= t). Moreover, the off-diagonal mixing imbalance
-satisfies the closed-form lawˆMadj−ˆMnonadj = 2(n−2k+λ−µ)/(n∆), which negates identically
-under graph complementation and vanishes if and only if the Seidel eigenvalueθ0 = n−1−2k
-equals the exact midpoint( θr + θs)/2. Second, solving the non-conference off-diagonal
-Cesàro uniformity Diophantine system(n−1)∆ = n
-(
-(2k−n + 1)2 + (n−1)
-)
-, we introduce
-an infinite polynomial parameter familyn(t) = ( t+ 1)(4t+ 1)2, k(t) = t(2t+ 1)(4t+ 3),
-µ(t) = 2t(t+ 1)(2t+ 1), r = t, s = −(2t+ 1)2, ms = t(4t+ 3)whose Cesàro matrix has
-constant off-diagonal probability; both Krein inequalities hold unconditionally for allt≥ 1,
-whereas the absolute bound fails uniquely att= 1(50 >35) and holds strictly for everyt≥ 2
-(realized att= 2by the ternary Golay dual coset graphSRG(243,110,37,60)). Exhaustive
-zero-float search up ton≤ 1200certifies that only t= 2( n= 243) andt= 3( n= 676) (and
-complements) survive Krein and absolute-bound filtering. Third, formulating generalized
-UAM over arbitrary observation-time laws via exact affine moment linesc1(c3),c2(c3)in
-[−1,1]3, we prove unconditionally that every membert≥ 1of our off-diagonal Cesàro-
-uniform family obeys maxc3∈[−1,1] c1(c3) = −(16t3 + 8t2 + t− 1)/2 ≤ −12 <− 1and
-therefore admitsnoUAM under any time law—sharply separating off-diagonal Cesàro
-uniformity from UAM—complemented by empty-polytope UAM no-go proofs for Schläfli and
-Higman–Sims, exact16 ×16Hadamard-involution instantaneous uniform mixing att= π/4
-on Clebsch, L2(4), and Shrikhande, and a16-graph zero-float mixing atlas. A two-layer
-verification artifact accompanies the paper: Layer 1 formalizes the barrier, complement,
-t-family, absolute-bound, Diophantine, and moment-line kernel in20constructive Lean 4.36.0
-theorems (0 sorry,0 Classical.choice, no custom axioms beyond standard constructive
-propext/Quot.sound); Layer 2 verifies all16atlas graphs, the exhaustiven≤ 1200scan, and
-explicit16 ×16Hadamard involutions in16zero-float Python certificates and56adversarial
-tests.
-∗Independent Researcher. Code, Lean 4.36.0 proofs, and zero-float certificates archived athttps://github.com
-/lluiseriksson/ctqw-average-mixing-barriers-srg-conference-extremality (v1.0.0, MIT / CC-BY-4.0,
-AIRR-FOUNDER-1.0). Manuscript and verification artifacts prepared with Google Antigravity assistance.
-1
-AIRR:ARR-2026-0W80EN2QVQ8HDSED v1  [Mathematics]  27 Nov 2026  ·  AIRR.SCIENCE
+AIRR.SCIENCE · ARR-2026-0W80EN2QVQ8HDSED v2 · arr:version:cf3dfaa7-8b2b-4f1c-aae2-5b29a613a950
 
---- Page 2 ---
-1 Introduction
-The continuous-time quantum walk (CTQW) on a simple graphG = (V,E)with adjacency
-matrix A evolves unitarily asU(t) = e−itA, with time-t transition probability matrixM(t) :=
-|U(t)|◦2 = U(t) ◦U(t) [5, 6, 7]. Because unitary dynamics is quasi-periodic rather than ergodic,
-mixing is studied both through the long-timeCesàro average mixing matrix
-ˆM:= lim
-T→∞
+Universal Average-Mixing Barriers, Pell-Tower
+Diophantine Uniformization, and Universal UAM
+Obstructions for Continuous-Time Quantum Walks on
+Strongly Regular Graphs
+Lluis Eriksson
+Independent Researcher, Östersund, Sweden
+editor@airr.science
+
+12 December 2026
+Abstract
+We establish threeP
+exact, self-contained structural theorems governing the Cesàro average
+◦2
+c=
+mixing matrix M
+θ Eθ and generalized uniform average mixing (UAM) of continuoustime quantum walks U (t) = e−itA on primitive strongly regular graphs SRG(n, k, λ, µ). First
+(Theorem 2.1), giving a complete self-contained proof that every non-conference primitive SRG
+√
+has integer eigenvalues (square discriminant ∆ = d2 ) and that Galois conjugation over Q( ∆)
+c across all primitive SRGs (re-deriving Godsil’s rationality theorem
+enforces strict rationality of M
+cuu = (1 + m2r +
+in the Bose–Mesner basis), we prove the sharp Cesàro return-probability barrier M
+2
+2
+2
+2
+ms )/n ≥ (n − 2n + 3)/(2n ) > 1/n (n ≥ 5), attained if and only if G is a conference graph,
+cadj − M
+cnonadj = 2(n − 2k + λ − µ)/(n∆),
+together with the exact off-diagonal imbalance law M
+which negates identically under graph complementation and vanishes if and only if the Seidel
+regular eigenvalue θ0 = n − 1 − 2k equals the exact midpoint 12 (θr + θs ). Second (Theorem 3.1),
+correcting a premature uniqueness remark in v1, we completely characterize the Diophantine
+structure of non-conference off-diagonal Cesàro uniformity
+p λ − µ = 2k − n: setting a = r ≥ 1
+and b = −s ≥ a + 2 (for k < (n − 1)/2) yields µ = a(a + 1)b(b − 1), k = ab + µ, n =
+2ab + b − a + 2µ > 4ab + 2, embedding every integral solution into the double-index Pell lattice
+(ap (D), bq (D)) (1 ≤ p < q) of X 2 − DY 2 = 1 (D = sf(a(a
++ 1))).
+the generalized
+√ In particular,
+√
+√
+√
+Pell hierarchy (t + 1)w2 − tu2 = 1 generated by wj t + 1 + uj t = ( t + 1 + t)2j+1 (j ≥ 1)
+produces infinitely many polynomial parameter families passing integrality, strict Krein K1 , Krein
+K2 (equality uniquely at (j, t) = (1, 1)), and the strict absolute bound n < ms (ms + 3)/2 for every
+(j, t) ∈ Z2≥1 \ {(1, 1)}—recovering both the j = 1 Ternary Golay branch n1 (t) = (t + 1)(4t + 1)2
+(realized at t = 2 by SRG(243, 110, 37, 60)) and the new j = 2 branch n2 (t) = (t+1)(16t2 +12t+1)2
+(feasible for all t ≥ 1, starting at (1682, 820, 378, 420))—alongside the companion gap-2 family
+n = (8a2 + 8a + 1)2 (289, 2401, . . . , unconditionally failing K2 and n ≤ ms (ms + 3)/2) and
+higher feasible gap-2 Pell tuples (n = 332929). We give a complete, self-contained elementary
+proof classifying all solutions with 5 ≤ n ≤ 5000 (9 integral tuples; exactly 6 feasible parameter
+tuples n ∈ {243, 676, 1445, 1682, 2646, 4375} and complements, with combinatorial graph existence
+proved at n = 243 and open for n ≥ 676). Third (Theorem 4.1), upgrading v1’s single-branch
+obstruction to a universal all-SRG no-go theorem, we prove unconditionally that every primitive
+non-conference off-diagonal Cesàro-uniform SRG parameter tuple (and its complement, across all
+Pell branches and gaps) has strictly negative moment-line slope and satisfies maxc3 ∈[−1,1] c1 (c3 ) =
+nm
+< −1 (n ≥ 7, m = (2k − n + 1)2 /(n − 1) ≥ 1),
+maxc3 ∈[−1,1] c2 (c3 ) = 12 (1 − m+1
+) ≤ 2−n
+4
+ruling out generalized UAM under every observation-time law. We also derive exact closedform moment lines for arbitrary primitive SRGs (proving complementation swaps (c1 , c2 ) 7→
+(c2 , c1 )), provide a self-contained 17-tuple exact mixing atlas, and re-verify classical 16-vertex
+Hadamard-involution IUM on Clebsch, L2 (4), and Shrikhande. The manuscript is accompanied
+by a standalone zero-import Lean 4.36.0 formalization (42 constructive theorems, 0 sorry,
+0 Classical.choice) and a pure exact-Z/Q Python verifier (AST_AUDIT = (0, 0, 0), 18 SHA256 certificates including explicit 243 × 243 Ternary Golay verification, and 75 pytest checks)
+archived at https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/.
+
 1
-T
-∫T
+
+
+1
+
+Introduction and Attribution of Contributions
+
+The continuous-time quantum walk (CTQW) on a simple graph G = (V, E) with adjacency matrix
+A evolves unitarily via U (t) = e−itA , inducing the time-t transition probability matrix M (t) :=
+|U (t)|◦2 = U (t) ◦ U (t) [5, 6, 7]. Because unitary evolution is quasi-periodic rather than ergodic,
+mixing is studied through two exact frameworks: the long-time Cesàro average mixing matrix
+c :=
+M
+
+1
+lim
+T →∞ T
+
+Z T
 0
-M(t)dt=
-∑
+
+M (t) dt =
+
+X
+
+Eθ◦2 ,
+
+(1)
+
 θ∈spec(A)
-E◦2
-θ (1)
-(where A = ∑
-θθEθ is the spectral decomposition) and throughgeneralized uniform average
-mixing(UAM), which asks whether there exists a probability distributionν on observation times
-T≥ 0such that ET∼ν[M(T)] = 1
-nJn, or at a single deterministic timet∗(instantaneous uniform
-mixing, IUM) [8, 3, 4, 9].
-Primitive strongly regular graphsSRG(n,k,λ,µ )provide the canonical testing ground because
-their adjacency algebra is the3-dimensional Bose–Mesner algebraspan{I,A, ¯A}with exactly
-three distinct eigenvaluesk>r>s and multiplicities1,mr,ms (mr + ms = n−1) [2]. Building
-on Godsil’s spectral framework [7] and Kang’s recent moment-line analysis [9], we prove three
-exact, zero-float algebraic theorems:
-1. Universal Cesàro Return Barrier, Conference Extremality, and Complement
-Sign-Flip (Theorem 1).Every primitive SRG (n≥5) has strictly rationalˆMobeying
-ˆMuu = (1 + m2
-r + m2
-s)/n2 ≥(n2 −2n+ 3)/(2n2) >1/n, with equality iffG is a conference
-graph, while the off-diagonal imbalance obeysˆMadj −ˆMnonadj = 2(n−2k+ λ−µ )/(n∆),
-flipping sign underG↦→Gand vanishing iff the Seidel eigenvalueθ0 bisectsθ r andθ s.
-2. Infinite Non-Conference Off-Diagonal Cesàro-Uniform Family andn≤ 1200
-Classification (Theorem 2).Solving the exact Diophantine condition for non-conference
-off-diagonal uniformity uncovers an infinite polynomial parameter familyn(t) = (t+ 1)(4t+
-1)2 passing both Krein inequalities for allt≥ 1and passing the absolute bound ifft≥ 2
-(realized att= 2by the ternary Golay dual coset graphSRG(243,110,37,60)[ 1]), and
-exhaustive zero-float search up ton≤1200rules out every non-family parameter set.
-3. Moment-Line Polytope Dichotomy, Universalt-Family UAM No-Go, and16-
-Vertex IUM (Theorem 3).Expressing generalized UAM via affine cosine moment
-lines c1(c3),c2(c3)in[ −1,1]3 proves thateverymember t≥ 1of our off-diagonal Cesàro-
-uniform family—including the ternary Golay graph—has empty polytope intersection
-(maxc1(c3) = −(16t3 + 8t2 + t− 1)/2 ≤−12 <−1), proving that off-diagonal Cesàro
-uniformitydoesnotimplyUAM.Wecontrastthisagainstexact16 ×16Hadamard-involution
-IUM att= π/4on Clebsch,L2(4), and Shrikhande, empty-polytope obstructions on Schläfli
-and Higman–Sims, and a16-graph exact mixing atlas.
-2 Universal Cesàro Return Barrier and Off-Diagonal Imbalance
-For a primitiveSRG(n,k,λ,µ ), the non-trivial eigenvaluesr>s are the roots ofx2 −(λ−µ )x−
-(k−µ ) = 0with discriminant∆ := ( λ−µ )2 + 4(k−µ ) = ( r−s )2 > 0, r+ s = λ−µ , and
-rs=µ−k. The spectral idempotentsE k = 1
-nJn,E r, andEs lie in the Bose–Mesner algebra:
-Er = 1
-r−s
-(
-A−sI− k−s
-n J
-)
-, E s = 1
-r−s
-(
-rI−A+ k−r
-n J
-)
-.(2)
-Theorem 1(Universal Cesàro Return Barrier, Conference Extremality, and Off-Diagonal Law).
-Let G be any primitiveSRG(n,k,λ,µ )( n≥ 5) with discriminant∆and multiplicities1 ,mr,ms.
+
+where A = θ θEθ is the orthogonal spectral decomposition, and generalized uniform average mixing
+(UAM), which asks whether there exists a probability distribution ν on observation times T ≥ 0
+such that ET ∼ν [M (T )] = n1 Jn , or at a single deterministic time t∗ (instantaneous uniform mixing,
+IUM) [3, 4, 8, 9].
+Primitive strongly regular graphs SRG(n, k, λ, µ) form the natural laboratory for CTQW mixing
+because their adjacency algebra is the 3-dimensional Bose–Mesner algebra span{I, A, A} with exactly
+three distinct eigenvalues k > r > s and multiplicities 1, mr , ms (mr + ms = n − 1) [2]. To delineate
+novelty transparently, we separate prior literature explicitly from the new results established in this
+work:
+P
+
+c for arbitrary graphs is a theorem of
+• Prior results credited and used: Rationality of M
+Godsil [7]; integrality, Krein, and absolute-bound conditions for SRGs are classical [2]; the
+Ternary Golay dual coset graph SRG(243, 110, 37, 60) was constructed by Berlekamp, van Lint,
+and Seidel [1]; instantaneous uniform mixing via 16 × 16 real Hadamard involutions on Clebsch,
+L2 (4), and Shrikhande is due to Chan [3] and Godsil–Mullin–Roy [8]; and the affine cosine
+moment-line formulation of generalized UAM on SRGs was introduced by Kang [9].
+
+• New results proved in this paper (v2):
+(1) Exact Off-Diagonal Cesàro Imbalance, Complement Sign-Flip, and Seidel Midpoint Law
+(Theorem 2.1): Alongside a self-contained Bose–Mesner proof of the sharp conferencecuu ≥ (n2 − 2n + 3)/(2n2 ) > 1/n, we prove M
+cadj − M
+cnonadj =
+extremal return barrier M
+2(n − 2k + λ − µ)/(n∆), its exact negation under G 7→ G, and its vanishing equivalence to
+the Seidel midpoint law θ0 = 12 (θr + θs ).
+(2) Double-Index Pell-Lattice Characterization, All-Level Pell-Tower Feasibility Theorem, and
+Self-Contained 5 ≤ n ≤ 5000 Classification (Theorem 3.1): Correcting an overclaim in v1
+(which asserted that n − 2k + λ − µ = 0 isolated a single polynomial
+family), we prove that
+p
+non-conference off-diagonal Cesàro uniformity reduces to µ = a(a + 1)b(b − 1) and embeds
+every integral solution into the double-index Pell lattice (ap (D), bq (D)) of X 2 − DY 2 = 1. We
+prove in closed form that every level j ≥ 1 of the generalized Pell tower (t + 1)w2 − tu2 = 1
+satisfies exact SRG integrality, strict Krein K1 , Krein K2 (equality uniquely at (1, 1)), and
+the strict absolute bound n < ms (ms + 3)/2 for every (j, t) ∈ Z2≥1 \ {(1, 1)}—encompassing
+both j = 1 (Ternary Golay branch) and j = 2 (starting at (1682, 820, 378, 420))—while
+characterizing the failing companion gap-2 family (289, 2401, . . . ) and giving a complete
+elementary human proof classifying all 5 ≤ n ≤ 5000.
+(3) Universal All-SRG UAM No-Go Theorem and General Exact Moment-Line Closed Form
+(Theorem 4.1 and Proposition 4.1): Upgrading v1’s j = 1 calculation, we prove unconditionally that every primitive non-conference off-diagonal Cesàro-uniform SRG parameter
+tuple (regardless of Pell branch, gap, or realization status) obeys maxc3 ∈[−1,1] c1 (c3 ) =
+nm
+maxc3 ∈[−1,1] c2 (c3 ) = 12 (1 − m+1
+) ≤ 2−n
+4 < −1 (n ≥ 7) and therefore admits no generalized
+UAM under any time distribution. We also derive explicit closed-form (c1 (c3 ), c2 (c3 )) equations for arbitrary primitive SRGs (proving complementation swaps c1 ↔ c2 ), yielding a
+self-contained 17-tuple rational mixing atlas.
+
 2
 
---- Page 3 ---
-(a) Strict rationality and universal return barrier:The Cesàro average mixing matrixˆM =
-E◦2
-k + E◦2
-r + E◦2
-s has strictly rational entries inspanQ{I,A, ¯A}(even whenr,s /∈Q), with
-constant diagonal entry
-ˆMuu = 1 +m2
-r +m2
-s
-n2 = n2 −2n+ 3 + (mr −ms)2
-2n2 ≥ n2 −2n+ 3
-2n2 > 1
-n.(3)
-Equality ˆMuu = ( n2 −2n+ 3)/(2n2)holds if and only if mr = ms = ( n− 1)/2, i.e.,
-if and only ifG is a conference graph (n = 4 t+ 1, k = 2 t, λ = t− 1, µ = t, where
-ˆMadj = ˆMnonadj = (n+ 3)/(2n2)).
-(b) Exact off-diagonal imbalance and complement sign-flip:LetˆMadj and ˆMnonadj denote the
-entries of ˆMon adjacent and distinct non-adjacent vertex pairs, respectively. Then
-ˆMadj −ˆMnonadj = 2(n−2k+λ−µ)
-n∆ .(4)
-Under graph complementationG↦→G, ˆMuu(G) = ˆMuu(G)and ˆMadj(G) −ˆMnonadj(G) =
-−
-(ˆMadj(G)−ˆMnonadj(G)
-)
-. Moreover, ˆMadj = ˆMnonadj holds if and only ifn−2k+λ−µ = 0,
-equivalently iff the Seidel matrixS = J−I− 2A has its regular eigenvalueθ0 = n−1 −2k
-equal to the exact midpoint1
-2 (θr + θs)of its non-trivial eigenvalues θr = −1 −2r and
-θs =−1−2s.
-Proof. Proof of(a).Since Gis walk-regular, every diagonal entry ofEθ equals tr(Eθ)/n= mθ/n,
-giving ˆMuu = (1 +m2
-r +m2
-s)/n2. Becausemr +ms =n−1, the algebraic identity
-2(1 +m2
-r +m2
-s) = 2 + (mr +ms)2 + (mr −ms)2 =n2 −2n+ 3 + (mr −ms)2 (5)
-yields (3) immediately, with equality iffmr = ms = (n− 1)/2(the defining condition of a
-conference SRG [2]). Since( n2 −2n+3) −2n= (n−1)(n−3) >0for all n≥ 4, ˆMuu >1/nholds
-unconditionally. To see strict rationality for irrational conference graphs (r,s = (−1 ±√n)/2),
-note thatEr and Es are Galois conjugates overQ(√n), soE◦2
-r + E◦2
-s is fixed byGal(Q(√n)/Q)
-and hence strictly rational; explicitly,(Er)uv = ±1
-2√n−1
-2n for u̸= v, giving(Er)2
-uv+(Es)2
-uv = n+1
+
+2
+
+Universal Cesàro Return Barrier and Off-Diagonal Imbalance
+Law
+
+For any primitive SRG(n, k, λ, µ) (n ≥ 5, 1 ≤ k ≤ n − 2, 0 < µ < k), the adjacency matrix satisfies
+A2 = kI + λA + µ(J − I − A), so k(k − λ − 1) = µ(n − k − 1). The nontrivial eigenvalues r > s are
+the roots of x2 − (λ − µ)x − (k − µ) = 0, with discriminant ∆ := (λ − µ)2 + 4(k − µ) = (r − s)2 > 0,
+r + s = λ − µ, and rs = µ − k < 0, forcing r > 0 and s < 0 (in fact s ≤ −2 whenever s ∈ Z,
+since s = −1 forces µ = k, contradicting primitivity). The three orthogonal spectral idempotents
+Ek = n1 J, Er , and Es lie in the Bose–Mesner algebra [2]:
+1
+k−s
+Er =
+A − sI −
+J ,
+r−s
+n
+
+
+k−r
+1
+rI − A +
+Es =
+J .
+r−s
+n
+
+
+(2)
+
+Taking traces of Ek + Er + Es = I and kEk + rEr + sEs = A yields mr + ms = n − 1 and
+rmr + sms = −k, whence
+−k − (n − 1)s
+k + (n − 1)r
+,
+ms =
+,
+(r − s)(mr − ms ) = −2k − (n − 1)(λ − µ). (3)
+r−s
+r−s
+We begin with the classical integrality and rationality lemma proved self-containedly so that all
+subsequent steps are completely transparent.
+mr =
+
+c). Let G be a primitive
+Lemma 2.1 (Integrality of Non-Conference SRGs and Galois Rationality of M
+2
+SRG(n, k, λ, µ) with discriminant ∆ = (λ − µ) + 4(k − µ).
+
+(i) Either mr = ms = (n − 1)/2 (in which case G is a conference graph with n = 4t + 1, k = 2t,
+λ = t − 1, µ = t, and ∆ = n), or mr ̸= ms , in which case ∆ = d2 is a perfect integer square
+(d := r − s ∈ Z≥1 ) and both r, s ∈ Z with r ≥ 1 and s ≤ −2.
+√
+√
+c = E ◦2 + E ◦2 +
+(ii) In all cases (whether ∆ ∈ Q or ∆ ∈
+/ Q), the Cesàro average mixing matrix M
+r
+k
+◦2
+Es has strictly rational entries in spanQ {I, A, A}.
+√
+√
+∆(mr − ms ) = −2k − (n − 1)(λ −
+Proof. (i) Since mr , ms ∈ Z>0
+√ and r − s = ∆, equation (3) gives
+2
+µ) ∈ Z. If mr ̸= ms , then ∆ ∈ Q; since ∆ ∈ Z>0 , ∆ = d for d ∈ Z≥1 . Because d2 ≡ (λ − µ)2
+(mod 4), d and λ − µ share the same parity, so r = (λ − µ + d)/2 and s = (λ − µ − d)/2 are integers.
+Since rs = µ − k < 0 and s = −1 gives 1 + (λ − µ) − (k − µ) = 0 =⇒ λ = k − 1 (impossible
+for primitive G), we have r ≥ 1 and s ≤ −2. Conversely, if mr = ms , then n − 1 = 2mr is even
+and −2k − (n − 1)(λ − µ) = 0, giving 2k = −(n − 1)(λ − µ). Since 0 < 2k < 2(n − 1), the integer
+−(λ − µ) must equal 1, forcing λ − µ = −1, k = (n − 1)/2, and then k(k − λ − 1) = µ(n − k − 1)
+yields k(k − µ) = µk =⇒ µ = k/2 = (n − 1)/4, which are precisely the conference parameters
+n = 4t + 1,
+√ k = 2t, λ = t − 1, µ = t, with ∆ = 1 + 4t = n.
+√
+√
+c is rational. If ∆ ∈
+(ii) If ∆ ∈ Q, then Er , Es ∈ Qn×n by √
+(2), so M
+/ Q, let σ ∈ Gal(Q( ∆)/Q)
+√
+be the nontrivial automorphism sending ∆ 7→ − ∆, which swaps r ↔ s. By (2), σ(Er ) = Es
+and σ(E
+so σ(Er◦2 + Es◦2 ) = Es◦2 + Er◦2 . Hence Er◦2 + Es◦2 is entrywise fixed by
+√s ) = Er entrywise,n×n
+c
+Gal(Q( ∆)/Q), so M ∈ Q
+∩ spanQ {I, A, A}. (This gives a self-contained Bose–Mesner proof of
+Godsil’s rationality theorem [7] for primitive SRGs.)
+Theorem 2.1 (Universal Cesàro Return Barrier, Conference Extremality, and Off-Diagonal Imbalance Law). Let G be any primitive SRG(n, k, λ, µ) (n ≥ 5) with discriminant ∆ and eigenvalue
+multiplicities 1, mr , ms .
+(a) Universal return-probability barrier and conference extremality: The constant diagonal entry of
+c satisfies
+M
+cuu =
+M
+
+1 + m2r + m2s
+n2 − 2n + 3 + (mr − ms )2
+n2 − 2n + 3
+1
+=
+≥
+> ,
+n2
 2n2
-and ˆMadj = ˆMnonadj = 1
-n2 + n+1
-2n2 = n+3
-2n2 .
-Proof of(b).From (2), the adjacent and non-adjacent entries ofEr andE s are
-ar = 1−(k−s)/n
-r−s , na r = −(k−s)/n
-r−s ,(6)
-as = −1 + (k−r)/n
-r−s , na s = (k−r)/n
-r−s .(7)
-Computing differences of squares viaa2
-θ −na2
-θ = (aθ −naθ)(aθ +naθ)gives
-ˆMadj −ˆMnonadj = (a2
-r −na2
-r) + (a2
-s −na2
-s)
-= 1
-(r−s) 2
-[(
-1− 2(k−s)
+2n2
 n
-)
-+
-(
-1− 2(k−r)
-n
-)]
-= 2(n−2k+r+s)
-n∆ ,(8)
-which equals (4) since r+ s = λ−µ . The complement G has parameters ¯k = n− 1 −k,
-¯λ−¯µ = −(λ−µ ) −2, identical∆, and swapped multiplicities( m¯r,m¯s) = ( ms,mr), so
-n−2¯k+ ¯λ−¯µ= −(n−2k+λ−µ), proving the sign-flip law. Finally,θr+θs = −2−2(r+s) = 2θ0
-iff−2−2(λ−µ) = 2(n−1−2k), i.e., iffn−2k+λ−µ= 0.
+
+(4)
+
+where strict inequality (n2 − 2n + 3)/(2n2 ) > 1/n holds algebraically for all n ≥ 4. Equality
+cuu = (n2 − 2n + 3)/(2n2 ) holds if and only if mr = ms = (n − 1)/2, i.e., if and only if G is a
+M
+cadj = M
+cnonadj = (n + 3)/(2n2 )).
+conference graph (where M
 3
 
---- Page 4 ---
-Figure 1:Universal Cesàro return barrier and complement sign-flip law.(a) Exact
-Cesàro return probabilityˆMuu across all16atlas SRGs (Certificate cert15): conference graphs
-lie tightly on(n2 −2n+ 3)/(2n2) →1/2(green), while all non-conference SRGs lie strictly above
-(red), with the entire region below the curve unconditionally forbidden. (b) Exact complement
-sign-flip ˆMadj −ˆMnonadj across6non-self-complementary SRG pairs (Certificatecert02).
-3 Infinite Non-Conference Off-Diagonal Uniform Family and
-n≤1200Classification
-Conference graphs achieveˆMadj = ˆMnonadj trivially viak = (n−1)/2and λ−µ = −1. Can
-non-conferenceSRGs also achieve constant off-diagonal Cesàro transition probability? Setting
-n−2k+λ−µ = 0imposes a rigid Diophantine constraint that isolates a single infinite polynomial
-family anchored by the ternary Golay graph.
-Theorem 2(Infinite Non-Conference Off-Diagonal Cesàro-Uniform Family and n≤ 1200
-Classification).
-(a) Exact Diophantine reduction:A primitive non-conferenceSRG(n,k,λ,µ )satisfies ˆMadj =
-ˆMnonadj if and only ifλ−µ= 2k−n, which forces
-(n−1)µ=k(n−k−1),(n−1)∆ =n
-(
-(2k−n+1) 2+(n−1)
-)
-,(n−1)|(2k−n+1) 2,
+
+cadj and
+(b) Closed-form off-diagonal imbalance, complement sign-flip, and Seidel midpoint law: Let M
+cnonadj denote the entries of M
+c on adjacent and distinct non-adjacent vertex pairs, respectively.
+M
+Then
+cadj − M
+cnonadj = 2(n − 2k + λ − µ) .
+M
+(5)
+n∆
+cuu (G) = M
+cuu (G) and M
+cadj (G) − M
+cnonadj (G) =
+Under graph complementation G 7→ G, M
+
+cadj (G) − M
+cnonadj (G) . Moreover, M
+cadj = M
+cnonadj holds if and only if n − 2k + λ − µ = 0,
+− M
+equivalently if and only if the Seidel matrix S = J −I −2A has its regular eigenvalue θ0 = n−1−2k
+equal to the exact midpoint 12 (θr + θs ) of its nontrivial eigenvalues θr = −1 − 2r and θs = −1 − 2s.
+cuu =
+Proof. (a) Because every SRG is walk-regular, (Eθ )uu = Tr(Eθ )/n = mθ /n, yielding M
+2
+2
+2
+(1 + mr + ms )/n . Since mr + ms = n − 1, the elementary identity
+
+2(1 + m2r + m2s ) = 2 + (mr + ms )2 + (mr − ms )2 = n2 − 2n + 3 + (mr − ms )2
+
+(6)
+
+gives (4) directly, with equality iff mr = ms , which by Lemma 2.1(i) holds iff G is a conference
+graph. Furthermore, (n2 − 2n + 3) − 2n = (n − 1)(n − 3) > 0 for every n ≥ 4. On a conference
+√
+1
+graph, r, s = (−1 ± n)/2 give (Er )uv = ± 2√1 n − 2n
+for u ̸= v, so (Er )2uv + (Es )2uv = n+1
+and
+2n2
+cadj = M
+cnonadj = 12 + n+1
+M
+= n+3
+.
+n
+2n2
+2n2
+(b) From (2), the adjacent and distinct non-adjacent entries of Er and Es are
+
+ar =
+
+1 − (k − s)/n
+,
+r−s
+
+nar =
+
+−(k − s)/n
+,
+r−s
+
+as =
+
+−1 + (k − r)/n
+,
+r−s
+
+nas =
+
+(k − r)/n
+.
+r−s
+
+(7)
+
+1
+1
+and as − nas = − r−s
+yields
+Using a2θ − na2θ = (aθ − naθ )(aθ + naθ ) with ar − nar = r−s
+
+cadj − M
+cnonadj = (a2 − na2 ) + (a2 − na2 )
+M
+r
+r
+s
+s
+
+ 
+
+2(k − s)
+2(k − r)
+2(n − 2k + r + s)
+1
+,
+=
+1
+−
++
+1
+−
+=
+(r − s)2
+n
+n
+n∆
+
+which equals (5) because r + s = λ − µ. Under complementation G 7→ G, the parameters transform
+as k̄ = n − 1 − k, λ̄ − µ̄ = −(λ − µ) − 2, identical ∆, and (mr̄ , ms̄ ) = (ms , mr ), so n − 2k̄ + λ̄ − µ̄ =
+−(n − 2k + λ − µ). Finally, θr + θs = −2 − 2(r + s) = 2(n − 1 − 2k) = 2θ0 iff n − 2k + λ − µ = 0.
+
+3
+
+Pell-Tower Diophantine Uniformization and 5 ≤ n ≤ 5000 Classification
+
+cadj = M
+cnonadj trivially via
+Conference graphs achieve constant off-diagonal Cesàro probability M
+k = (n − 1)/2 and λ − µ = −1. What is the complete Diophantine structure of non-conference
+off-diagonal Cesàro-uniform SRG parameter tuples? Notice that an earlier version (v1) of this
+manuscript erroneously remarked in prose that n − 2k + λ − µ = 0 isolated a single polynomial
+family. In fact, as we now prove in full generality, the constraint n − 2k + λ − µ = 0 generates a rich
+double-index Pell lattice containing infinitely many Krein- and absolute-bound-feasible polynomial
+parameter families, every one of which we classify cleanly below.
+Throughout, we write the classical SRG Krein inequalities [2] as
+
+K1 : (r + 1)(k + r + 2rs) ≤ (k + r)(s + 1)2 ,
+
+K2 : (s + 1)(k + s + 2rs) ≤ (k + s)(r + 1)2 , (8)
+
+and the absolute bound consistently in the standardized form
+m(m + 3)
+⇐⇒ 2n ≤ m(m + 3),
+m := min(mr , ms ).
 (9)
-with∆a perfect integer square.
-(b) Infinite polynomial family and absolute-bound dichotomy:For every integert≥ 1, the
-parameter tuple
-n(t) = (t+ 1)(4t+ 1) 2, k(t) =t(2t+ 1)(4t+ 3),
-λ(t) = 4t3 + 2t2 −t−1, µ(t) = 2t(t+ 1)(2t+ 1)(10)
-(and its complement) solves (9) identically with eigenvalues r = t, s = −(2t + 1)2,
-multiplicities ms = t(4t+ 3), mr = 2k(t) = 2 t(2t+ 1)(4t+ 3), and exact constant off-
-diagonal Cesàro mixingˆMadj = ˆMnonadj. Both Krein inequalities hold unconditionally for
-all t≥ 1, while the absolute bound2n≤m s(ms + 3)fails uniquely at t= 1( n= 50 >35)
-and holds strictly for everyt≥ 2. At t = 2,(243 ,110,37,60)is realized by the ternary
-Golay dual coset graph [1], withˆMuu = 16295/19683and ˆMadj = ˆMnonadj = 14/19683.
-(c) Exhaustiven≤ 1200classification:Exhaustive zero-float enumeration over all5 ≤n≤ 1200
-(Certificate cert04) finds exactly4integral non-conference solutions withk< (n−1)/2:
+2
+We call an integral primitive SRG parameter tuple (n, k, λ, µ) feasible if its eigenvalues r, s and
+multiplicities mr , ms are positive/negative integers as required by primitivity and it satisfies both
+Krein inequalities (8) and the absolute bound (9). We carefully distinguish feasible parameter tuples
+from combinatorially realized graphs.
+n ≤
+
 4
 
---- Page 5 ---
-Figure 2:Infinite non-conference off-diagonal uniform family and universal UAM
-obstruction.(a) Absolute-bound dichotomy on n(t) = ( t + 1)(4t + 1)2: fails at t = 1
-(n= 50 >35) and holds for allt≥ 2, anchored by the ternary Golay graph att= 2(243 ≤275).
-(b) Unconditional UAM polytope violation|max c3∈[−1,1] c1(c3)|= 16t3+8t2+t−1
-2 ≥12 >1across
-allt≥1(Theorem 3(b)).
-n = 50( t = 1, ruled out by absolute bound),n = 289((289 ,120,21,70), ruled out by
-both KreinK2 and absolute bound289 >44), and uniquely thet-family survivorst= 2
-(n= 243) andt= 3(n= 676).
-Proof. Proof of(a).Substituting λ = 2 k−n + µ into k(k−λ− 1) = µ(n−k− 1)yields
-k(n−k−µ− 1) = µ(n−k− 1), which rearranges to(n− 1)µ = k(n−k− 1). Multiplying
-∆ = (2k−n) 2 + 4(k−µ)by(n−1)and substituting(n−1)µ=k(n−k−1)gives
-(n−1)∆ = (n−1)(2k−n) 2 + 4(n−1)k−4k(n−k−1)
-= (n−1)(2k−n) 2 + 4k2 =n
-(
-(2k−n+ 1) 2 + (n−1)
-)
-.(11)
-Sincegcd(n,n−1) = 1, integrality of∆forces(n−1)|(2k−n+ 1) 2.
-Proof of(b).Direct polynomial expansion (machine-checked in Lean Theoremsthm07–thm09)
-confirms k(k−λ−1) = µ(n−k−1), r+s= t−(2t+1)2 = λ−µ = 2k−n, rs= −t(2t+1)2 = µ−k,
-and mrr+mss= 2kt−t(4t+3)(2t+1)2 = −k. For KreinK1:( r+1)(k+r+2rs) ≤(k+r)(s+1)2;
-since s= −(2t+ 1)2 and r= t, k+ r+ 2rs= 8t3 + 10t2 + 4t−2t(2t+ 1)2 = 2t2 + 2t> 0while
-(s+1)2 = 16t2(t+1)2 andk+r= 4t(2t2+5t/2+1) ≥4t, giving(r+1)(2t2+2t) ≪(k+r)·16t2(t+1)2.
-For Krein K2:( s+ 1)(k + s+ 2rs) ≤(k + s)(r + 1)2; note s+ 1 = −4t(t+ 1) < 0and
-k+s+2rs= 8t3 +10t2 +3t−(4t2 +4t+1) −2t(4t2 +4t+1) = −2t2 −3t−1 = −(t+1)(2t+1) <0,
-so LHS= 4 t(t+ 1)2(2t+ 1) = 8t4 + 20t3 + 16t2 + 4t, whilek+ s= 8t3 + 6t2 −t− 1and RHS
-= (8t3 + 6t2 −t−1)(t+ 1) 2 = 8t5 + 22t4 + 19t3 + 3t2 −3t−1; subtracting yields RHS−LHS
-= 8t5 + 14t4 −t3 −13t2 −7t−1 = (t−1)(8t4 + 22t3 + 21t2 + 8t+ 1) ≥0for all t≥ 1(with exact
-equality att= 1). For the absolute bound2n≤m s(ms + 3): writingt=u+ 2(u≥0) gives
-ms(ms + 3)−2n= 16u 4 + 120u3 + 309u2 + 299u+ 64>0 (∀u≥0),(12)
-while att= 1, ms(ms + 3) = 70 <100 = 2n (machine-checked in Leanthm10). Part (c) follows
-directly from Certificatecert04.
+
+(a) Universal Cesàro Return Barrier (17-Tuple Atlas)
+
+(b) Exact Complement Sign-Flip (7 SRG Pairs)
+
+̂
+Cesàro return probability Muu
+
+Ternary Golay
+(n=243)
+
+Petersen
+
+0.8
+GQ(2,2)
+Pell(2,1)
+(n=1682)
+
+Clebsch
+
+0.6
+
+L2(4)/Shrik.
+0.4
+L2(5)
+Forbidden region
+
+C5
+
+2
+
+2
+
+Conference barrier (n − 2n + 3)/(2n )
+
+0.2
+
+Schlafli
+
+Uniform target 1/n
+
+̂ − M̂
+G: Madj
+nonadj
+
+Conference SRGs (tight)
+Non-conference SRGs
+Pell (2, 1) tuple (n = 1682)
+
+Higman-Sims
+
+G: exact negation
+
+0.0
+10
+
+1
+
+10
+
+2
+
+10
+
+−0.06
+
+3
+
+Vertex count n (log scale)
+
+−0.04
+
+−0.02
+
+0.00
+
+0.02
+0.04
+Off-diagonal imbalance M ̂ − M ̂
+adj
+
+0.06
+
+nonadj
+
+Figure 1: Universal Cesàro return barrier and complement sign-flip law. (a) Exact Cesàro
+cuu across all 17 atlas tuples (Certificate cert17): conference graphs lie tightly
+return probability M
+2
+on (n − 2n + 3)/(2n2 ) → 1/2 (green), all non-conference SRGs lie strictly above (red), including the
+new j = 2, t = 1 Pell-tower tuple (1682, 820, 378, 420) (blue diamond), while the shaded region below
+cadj − M
+cnonadj across 7
+the barrier is unconditionally forbidden. (b) Exact complement sign-flip M
+non-self-complementary SRG pairs (Certificate cert02).
+Theorem 3.1 (Double-Index Pell Lattice, All-Level Pell-Tower Feasibility, and 5 ≤ n ≤ 5000
+Classification).
+(a) Exact Diophantine and (a, b)-Pell-lattice reduction: A primitive non-conference SRG(n, k, λ, µ)
+cadj = M
+cnonadj if and only if λ − µ = 2k − n, which forces
+satisfies M
+(2k − n + 1)2
+∈ Z≥1 ,
+n−1
+(10)
+2
+with ∆ = d a perfect integer square (by Lemma 2.1(i)). Passing to the complement if necessary
+so that k < (n − 1)/2, set a := r ∈ Z≥1 and b := −s ∈ Z≥2 . Then b ≥ a + 2 and
+(n−1)µ = k(n−k−1),
+
+µ=
+
+q
+
+(n−1)∆ = n (2k−n+1)2 +(n−1) ,
+
+a(a + 1)b(b − 1) ∈ Z>0 ,
+
+
+k = ab+µ,
+
+m :=
+
+n = 2ab+b−a+2µ > 4ab+2 ≥ 4(a+1)2 −2. (11)
+
+Writing D := sf(a(a + 1)) > 1, the square condition a(a + 1)b(b − 1) = □ holds if and only if
+(2b − 1)2 − D(2y)2 = 1 with X = 2b − 1 odd and Y = 2y even. For every squarefree D > 1,
+the odd-X, even-Y solutions of X 2 − DY 2 = 1 form a single geometric Pell power sequence
+{(Xpoe , Ypoe )}p≥1 with ap (D) := (Xpoe − 1)/2 and bp (D) := (Xpoe + 1)/2 = ap (D) + 1; consequently,
+every non-conference off-diagonal Cesàro-uniform SRG with k < (n − 1)/2 corresponds to a pair
+(a, b) = (ap (D), bq (D)) with 1 ≤ p < q in this double-index Pell lattice (subject to multiplicity
+integrality (a + b) | (k + (n − 1)a)).
+(b) All-level Pell-tower feasibility theorem (all j ≥ 1, t ≥ 1): Setting m = t ∈ Z≥1 , n − 1 = tu2 , and
+n = (t + 1)w2 reduces (10) to the generalized Pell equation (t + 1)w2 − tu2 = 1 over Z[t], whose
+odd-power tower
+√
+√ 2j+1
+√
+√
+wj (t) t + 1 + uj (t) t =
+t+1+ t
+(j ≥ 0),
+(12)
+with (w0 , u0 ) = (1, 1) and recurrence (wj+1 , uj+1 ) = (2t + 1)wj + 2tuj , 2(t + 1)wj + (2t + 1)uj ,
+corresponds
+precisely to consecutive (gap-1) pairs in the Pell sub-lattice generated by (2t +
+p
+1) + 2 t(t + 1) (which coincides with gap-1 pairs (aj (D), bj+1 (D)) of the full D = sf(t(t + 1))
+Pell lattice whenever t = a1 (D) is minimal, and yields gap-q pairs (aqj (D), bq(j+1) (D)) when
+t = aq (D), e.g., t = 8 = a2 (2) yields (r1 , −s1 ) = (8, 289) = (a2 (2), b4 (2)) at n = 9801). For
+
+
 5
 
---- Page 6 ---
-4 Moment-Line Polytope Dichotomy, Universalt-Family UAM
-No-Go, and 16-Vertex IUM
-ExpandingM(t) =|e −itkEk +e−itrEr +e−itsEs|◦2 gives the exact spectral transition law
-M(t) = ˆM+ 2 cos
-(
-(k−r)t
-)
-(Ek◦Er) + 2 cos
-(
-(k−s)t
-)
-(Ek◦Es) + 2 cos
-(
-(r−s)t
-)
-(Er◦Es).(13)
-Given any observation-time probability distributionνonR ≥0, define the cosine moment triple
-c1 := E[cos((k−r )T)], c2 := E[cos((k−s )T)], c3 := E[cos((r−s )T)] ∈[−1,1]3. Because
-E[M(T)]is doubly stochastic inspan{I,A, ¯A}, generalized UAM (E[M(T)] = 1
-nJ) holds if and
-only if its diagonal and adjacent entries both equal1/n [9], defining an exact rational affine line
-(c1(c3),c2(c3))inR 3.
-Theorem 3(Moment-Line Polytope Dichotomy, Universalt-Family UAM No-Go, and 16-Vertex
-IUM).
-(a) Universal UAM impossibility for the off-diagonal Cesàro-uniformt-family:For every t≥ 1,
-the UAM moment line of the family(10)(and its complement) satisfies
-c1(c3) =c 2(c3) =− 16t3 + 16t2 + 5t−1
-2 −2t(2t+ 1)c 3.(14)
-Consequently, for everyc3 ∈[−1,1]and everyt≥1,
-c1(c3)≤ −16t3 + 8t2 +t−1
-2 ≤ −12<−1,(15)
-proving unconditionally thatnomember of the t-family (in particular, not the ternary
-Golay graph SRG(243,110,37,60), where maxc1 = −161/2) admits UAM under any
-observation-time distribution.
-(b) Exact16 ×16Hadamard-involution IUM on Clebsch,L2(4), and Shrikhande:For both
-SRG(16,5,0,2)(Clebsch) and the non-isomorphic cospectral pairSRG(16,6,2,2)( L2(4) =
-K4□K4 with8copies of K4, and Shrikhande with0copies of K4), the moment linec1 =
-−4−3c 3,c 2 =−3−4c 3 intersects[−1,1] 3 at the unique point(c1,c2,c3) = (−1,+1,−1),
-attained instantaneously att∗ = π/4where eirπ/4U(π/4) = 2Er −I16 ∈{±1
-4 }16×16 is a
-real symmetric Hadamard involution with|U(π/4)xy|2 = 1/16for allx,y.
-(c) Zero-float16-graph SRG UAM polytope atlas:Table 1 certifies the exact moment-line
-intersections across16canonical SRGs, establishing empty-polytope UAM impossibility
-for Schläfli(27 ,16,10,8)and its complement (requiringc3 ≤−14/9 <−1), Higman–Sims
-(100,22,0,6)( c3 ≤−2 <−1), and Ternary Golay (c3 ≤−199/40 <−1), alongside
-nonempty polytope intervals for all conference graphs (c1 = c2 = −n−3
-4 −n−1
-4 c3, passing
-through( 1
-2 ,1
-2 ,−1)), Petersen (c3 ∈[−4/5,−11/16]), andGQ(2,2)(c 3 ∈[−1,−19/25]).
-Proof. Proof of(a).In any off-diagonal Cesàro-uniform SRG (including the entiret-family (10)),
-subtracting the non-adjacent entry of (13) from the adjacent entry uses ˆMadj = ˆMnonadj,
-ar −nar = 1/(r−s ), as−nas = −1/(r−s ), andaras−narnas = −(n−2k+ λ−µ )/(n∆) = 0,
-leaving 2
-n(r−s) (c1 −c2) = 0and thus forcing c1 = c2 =: c. Evaluating the diagonal condition
-1/n= ˆMuu+ 2mr
-n2 c+ 2ms
-n2 c+ 2mrms
-n2 c3 and notingmr + ms = n−1, nˆMuu−1 = 1+m2
-r+m2
-s−n
-n , we
-obtain
-2(n−1)c+ 2m rmsc3 =n−1−m 2
-r −m2
-s.(16)
+
+every (j, t) ∈ Z2≥1 , both wj , uj are odd with uj > wj ≥ 4t + 1 ≥ 5, and the parameter tuple
+nj = (t + 1)wj2 ,
+
+kj = 12 tuj (uj − 1),
+
+µj = 14 t(u2j − 1),
+
+λj = µj − tuj − 1,
+
+rj = 12 (t + 1)wj − tuj − 1 ,
+mr,j = 12 tuj (uj + wj ),
+
+
+sj = − 12 (t + 1)wj + tuj + 1 ,
+
+
+(13)
+
+ms,j = 12 tuj (uj − wj )
+
+(and its complement) is an integral primitive off-diagonal Cesàro-uniform SRG parameter tuple
+satisfying:
+• Krein K1 : strictly for all (j, t) ∈ Z2≥1 ;
+• Krein K2 : for all (j, t) ∈ Z2≥1 , with equality uniquely at (j, t) = (1, 1) (n = 50) and strict
+inequality for all (j, t) ̸= (1, 1);
+• Absolute bound n ≤ ms (ms + 3)/2: fails uniquely at (j, t) = (1, 1) (50 > 35) and holds
+strictly for every (j, t) ∈ Z2≥1 \ {(1, 1)}.
+In particular, the first two polynomial branches are:
+(i) j = 1 (Ternary Golay branch): w1 (t) = 4t + 1, u1 (t) = 4t + 3, n1 (t) = (t + 1)(4t + 1)2 ,
+k1 (t) = t(2t + 1)(4t + 3), λ1 (t) = 4t3 + 2t2 − t − 1, µ1 (t) = 2t(t + 1)(2t + 1), r1 = t,
+s1 = −(2t + 1)2 , ms,1 = t(4t + 3), mr,1 = 2k1 (t). Feasible for all t ≥ 2; combinatorially
+realized at t = 2 by the Ternary Golay dual coset graph SRG(243, 110, 37, 60) [1] (graph
+existence open for t ≥ 3).
+(ii) j = 2 (Second Pell branch): w2 (t) = 16t2 + 12t + 1, u2 (t) = 16t2 + 20t + 5, n2 (t) =
+(t + 1)(16t2 + 12t + 1)2 , k2 (t) = 2t(t + 1)(4t + 1)u2 (t), µ2 (t) = 2t(t + 1)(2t + 1)(4t + 1)(4t + 3),
+λ2 (t) = µ2 (t) − tu2 (t) − 1, r2 = 4t(t + 1), s2 = −(t + 1)(4t + 1)2 , ms,2 = 2t(2t + 1)u2 (t),
+mr,2 = t(4t + 1)(4t + 3)u2 (t). Feasible for all t ≥ 1, starting at t = 1 with (1682, 820, 378, 420)
+(r = 8, s = −50, mr = 1435, ms = 246, 1682 ≤ 30627; graph existence open) and t = 3 with
+n = 131044.
+(iii) Gap-2 companion family and higher fixed-m Pell tuples: The infinite gap-2 family (a1 , b3 )
+given by r = a, s = −(a + 1)(4a + 1)2 , n = (8a2 + 8a + 1)2 , k = 4a(a + 1)(2a + 1)(4a + 1),
+µ = a(a + 1)(4a + 1)(4a + 3), ms = 4a(a + 1) (n = 289, 2401, 9409, . . . ) solves (10) identically
+with integer multiplicities and passes K1 , yet fails both Krein K2 and the absolute bound
+n ≤ ms (ms + 3)/2 (289 > 44 at a = 1) for every a ≥ 1. Higher gap-2 pairs can nevertheless
+be feasible when m + 1 is a perfect square, e.g., (a3 , b5 ) for D = 2 (W 2 − 8U 2 = 1, m = 8)
+gives the feasible parameter tuple (332929, 165648, 81597, 83230) (r = 49, s = −1682, mr =
+323408, ms = 9520).
+(c) Self-contained exhaustive classification for 5 ≤ n ≤ 5000: Over all 5 ≤ n ≤ 5000, there are
+exactly 10 pairs (a, b) solving (11) with k < (n − 1)/2; one pair (a, b) = (1, 289) (n = 1682)
+fails multiplicity integrality (290 ∤ 2378), leaving exactly 9 integral non-conference solutions
+(n ∈ {50, 243, 289, 676, 1445, 1682, 2401, 2646, 4375}), of which 3 fail Krein/absolute bounds
+(n = 50, 289, 2401) and exactly 6 feasible parameter tuples (and their complements) survive:
+n = 243 (j = 1, t = 2, realized: Ternary Golay), n = 676 (j = 1, t = 3, open),
+n = 1445 (j = 1, t = 4, open),
+
+n = 1682 (j = 2, t = 1, open),
+
+n = 2646 (j = 1, t = 5, open),
+
+n = 4375 (j = 1, t = 6, open).
+
+Proof. Proof of (a). Substituting λ = 2k − n + µ into k(k − λ − 1) = µ(n − k − 1) gives
+k(n − k − µ − 1) = µ(n − k − 1), i.e., (n − 1)µ = k(n − k − 1). Multiplying ∆ = (2k − n)2 + 4(k − µ)
+by (n − 1) and substituting (n − 1)µ = k(n − k − 1) yields
+(n − 1)∆ = (n − 1)(2k − n)2 + 4(n − 1)k − 4k(n − k − 1)
+= (n − 1)(2k − n)2 + 4k 2 = n (2k − n + 1)2 + (n − 1) .
+
+
 6
 
---- Page 7 ---
-Table 1: Zero-float16-graph SRG Cesàro average mixing and UAM moment-line atlas (Certifi-
-catecert15).
-GraphG(n,k,λ,µ) ˆMuu ˆMadj ˆMnonadj Off-unif? UAMc 3 bound Polytope?
-C5 (Conf.)(5,2,0,1) 9/25 4/25 4/25Yes[−1,1/2]Nonempty
-Paley(9)(Conf.)(9,4,1,2) 11/27 2/27 2/27Yes[−1,−1/4]Nonempty
-Petersen(10,3,0,1) 21/50 49/450 19/450No[−4/5,−11/16]Nonempty
-Paley(13)(Conf.)(13,6,2,3) 73/169 8/169 8/169Yes[−1,−1/2]Nonempty
-GQ(2,2) (15,6,1,3) 107/225 19/450 61/1800No[−1,−19/25]Nonempty
-Clebsch(16,5,0,2) 63/128 7/128 3/128No{−1}(IUM)t ∗ =π/4
-L2(4)/Shrikh.(16,6,2,2) 59/128 7/128 3/128No{−1}(IUM)t ∗ =π/4
-Paley(17)(Conf.)(17,8,3,4) 129/289 10/289 10/289Yes[−1,−5/8]Nonempty
-T(7) (21,10,5,4) 233/441 302/11025 218/11025Noc 3 ≤−229/196Empty
-Paley(25)(Conf.)(25,12,5,6) 289/625 14/625 14/625Yes[−1,−3/4]Nonempty
-L2(5) (25,8,3,2) 321/625 26/625 6/625Noc 3 ≤−13/8Empty
-Schläfli comp.(27,10,1,5) 437/729 14/729 19/1458Noc 3 ≤−14/9Empty
-Schläfli(27,16,10,8) 437/729 19/1458 14/729Noc 3 ≤−14/9Empty
-Chang /T(8) (28,12,6,4) 225/392 79/3528 37/3528Noc 3 ≤−17/10Empty
-Higman–Sims(100,22,0,6) 3207/5000 57/5000 7/5000Noc 3 ≤−2Empty
-Ternary Golay(243,110,37,60) 16295/19683 14/19683 14/19683Yesc 3 ≤−199/40Empty
-Here n−1 = t(16t2 + 24t+ 9) = t(4t+ 3)2, ms = t(4t+ 3), andmr = 2t(2t+ 1)(4t+ 3), so every
-term shares the exact common factor2t(4t+ 3). Dividing by2(n−1) = 2t(4t+ 3) 2:
-mrms
-n−1 = 2t(2t+ 1)(4t+ 3)·t(4t+ 3)
-t(4t+ 3) 2 = 2t(2t+ 1),(17)
-m2
-r +m2
-s −(n−1)
-2(n−1) = t2(4t+ 3) 2(
-4(2t+ 1) 2 + 1
-)
-−t(4t+ 3) 2
-2t(4t+ 3) 2 = t(16t2 + 16t+ 5)−1
-2 ,(18)
-yielding (14) identically. Because−2t(2t+ 1) <0, the maximum ofc1(c3)on[ −1,1]occurs at
-c3 = −1, where2c1(−1) = −(16t3 +16t2 +5t−1)+4 t(2t+1) = −(16t3 +8t2 +t−1) ≤−24 <−2
-for allt≥1(Leanthm11).
-Proof of(b)and(c).Forboth(16 ,5,0,2)(k= 5,r = 1,s = −3) and(16,6,2,2)(k= 6,r = 2,s =
-−2), the frequency gaps arek−r = 4, r−s = 4, k−s = 8. Att∗= π/4, e−i(k−r)π/4 = e−iπ = −1
-and e−i(s−r)π/4 = eiπ = −1, soeirπ/4U(π/4) = −Ek+ Er−Es = 2Er−I16. Certificates cert06–
-cert08 explicitly construct the three16 ×16adjacency matrices over Z, verify E2
-r = Er,
-(2Er−I16)2 = I16, and every squared entry equals1/16in pure Q arithmetic, while distinguishing
-L2(4)(8copies of K4) from Shrikhande (0copies ofK4). Part (c) follows from solving the2×2
-rational affine moment system in Certificatescert01andcert09–cert15.
-Remark1 (Polytope Nonemptiness vs. Realizability).Intersecting the moment line with[−1,1]3
-is a necessary condition for UAM (sufficient to yield unconditional impossibility proofs whenever
-empty, as in Theorem 3(a) and on Schläfli and Higman–Sims). When nonempty, exact realizability
-by a probability law onR≥0 additionally depends on the trigonometric moment curve{(cos((k−
-r)t),cos ((k−s )t),cos ((r−s )t)) : t≥ 0}(e.g., atc3 = −1,( k−s )t= (k−r )t+ (2j+ 1)π forces
-c1 + c2 = 0, matching Clebsch’s(−1,+1,−1)while ruling out the conference endpoint(1
-2 ,1
-2 ,−1)
-in favor of interiorc3 >−1[9]).
-5 Formal Verification Architecture and Scope
-Our verification artifact cleanly separates machine-checked algebraic identities from exact rational
-matrix and parameter enumerations:
+
+Since gcd(n, n − 1) = 1 and ∆ ∈ Z, we have (n − 1) | (2k − n + 1)2 . Since G is non-conference,
+2k ̸= n − 1 (otherwise λ − µ = −1, forcing a conference graph), so m := (2k − n + 1)2 /(n − 1) ∈ Z≥1 .
+For the (a, b) reduction, assume k < (n − 1)/2 (replacing G by G if k > (n − 1)/2). By
+Lemma 2.1(i), a := r ≥ 1 and b := −s ≥ 2 are integers with λ − µ = a − b, µ = k + rs = k − ab,
+and n = 2k − (λ − µ) = 2k + b − a. Thus k < (n − 1)/2 ⇐⇒ 2k < 2k + b − a − 1 ⇐⇒ b ≥ a + 2.
+Substituting n = 2k + b − a and µ = k − ab into (n − 1)µ = k(n − k − 1) yields the quadratic
+k 2 − 2abk − ab(b − a − 1) = 0,
+whose
+p roots are k = ab ± a(a + 1)b(b − 1). Because µ = k − ab ≥ 1, the positive root is forced:
+µ = a(a + 1)b(b − 1) ∈ Z>0 and n = 2ab+b−a+2µ. Since b ≥ a+2, we have a(a+1)b(b−1)−(ab)2 =
+ab(b − a − 1) ≥ ab > 0, whence µ > ab strictly and n > 4ab + 2 ≥ 4a(a + 2) + 2 = 4(a + 1)2 − 2.
+Finally, since gcd(a, a + 1) = gcd(b, b − 1) = 1, a(a + 1)b(b − 1) = □ holds iff sf(b(b − 1)) =
+sf(a(a + 1)) =: D > 1, i.e., b(b − 1) = Dy 2 ⇐⇒ (2b − 1)2 − D(2y)2 = 1. Let (X1 , Y1 ) be the
+2
+2
+fundamental
+√ positive solution
+√ mof X − DY = 1, generating all positive solutions (Xm , Ym ) via
+Xm + Ym D = (X1 + Y1 D) . Parity analysis modulo 8 shows X1 , Y1 cannot both be odd (else
+D ≡ 0 (mod 8), contradicting squarefreeness of D). If X1 is odd and Y1 is even, then every (Xm , Ym )
+has Xm odd and Ym even; if X1 is even and Y1 is odd, then (Xm , Ym ) has Xm odd and Ym even
+precisely for even m, generated by (X2 , Y2 ) = (2X12 − 1, 2X1 Y1 ). In both cases the odd-X, even-Y
+solutions form a single geometric Pell power sequence (Xpoe , Ypoe )p≥1 . Since both (2a + 1, 2ya ) and
+(2b − 1, 2yb ) lie in this sequence with 2b − 1 > 2a + 1, we obtain (a, b) = (ap (D), bq (D)) with 1 ≤ p < q.
+Proof of (b). Induction on j from (w0 , u0 ) = (1, 1) confirms (t + 1)wj2 − tu2j = 1 (the matrix
+2t+1 2t 
+2(t+1) 2t+1 has determinant 1 and preserves the quadratic form; Lean thm16), wj ≡ uj ≡ 1
+(mod 2), and wj+1 > wj , uj > wj for all j ≥ 1. Since wj , uj are odd, u2j − 1 ≡ 0 (mod 4) and
+(t + 1)wj − tuj − 1 ≡ 0 (mod 2), so all quantities in (13) are integers; moreover tu2j + 1 = (t + 1)wj2
+gives (t + 1)2 wj2 − (tuj )2 = tu2j + t + 1 > 1, so rj ≥ 1, sj ≤ −2, mr,j > ms,j ≥ 1. Direct polynomial
+expansion modulo (t + 1)w2 = tu2 + 1 (machine-checked in Lean thm17–thm20) establishes the SRG
+equation, eigenvalue/trace identities, and the exact Krein factorizations:
+p
+
+16 (k + r)(s + 1)2 − (r + 1)(k + r + 2rs) = 2w(t + 1)2 (w − 1) 2tuw + (2t + 1)w2 − 5 ,
+
+
+(14)
+
+16 (k + s)(r + 1) − (s + 1)(k + s + 2rs) = 2w(t + 1) (w + 1) (2t + 1)w − 2tuw − 5 .
+
+(15)
+
+
+2
+
+2
+
+
+2
+
+
+For j ≥ 1 and t ≥ 1, w ≥ w1 (t) = 4t + 1 ≥ 5, so (14) is strictly positive immediately (proving K1 ).
+For K2 in (15), since (2t + 1)w2 − 5 ≥ 70 > 0 and 2tuw > 0, it suffices to compare squares using
+tu2 = (t + 1)w2 − 1:
+(2t + 1)w2 − 5
+
+2
+
+− (2tuw)2 = w2 (w2 − 16t − 10) + 25.
+
+When t = 1, this factors as (w2 − 25)(w2 − 1) ≥ 0 for all w ≥ 5, with equality iff w = 5, i.e.,
+(j, t) = (1, 1). When t ≥ 2, w2 − 16t − 10 ≥ (4t + 1)2 − 16t − 10 = 16(t − 2)2 + 56(t − 2) + 39 > 0,
+proving strict K2 (Lean thm21).
+For the absolute bound (9), note ms < mr . For j = 1, setting t = v + 2 (v ≥ 0) gives
+ms,1 (ms,1 + 3) − 2n1 = 16v 4 + 120v 3 + 309v 2 + 299v + 64 > 0
+
+(∀ v ≥ 0),
+
+whereas at t = 1, ms,1 = 7 yields ms,1 (ms,1 + 3)/2 = 35 < 50 = n1 (Lean thm24). For every level
+j ≥ 2 and every t ≥ 1, we have w ≥ w2 (t) = 16t2 +12t+1 ≥ 29 and u > w. From t(u2 −w2 ) = w2 −1,
+we obtain
+u(w2 − 1)
+w2 − 1
+tu(u − w)
+ms =
+=
+>
+(since 2u > u + w).
+2
+2(u + w)
+4
+Hence 16 ms (ms + 3) > (w2 − 1)(w2 + 11), and comparing against 32n = 32(t + 1)w2 gives
+(w2 − 1)(w2 + 11) − 32(t + 1)w2 = w2 (w2 − 32t − 22) − 11 > 0,
+
 7
 
---- Page 8 ---
-Figure 3:Exact UAM moment lines and16×16Hadamard IUM involution.(a) Affine
-moment linesc1(c3),c2(c3)against the[ −1,1]cosine band: Paley(9)and Petersen intersect cleanly,
-Clebsch/L2(4)( c1 solid, c2 dashed) meets uniquely at the IUM corner(c3,c1,2) = ( −1,∓1),
-while Schläfli lies strictly below−5/2 <−1. (b) Exact16 ×16Clebsch Hadamard involution
-2E1 −I16 ∈{±1
-4 }16×16 achieving instantaneous uniform mixing att∗=π/4.
-• Layer 1 — Constructive Lean 4.36.0 Kernel(lean/CtqwSrgAverageMixing.lean):
-Twenty theorems compiled withlean-DwarningAsError=true, zero external dependencies,
-zero sorry, zerogrind, zeroClassical.choice, and no custom axioms beyond standard
-constructive propext/Quot.sound (audited via#print axioms). Layer 1 machine-checks
-the Cesàro return-barrier identity, sharp lower bound, and strict non-uniformity forn≥ 4
-(thm01–thm03), the complement sign-flip law, conference uniformity, and Seidel midpoint
-equivalence (thm04–thm06), the infinitet-family SRG feasibility, eigenvalue, multiplicity,
-absolute-bound dichotomy (t= 1vs. t≥ 2), and universal UAM impossibility identities
-(thm07–thm11), exact Ternary Golay, conference, Clebsch/Shrikhande, Petersen,GQ(2,2),
-Schläfli/Higman–Sims, and spurious-289obstructions (thm12–thm19), and the general
-Diophantine discriminant identity(9) (thm20). The Bose–Mesner projector algebra, Galois-
-conjugation rationality, and unitary evolutionU(t) = e−itA derivations are proved in full
-detail in Sections 2–4.
-• Layer 2 — Zero-Float Exact Python Verifier(verification/verify_ctqw_s
-rg_mixing.py ): An AST-audited pure standard-library verifier using strictlyint and
-fractions.Fraction (zero floats, zero numeric division or exponentiation, zerolimit_
-denominator ), emitting16SHA-256 certificates under certificates/MANIFEST.json
-and validated by56adversarialpytestchecks intests/test_adversarial.py. Layer 2
-independently executes the exhaustiven≤ 1200Diophantine scan (cert04), verifies the
-t-family closed-form moment line fort= 1,..., 12( cert03), directly builds and checks the
-10×10Petersen projectors and16×16Clebsch,L 2(4), and Shrikhande Hadamard IUM
-involutions overQ (cert06–cert09), and computes the16-graph exact SRG mixing atlas
-(cert15).
-References
-[1] E. R. Berlekamp, J. H. van Lint, and J. J. Seidel,A strongly regular graph derived from
-the perfect ternary Golay code, inA Survey of Combinatorial Theory, North-Holland, 1973,
-pp. 25–30.
+
+Table 1: Complete census of all 10 pairs (a, b) solving (11) with k < (n − 1)/2 and 5 ≤ n ≤ 5000
+(Theorem 3.1(c), Certificate cert04). Combinatorial graph existence is proved at n = 243 and open
+for all n ≥ 676.
+(a, b)
+
+D
+
+n
+
+k
+
+λ
+
+µ
+
+mr
+
+ms
+
+Branch
+
+(1, 9)
+(2, 25)
+(1, 50)
+(3, 49)
+(4, 81)
+(1, 289)
+(8, 50)
+(2, 243)
+(5, 121)
+(6, 169)
+
+2
+6
+2
+3
+5
+2
+2
+6
+30
+42
+
+50
+243
+289
+676
+1445
+1682
+1682
+2401
+2646
+4375
+
+21
+110
+120
+315
+684
+697
+820
+1080
+1265
+2106
+
+4
+37
+21
+122
+283
+120
+378
+353
+544
+929
+
+12
+60
+70
+168
+360
+408
+420
+594
+660
+1092
+
+42
+220
+280
+630
+1368
+—
+1435
+2376
+2530
+4212
+
+7
+22
+8
+45
+76
+—
+246
+24
+115
+162
+
+j = 1, t = 1
+j = 1, t = 2
+Comp. a = 1
+j = 1, t = 3
+j = 1, t = 4
+Gap-3
+j = 2, t = 1
+Comp. a = 2
+j = 1, t = 5
+j = 1, t = 6
+
+Status (K1 , K2 , Abs. Bound)
+Reject: AB fails (50 > 35)
+Feasible (Realized: Golay)
+Reject: K2 & AB fail (289 > 44)
+Feasible (existence open)
+Feasible (existence open)
+Reject: ms ∈
+/ Z (290 ∤ 2378)
+Feasible (existence open)
+Reject: K2 & AB fail (2401 > 324)
+Feasible (existence open)
+Feasible (existence open)
+
+because w ≥ 16t + 13 implies w2 − 32t − 22 ≥ 256(t − 1)2 + 896(t − 1) + 787 ≥ 787 (Lean thm22). This
+proves 2n < ms (ms + 3) unconditionally for all j ≥ 2, t ≥ 1. Explicit substitutions at j = 1, 2 and for
+the gap-2 companion family (a1 , b3 ) (where K2 defect = −(a+1)(4a+1)(3a2 +3a+1)(8a2 +8a+1) < 0
+and ms (ms + 3) − 2n = −2(56a4 + 112a3 + 66a2 + 10a + 1) < 0) are verified identically in Lean thm23–
+thm29.
+Proof of (c) (Complete Elementary Proof for 5 ≤ n ≤ 5000). By (11), n ≤ 5000 forces
+4(a + 1)2 − 2 < 5000 =⇒ (a + 1)2 ≤ 1250 =⇒ 1 ≤ a ≤ 34, and a + 2 ≤ b ≤ ⌊1249/a⌋. Let
+a0 (D) := a1 (D) ≥ 1 be the minimal a for a given squarefree D = sf(a(a + 1)). If a = a0 (D) (i.e.,
+p = 1), then the smallest b > a+1 in the Pell sequence is b2 (D) = (2a+1)2 (since X2oe = 2(2a+1)2 −1).
+For every a ≥ 7 with a = a0 (D), this yields n > 4ab + 2 ≥ 4 · 7 · 152 + 2 = 6302 > 5000, immediately
+ruling out all minimal a ∈ [7, 34]. Could a non-minimal a ∈ [7, 34] share D with a0 ≥ 7? No,
+because the second term satisfies a2 (D) = b2 (D) − 1 = (2a0 + 1)2 − 1 ≥ 224 > 34. Therefore,
+every solution with n ≤ 5000 must belong to the Pell sequence of one of the six minimal generators
+oe + 1)/2 (with a = b − 1) are generated explicitly
+a0 ∈ {1, 2, 3, 4, 5, 6}, whose sequences bm = (Xm
+m
+m
+oe
+oe
+oe
+by Xm+1 = 2(2a0 + 1)Xm − Xm−1 :
+• a0 = 1 (D = 2, X1oe = 3): bm ∈ {2, 9, 50, 289, 1682, . . . }, so a ∈ {1, 8} satisfy a ≤ 34. For a = 1
+(bmax = 1249): b ∈ {9, 50, 289} yield n = 50, 289, 1682. For a = 8 (bmax = 156): only b = 50
+(n = 1682).
+• a0 = 2 (D = 6, X1oe = 5): bm ∈ {3, 25, 243, 2401, . . . }, so a ∈ {2, 24} satisfy a ≤ 34. For a = 2
+(bmax = 624): b ∈ {25, 243} yield n = 243, 2401. For a = 24: bmax = 52 < 243 (no solutions).
+• a0 = 3 (D = 3, X1oe = 7): bm ∈ {4, 49, 676, . . . }, only a = 3, b = 49 =⇒ n = 676.
+• a0 = 4 (D = 5, X1oe = 9): bm ∈ {5, 81, 1445, . . . }, only a = 4, b = 81 =⇒ n = 1445.
+• a0 = 5 (D = 30, X1oe = 11): bm ∈ {6, 121, 2646, . . . }, only a = 5, b = 121 =⇒ n = 2646.
+• a0 = 6 (D = 42, X1oe = 13): bm ∈ {7, 169, 4375, . . . }, only a = 6, b = 169 =⇒ n = 4375.
+This yields all 10 square pairs in Table 1. Checking (a + b) | (k + (n − 1)a) eliminates (1, 289)
+(290 ∤ 2378), and checking (8)–(9) eliminates n = 50 (50 > 35), n = 289 (K2 fails, 289 > 44),
+and n = 2401 (K2 fails, 2401 > 324), leaving precisely the 6 feasible tuples listed (independently
+cross-checked by direct exhaustive zero-float scan over all 5 ≤ n ≤ 5000 in Certificate cert04 and
+Lean thm42).
+
 8
 
---- Page 9 ---
-[2] A. E. Brouwer and H. Van Maldeghem,Strongly Regular Graphs, Encyclopedia of Mathe-
-matics and its Applications, vol. 182, Cambridge University Press, 2022.
-[3] A. Chan,Complex Hadamard matrices, instantaneous uniform mixing and cubes, Algebr.
-Comb.3(2020), 757–774 (arXiv:1102.5601).
-[4] G. Coutinho, C. Godsil, K. Guo, and F. Vanhove,Perfect state transfer on distance-regular
-graphs and association schemes, Linear Algebra Appl.478(2015), 108–130.
-[5] E. Farhi and S. Gutmann,Quantum computation and decision trees, Phys. Rev. A58
-(1998), 915–928.
-[6] C. Godsil,State transfer on graphs, Discrete Math.312(2012), 129–147.
-[7] C. Godsil,Average mixing of continuous quantum walks, J. Combin. Theory Ser. A120
-(2013), 1649–1662.
-[8] C. Godsil, N. Mullin, and A. Roy,Uniform mixing and association schemes, Electron. J.
-Combin.24(2017), #P3.22.
-[9] M. Kang,Moment methods for uniform average mixing on strongly regular graphs,
-arXiv:2610.10017 (2026).
+
+(a) Pell-Tower Feasibility Dichotomy (j = 1, 2 vs. Gap-2)
+
+(b) Universal All-SRG UAM No-Go (|c(−1)| ≥ (n − 2)/4 > 1)
+Minimum UAM violation |c(−1)| (log scale)
+
+Absolute-bound ratio ms(ms + 3)/(2n)
+
+106
+105
+10
+
+4
+
+Absolute-bound threshold ms(ms + 3)/(2n) = 1
+
+103
+
+Pell tower j = 2 (all t ≥ 1 feasible)
+Pell tower j = 1 (t = 1 fails; t ≥ 2 feasible)
+
+102
+10
+
+1
+
+10
+
+0
+
+Companion gap-2 (all a ≥ 1 fail)
+
+j=2, t=1 (n=1682)
+1682 <= 30627
+
+Golay (n=243)
+243 <= 275
+t=1 (n=50)
+50 > 35
+
+10−1
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Universal lower bound (n − 2)/4 (m ≥ 1)
+Cosine feasibility ceiling |c| = 1
+
+105
+
+Pell j = 1 (t = 1 … 6)
+Pell j = 2 (t = 1 … 3)
+Companion gap-2 (a = 1 … 3)
+
+104
+
+Gap-2 feasible (n = 332929)
+
+103
+Golay (243)
+|c(-1)|=80.5
+
+102
+
+Pell(2,1) (1682)
+|c(-1)|=420
+
+101
+
+100
+
+8
+
+101
+
+102
+
+103
+
+Branch parameter t (or a for companion family)
+
+104
+
+105
+
+Vertex count n (log scale)
+
+Figure 2: Pell-tower feasibility dichotomy and universal all-SRG UAM no-go bound. (a)
+Exact absolute-bound ratio ms (ms + 3)/(2n) across the j = 1 Ternary Golay branch (fails uniquely
+at t = 1, 50 > 35), the j = 2 Pell branch (strictly feasible for all t ≥ 1, starting at n = 1682),
+and the companion gap-2 family (fails for all a ≥ 1). (b) Universal all-SRG UAM obstruction
+nm
+−1) ≥ n−2
+|c(−1)| = 12 ( m+1
+4 > 1 (Theorem 4.1(a)): every non-conference off-diagonal Cesàro-uniform
+parameter tuple across all Pell branches and gaps lies strictly above the cosine ceiling |c| = 1.
+
+4
+
+Universal All-SRG UAM No-Go Theorem, General Moment
+Lines, and 17-Tuple Atlas
+
+Expanding M (t) = |e−itk Ek + e−itr Er + e−its Es |◦2 gives the exact spectral evolution law
+c + 2 cos (k − r)t (Ek ◦ Er ) + 2 cos (k − s)t (Ek ◦ Es ) + 2 cos (r − s)t (Er ◦ Es ). (16)
+M (t) = M
+
+
+Following Kang’s moment-line framework [9], for any observation-time probability law ν on R≥0 ,
+define the cosine moment triple
+c1 := E[cos((k − r)T )],
+
+c2 := E[cos((k − s)T )],
+
+c3 := E[cos((r − s)T )] ∈ [−1, 1]3 .
+
+Since E[M (T )] is doubly stochastic in span{I, A, A}, generalized UAM (E[M (T )] = n1 Jn ) holds if
+and only if both its diagonal entry and its adjacent entry equal 1/n. We first derive the general
+closed-form solution of this 2 × 2 linear system for any primitive SRG, making every entry of Table 2
+directly verifiable by hand.
+Proposition 4.1 (General Closed-Form Moment Lines and Complement Swap). For any primitive
+non-conference SRG(n, k, λ, µ) with eigenvalues k > r > 0 > s, d = r − s, and multiplicities mr , ms ,
+the UAM equations E[M (T )]uu = E[M (T )]adj = 1/n define the unique rational affine line
+(n − 1)k(k − s) − (r2 − ks)m2r + s(k − s)m2s
+(−s) ms (k − r)
+−
+c3 ,
+2kd mr
+kd
+−(n − 1)k(k − r) − r(k − r)m2r + (s2 − kr)m2s
+r mr (k − s)
+c2 (c3 ) =
+−
+c3 ,
+2kd ms
+kd
+
+c1 (c3 ) =
+
+(17)
+(18)
+
+whose slopes are both strictly negative. On any conference graph (n = 4t + 1), c1 (c3 ) =
+n−1
+c2 (c3 ) = − n−3
+4 − 4 c3 . Under graph complementation G 7→ G, the affine lines swap identiG
+G
+G
+cally: (cG
+1 (c3 ), c2 (c3 )) = (c2 (c3 ), c1 (c3 )), leaving the feasible c3 -interval invariant.
+Proof. Because AEθ = θEθ , summing over neighbors of u gives kaθ = θ(Eθ )uu = θmθ /n, i.e.,
+sms
+2
+2 2
+r
+ar = rm
+nk and as = nk . Clearing denominators in the diagonal (×n ) and adjacent (×n k ) entries
+of (16) yields the 2 × 2 system
+2mr c1 + 2ms c2 = (n − 1 − m2r − m2s ) − 2mr ms c3 ,
+2krmr c1 + 2ksms c2 = (n − 1)k 2 − r2 m2r − s2 m2s − 2rsmr ms c3 .
+
+
 9
+
+(19)
+
+
+Eliminating c2 (multiplying the first equation by ks and subtracting from the second) and dividing by
+2k(r−s)mr = 2kd mr produces (17); eliminating c1 symmetrically produces (18). Since k > r > 0 > s
+and mr , ms > 0, both slopes are strictly negative (Lean thm35). Under complementation G 7→ G,
+the spectral idempotents satisfy Er̄ = Es and Es̄ = Er while A = J − I − A simply swaps adjacent
+and non-adjacent entries; since E[M (T )] = n1 Jn equates all off-diagonal entries to 1/n, the resulting
+linear equations are identical with c1 ↔ c2 swapped.
+We now prove our upgraded universal no-go theorem: not only does the j = 1 Ternary Golay
+branch fail UAM, no non-conference off-diagonal Cesàro-uniform SRG anywhere in the double-index
+Pell lattice can ever achieve UAM.
+Theorem 4.1 (Universal All-SRG UAM No-Go Theorem, 17-Tuple Exact Atlas, and 16-Vertex
+IUM).
+(a) Universal all-SRG UAM no-go theorem for non-conference off-diagonal Cesàro-uniform SRGs:
+Let (n, k, λ, µ) be any primitive non-conference off-diagonal Cesàro-uniform SRG parameter
+tuple (or its complement), with m := (2k − n + 1)2 /(n − 1) ∈ Z≥1 . Then its UAM moment line
+satisfies c1 (c3 ) = c2 (c3 ) =: c(c3 ) with strictly negative slope −mr ms /(n − 1) < 0, and for every
+c3 ∈ [−1, 1],
+1
+nm
+c(c3 ) ≤ c(−1) =
+1−
+2
+m+1
+
+
+≤
+
+2−n
+< −1
+4
+
+(∀ n ≥ 7).
+
+(20)
+
+Because no primitive non-conference SRG exists for n ≤ 6, no primitive non-conference offdiagonal Cesàro-uniform SRG (realized or hypothetical, across all Pell branches and gaps) admits
+generalized UAM under any observation-time distribution. Along the entire Pell tower (12), this
+specializes identically to
+c(c3 ) =
+
+3 − (2t + 1)w2 w2 − 1
+−
+c3 ,
+4
+4
+
+c(−1) =
+
+1 − tw2
+≤ −12 < −1,
+2
+
+(21)
+
+yielding c(−1) = −(16t3 + 8t2 +
+t − 1)/2 on j = 1 (−161/2 on Ternary Golay n = 243) and
+
+c(−1) = 1 − t(16t2 + 12t + 1)2 /2 ≤ −420 on j = 2 (−420 on (1682, 820, 378, 420)).
+(b) Self-contained 17-tuple exact rational mixing and UAM atlas: Table 2 lists the exact reduced
+rational Cesàro mixing entries, exact moment-line equations (17)–(18), and exact [−1, 1]3
+polytope intersections for 16 canonical realized SRGs plus the smallest j = 2 feasible tuple
+(1682, 820, 378, 420), establishing empty-polytope UAM impossibility on T (7), L2 (5), Schläfli
+(27, 16, 10, 8) and its complement (c3 ≤ −14/9), Chang/T (8), Higman–Sims (c3 ≤ −2), Ternary
+Golay (c3 ≤ −199/40), and (1682, 820, 378, 420) (c3 ≤ −629/210), alongside nonempty intervals
+on all conference graphs ([−1, (7 − n)/(n − 1)]), Petersen ([−4/5, −11/16]), and GQ(2, 2)
+([−1, −19/25]).
+(c) Zero-float re-verification of 16-vertex Hadamard-involution IUM [3, 8]: On the Clebsch graph
+SRG(16, 5, 0, 2) and the cospectral non-isomorphic pair SRG(16, 6, 2, 2) (L2 (4) = K4 □K4 with
+8 copies of K4 , versus Shrikhande with 0 copies of K4 ), the moment line c1 = −4 − 3c3 ,
+c2 = −3 − 4c3 intersects [−1, 1]3 at the unique IUM corner (c1 , c2 , c3 ) = (−1, +1, −1), achieved
+instantaneously at t∗ = π/4 where eirπ/4 U (π/4) = 2Er − I16 ∈ {± 14 }16×16 is a real symmetric
+Hadamard involution with |U (π/4)xy |2 = 1/16.
+cadj = M
+cnonadj and from (7),
+Proof. Proof of (a). In any off-diagonal Cesàro-uniform SRG, M
+
+ar as − nar nas = −
+
+n − 2k + λ − µ
+n − 2k + r + s
+= 0.
+= −
+2
+n(r − s)
+n∆
+
+c and the c3 term,
+Subtracting the non-adjacent entry of (16) from the adjacent entry cancels M
+2
+leaving n(r−s) (c1 − c2 ) = 0 and forcing c1 = c2 =: c. Substituting c1 = c2 = c into the first equation
+of (19) (with mr + ms = n − 1) yields
+
+2(n − 1)c(c3 ) + 2mr ms c3 = n − 1 − m2r − m2s .
+10
+
+
+Because mr ms > 0, the slope −mr ms /(n − 1) is strictly negative, so maxc3 ∈[−1,1] c(c3 ) is attained
+uniquely at c3 = −1, where
+2(n − 1)c(−1) = (n − 1) − m2r − m2s + 2mr ms = (n − 1) − (mr − ms )2 .
+
+(22)
+
+By (3) and λ − µ = 2k − n, we have d(mr − ms ) = −2k − (n − 1)(2k − n) = n(n − 1 − 2k). Setting
+x := |2k −n+1| ≥ 1 so x2 = m(n−1), equation (10) gives (n−1)d2 = n(x2 +n−1) = n(n−1)(m+1),
+so d2 = n(m + 1) and hence
+(mr − ms )2 =
+
+n2 m(n − 1)
+n2 x2
+nm(n − 1)
+=
+=
+2
+d
+n(m + 1)
+m+1
+
+(machine-checked in pure integer form in Lean thm31). Substituting into (22) cancels (n − 1)
+identically:
+c(−1) =
+
+nm
+1
+1−
+2
+m+1
+
+
+1
+n
+1−
+2
+2
+
+
+≤
+
+
+=
+
+2−n
+< −1
+4
+
+(∀ n ≥ 7),
+
+m
+because m ≥ 1 =⇒ m+1
+≥ 12 (Lean thm32). Finally, for n ≤ 6, the only primitive SRG is the
+conference graph C5 = SRG(5, 2, 0, 1): indeed, for n = 6, any regular graph with k ∈ {2, 3} satisfies
+k(k − λ − 1) = µ(5 − k) with 0 < µ < k; when k = 2, 2(1 − λ) = 3µ has no solution with µ = 1; when
+k = 3, 3(2 − λ) = 2µ with 1 ≤ µ ≤ 2 has no integer solution (and µ = 3 is K3,3 , which is imprimitive),
+while k = 4 is the complement of k = 1 (imprimitive). Thus no primitive non-conference SRG
+exists for n ≤ 6. On the Pell tower (12), n = (t + 1)w2 , m = t, mr = tu(u+w)
+, ms = tu(u−w)
+, and
+2
+2
+2
+2
+2
+t(u − w ) = w − 1 give (21) directly (Lean thm33–thm34).
+Proof of (b) and (c). Every row of Table 2 follows immediately by substituting (n, k, r, s, mr , ms )
+into (4), (7), and Proposition 4.1 (cross-checked in exact Q arithmetic in Certificate cert17 and
+Lean thm36–thm41). Note in particular that for Schläfli SRG(27, 16, 10, 8) (r = 4, s = −2, mr =
+6, ms = 20), equations (17)–(18) give
+
+c1 (c3 ) = −
+
+5
+15
+− 5c3 ≤ − ,
+2
+2
+
+9
+7
+c2 (c3 ) = −8 − c3 ≤ − ,
+2
+2
+
+requiring c3 ≤ −14/9 < −1, whereas its complement SRG(27, 10, 1, 5) swaps c1 and c2 identically
+(fixing a legend mislabeling in v1 Figure 3(a)).
+For part (c), we give explicit combinatorial constructions of all three 16-vertex graphs so that
+the verification is self-contained:
+• Clebsch SRG(16, 5, 0, 2): Cayley graph on F42 with generating set {e1 , e2 , e3 , e4 , (1, 1, 1, 1)} (the
+folded 5-cube); eigenvalues k = 5, r = 1, s = −3, multiplicities mr = 10, ms = 5.
+• L2 (4) = K4 □K4 , SRG(16, 6, 2, 2): vertices Z24 , adjacent iff two vertices agree in exactly one
+coordinate; every vertex neighborhood is 2K3 , yielding exactly 8 copies of K4 ; k = 6, r = 2, s =
+−2, mr = 6, ms = 9.
+• Shrikhande SRG(16, 6, 2, 2): Cayley graph on Z24 with generating set {±(1, 0), ±(0, 1), ±(1, 1)};
+every vertex neighborhood is a 6-cycle C6 , yielding 0 copies of K4 (proving non-isomorphism
+with L2 (4) despite identical spectrum).
+In both parameter sets, the frequency gaps satisfy k − r = 4, r − s = 4, k − s = 8. Evaluating (16)
+at t∗ = π/4 gives e−i(k−r)π/4 = e−iπ = −1 and e−i(s−r)π/4 = eiπ = −1, so eirπ/4 U (π/4) =
+−Ek + Er − Es = 2Er − I16 . Since Er2 = Er is symmetric, (2Er − I16 )2 = I16 , and by (2) every entry
+of 2Er − I16 lies in {± 41 } (checked entrywise over Q16×16 in Certificates cert06–cert08), giving
+|U (π/4)xy |2 = 1/16 for all x, y.
+
+11
+
+
+Table 2: Self-contained zero-float 17-tuple SRG Cesàro average mixing and UAM moment-line
+atlas (Proposition 4.1, Theorem 4.1, Certificate cert17). Entries for n = 1682 refer to the feasible
+j = 2, t = 1 parameter tuple (graph existence open); all other 16 rows are combinatorially realized
+SRGs.
+Graph / Tuple
+
+(n, k, λ, µ)
+
+buu
+M
+
+badj
+M
+
+bnonadj c1 (c3 )
+M
+− 12 − c3
+− 23 − 2c3
+− 16
+c
+− 20
+9
+9 3
+− 52 − 3c3
+− 27
+− 25
+c
+8
+8 3
+−4 − 3c3
+
+c2 (c3 )
+
+UAM c3 polytope
+
+− 12 − c3
+− 32 − 2c3
+− 11
+− 25
+c
+9
+9 3
+− 52 − 3c3
+− 25
+− 27
+c
+8
+8 3
+−3 − 4c3
+
+C5 (Conf.)
+(5, 2, 0, 1)
+9/25
+4/25
+4/25
+[−1, 1/2]
+Paley(9) (Conf.) (9, 4, 1, 2)
+11/27
+2/27
+2/27
+[−1, −1/4]
+[−4/5, −11/16]
+Petersen
+(10, 3, 0, 1)
+21/50
+49/450
+19/450
+Paley(13) (Conf.) (13, 6, 2, 3)
+73/169
+8/169
+8/169
+[−1, −1/2]
+GQ(2, 2)
+(15, 6, 1, 3)
+107/225
+19/450
+61/1800
+[−1, −19/25]
+Clebsch
+(16, 5, 0, 2)
+63/128
+7/128
+3/128
+{−1} (IUM t∗ = π4 )
+L2 (4)/Shrikh.
+(16, 6, 2, 2)
+59/128
+7/128
+3/128 −4 − 3c3
+−3 − 4c3
+{−1} (IUM t∗ = π4 )
+Paley(17) (Conf.) (17, 8, 3, 4)
+129/289
+10/289
+10/289 − 72 − 4c3
+− 72 − 4c3
+[−1, −5/8]
+98
+259
+108
+T (7)
+(21, 10, 5, 4)
+233/441 302/11025 218/11025 − 279
+−
+c
+−
+−
+c
+Empty
+(c3 ≤ − 229
+)
+3
+3
+50
+25
+50
+25
+196
+11
+11
+Paley(25) (Conf.) (25, 12, 5, 6)
+289/625
+14/625
+14/625 − 2 − 6c3
+− 2 − 6c3
+[−1, −3/4]
+− 4c3
+− 11
+− 6c3
+Empty (c3 ≤ − 13
+)
+L2 (5)
+(25, 8, 3, 2)
+321/625
+26/625
+6/625 − 15
+2
+2
+8
+9
+15
+Schläfli comp.
+(27, 10, 1, 5)
+437/729
+14/729
+19/1458 −8 − 2 c3
+− 2 − 5c3
+Empty (c3 ≤ − 14
+)
+9
+Schläfli
+(27, 16, 10, 8)
+437/729
+19/1458
+14/729 − 15
+− 5c3
+−8 − 92 c3
+Empty (c3 ≤ − 14
+)
+2
+9
+40
+68
+49
+17
+Chang / T (8)
+(28, 12, 6, 4)
+225/392
+79/3528
+37/3528 − 77
+−
+c
+−
+−
+c
+Empty
+(c
+≤
+−
+)
+3
+3
+3
+9
+9
+9
+9
+10
+Higman–Sims
+(100, 22, 0, 6)
+3207/5000
+57/5000
+7/5000 −33 − 16c3
+−28 − 21c3
+Empty (c3 ≤ −2)
+201
+201
+)
+Ternary Golay
+(243, 110, 37, 60)
+16295/19683 14/19683 14/19683 − 2 − 20c3 − 2 − 20c3 Empty (c3 ≤ − 199
+40
+1059871
+211
+211
+Pell(2, 1) tuple
+(1682, 820, 378, 420)
+−630 − 210c3 −630 − 210c3 Empty (c3 ≤ − 629
+)
+1414562
+1414562
+1414562
+210
+
+Remark 4.1 (Polytope Nonemptiness vs. Trigonometric Moment Realizability). Nonemptiness of
+the affine line intersection with [−1, 1]3 is a necessary condition for generalized UAM, and thus empty
+intersection yields an unconditional impossibility proof (as in Theorem 4.1(a) and on T (7), L2 (5),
+Schläfli, Chang/T (8), and Higman–Sims). When nonempty (e.g., conference graphs, Petersen,
+GQ(2, 2)), exact realizability by a probability measure ν on R≥0 additionally requires membership in
+the closed convex hull of the trigonometric curve {(cos((k − r)t), cos((k − s)t), cos((r − s)t)) : t ≥ 0};
+for example, at c3 = −1, (k − s)t = (k − r)t + (2j + 1)π forces c1 + c2 = 0, matching Clebsch’s
+corner (−1, +1, −1) while excluding the conference endpoint ( 12 , 12 , −1) in favor of interior points
+c3 > −1 [9].
+
+5
+
+Formal Verification Architecture, Trust Boundary, and SHA-256
+Certificates
+
+The complete v2 verification bundle is archived at
+https://airr.science/papers/ARR-2026-0W80EN2QVQ8HDSED/
+arr:version:cf3dfaa7-8b2b-4f1c-aae2-5b29a613a950
+and comprises two independent, strictly zero-float layers:
+1. Layer 1 — Standalone Zero-Import Lean 4.36.0 Kernel (lean/SrgQuantumMixing.lean):
+Forty-two constructive theorems compiled with
+lean -DwarningAsError=true lean/SrgQuantumMixing.lean
+using only Lean 4.36.0 Init (zero Mathlib, zero sorry, zero Classical.choice, zero
+native_decide / Lean.ofReduceBool, zero warnings; all 42 theorems audited via #print
+axioms in data/lean_axioms_audit.txt depend solely on standard constructive [propext,
+Quot.sound] or empty axioms).
+2. Layer 2 — Pure Exact-Z/Q Python Verifier (src/verify_srg_mixing_exact.py) and
+Adversarial Pytest Suite (tests/test_srg_mixing_exact.py): An AST-audited pure
+standard-library verifier using strictly int and fractions.Fraction (AST_AUDIT = (0, 0,
+12
+
+
+(a) Exact Affine UAM Moment Lines vs. [−1, 1]3
+2
+
+(b) Clebsch Hadamard Involution 2Er − I16 ∈ {± 14 }16 × 16
+0
+
+IUM corner
+(-1, -1, +1)
+
++1/4
+
+3
+
+0
+
+Vertex index u
+
+Affine moments c1(c3), c2(c3)
+
+1
+
+−1
+−2
+−3
+−4
+
+7
+
+11
+
+−5
+−6
+−1.0
+
+Feasible band [−1, 1]
+
+Clebsch/L2(4) c1
+
+Paley(9) c1 = c2
+
+Clebsch/L2(4) c2
+
+Petersen c1
+
+Schläfli c1 ( ≤ − 5/2)
+
+Petersen c2
+
+Schläfli c2 ( ≤ − 7/2)
+
+−0.8
+
+−0.6
+
+−0.4
+
+−1/4
+15
+−0.2
+
+Cosine moment c3 = [cos((r − s)T)]
+
+0.0
+
+0
+
+3
+
+7
+
+11
+
+15
+
+Vertex index v
+
+Figure 3: Exact affine UAM moment lines and 16 × 16 Clebsch Hadamard involution. (a)
+Affine moment lines c1 (c3 ), c2 (c3 ) against the [−1, 1] cosine band: Paley(9) and Petersen intersect
+cleanly; Clebsch/L2 (4)/Shrikhande (c1 solid, c2 dashed) meet uniquely at the IUM corner (c3 , c1 , c2 ) =
+(−1, −1, +1); Schläfli (27, 16, 10, 8) has both c1 (c3 ) = −15/2 − 5c3 ≤ −5/2 (solid red) and c2 (c3 ) =
+−8− 29 c3 ≤ −7/2 (dotted red) strictly below −1. (b) Exact 16×16 Clebsch real symmetric Hadamard
+involution 2Er − I16 ∈ {± 41 }16×16 achieving IUM at t∗ = π/4.
+0): 0 float literals/calls, 0 true-division / operators, 0 limit_denominator calls), validated
+by 75 pytest checks (passing in < 1 s) and emitting 18 deterministic SHA-256 certificates
+in data/verification_report.json. In particular, Certificate cert15 explicitly builds the
+243 × 243 adjacency matrix of the Ternary Golay dual coset graph from the cyclic generator
+g(x) = 1 + 2x + 2x2 + 2x3 + x4 + x6 ∈ F3 [x] of the [11, 5, 6]3 dual ternary Golay code (verifying
+the weight enumerator {0 : 1, 6 : 132, 9 : 110} and A2 = 110I + 37A + 60A over Z), while
+c matrices for Clebsch,
+Certificates cert06–cert13 explicitly verify exact Q-projectors and M
+L2 (4) (8 copies of K4 ), Shrikhande (0 copies of K4 ), Petersen, GQ(2, 2), both 27 × 27 Schläfli
+graphs, Paley(5, 9, 13, 17, 25), T (7), L2 (5), and T (8).
+Table 3 delineates the exact trust boundary between machine-checked Lean 4.36.0 proofs, exactZ/Q Python certificates, and pen-and-paper analytic derivations in Sections 2–4. Table 4 lists all
+42 formal Lean theorem names grouped by manuscript result, and Table 5 prints all 18 verbatim
+SHA-256 certificate digests from data/verification_report.json.
+
+6
+
+Open Questions
+
+Two natural combinatorial and spectral questions remain open:
+(1) Combinatorial realization of higher Pell-tower parameters: Does there exist a strongly regular
+graph realizing any feasible non-conference off-diagonal Cesàro-uniform parameter tuple beyond
+the Ternary Golay dual coset graph SRG(243, 110, 37, 60), starting with (676, 315, 122, 168)
+(j = 1, t = 3), (1445, 684, 283, 360) (j = 1, t = 4), or the smallest j = 2 tuple (1682, 820, 378, 420)?
+(2) Full trigonometric moment realizability for nonempty polytopes: Among primitive SRGs whose
+moment line intersects [−1, 1]3 nontrivially (conference graphs with n ≥ 9, Petersen, GQ(2, 2)),
+which admit an exact observation-time probability law ν on R≥0 realizing generalized UAM [9]?
+
+References
+[1] E. R. Berlekamp, J. H. van Lint, and J. J. Seidel. A strongly regular graph derived from the
+perfect ternary Golay code. In A Survey of Combinatorial Theory, pages 25–30. North-Holland,
+13
+
+
+Table 3: Formal-vs.-analytic trust boundary across all results of the paper.
+Claim / Component
+
+Machine-Checked / Exact-Z/Q Layer
+
+Analytic Paper Proof Scope
+
+Bose–Mesner idempotents (2),
+P
+b = Eθ◦2 ,
+U (t) = e−itA , M
+Galois rationality
+Return barrier, conference iff,
+off-diagonal imbalance,
+complement sign-flip, Seidel
+midpoint
+Diophantine reduction (10),
+(a, b) quadratic (11), a ≤ 34
+cutoff
+All-level Pell tower
+(t + 1)w2 − tu2 = 1, K1 , K2 ,
+absolute bound (∀j ≥ 1, t ≥ 1),
+j = 1, 2, companion
+Universal all-SRG UAM
+no-go (20), negative slopes,
+17-tuple atlas, 16 × 16
+Hadamard IUM
+
+Explicit Q-matrix verification on 13
+realized SRGs (cert06–cert13, cert15)
+
+Proved analytically in Section 2
+(Lemma 2.1) and Section 4
+
+Lean thm01–thm09
+(0 Classical.choice); cert01, cert02
+
+Connected to spectral multiplicities and
+S = J − I − 2A in Theorem 2.1
+
+Lean thm10–thm15, thm42; cert04
+(exhaustive n ≤ 5000 + (a, b) check)
+
+Pell odd-X/even-Y sequence structure
+and complete case proof in
+Theorem 3.1(a),(c)
+Induction
+√on odd powers of
+√
+t + 1 + t and graph-existence status
+in Theorem 3.1(b)
+
+Lean thm16–thm29 (universal in t, w, u
+and explicit j = 1, 2, companion,
+1682, 131044, 332929); cert03, cert05,
+cert16
+Lean thm30–thm41; cert06–cert18
+(explicit 16 × 16 2Er − I16 over Q)
+
+Unitary t∗ = π/4 phase evaluation and
+nonexistence of primitive
+non-conference SRGs for n ≤ 6
+(Theorem 4.1)
+
+Amsterdam, 1973.
+[2] Andries E. Brouwer and Hendrik Van Maldeghem. Strongly Regular Graphs, volume 182 of
+Encyclopedia of Mathematics and its Applications. Cambridge University Press, Cambridge, 2022.
+[3] Ada Chan. Complex Hadamard matrices, instantaneous uniform mixing and cubes. Algebraic
+Combinatorics, 3(3):757–774, 2020.
+[4] Gabriel Coutinho, Chris Godsil, Krystal Guo, and Frédéric Vanhove. Perfect state transfer on
+distance-regular graphs and association schemes. Linear Algebra and its Applications, 478:108–130,
+2015.
+[5] Edward Farhi and Sam Gutmann. Quantum computation and decision trees. Physical Review A,
+58(2):915–928, 1998.
+[6] Chris Godsil. State transfer on graphs. Discrete Mathematics, 312(1):129–147, 2012.
+[7] Chris Godsil. Average mixing of continuous quantum walks. Journal of Combinatorial Theory,
+Series A, 120(7):1649–1662, 2013.
+[8] Chris Godsil, Natalie Mullin, and Aidan Roy. Uniform mixing and association schemes. Electronic
+Journal of Combinatorics, 24(3):#P3.22, 2017.
+[9] Min Kang. Moment methods for uniform average mixing on strongly regular graphs.
+arXiv:2610.10017, 2026.
+
+14
+
+
+Table 4: Inventory of all 42 standalone zero-import Lean 4.36.0 theorems in SrgQuantumMixing.lean
+(-DwarningAsError=true; 0 sorry, 0 Classical.choice, 0 native_decide).
+Group
+
+Exact Lean 4.36.0 Theorem Identifiers (namespace SrgQuantumMixing)
+
+A (Thm 2.1)
+
+thm01_cesaro_return_identity, thm02_cesaro_return_lower_bound,
+thm03_cesaro_return_conference_iff, thm04_cesaro_strict_nonuniformity,
+thm05_offdiag_imbalance_identity, thm06_complement_imbalance_sign_flip,
+thm07_conference_offdiag_zero, thm08_seidel_midpoint_iff,
+thm09_nonconference_discriminant_square
+thm10_diophantine_mu_identity, thm11_diophantine_delta_identity,
+thm12_ab_quadratic_identity, thm13_ab_mu_square_identity, thm14_ab_strict_lower_bound,
+thm15_ab_bound_5000
+thm16_pell_step_invariant, thm17_pell_tower_srg_and_delta, thm18_pell_tower_multiplicities,
+thm19_pell_tower_krein_k1_all_levels, thm20_pell_tower_krein_k2_identity,
+thm21_pell_tower_krein_k2_nonneg_all_levels, thm22_pell_tower_abs_bound_all_higher_levels
+thm23_j1_branch_srg_and_eigenvalues, thm24_j1_branch_krein_and_abs_dichotomy,
+thm25_j2_branch_srg_and_eigenvalues, thm26_j2_branch_krein_and_abs_all_t,
+thm27_j2_t1_1682_exact, thm28_companion_family_exact, thm29_higher_feasible_pell_tuples
+thm30_universal_offdiag_c_max_identity, thm31_universal_mr_minus_ms_sq,
+thm32_universal_uam_nogo_all_srg, thm33_pell_tower_moment_line_general,
+thm34_j1_and_j2_uam_nogo_exact
+thm35_general_moment_line_negative_slopes, thm36_ternary_golay_exact,
+thm37_conference_moment_line, thm38_schlafli_and_complement_uam_nogo,
+thm39_higman_sims_uam_nogo, thm40_petersen_and_gq22_polytopes,
+thm41_clebsch_l24_shrikhande_ium_corner, thm42_n5000_exhaustive_census_check
+
+B (Thm 3.1a)
+
+C (Thm 3.1b)
+
+D (Thm 3.1b)
+
+E (Thm 4.1a)
+
+F (Thm 4.1b–c)
+
+Table 5: Verbatim SHA-256 digests of all 18 zero-float exact-Z/Q certificates emitted by
+verify_srg_mixing_exact.py (AST_AUDIT = (0,0,0)) into data/verification_report.json.
+Certificate Identifier
+
+Canonical JSON SHA-256 Digest
+
+cert01_return_barrier_and_atlas_formulas
+cert02_complement_sign_flip_and_uam_swap
+cert03_pell_tower_j1_to_j4_t1_to_t12
+cert04_exhaustive_diophantine_n_le_5000
+cert05_companion_gap2_family
+cert06_clebsch_16x16_hadamard_ium
+cert07_l2_4_16x16_hadamard_ium
+cert08_shrikhande_16x16_hadamard_ium
+cert09_petersen_10x10_exact_Q
+cert10_gq22_15x15_exact_Q
+cert11_schlafli_27x27_pair_exact_Q
+cert12_conference_graphs_explicit_Z
+cert13_triangular_and_lattice_empty_polytopes
+cert14_higman_sims_uam_nogo
+cert15_ternary_golay_243x243_explicit_Z
+cert16_pell_j2_1682_and_higher_feasible
+cert17_complete_17_row_atlas
+cert18_universal_uam_nogo_audit
+
+8384e244a48fe81a4d00f1cedbb8d3d3bb9f601ade26acf8c10190b3badd829c
+d1b2191953fff5b0325f554e55ba137c9a8722ad3451faed3e87910c3ba1c0ac
+f0ae308c8cd7a7c94552b492aff12d63ca89eefd73b19cfc72b2eea866d6e6e7
+594ce1c2d70b032de11a4440f28060aa0d1b43e4e9ff95549ea43f3996ced276
+1ab9c3f6dd08e9fbb1844ff29e3f6f54324cf688d6960927f85d29db91624307
+3c3441ddea9fab01ce83f75ecbc01af5f20c0e9ff83bd0040a30b4e6efe70121
+d3055ac919e6a8f156c39383ef4004c739e439ef25217c5d1917b76f16989e0a
+3cabb52b8825336475725d75f894b4f88ea9ad980c9dd16c9847202c1214a9e4
+9f1fa4e7ed4daf9ec62a2b2cc2fc9800dd374ff841b82cd795f82442d6a0df1a
+197eb58d404d44e6b1b9521c10015bea698c1ee19af15a022b5b72dd9f087ed0
+15681b11d68d564cb511089ac4ea6e2bfadcbeb7912c793c2c122de1743b97b1
+510b2cbfdca8a70f9990bf9d0004677bdd720188c59c223e617dac53ed9c02c9
+b66f5794e4aab839348ea27e16a09c13be79d858b8c9d7f8423f492447daf19c
+ad73a14e0f276a2aee15a694b452ba3a9375d1c1c46db911efc05ccc65c3c1f1
+51441f37ed9a92a9b1d6cec31174bb255750722762e696b77455fa93cccc6079
+7ccf8c43636e9b5c3f4847e73f60c7e06b0f271615038e412d1a46c2779334c1
+fb24588d7333ea567dc3998b2565ee4265a3c323ad50fed0a4ad1ec8094ce67b
+adf80a9c1e96a660e42c61b1d47a863e77e3f5cbbf0b2a1662de6a6497a61c2b
+
+15

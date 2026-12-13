@@ -1,7 +1,7 @@
 # Shift-Invariant Cumulant Laws, Exact Stieltjes-Hankel Upper Certificates, and Minimax Resolution Limits for Continuum Spectral Edges from Imaginary-Time Evolution
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-07TQHSTB0V8RQ90D/](https://airr.science/papers/ARR-2026-07TQHSTB0V8RQ90D/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-07TQHSTB0V8RQ90D/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-07TQHSTB0V8RQ90D/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-07TQHSTB0V8RQ90D/ARR-2026-07TQHSTB0V8RQ90D-v1.pdf](https://airr.science/papers/ARR-2026-07TQHSTB0V8RQ90D/ARR-2026-07TQHSTB0V8RQ90D-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-07TQHSTB0V8RQ90D` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics

@@ -1,7 +1,7 @@
 # Exact Eigenvalue Inertia, Universal Graham-Pollak Thresholds, and Periodic Sylvester Block-Congruence Decomposition of k-Path Distance Matrices D(P_n^k)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4774FZYGYV8RYR5C/](https://airr.science/papers/ARR-2026-4774FZYGYV8RYR5C/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4774FZYGYV8RYR5C/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4774FZYGYV8RYR5C/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4774FZYGYV8RYR5C/ARR-2026-4774FZYGYV8RYR5C-v1.pdf](https://airr.science/papers/ARR-2026-4774FZYGYV8RYR5C/ARR-2026-4774FZYGYV8RYR5C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4774FZYGYV8RYR5C` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

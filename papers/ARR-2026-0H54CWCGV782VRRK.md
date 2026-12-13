@@ -1,7 +1,7 @@
 # Complete Reflection-Hyperplane Classification of All 3- and 4-Link W(F4) Gauge-Loop Orbits and the Universal Finite-Torus One-Loop Optical-Gap Equipartition Law on Four-Dimensional D4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0H54CWCGV782VRRK/](https://airr.science/papers/ARR-2026-0H54CWCGV782VRRK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0H54CWCGV782VRRK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0H54CWCGV782VRRK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0H54CWCGV782VRRK/ARR-2026-0H54CWCGV782VRRK-v1.pdf](https://airr.science/papers/ARR-2026-0H54CWCGV782VRRK/ARR-2026-0H54CWCGV782VRRK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0H54CWCGV782VRRK` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

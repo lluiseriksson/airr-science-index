@@ -1,7 +1,7 @@
 # Finite-Sample-Valid Tests for Structured Matricial Hausdorff Moments: Joint Gaussian Grams, Strict Half-Time Separation, and Sharp Tangent-Cone Power
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7X5XX0CBE19MXVSZ/](https://airr.science/papers/ARR-2026-7X5XX0CBE19MXVSZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7X5XX0CBE19MXVSZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7X5XX0CBE19MXVSZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7X5XX0CBE19MXVSZ/ARR-2026-7X5XX0CBE19MXVSZ-v1.pdf](https://airr.science/papers/ARR-2026-7X5XX0CBE19MXVSZ/ARR-2026-7X5XX0CBE19MXVSZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7X5XX0CBE19MXVSZ` (`v1`) · **Date:** `2026-08-14` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Statistics theory, Optimization and moment problems

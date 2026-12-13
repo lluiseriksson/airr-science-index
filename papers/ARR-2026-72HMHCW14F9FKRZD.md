@@ -1,7 +1,7 @@
 # Exact Quantitative Laws for the Spectral Braess Paradox: Multiplicative Weyl Bounds, Degeneracy Immunity, and the Asymmetric Cheeger-Spectral Rift
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-72HMHCW14F9FKRZD/](https://airr.science/papers/ARR-2026-72HMHCW14F9FKRZD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-72HMHCW14F9FKRZD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-72HMHCW14F9FKRZD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-72HMHCW14F9FKRZD/ARR-2026-72HMHCW14F9FKRZD-v1.pdf](https://airr.science/papers/ARR-2026-72HMHCW14F9FKRZD/ARR-2026-72HMHCW14F9FKRZD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-72HMHCW14F9FKRZD` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

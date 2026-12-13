@@ -1,17 +1,17 @@
 # Sharp determinant bounds for amplified antisymmetric channels and a noise law for noncommutative rank
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/](https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/ARR-2026-6FWR12DH3F8QBA5C-v1.pdf](https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/ARR-2026-6FWR12DH3F8QBA5C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6FWR12DH3F8QBA5C` (`v1`) · **Date:** `2026-10-16` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Matrix analysis, Operator algebra
 - **Keywords:** amplified determinant, Holevo-Werner channel, noncommutative rank, depolarizing noise, matrix-space blow-up, logarithmic moment bound
 - **AIRR-RATING-1.4 Screening:** 4.16/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266fwr12dh3f8qba5c.v1](https://n2t.net/ark:/77985/a1arr20266fwr12dh3f8qba5c.v1)
+- **DataCite DOI:** [10.5281/zenodo.24657049](https://doi.org/10.5281/zenodo.24657049) · **ARK:** [ark:/77985/a1arr20266fwr12dh3f8qba5c.v1](https://n2t.net/ark:/77985/a1arr20266fwr12dh3f8qba5c.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharp determinant bounds for amplified antisymmetric channels and a noise law for noncommutative rank. AIRR.SCIENCE, ARR-2026-6FWR12DH3F8QBA5C (v1). https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/
+> Lluis Eriksson (2026). Sharp determinant bounds for amplified antisymmetric channels and a noise law for noncommutative rank. AIRR.SCIENCE, ARR-2026-6FWR12DH3F8QBA5C (v1). https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/ https://doi.org/10.5281/zenodo.24657049
 
 ```bibtex
 @article{arr_2026_6fwr12dh3f8qba5c,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6FWR12DH3F8QBA5C (v1)},
   url     = {https://airr.science/papers/ARR-2026-6FWR12DH3F8QBA5C/},
+  doi     = {10.5281/zenodo.24657049},
 }
 ```
 

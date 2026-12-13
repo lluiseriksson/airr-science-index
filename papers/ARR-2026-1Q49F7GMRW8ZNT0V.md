@@ -1,7 +1,7 @@
 # The Hurwitz Stability Dichotomy of Immanant Polynomials over the Hermitian Positive Semidefinite Cone
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1Q49F7GMRW8ZNT0V/](https://airr.science/papers/ARR-2026-1Q49F7GMRW8ZNT0V/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1Q49F7GMRW8ZNT0V/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1Q49F7GMRW8ZNT0V/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1Q49F7GMRW8ZNT0V/ARR-2026-1Q49F7GMRW8ZNT0V-v1.pdf](https://airr.science/papers/ARR-2026-1Q49F7GMRW8ZNT0V/ARR-2026-1Q49F7GMRW8ZNT0V-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1Q49F7GMRW8ZNT0V` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Linear algebra, Combinatorics

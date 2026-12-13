@@ -1,7 +1,7 @@
 # Universal Block-Cut Tree Unimodular Congruence, Integral Graham-Hoffman-Hosoya Invariance, Closed-Form Smith Normal Forms of All Block and Cactus Graphs, and Saturated-Kernel Pseudodeterminant Splitting
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1HWSA8F7RQ8J3RSR/](https://airr.science/papers/ARR-2026-1HWSA8F7RQ8J3RSR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1HWSA8F7RQ8J3RSR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1HWSA8F7RQ8J3RSR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1HWSA8F7RQ8J3RSR/ARR-2026-1HWSA8F7RQ8J3RSR-v1.pdf](https://airr.science/papers/ARR-2026-1HWSA8F7RQ8J3RSR/ARR-2026-1HWSA8F7RQ8J3RSR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1HWSA8F7RQ8J3RSR` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

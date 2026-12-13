@@ -1,7 +1,7 @@
 # Exact Inexact-Gradient Polyak--Łojasiewicz Noise Floors, Accelerated Nesterov Lyapunov Stability, Ball-Completion Reflected Resolvent Contraction, and Weighted Frank--Wolfe Duality Certificates
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1MQ5AJ56D98CXTGN/](https://airr.science/papers/ARR-2026-1MQ5AJ56D98CXTGN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1MQ5AJ56D98CXTGN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1MQ5AJ56D98CXTGN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1MQ5AJ56D98CXTGN/ARR-2026-1MQ5AJ56D98CXTGN-v1.pdf](https://airr.science/papers/ARR-2026-1MQ5AJ56D98CXTGN/ARR-2026-1MQ5AJ56D98CXTGN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1MQ5AJ56D98CXTGN` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Applied mathematics, Numerical analysis

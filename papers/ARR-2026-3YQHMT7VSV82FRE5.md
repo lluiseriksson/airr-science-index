@@ -1,17 +1,17 @@
 # Universal Product-Polytope and Klee-Walkup Wedge Hirsch-Slack Invariance, Arbitrary-n Doubly-Stochastic Conservation, Product Graph Metrics, and Convex-Corner Enclosures in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/](https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/ARR-2026-3YQHMT7VSV82FRE5-v2.pdf](https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/ARR-2026-3YQHMT7VSV82FRE5-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-3YQHMT7VSV82FRE5` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** polynomial Hirsch conjecture, simple polytope diameter, Klee-Walkup wedge, prismatoid Minkowski sum, Schlegel regular triangulation, doubly stochastic packing LP, Lean 4 formal verification, zero-float certificate verification
 - **AIRR-RATING-1.4 Screening:** 3.17/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263yqhmt7vsv82fre5.v2](https://n2t.net/ark:/77985/a1arr20263yqhmt7vsv82fre5.v2)
+- **DataCite DOI:** [10.5281/zenodo.24651627](https://doi.org/10.5281/zenodo.24651627) · **ARK:** [ark:/77985/a1arr20263yqhmt7vsv82fre5.v2](https://n2t.net/ark:/77985/a1arr20263yqhmt7vsv82fre5.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Product-Polytope and Klee-Walkup Wedge Hirsch-Slack Invariance, Arbitrary-n Doubly-Stochastic Conservation, Product Graph Metrics, and Convex-Corner Enclosures in Lean 4. AIRR.SCIENCE, ARR-2026-3YQHMT7VSV82FRE5 (v2). https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/
+> Lluis Eriksson (2026). Universal Product-Polytope and Klee-Walkup Wedge Hirsch-Slack Invariance, Arbitrary-n Doubly-Stochastic Conservation, Product Graph Metrics, and Convex-Corner Enclosures in Lean 4. AIRR.SCIENCE, ARR-2026-3YQHMT7VSV82FRE5 (v2). https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/ https://doi.org/10.5281/zenodo.24651627
 
 ```bibtex
 @article{arr_2026_3yqhmt7vsv82fre5,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3YQHMT7VSV82FRE5 (v2)},
   url     = {https://airr.science/papers/ARR-2026-3YQHMT7VSV82FRE5/},
+  doi     = {10.5281/zenodo.24651627},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Exact Non-Perturbative Bounds for SU(N) Lattice Yang-Mills Theory with Schrodinger-Functional and Open Boundary Conditions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-25FMRJJ08A85W8ED/](https://airr.science/papers/ARR-2026-25FMRJJ08A85W8ED/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-25FMRJJ08A85W8ED/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-25FMRJJ08A85W8ED/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-25FMRJJ08A85W8ED/ARR-2026-25FMRJJ08A85W8ED-v1.pdf](https://airr.science/papers/ARR-2026-25FMRJJ08A85W8ED/ARR-2026-25FMRJJ08A85W8ED-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-25FMRJJ08A85W8ED` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

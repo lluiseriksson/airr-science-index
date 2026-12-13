@@ -1,12 +1,12 @@
 # Exact Non-Perturbative Bounds for SU(N) Lattice QCD at Non-Zero Isospin Chemical Potential: Silver-Blaze Stability, Pion-Condensation Exclusion, and Bakry-Emery Susceptibility Controls
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5XWN679QGQ8M6BWN/](https://airr.science/papers/ARR-2026-5XWN679QGQ8M6BWN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5XWN679QGQ8M6BWN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5XWN679QGQ8M6BWN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5XWN679QGQ8M6BWN/ARR-2026-5XWN679QGQ8M6BWN-v1.pdf](https://airr.science/papers/ARR-2026-5XWN679QGQ8M6BWN/ARR-2026-5XWN679QGQ8M6BWN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5XWN679QGQ8M6BWN` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** isospin chemical potential, lattice QCD, Silver-Blaze transition, pion condensation exclusion, staggered fermions, Bakry-Emery curvature, isospin susceptibility, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24665503](https://doi.org/10.5281/zenodo.24665503) · **ARK:** [ark:/77985/a1arr20265xwn679qgq8m6bwn.v1](https://n2t.net/ark:/77985/a1arr20265xwn679qgq8m6bwn.v1)
 
 ## How to Cite

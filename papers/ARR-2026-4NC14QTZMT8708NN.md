@@ -1,7 +1,7 @@
 # A complete one-state error–delay law for asymmetric three-node routing
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4NC14QTZMT8708NN/](https://airr.science/papers/ARR-2026-4NC14QTZMT8708NN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4NC14QTZMT8708NN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4NC14QTZMT8708NN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4NC14QTZMT8708NN/ARR-2026-4NC14QTZMT8708NN-v1.pdf](https://airr.science/papers/ARR-2026-4NC14QTZMT8708NN/ARR-2026-4NC14QTZMT8708NN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4NC14QTZMT8708NN` (`v1`) · **Date:** `2026-09-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Approximation theory, Systems and control, Operator theory

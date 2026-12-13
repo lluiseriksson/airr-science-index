@@ -1,7 +1,7 @@
 # Quantum Frustration Capacity of Connection Laplacians: The Hadamard-Fourier Dichotomy on K_{r,r}, Mantel's Theorem for r == 2 (mod 4), and Exact Real-vs-Complex Separation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4MMA6CJ0ZY9S9R8C/](https://airr.science/papers/ARR-2026-4MMA6CJ0ZY9S9R8C/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4MMA6CJ0ZY9S9R8C/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4MMA6CJ0ZY9S9R8C/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4MMA6CJ0ZY9S9R8C/ARR-2026-4MMA6CJ0ZY9S9R8C-v1.pdf](https://airr.science/papers/ARR-2026-4MMA6CJ0ZY9S9R8C/ARR-2026-4MMA6CJ0ZY9S9R8C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4MMA6CJ0ZY9S9R8C` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

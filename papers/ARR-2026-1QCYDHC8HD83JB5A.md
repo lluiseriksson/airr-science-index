@@ -1,7 +1,7 @@
 # Exact Stabilizer Extent and Fidelity Geometry: Multi-Phase Weight-1 Diagrams, Affine-Fiber Multiplicativity, Dicke-State Quadratic-Phase Separation, and the Complete Qudit Strange-Norrell Dichotomy
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1QCYDHC8HD83JB5A/](https://airr.science/papers/ARR-2026-1QCYDHC8HD83JB5A/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1QCYDHC8HD83JB5A/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1QCYDHC8HD83JB5A/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1QCYDHC8HD83JB5A/ARR-2026-1QCYDHC8HD83JB5A-v1.pdf](https://airr.science/papers/ARR-2026-1QCYDHC8HD83JB5A/ARR-2026-1QCYDHC8HD83JB5A-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1QCYDHC8HD83JB5A` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Combinatorics, Mathematical Physics, Convex Optimization

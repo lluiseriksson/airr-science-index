@@ -1,7 +1,7 @@
 # Temporal adjoints and injectivity lengths in stationary quantum processes
 
 - **Canonical Archive Page:** [https://airr.science/notes/ARR-2026-5BWNCWFTY79W79RF/](https://airr.science/notes/ARR-2026-5BWNCWFTY79W79RF/)
-- **Free Canonical PDF:** [https://airr.science/notes/ARR-2026-5BWNCWFTY79W79RF/versions/v2/paper.pdf](https://airr.science/notes/ARR-2026-5BWNCWFTY79W79RF/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/notes/ARR-2026-5BWNCWFTY79W79RF/ARR-2026-5BWNCWFTY79W79RF-v2.pdf](https://airr.science/notes/ARR-2026-5BWNCWFTY79W79RF/ARR-2026-5BWNCWFTY79W79RF-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5BWNCWFTY79W79RF` (`v2`) · **Date:** `2026-10-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics

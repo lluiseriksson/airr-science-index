@@ -1,7 +1,7 @@
 # Exact k-String Tension Enclosures, Z_N-Graded Homological Weight Floors, Antisymmetric-Symmetric Binding Dichotomy, and Constructive Strong-Coupling Exclusion of Casimir and Sine-Law Scaling in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/](https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/ARR-2026-2EV2GBS5C88TBS0C-v1.pdf](https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/ARR-2026-2EV2GBS5C88TBS0C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2EV2GBS5C88TBS0C` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,17 +1,17 @@
 # What can a platform-wide AI rollout establish about sales?
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/](https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/ARR-2026-474VYSW8PV9D0B1T-v1.pdf](https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/ARR-2026-474VYSW8PV9D0B1T-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-474VYSW8PV9D0B1T` (`v1`) · **Date:** `2026-11-20` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Econometrics
 - **Keywords:** platform AI, sales, difference-in-differences, historical controls
 - **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026474vysw8pv9d0b1t.v1](https://n2t.net/ark:/77985/a1arr2026474vysw8pv9d0b1t.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658551](https://doi.org/10.5281/zenodo.24658551) · **ARK:** [ark:/77985/a1arr2026474vysw8pv9d0b1t.v1](https://n2t.net/ark:/77985/a1arr2026474vysw8pv9d0b1t.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). What can a platform-wide AI rollout establish about sales?. AIRR.SCIENCE, ARR-2026-474VYSW8PV9D0B1T (v1). https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/
+> Lluis Eriksson (2026). What can a platform-wide AI rollout establish about sales?. AIRR.SCIENCE, ARR-2026-474VYSW8PV9D0B1T (v1). https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/ https://doi.org/10.5281/zenodo.24658551
 
 ```bibtex
 @article{arr_2026_474vysw8pv9d0b1t,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-474VYSW8PV9D0B1T (v1)},
   url     = {https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/},
+  doi     = {10.5281/zenodo.24658551},
 }
 ```
 

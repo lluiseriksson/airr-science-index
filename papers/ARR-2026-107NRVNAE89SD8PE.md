@@ -1,7 +1,7 @@
 # Oriented and Symmetric Product-Free Sets in Finite Groups: Exact Third-Order Rigidity, Burnside Collapse, Generalized Dihedral/Dicyclic Separation, and Benchmark Density Families
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-107NRVNAE89SD8PE/](https://airr.science/papers/ARR-2026-107NRVNAE89SD8PE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-107NRVNAE89SD8PE/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-107NRVNAE89SD8PE/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-107NRVNAE89SD8PE/ARR-2026-107NRVNAE89SD8PE-v2.pdf](https://airr.science/papers/ARR-2026-107NRVNAE89SD8PE/ARR-2026-107NRVNAE89SD8PE-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-107NRVNAE89SD8PE` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

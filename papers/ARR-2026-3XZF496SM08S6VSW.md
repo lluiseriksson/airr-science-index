@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/ARR-2026-3XZF496SM08S6VSW-v1.pdf](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/ARR-2026-3XZF496SM08S6VSW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3XZF496SM08S6VSW` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** axial U(1)_A anomaly, chiral symmetry restoration, finite-temperature lattice QCD, Matsubara frequency, Z_3 center symmetry, Weyl character integration, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263xzf496sm08s6vsw.v1](https://n2t.net/ark:/77985/a1arr20263xzf496sm08s6vsw.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731482](https://doi.org/10.5281/zenodo.24731482) · **ARK:** [ark:/77985/a1arr20263xzf496sm08s6vsw.v1](https://n2t.net/ark:/77985/a1arr20263xzf496sm08s6vsw.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-3XZF496SM08S6VSW (v1). https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-3XZF496SM08S6VSW (v1). https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/ https://doi.org/10.5281/zenodo.24731482
 
 ```bibtex
 @article{arr_2026_3xzf496sm08s6vsw,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3XZF496SM08S6VSW (v1)},
   url     = {https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/},
+  doi     = {10.5281/zenodo.24731482},
 }
 ```
 

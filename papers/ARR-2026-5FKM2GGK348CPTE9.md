@@ -1,7 +1,7 @@
 # Circular-Convolution Kernel Representations, Sharp Total-Positivity Phase Transitions (beta_M* = 3/2, beta_K* = 6), and Complete Wronskian Monotonicity Theory for Antisymmetrized Modified-Bessel Sine Sums
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/](https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/versions/v4/paper.pdf](https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/versions/v4/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/ARR-2026-5FKM2GGK348CPTE9-v4.pdf](https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/ARR-2026-5FKM2GGK348CPTE9-v4.pdf)
 - **AIRR Identifier:** `ARR-2026-5FKM2GGK348CPTE9` (`v4`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematical analysis, Fourier analysis, Formalized mathematics

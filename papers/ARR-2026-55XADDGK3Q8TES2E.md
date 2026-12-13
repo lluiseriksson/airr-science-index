@@ -1,7 +1,7 @@
 # Relativizable Lean 4 Mechanization of Input-Oblivious Unambiguous Hierarchies: Witness-Length Collapses, Exact Loose-Tower Round Tightness, Guardedness Boundaries, and Oracle Separations
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/](https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/ARR-2026-55XADDGK3Q8TES2E-v2.pdf](https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/ARR-2026-55XADDGK3Q8TES2E-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-55XADDGK3Q8TES2E` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics

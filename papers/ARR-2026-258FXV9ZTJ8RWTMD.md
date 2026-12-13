@@ -1,7 +1,7 @@
 # Universal All-k-Link O(g^4) Commutator Equivalence, Exact All-SU(N) Two-Loop Tree-Gauge Duality on K_4, and Fricke-Vogt Spectral Gaps on the Four-Dimensional 16-Cell
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/](https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/ARR-2026-258FXV9ZTJ8RWTMD-v1.pdf](https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/ARR-2026-258FXV9ZTJ8RWTMD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-258FXV9ZTJ8RWTMD` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

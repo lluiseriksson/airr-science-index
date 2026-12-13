@@ -1,17 +1,17 @@
 # Exact Boundary-Dressed Transfer Bridges, Parity-Dependent Denominator Obstructions, and Constructive Schur-Harnack Contraction for the Spatial Z2 Lattice Slice
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/](https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/ARR-2026-2TTA0WSQBT89X964-v2.pdf](https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/ARR-2026-2TTA0WSQBT89X964-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2TTA0WSQBT89X964` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics, Statistical Mechanics, Formalized Mathematics
 - **Keywords:** transfer matrix, Gibbs measure, boundary dressing, spectral gap, Schur test, Doeblin minorization, Z2 Ising slice, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 7.37/10 (7★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262tta0wsqbt89x964.v2](https://n2t.net/ark:/77985/a1arr20262tta0wsqbt89x964.v2)
+- **DataCite DOI:** [10.5281/zenodo.24928390](https://doi.org/10.5281/zenodo.24928390) · **ARK:** [ark:/77985/a1arr20262tta0wsqbt89x964.v2](https://n2t.net/ark:/77985/a1arr20262tta0wsqbt89x964.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Boundary-Dressed Transfer Bridges, Parity-Dependent Denominator Obstructions, and Constructive Schur-Harnack Contraction for the Spatial Z2 Lattice Slice. AIRR.SCIENCE, ARR-2026-2TTA0WSQBT89X964 (v2). https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/
+> Lluis Eriksson (2026). Exact Boundary-Dressed Transfer Bridges, Parity-Dependent Denominator Obstructions, and Constructive Schur-Harnack Contraction for the Spatial Z2 Lattice Slice. AIRR.SCIENCE, ARR-2026-2TTA0WSQBT89X964 (v2). https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/ https://doi.org/10.5281/zenodo.24928390
 
 ```bibtex
 @article{arr_2026_2tta0wsqbt89x964,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2TTA0WSQBT89X964 (v2)},
   url     = {https://airr.science/papers/ARR-2026-2TTA0WSQBT89X964/},
+  doi     = {10.5281/zenodo.24928390},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Universal Line-Graph Adjacency Smith Normal Forms: Odd-Prime Sylvester Duality with Q(G) - 2 I_N, Exact F2-Rank Parity Law, Triangular and Rook Graph Classifications, and Period-3 Cyclotomic Wheel Line-Graph Laws
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7J8Y4Q5ZDH9S2VC6/](https://airr.science/papers/ARR-2026-7J8Y4Q5ZDH9S2VC6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7J8Y4Q5ZDH9S2VC6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7J8Y4Q5ZDH9S2VC6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7J8Y4Q5ZDH9S2VC6/ARR-2026-7J8Y4Q5ZDH9S2VC6-v1.pdf](https://airr.science/papers/ARR-2026-7J8Y4Q5ZDH9S2VC6/ARR-2026-7J8Y4Q5ZDH9S2VC6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7J8Y4Q5ZDH9S2VC6` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # Exact Stabilization by Additive GKLS Control Is Impossible at a Leaky Boundary: Order-Optimal Accuracy-Rate Bounds and a Conditional Secular-Davies SSH Control Horizon
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4GJP1XS78A95XS6H/](https://airr.science/papers/ARR-2026-4GJP1XS78A95XS6H/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4GJP1XS78A95XS6H/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4GJP1XS78A95XS6H/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4GJP1XS78A95XS6H/ARR-2026-4GJP1XS78A95XS6H-v2.pdf](https://airr.science/papers/ARR-2026-4GJP1XS78A95XS6H/ARR-2026-4GJP1XS78A95XS6H-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4GJP1XS78A95XS6H` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics

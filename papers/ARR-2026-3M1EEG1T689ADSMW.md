@@ -1,7 +1,7 @@
 # The Exact Four-Level Inverse Commutator Cost: Horn-Littlewood-Richardson Facets, Rank Transitions, Dimension-Five Non-Lidskii Obstruction, and Sharp Loop Synthesis
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3M1EEG1T689ADSMW/](https://airr.science/papers/ARR-2026-3M1EEG1T689ADSMW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3M1EEG1T689ADSMW/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-3M1EEG1T689ADSMW/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3M1EEG1T689ADSMW/ARR-2026-3M1EEG1T689ADSMW-v2.pdf](https://airr.science/papers/ARR-2026-3M1EEG1T689ADSMW/ARR-2026-3M1EEG1T689ADSMW-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-3M1EEG1T689ADSMW` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics, Mathematical Physics

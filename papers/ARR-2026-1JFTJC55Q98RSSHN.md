@@ -1,7 +1,7 @@
 # Exact All-Coupling Non-Perturbative Bounds for SU(2) and SU(N) Lattice Yang-Mills Theory with Heat-Kernel (Menotti-Onofri) and Manton Geodesic Actions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1JFTJC55Q98RSSHN/](https://airr.science/papers/ARR-2026-1JFTJC55Q98RSSHN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1JFTJC55Q98RSSHN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1JFTJC55Q98RSSHN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1JFTJC55Q98RSSHN/ARR-2026-1JFTJC55Q98RSSHN-v1.pdf](https://airr.science/papers/ARR-2026-1JFTJC55Q98RSSHN/ARR-2026-1JFTJC55Q98RSSHN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1JFTJC55Q98RSSHN` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

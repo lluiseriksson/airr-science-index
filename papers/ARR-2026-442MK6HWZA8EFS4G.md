@@ -1,7 +1,7 @@
 # Single-Coset Z_{q^2} Anomaly Classification, Formalized Half-Square Cyclic Bounds, Coordinate-Lifting Davenport Families, and Exact Olson Constants for All Abelian Groups of Order |G| <= 36
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-442MK6HWZA8EFS4G/](https://airr.science/papers/ARR-2026-442MK6HWZA8EFS4G/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-442MK6HWZA8EFS4G/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-442MK6HWZA8EFS4G/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-442MK6HWZA8EFS4G/ARR-2026-442MK6HWZA8EFS4G-v2.pdf](https://airr.science/papers/ARR-2026-442MK6HWZA8EFS4G/ARR-2026-442MK6HWZA8EFS4G-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-442MK6HWZA8EFS4G` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

@@ -1,17 +1,17 @@
 # Sharp Onset and Unbounded Growth of Norm-Optimal Self-Commutator Rank
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/](https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/ARR-2026-5QQF95VHTC9GABH8-v1.pdf](https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/ARR-2026-5QQF95VHTC9GABH8-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5QQF95VHTC9GABH8` (`v1`) · **Date:** `2026-08-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Operator theory, Algebraic combinatorics
 - **Keywords:** self-commutator, inverse commutator, Hilbert--Schmidt norm, minimum rank, Horn inequalities, hive polytope, Farkas certificate, coarse-graining
 - **AIRR-RATING-1.4 Screening:** 4.19/10 (4★, n=5 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265qqf95vhtc9gabh8.v1](https://n2t.net/ark:/77985/a1arr20265qqf95vhtc9gabh8.v1)
+- **DataCite DOI:** [10.5281/zenodo.24648072](https://doi.org/10.5281/zenodo.24648072) · **ARK:** [ark:/77985/a1arr20265qqf95vhtc9gabh8.v1](https://n2t.net/ark:/77985/a1arr20265qqf95vhtc9gabh8.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharp Onset and Unbounded Growth of Norm-Optimal Self-Commutator Rank. AIRR.SCIENCE, ARR-2026-5QQF95VHTC9GABH8 (v1). https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/
+> Lluis Eriksson (2026). Sharp Onset and Unbounded Growth of Norm-Optimal Self-Commutator Rank. AIRR.SCIENCE, ARR-2026-5QQF95VHTC9GABH8 (v1). https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/ https://doi.org/10.5281/zenodo.24648072
 
 ```bibtex
 @article{arr_2026_5qqf95vhtc9gabh8,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5QQF95VHTC9GABH8 (v1)},
   url     = {https://airr.science/papers/ARR-2026-5QQF95VHTC9GABH8/},
+  doi     = {10.5281/zenodo.24648072},
 }
 ```
 

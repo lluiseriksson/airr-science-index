@@ -1,7 +1,7 @@
 # Exact Distance Spectrum, 3-Column Closed-Form Inverse, Pell-Lucas Lifting Invariance, and Smith Normal Form Laws of Twisted Torus Double-Loop Circulants T(q, m)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5FZEKVPNNE84ERQW/](https://airr.science/papers/ARR-2026-5FZEKVPNNE84ERQW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5FZEKVPNNE84ERQW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5FZEKVPNNE84ERQW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5FZEKVPNNE84ERQW/ARR-2026-5FZEKVPNNE84ERQW-v1.pdf](https://airr.science/papers/ARR-2026-5FZEKVPNNE84ERQW/ARR-2026-5FZEKVPNNE84ERQW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5FZEKVPNNE84ERQW` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

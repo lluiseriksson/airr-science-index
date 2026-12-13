@@ -1,7 +1,7 @@
 # The Vorticity-Immune Subspace, Kirchhoff Circulation Rank, and Exact Topological Obstructions to Non-Reversible Acceleration of Finite Markov Chains
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3M3D0JXMHQ8TCRPK/](https://airr.science/papers/ARR-2026-3M3D0JXMHQ8TCRPK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3M3D0JXMHQ8TCRPK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3M3D0JXMHQ8TCRPK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3M3D0JXMHQ8TCRPK/ARR-2026-3M3D0JXMHQ8TCRPK-v1.pdf](https://airr.science/papers/ARR-2026-3M3D0JXMHQ8TCRPK/ARR-2026-3M3D0JXMHQ8TCRPK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3M3D0JXMHQ8TCRPK` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

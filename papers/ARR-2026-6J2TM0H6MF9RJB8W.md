@@ -1,7 +1,7 @@
 # Classification of Skew-Zero-Forcing Realizable Projective Geometries PG(n, q), Self-Contained Proof of the U_{2,q} Theorem, and Affine Geometry Realizability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/](https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/ARR-2026-6J2TM0H6MF9RJB8W-v2.pdf](https://airr.science/papers/ARR-2026-6J2TM0H6MF9RJB8W/ARR-2026-6J2TM0H6MF9RJB8W-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-6J2TM0H6MF9RJB8W` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

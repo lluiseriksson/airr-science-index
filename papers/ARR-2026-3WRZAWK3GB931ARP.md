@@ -1,17 +1,17 @@
 # Exact Universal Spectral Spread 1/2 for Diameter-2 Graphs, Spectral Concentration Circles, and Ky Fan Partial-Sum Laws for the Normalized Distance Laplacian
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/](https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/ARR-2026-3WRZAWK3GB931ARP-v1.pdf](https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/ARR-2026-3WRZAWK3GB931ARP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3WRZAWK3GB931ARP` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** normalized distance Laplacian, spectral spread, diameter-2 graphs, spectral concentration circle, Ky Fan partial sums, symplectic polar graphs, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.10/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263wrzawk3gb931arp.v1](https://n2t.net/ark:/77985/a1arr20263wrzawk3gb931arp.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731652](https://doi.org/10.5281/zenodo.24731652) · **ARK:** [ark:/77985/a1arr20263wrzawk3gb931arp.v1](https://n2t.net/ark:/77985/a1arr20263wrzawk3gb931arp.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Universal Spectral Spread 1/2 for Diameter-2 Graphs, Spectral Concentration Circles, and Ky Fan Partial-Sum Laws for the Normalized Distance Laplacian. AIRR.SCIENCE, ARR-2026-3WRZAWK3GB931ARP (v1). https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/
+> Lluis Eriksson (2026). Exact Universal Spectral Spread 1/2 for Diameter-2 Graphs, Spectral Concentration Circles, and Ky Fan Partial-Sum Laws for the Normalized Distance Laplacian. AIRR.SCIENCE, ARR-2026-3WRZAWK3GB931ARP (v1). https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/ https://doi.org/10.5281/zenodo.24731652
 
 ```bibtex
 @article{arr_2026_3wrzawk3gb931arp,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3WRZAWK3GB931ARP (v1)},
   url     = {https://airr.science/papers/ARR-2026-3WRZAWK3GB931ARP/},
+  doi     = {10.5281/zenodo.24731652},
 }
 ```
 

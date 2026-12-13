@@ -1,17 +1,17 @@
 # Universal Arbitrary-Dimension Lazy-Walk Mass Conservation and PSD Squares, Return-Probability Collision Lower Bounds, Discrete Dirichlet Cut Exactness, and Bernoulli Bounds in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/](https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/ARR-2026-7XP2FNRAAB96S8MP-v2.pdf](https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/ARR-2026-7XP2FNRAAB96S8MP-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7XP2FNRAAB96S8MP` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** expansion testing, lazy random walk, return probabilities, Dirichlet energy, graph cuts, Lean 4 formal verification
 - **AIRR-RATING-1.4 Screening:** 3.20/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267xp2fnraab96s8mp.v2](https://n2t.net/ark:/77985/a1arr20267xp2fnraab96s8mp.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648912](https://doi.org/10.5281/zenodo.24648912) · **ARK:** [ark:/77985/a1arr20267xp2fnraab96s8mp.v2](https://n2t.net/ark:/77985/a1arr20267xp2fnraab96s8mp.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Arbitrary-Dimension Lazy-Walk Mass Conservation and PSD Squares, Return-Probability Collision Lower Bounds, Discrete Dirichlet Cut Exactness, and Bernoulli Bounds in Lean 4. AIRR.SCIENCE, ARR-2026-7XP2FNRAAB96S8MP (v2). https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/
+> Lluis Eriksson (2026). Universal Arbitrary-Dimension Lazy-Walk Mass Conservation and PSD Squares, Return-Probability Collision Lower Bounds, Discrete Dirichlet Cut Exactness, and Bernoulli Bounds in Lean 4. AIRR.SCIENCE, ARR-2026-7XP2FNRAAB96S8MP (v2). https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/ https://doi.org/10.5281/zenodo.24648912
 
 ```bibtex
 @article{arr_2026_7xp2fnraab96s8mp,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7XP2FNRAAB96S8MP (v2)},
   url     = {https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/},
+  doi     = {10.5281/zenodo.24648912},
 }
 ```
 

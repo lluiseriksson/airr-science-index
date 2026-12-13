@@ -1,17 +1,17 @@
 # Complete Determination of the Proportional Choice Number of K_{2,m} via Odd-k Universal-Parity Alternating Shifts
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/](https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/ARR-2026-5CHB287HSE8VCSWD-v1.pdf](https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/ARR-2026-5CHB287HSE8VCSWD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5CHB287HSE8VCSWD` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** proportional choosability, complete bipartite graphs, equitable list coloring, alternating shifts, parity obstruction, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.32/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265chb287hse8vcswd.v1](https://n2t.net/ark:/77985/a1arr20265chb287hse8vcswd.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731687](https://doi.org/10.5281/zenodo.24731687) · **ARK:** [ark:/77985/a1arr20265chb287hse8vcswd.v1](https://n2t.net/ark:/77985/a1arr20265chb287hse8vcswd.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Complete Determination of the Proportional Choice Number of K_{2,m} via Odd-k Universal-Parity Alternating Shifts. AIRR.SCIENCE, ARR-2026-5CHB287HSE8VCSWD (v1). https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/
+> Lluis Eriksson (2026). Complete Determination of the Proportional Choice Number of K_{2,m} via Odd-k Universal-Parity Alternating Shifts. AIRR.SCIENCE, ARR-2026-5CHB287HSE8VCSWD (v1). https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/ https://doi.org/10.5281/zenodo.24731687
 
 ```bibtex
 @article{arr_2026_5chb287hse8vcswd,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5CHB287HSE8VCSWD (v1)},
   url     = {https://airr.science/papers/ARR-2026-5CHB287HSE8VCSWD/},
+  doi     = {10.5281/zenodo.24731687},
 }
 ```
 

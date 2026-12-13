@@ -1,7 +1,7 @@
 # Exact Sharp Thresholds, Piecewise-Algebraic Squaring Laws, and Machine-Checked Thermodynamic Mass-Gap Certificates for the Reflection-Positive Purity Bootstrap
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5WBVP6JNVD8AESDD/](https://airr.science/papers/ARR-2026-5WBVP6JNVD8AESDD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5WBVP6JNVD8AESDD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5WBVP6JNVD8AESDD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5WBVP6JNVD8AESDD/ARR-2026-5WBVP6JNVD8AESDD-v1.pdf](https://airr.science/papers/ARR-2026-5WBVP6JNVD8AESDD/ARR-2026-5WBVP6JNVD8AESDD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5WBVP6JNVD8AESDD` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics

@@ -1,7 +1,7 @@
 # Sharp inertia ceilings and optimal stability for inverse self-commutators
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-24M24KDPZK8HDBQ9/](https://airr.science/papers/ARR-2026-24M24KDPZK8HDBQ9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-24M24KDPZK8HDBQ9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-24M24KDPZK8HDBQ9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-24M24KDPZK8HDBQ9/ARR-2026-24M24KDPZK8HDBQ9-v1.pdf](https://airr.science/papers/ARR-2026-24M24KDPZK8HDBQ9/ARR-2026-24M24KDPZK8HDBQ9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-24M24KDPZK8HDBQ9` (`v1`) · **Date:** `2026-09-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Operator theory, Exact computational mathematics

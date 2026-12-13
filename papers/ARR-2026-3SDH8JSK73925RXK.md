@@ -1,7 +1,7 @@
 # Reflection Positivity and Exact Gap Certificates from Forgotten Quantum Order
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/](https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/ARR-2026-3SDH8JSK73925RXK-v2.pdf](https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/ARR-2026-3SDH8JSK73925RXK-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-3SDH8JSK73925RXK` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics, Mathematical Physics

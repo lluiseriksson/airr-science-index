@@ -1,7 +1,7 @@
 # Holomorphic Strip-Amplification Cascades and Multi-Step Linearized Telescoping for Balaban Renormalization-Group Fixed Points Beyond the Single-Step Banach Barrier
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7AWPF1AS2H9CFADE/](https://airr.science/papers/ARR-2026-7AWPF1AS2H9CFADE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7AWPF1AS2H9CFADE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7AWPF1AS2H9CFADE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7AWPF1AS2H9CFADE/ARR-2026-7AWPF1AS2H9CFADE-v1.pdf](https://airr.science/papers/ARR-2026-7AWPF1AS2H9CFADE/ARR-2026-7AWPF1AS2H9CFADE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7AWPF1AS2H9CFADE` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # All-Field Morse--Bott Stability at Critical Homogeneous Orbits: Half-Grassmann No-Spinodal Rigidity and Exact Jacobi Metastability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6F8XRSBM0J9Q2R2B/](https://airr.science/papers/ARR-2026-6F8XRSBM0J9Q2R2B/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6F8XRSBM0J9Q2R2B/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6F8XRSBM0J9Q2R2B/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6F8XRSBM0J9Q2R2B/ARR-2026-6F8XRSBM0J9Q2R2B-v1.pdf](https://airr.science/papers/ARR-2026-6F8XRSBM0J9Q2R2B/ARR-2026-6F8XRSBM0J9Q2R2B-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6F8XRSBM0J9Q2R2B` (`v1`) · **Date:** `2026-08-15` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Harmonic analysis, Random matrix theory, Differential geometry

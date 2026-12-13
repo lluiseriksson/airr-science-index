@@ -1,7 +1,7 @@
 # Universal Non-Abelian Operator Plaquette Formula, Sum-of-Squares Floor 2-d, Cocycle Rigidity of Z2 Frustration Graphs, and Macroscopic Clifford Half-Flux Curvature Separation on Hypercubes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-73AH3V0WVK8A0RXJ/](https://airr.science/papers/ARR-2026-73AH3V0WVK8A0RXJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-73AH3V0WVK8A0RXJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-73AH3V0WVK8A0RXJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-73AH3V0WVK8A0RXJ/ARR-2026-73AH3V0WVK8A0RXJ-v1.pdf](https://airr.science/papers/ARR-2026-73AH3V0WVK8A0RXJ/ARR-2026-73AH3V0WVK8A0RXJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-73AH3V0WVK8A0RXJ` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Differential Geometry, Combinatorics

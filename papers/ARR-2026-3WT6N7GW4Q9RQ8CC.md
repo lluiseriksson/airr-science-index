@@ -1,7 +1,7 @@
 # Universal Wilson Laplacian L^2 Theorem, Audited SU(4) Determinant Moments, and Zero-Seed W_{v16} Mass Gaps for Four-Dimensional D_4 SU(4)--SU(6) Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/](https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/ARR-2026-3WT6N7GW4Q9RQ8CC-v1.pdf](https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/ARR-2026-3WT6N7GW4Q9RQ8CC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3WT6N7GW4Q9RQ8CC` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

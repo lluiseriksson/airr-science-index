@@ -1,17 +1,17 @@
 # All-Orders Bernoulli Cumulant Vanishing in Exterior-Power Gauge Actions, Critical-Dimension d = 4 Hypercube BCH Obstructions, and Uniform Multiscale Continuum Drift Products
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/](https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/ARR-2026-2XZJA3WYN986VT30-v1.pdf](https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/ARR-2026-2XZJA3WYN986VT30-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2XZJA3WYN986VT30` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, Bernoulli cumulant vanishing, hypercube BCH obstruction, multiscale RG drift product, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.60/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262xzja3wyn986vt30.v1](https://n2t.net/ark:/77985/a1arr20262xzja3wyn986vt30.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731465](https://doi.org/10.5281/zenodo.24731465) · **ARK:** [ark:/77985/a1arr20262xzja3wyn986vt30.v1](https://n2t.net/ark:/77985/a1arr20262xzja3wyn986vt30.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). All-Orders Bernoulli Cumulant Vanishing in Exterior-Power Gauge Actions, Critical-Dimension d = 4 Hypercube BCH Obstructions, and Uniform Multiscale Continuum Drift Products. AIRR.SCIENCE, ARR-2026-2XZJA3WYN986VT30 (v1). https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/
+> Lluis Eriksson (2026). All-Orders Bernoulli Cumulant Vanishing in Exterior-Power Gauge Actions, Critical-Dimension d = 4 Hypercube BCH Obstructions, and Uniform Multiscale Continuum Drift Products. AIRR.SCIENCE, ARR-2026-2XZJA3WYN986VT30 (v1). https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/ https://doi.org/10.5281/zenodo.24731465
 
 ```bibtex
 @article{arr_2026_2xzja3wyn986vt30,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2XZJA3WYN986VT30 (v1)},
   url     = {https://airr.science/papers/ARR-2026-2XZJA3WYN986VT30/},
+  doi     = {10.5281/zenodo.24731465},
 }
 ```
 

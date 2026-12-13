@@ -1,7 +1,7 @@
 # Exact All-Coupling SU(N) Lattice Yang-Mills Theory on General 2-Dimensional CW Complexes, Genus-g Riemann Surfaces, and Diluted Lattices: Witten Zeta Limits, Face-Coloring Enclosures, and Graph-Degree Bakry-Emery Curvature
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2TKA2BWQYZ928B6F/](https://airr.science/papers/ARR-2026-2TKA2BWQYZ928B6F/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2TKA2BWQYZ928B6F/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2TKA2BWQYZ928B6F/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2TKA2BWQYZ928B6F/ARR-2026-2TKA2BWQYZ928B6F-v1.pdf](https://airr.science/papers/ARR-2026-2TKA2BWQYZ928B6F/ARR-2026-2TKA2BWQYZ928B6F-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2TKA2BWQYZ928B6F` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

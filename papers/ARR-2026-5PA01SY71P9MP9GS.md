@@ -1,7 +1,7 @@
 # Exact Universal Rational Cancellation Law for the Infinite-Volume Four-Dimensional D_4 O(a^2)-Improved Symanzik Cubic Derivative Tensor D^3 S_lambda|_{U=I} across All SU(N) Gauge Groups
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5PA01SY71P9MP9GS/](https://airr.science/papers/ARR-2026-5PA01SY71P9MP9GS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5PA01SY71P9MP9GS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5PA01SY71P9MP9GS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5PA01SY71P9MP9GS/ARR-2026-5PA01SY71P9MP9GS-v1.pdf](https://airr.science/papers/ARR-2026-5PA01SY71P9MP9GS/ARR-2026-5PA01SY71P9MP9GS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5PA01SY71P9MP9GS` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

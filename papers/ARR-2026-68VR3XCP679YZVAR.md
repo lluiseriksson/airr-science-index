@@ -1,17 +1,17 @@
 # Universal Unambiguous-Witness Closure, Exact Binary-Search Lex-Max Interval Halving, Single-Query Promise Soundness, and Tally-Encoding Injectivity in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/](https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/ARR-2026-68VR3XCP679YZVAR-v2.pdf](https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/ARR-2026-68VR3XCP679YZVAR-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-68VR3XCP679YZVAR` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Computer and information sciences
 - **AIRR-RATING-1.4 Screening:** 3.40/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202668vr3xcp679yzvar.v2](https://n2t.net/ark:/77985/a1arr202668vr3xcp679yzvar.v2)
+- **DataCite DOI:** [10.5281/zenodo.24646501](https://doi.org/10.5281/zenodo.24646501) · **ARK:** [ark:/77985/a1arr202668vr3xcp679yzvar.v2](https://n2t.net/ark:/77985/a1arr202668vr3xcp679yzvar.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Unambiguous-Witness Closure, Exact Binary-Search Lex-Max Interval Halving, Single-Query Promise Soundness, and Tally-Encoding Injectivity in Lean 4. AIRR.SCIENCE, ARR-2026-68VR3XCP679YZVAR (v2). https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/
+> Lluis Eriksson (2026). Universal Unambiguous-Witness Closure, Exact Binary-Search Lex-Max Interval Halving, Single-Query Promise Soundness, and Tally-Encoding Injectivity in Lean 4. AIRR.SCIENCE, ARR-2026-68VR3XCP679YZVAR (v2). https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/ https://doi.org/10.5281/zenodo.24646501
 
 ```bibtex
 @article{arr_2026_68vr3xcp679yzvar,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-68VR3XCP679YZVAR (v2)},
   url     = {https://airr.science/papers/ARR-2026-68VR3XCP679YZVAR/},
+  doi     = {10.5281/zenodo.24646501},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Universal Centrosymmetric Splitting of k-Path Distance Matrices D(P_n^k): Odd-k Skew Periodicity, Even-k Rank-1 Linear Factorization, Universal Odd-n Skew Constancy, and Complete Sector Classifications for P_n^3 and P_n^4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0FK4BW0Z539AMAWY/](https://airr.science/papers/ARR-2026-0FK4BW0Z539AMAWY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0FK4BW0Z539AMAWY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0FK4BW0Z539AMAWY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0FK4BW0Z539AMAWY/ARR-2026-0FK4BW0Z539AMAWY-v1.pdf](https://airr.science/papers/ARR-2026-0FK4BW0Z539AMAWY/ARR-2026-0FK4BW0Z539AMAWY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0FK4BW0Z539AMAWY` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

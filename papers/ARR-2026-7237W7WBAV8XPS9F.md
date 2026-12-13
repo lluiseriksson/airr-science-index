@@ -1,7 +1,7 @@
 # Gauge-Twisted SU(d) Quantum Max-Cut: Non-Abelian Loop-Gas Dominance in Qubits, Bipartite Anti-Diamagnetic Breakdown in Qudits, and Chiral Flux Rigidity on K_4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7237W7WBAV8XPS9F/](https://airr.science/papers/ARR-2026-7237W7WBAV8XPS9F/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7237W7WBAV8XPS9F/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7237W7WBAV8XPS9F/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7237W7WBAV8XPS9F/ARR-2026-7237W7WBAV8XPS9F-v1.pdf](https://airr.science/papers/ARR-2026-7237W7WBAV8XPS9F/ARR-2026-7237W7WBAV8XPS9F-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7237W7WBAV8XPS9F` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Information, Combinatorics, Spectral Graph Theory

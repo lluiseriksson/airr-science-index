@@ -1,12 +1,12 @@
 # Exact Non-Perturbative Bounds for SU(N) Lattice QCD in External Abelian Magnetic Fields: Diamagnetic Scalar Dominance, Exact 2D Magnetic Catalysis, and Bakry-Emery Susceptibility Controls
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/ARR-2026-18ZEE488K49KQREE-v1.pdf](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/ARR-2026-18ZEE488K49KQREE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-18ZEE488K49KQREE` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** magnetized lattice QCD, diamagnetic inequality, magnetic catalysis, Landen duality, staggered fermions, sinusoidal magnetic field, Bakry-Emery curvature, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.55/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.50/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24665511](https://doi.org/10.5281/zenodo.24665511) · **ARK:** [ark:/77985/a1arr202618zee488k49kqree.v1](https://n2t.net/ark:/77985/a1arr202618zee488k49kqree.v1)
 
 ## How to Cite

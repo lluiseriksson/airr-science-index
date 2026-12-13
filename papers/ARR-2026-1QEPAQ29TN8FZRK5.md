@@ -1,17 +1,17 @@
 # Removing the binary and ternary factors from cyclic Weyl rank uncertainty
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/](https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/ARR-2026-1QEPAQ29TN8FZRK5-v1.pdf](https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/ARR-2026-1QEPAQ29TN8FZRK5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1QEPAQ29TN8FZRK5` (`v1`) · **Date:** `2026-10-24` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Harmonic analysis, Quantum information
 - **Keywords:** cyclic Weyl operators, rank uncertainty, profile transfer, coefficient erasures
 - **AIRR-RATING-1.4 Screening:** 4.30/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261qepaq29tn8fzrk5.v1](https://n2t.net/ark:/77985/a1arr20261qepaq29tn8fzrk5.v1)
+- **DataCite DOI:** [10.5281/zenodo.24660069](https://doi.org/10.5281/zenodo.24660069) · **ARK:** [ark:/77985/a1arr20261qepaq29tn8fzrk5.v1](https://n2t.net/ark:/77985/a1arr20261qepaq29tn8fzrk5.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Removing the binary and ternary factors from cyclic Weyl rank uncertainty. AIRR.SCIENCE, ARR-2026-1QEPAQ29TN8FZRK5 (v1). https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/
+> Lluis Eriksson (2026). Removing the binary and ternary factors from cyclic Weyl rank uncertainty. AIRR.SCIENCE, ARR-2026-1QEPAQ29TN8FZRK5 (v1). https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/ https://doi.org/10.5281/zenodo.24660069
 
 ```bibtex
 @article{arr_2026_1qepaq29tn8fzrk5,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1QEPAQ29TN8FZRK5 (v1)},
   url     = {https://airr.science/papers/ARR-2026-1QEPAQ29TN8FZRK5/},
+  doi     = {10.5281/zenodo.24660069},
 }
 ```
 

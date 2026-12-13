@@ -1,0 +1,2466 @@
+# Stress Testing the Rate Inheritance Principle: Exact Strict-Secular Davies Envelopes, Bogoliubov 1/N Dilution, and Linearized Coherence Resource Horizons
+
+- **Canonical Archive Page:** [https://airr.science/papers/ARR-2025-1D8QJ84MY09CNBJ8/](https://airr.science/papers/ARR-2025-1D8QJ84MY09CNBJ8/)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2025-1D8QJ84MY09CNBJ8/ARR-2025-1D8QJ84MY09CNBJ8-v2.pdf](https://airr.science/papers/ARR-2025-1D8QJ84MY09CNBJ8/ARR-2025-1D8QJ84MY09CNBJ8-v2.pdf)
+- **AIRR Identifier:** `ARR-2025-1D8QJ84MY09CNBJ8` (`v2`) · **Date:** `2026-12-08` · **License:** `CC-BY-4.0`
+- **Authors:** Lluis Eriksson
+- **Subjects:** Quantum Physics
+- **Keywords:** Quantum Physics, Rate Inheritance Principle, Davies generator, KMS Dirichlet form, transverse-field Ising model, Bogoliubov quasiparticles, BKM metric, coherence maintenance, Lean 4
+- **AIRR-RATING-1.4 Screening:** 5.28/10 (5★, n=2 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20251d8qj84my09cnbj8.v2](https://n2t.net/ark:/77985/a1arr20251d8qj84my09cnbj8.v2)
+
+## How to Cite
+
+> Lluis Eriksson (2026). Stress Testing the Rate Inheritance Principle: Exact Strict-Secular Davies Envelopes, Bogoliubov 1/N Dilution, and Linearized Coherence Resource Horizons. AIRR.SCIENCE, ARR-2025-1D8QJ84MY09CNBJ8 (v2). https://airr.science/papers/ARR-2025-1D8QJ84MY09CNBJ8/
+
+```bibtex
+@article{arr_2025_1d8qj84my09cnbj8,
+  author  = {Lluis Eriksson},
+  title   = {{Stress Testing the Rate Inheritance Principle: Exact Strict-Secular Davies Envelopes, Bogoliubov 1/N Dilution, and Linearized Coherence Resource Horizons}},
+  journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
+  year    = {2026},
+  note    = {Identifier: ARR-2025-1D8QJ84MY09CNBJ8 (v2)},
+  url     = {https://airr.science/papers/ARR-2025-1D8QJ84MY09CNBJ8/},
+}
+```
+
+## Abstract
+
+In gapped quantum spin chains, static equal-time correlations cluster exponentially with distance. The Rate Inheritance Principle (RIP) asks whether dynamical decoherence rates induced by a strictly local thermal bath inherit the same geometric suppression. We present a self-contained analytical, numerical, and formally verified revision (Version 2) of ARR-2025-1D8QJ84MY09CNBJ8, resolving all mathematical, numerical, and self-containment gaps of Version 1 in the open transverse-field Ising chain (TFIM) weakly coupled at boundary site j_0 = 1 via S_1 in {sigma_1^x, sigma_1^z} to an Ohmic thermal bath. First, we write out the explicit finite-dimensional strict-secular (Delta_omega = 0) Davies generator L and prove exact Gibbs stationarity L(sigma) = 0, KMS-symmetry, the termwise-nonnegative weighted commutator Dirichlet identity E_sigma(O) = (1/2) sum_omega sqrt(gamma(omega) gamma(-omega)) ||[S(omega), O]||_{2,sigma}^2, and diagonal/off-diagonal additivity E_sigma(O) = E_sigma(Delta[O]) + E_sigma(O^off), contrasting this with a Finite-Delta_omega Coarse-Graining Defect Theorem (witnessed on an exact 3-level rational model and quantified on N = 6 TFIM) showing that merging distinct Bohr frequencies breaks L(sigma) = 0, KMS-symmetry, and [D^dagger, Delta] = 0. Second, we prove unconditional variational monotonicity of global-kernel-centered envelopes gap(L) <= kappa_perp^o(A_eps) <= kappa_perp^o(B_eps) <= kappa_perp^o(B_{eps+1}) <= kappa_sup^o(B_{eps+1}) <= kappa_sup^o(B_eps), refuting Version 1's non-monotonic Table 1 and diagnosing a 32-36x raw-floor deflation caused by uncentered identity overlap (1 not in B_eps). Third, we prove an exact Free-Fermion Bogoliubov 1/N Dilution Theorem valid for every chain length N >= 2: for S_1 = sigma_1^x, D^dagger_{sigma_1^x} decouples into N independent single-mode channels whose exact parity-resolved eigenbasis (with parity strings on spectator modes in the odd-fermion-parity sector) yields the complete spectrum Lambda(A, B) = (1/2) sum_{k in A} Gamma_k + sum_{q in B} Gamma_q, while an exact open-boundary standing-wave normalization identity proves Phi_{1k}^2 <= 2/N and Phi_{11}^2 = O(N^-3), establishing gap(L_{sigma_1^x}) = O(N^-3) and kappa_perp^o(A_eps; N) <= kappa_perp^o(B_eps; N) <= max_k Gamma_k < 2 gamma_max / N uniformly for all eps in {1,..., N-1}; for S_1 = sigma_1^z, fermion parity P = prod_i sigma_i^z lies in ker E_sigma, the omega = 0 amplitudes obey the exact l_1 sum rule sum_k |alpha_k| <= 2 forcing min_k (1/2) gamma(0) alpha_k^2 <= 2 gamma(0)/N^2, and exact so(2N) Bogoliubov-de Gennes evaluation up to N = 48 (matching full many-body ED to 10^-15 at N = 4, 5, 6) confirms Theta(N^-1) total and Theta(N^-2) pure-dephasing dilution. Fourth, we replace Version 1's flawed Proposition 8.4 with an explicit rational counterexample, a self-contained First-and-Second-Law proof of P_extra(rho) >= k_B T C_dot_loss(rho) incorporating the controller's Landauer entropy-export heat flux Q_dot_ctrl, and an exact Coherent-Subspace KMS-BKM Bridge governed by the perturbation's active Bohr bandwidth Delta_act(O), showing that 1/N dilution prevents an N-independent resource horizon for a single boundary bath. All 39 algebraic, standing-wave, parity-spectator, and counterexample theorems are machine-checked in standalone zero-Mathlib Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 native_decide, axioms strictly within [propext, Quot.sound]), cross-checked by an AST-audited zero-float SymPy suite (6 suites, 8/8 pytest -W error), and archived at https://github.com/lluiseriksson/rate-inheritance-davies-tfim-v2 (release v1.0.1).
+
+## Full Text
+
+AIRR.SCIENCE · ARR-2025-1D8QJ84MY09CNBJ8 v2 [Quantum Physics] 2026-12-08
+
+Stress Testing the Rate Inheritance Principle:
+Exact Strict-Secular Davies Envelopes, Bogoliubov 1/N
+Dilution,
+and Linearized Coherence Resource Horizons
+Lluis Eriksson
+Independent Researcher, Östersund, Sweden
+editor@airr.science
+
+December 8, 2026
+
+(Version 2; Record ARR-2025-1D8QJ84MY09CNBJ8)
+
+Abstract
+In gapped quantum spin chains, static equal-time correlations cluster exponentially
+with distance. The Rate Inheritance Principle (RIP) asks whether dynamical decoherence
+rates induced by a strictly local thermal bath inherit the same geometric suppression. We
+present a self-contained analytical, numerical, and formally verified revision (Version 2) of
+ARR-2025-1D8QJ84MY09CNBJ8, resolving all mathematical, numerical, and self-containment
+gaps of Version 1 in the open transverse-field Ising chain (TFIM) weakly coupled at boundary
+site j0 = 1 via S1 ∈ {σ1x , σ1z } to an Ohmic thermal bath. First, we write out the explicit
+finite-dimensional strict-secular (∆ω = 0) Davies generator L and prove exact Gibbs stationarity L(σ) = 0, KMS-symmetry,
+the termwise-nonnegative weighted commutator Dirichlet
+P p
+identity Eσ (O) = 12 ω γ(ω)γ(−ω) ∥[S(ω), O]∥22,σ , and diagonal/off-diagonal additivity
+Eσ (O) = Eσ (∆[O]) + Eσ (Ooff ), contrasting this with a Finite-∆ω Coarse-Graining Defect
+Theorem (witnessed on an exact 3-level rational model and quantified on N = 6 TFIM)
+showing that merging distinct Bohr frequencies breaks L(σ) = 0, KMS-symmetry, and
+[D† , ∆] = 0. Second, we prove unconditional variational monotonicity of global-kernel-centered
+envelopes gap(L) ≤ κ◦⊥ (Aϵ ) ≤ κ◦⊥ (Bϵ ) ≤ κ◦⊥ (Bϵ+1 ) ≤ κ◦sup (Bϵ+1 ) ≤ κ◦sup (Bϵ ), refuting
+Version 1’s non-monotonic Table 1 and diagnosing a 32–36× raw-floor deflation caused by
+uncentered identity overlap (1 ∈
+/ Bϵ ). Third, we prove an exact Free-Fermion Bogoliubov
+1/N Dilution Theorem valid for every chain length N ≥ 2: for S1 = σ1x , Dσ† x decouples
+1
+into N independent single-mode channels whose exact parity-resolved eigenbasis (with
+parity strings on spectator
+in the odd-fermion-parity sector) yields the complete
+P modes P
+spectrum Λ(A, B) = 12 k∈A Γk + q∈B Γq , while an exact open-boundary standing-wave
+normalization identity proves Φ21k ≤ 2/N and Φ211 = O(N −3 ), establishing gap(Lσ1x ) = O(N −3 )
+and κ◦⊥ (Aϵ ; N ) ≤ κ◦⊥ (Bϵ ; N ) ≤ maxQ
+k Γk < 2γmax /N uniformly for all ϵ ∈ {1, . . . , N − 1};
+z
+for S1 = σ1z , fermion
+parity
+P
+=
+i σi lies in ker Eσ , the ω = 0 amplitudes obey the
+P
+1
+2
+2
+exact ℓ1 sum rule
+k |αk | ≤ 2 forcing mink 2 γ(0)αk ≤ 2γ(0)/N , and exact so(2N )
+Bogoliubov–de Gennes evaluation up to N = 48 (matching full many-body ED to 10−15
+at N = 4, 5, 6) confirms Θ(N −1 ) total and Θ(N −2 ) pure-dephasing dilution. Fourth, we
+replace Version 1’s flawed Proposition 8.4 with an explicit rational counterexample, a
+self-contained First-and-Second-Law proof of Pextra (ρ) ≥ kB T Ċloss (ρ) incorporating the
+controller’s Landauer entropy-export heat flux Q̇ctrl , and an exact Coherent-Subspace
+KMS–BKM Bridge governed by the perturbation’s active Bohr bandwidth ∆act (O), showing that 1/N dilution prevents an N -independent resource horizon for a single boundary
+bath. All 39 algebraic, standing-wave, parity-spectator, and counterexample theorems
+are machine-checked in standalone zero-Mathlib Lean 4.36.0 (-DwarningAsError=true, 0
+sorry, 0 native_decide, axioms strictly within [propext, Quot.sound]), cross-checked
+by an AST-audited zero-float SymPy suite (6 suites, 8/8 pytest -W error), and archived
+at https://github.com/lluiseriksson/rate-inheritance-davies-tfim-v2 (release
+v1.0.1).
+
+1
+
+
+Keywords: Rate Inheritance Principle; Davies generator; KMS Dirichlet form; transverse-field
+Ising model; Bogoliubov quasiparticles; BKM metric; coherence maintenance; Lean 4.
+
+Contents
+1 Introduction and Summary of Version 2 Revisions
+
+2
+
+2 Model, Exact Strict-Secular Davies Generator, and Coarse-Graining Defect
+2.1 Open Transverse-Field Ising Chain and Exact Strict-Secular Generator . . . . . . .
+2.2 Finite-∆ω Coarse-Graining Defect Theorem . . . . . . . . . . . . . . . . . . . . . .
+
+4
+4
+6
+
+3 Variational Monotonicity, Global-Kernel Projection, and Resolution of Version 1
+Anomalies
+7
+4 Exact Free-Fermion Resolution and Universal Bogoliubov 1/N Dilution
+4.1 Jordan–Wigner and Bogoliubov Diagonalization . . . . . . . . . . . . . . . . . . . .
+4.2 Exact Spectral Resolution and O(1/N ) Envelope Dilution for S1 = σ1x . . . . . . .
+4.3 Parity Conservation, ℓ1 Sum Rule, and Quadratic BdG Dilution for S1 = σ1z . . . .
+
+8
+8
+9
+11
+
+5 Exact Diagonalization, Full-Algebra Verification, and Delocalization Diagnostics 12
+5.1 Exact Rational Two-Site Pythagorean Benchmark (N = 2) . . . . . . . . . . . . . 12
+5.2 Strictly Monotonic Multi-Size ED Envelopes (N = 4, 5, 6) and Full Algebra Aϵ vs. Bϵ 12
+5.3 Exact Bogoliubov Scaling (N = 4 . . . 48) and Secular Jump Delocalization . . . . . 13
+6 Self-Contained Maintenance Bound, KMS–BKM Bridge, and Resource Horizons 15
+6.1 Self-Contained Finite-Dimensional Extra-Power Bound . . . . . . . . . . . . . . . . 15
+6.2 Refutation of Version 1 Proposition 8.4 and Exact Coherent-Subspace KMS–BKM
+Bridge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+6.3 Non-Perturbative Pinching-Relative MLSI No-Go and Thermodynamic-Limit Reconciliation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+7 Formal Verification, Reproducibility, and Explicit Non-Claims
+
+19
+
+8 Conclusion
+
+20
+
+A Summary of Changes Relative to Version 1
+
+20
+
+1
+
+Introduction and Summary of Version 2 Revisions
+
+In gapped quantum lattice models with local interactions, Hastings–Koma clustering [10] guarantees
+exponential spatial decay of connected equal-time correlation functions with distance ϵ. When
+such a system is weakly coupled to a thermal environment through a strictly local operator Sj0
+supported at site j0 , a natural dynamical question arises: do environmental decoherence rates
+on observables supported at distance ϵ from j0 inherit the same geometric suppression? This
+heuristic expectation has been isolated in our coherence-maintenance series [4, 5, 6, 7, 8] as the
+Rate Inheritance Principle (RIP).
+Two complementary physical limits bracket RIP:
+1. Strictly local-sink quasi-free dissipation: In the gapped Kitaev chain with a strictly local
+single-site loss channel studied in [6], RIP is an exact theorem: the effective decay rate decays
+exponentially with buffer width ϵ as κ(ϵ) = P∞ e−2q(ωb )ϵ (1 + O(e−2q(ωb )ϵ )), uniformly in system
+size N .
+
+2
+
+
+2. Secular weak-coupling (Davies) Markovian dissipation: In the weak-coupling secular limit [3, 2],
+the Lindblad jump operators are global Bohr-frequency projections S(ω) of the local coupling
+Sj0 onto energy-difference shells of the many-body Hamiltonian HS . Because eigenstates of a
+spin chain are spatially extended, S(ω) is intrinsically nonlocal at finite N , as formalized in
+the general finite-dimensional Davies interface framework [7].
+Version 1 of the present work (ARR-2025-1D8QJ84MY09CNBJ8) stress-tested RIP in the open
+transverse-field Ising chain (TFIM) coupled at boundary site j0 = 1 via S1 = σ1x (energy-exchange)
+or S1 = σ1z (near-zero-frequency dephasing). While Version 1 usefully introduced the ceilingversus-floor distinction (κsup vs. κ⊥ ) and the spatial delocalization metric w>d (ω), independent
+exact-PDF audits identified four structural defects that prevented Version 1 from sustaining its
+operational resource-horizon conclusion:
+1. Monotonicity contradiction in Version 1 Table 1: On nested operator subspaces B5 ⊂ · · · ⊂ B1 ,
+x
+z
+Version 1 reported downward jumps in κB
+⊥ (ϵ) (σ : 0.293 → 0.257; σ : 0.180 → 0.112), violating
+Rayleigh–Ritz variational monotonicity for any positive semidefinite (PSD) Dirichlet form
+with trivial subspace kernel.
+2. Finite-∆ω secular grouping defect: Version 1 omitted the explicit GKSL formula for L and
+merged distinct Bohr frequencies within ∆ω = 0.05 while claiming exact Gibbs stationarity
+L(σ) = 0, KMS-symmetry, and [L† , ∆] = 0.
+3. Single-size (N = 6) extrapolation without N -scaling: Claiming persistence of the σ1z floor from
+four bulk points at N = 6 left untested whether Bogoliubov delocalization forces 1/N or 1/N 2
+decay as N → ∞, and left unquantified both higher-weight operators in Aϵ \ Bϵ and uncentered
+kernel overlap with 1 ∈
+/ Bϵ .
+4. Flawed Proposition 8.4 and unbridged operational gap: Version 1’s proof passing from the
+quotient Eσ (O)/∥O∥22,σ ≥ κ to the off-diagonal proxy C2 was a non sequitur (requiring Ooff ∈ Bϵ ,
+which fails for generic local operators), omitted the BKM-versus-KMS metric bridge to relativeentropy coherence loss Ċloss , and imported Pextra ≥ kB T Ċloss without stating its hypotheses
+or proving it self-containedly.
+Summary of new results in Version 2. This revision completely resolves all four defects and
+establishes a substantially sharper physical picture:
+• Strict-secular exactness vs. coarse-graining defect (Section 2): We write the explicit
+GKSL Davies generator for ∆ω = 0 (Theorem 2.2) and prove the Finite-∆ω Coarse-Graining
+Defect Theorem (Theorem 2.3): merging distinct Bohr transitions breaks L(σ) = 0, KMSsymmetry, and [D† , ∆] = 0 (verified analytically on an exact 3-level rational model and
+†
+numerically on N = 6 TFIM, where ∆ω = 0.05 yields ∥[D∆ω
+, ∆]∥F = 0.245).
+• Variational monotonicity and kernel-leakage resolution (Section 3): Theorem 3.1
+proves unconditional monotonicity for global-kernel-centered envelopes κ◦⊥ (ϵ) and κ◦sup (ϵ),
+while Proposition 3.2 isolates both exact failure modes (subspace-kernel non-monotonicity and
+32–36× uncentered identity-overlap deflation below gap(L)) with machine-checked rational
+counterexamples.
+• Exact Free-Fermion Bogoliubov 1/N Dilution Theorem (Section 4): Our central new
+physical discovery is that the fixed-N bulk plateau of the strict-secular Davies TFIM does
+not survive the thermodynamic limit. Theorem 4.1 resolves Dσ† x exactly into N independent
+1
+fermionic channels for every N ≥ 2 (with parity-dressed spectator strings in the odd-parity
+sector) and proves from the exact open-boundary standing-wave normalization Φ21k ≤ 2/N
+that gap(Lσ1x ) = O(N −3 ) and κ◦⊥ (Aϵ ; N ) ≤ κ◦⊥ (Bϵ ; N ) ≤ maxk Γk < 2γmax /N uniformly for all
+ϵ = 1, . . . , N − 1. Theorem 4.2 proves exact Z2 parity conservation P ∈ ker Eσ and the exact ℓ1
+P
+1
+z
+2
+2
+sum rule N
+k=1 |αk | ≤ 2 for S1 = σ1 , yielding mink 2 γ(0)αk ≤ 2γ(0)/N , while exact so(2N )
+3
+
+
+Bogoliubov–de Gennes (BdG) computation up to N = 48 (matching full ED to 10−15 ) confirms
+Θ(N −1 ) total and Θ(N −2 ) ω = 0 dilution.
+• Multi-size ED, full-algebra comparison, and delocalization (Section 5): We present
+strictly monotonic N = 4, 5, 6 ED tables, exact full-algebra Aϵ vs. Bϵ comparisons at N = 4,
+2
+exact rational 2-site Pythagorean TFIM witnesses (J = 3, h = 2, w>1
+= 17/25, full Kcentering including parity P , and odd-parity eigenoperator check), and Pythagorean-bounded
+delocalization profiles w>d (ω) ∈ [0, 1].
+• Self-contained maintenance bound, KMS–BKM bridge, and horizon reconciliation
+(Section 6): We give a self-contained First-and-Second-Law proof of Pextra (ρ) ≥ kB T Ċloss (ρ)
+including controller entropy-export heat Q̇ctrl (Theorem 6.1), refute Version 1 Proposition 8.4
+with an exact rational counterexample (Proposition 6.2), prove the exact Coherent-Subspace
+KMS–BKM Bridge (Theorem 6.3) delivering a linearized power floor governed by the active
+Bohr bandwidth ∆act (O), state the non-perturbative no-go explicitly under pinching-relative
+MLSI (Theorem 6.4), and prove that 1/N dilution drives the linearized coherence-loss rate to
+zero as N → ∞ for S1 = σ1x (Corollary 6.5).
+• Machine-checked verification (Section 7): All 39 algebraic, standing-wave, parityspectator, and counterexample theorems are formally proved in standalone zero-Mathlib
+Lean 4.36.0 and cross-checked by an AST-audited zero-float SymPy suite (6 suites, 8/8 pytest
+-W error).
+
+2
+
+Model, Exact Strict-Secular Davies Generator, and CoarseGraining Defect
+
+2.1
+
+Open Transverse-Field Ising Chain and Exact Strict-Secular Generator
+
+Consider a finite spin- 12 chain on Λ = {1, . . . , N } (N ≥ 2, Hilbert space H = (C2 )⊗N , dimension
+D = 2N ) with open boundary conditions and paramagnetic Hamiltonian
+HS = −J
+
+N
+−1
+X
+
+x
+σix σi+1
+−h
+
+i=1
+
+N
+X
+
+σiz ,
+
+J > 0,
+
+(1)
+
+h > J.
+
+i=1
+
+Let HS = D
+n=1 En |n⟩⟨n| be an eigen-decomposition with spectral projections ΠE =
+En =E |n⟩⟨n|.
+−1
+−βH
+S
+At inverse temperature β = (kB T ) > 0, the Gibbs state is σ := e
+/Z with Z := Tr(e−βHS ) >
+−βE
+n
+0 and strictly positive eigenvalues pn := e
+/Z > 0.
+The system couples at boundary site j0 = 1 via a Hermitian single-site operator S = S † ∈
+x
+{σ1 , σ1z } with weak coupling λ > 0 (HSB = λS ⊗ B) to a bosonic thermal bath with Ohmic spectral
+density J(ν) = γ0 νe−ν/νc (γ0 , νc > 0). Absorbing λ2 into γ0 (equivalently setting λ = 1 in the
+rescaled Davies time t 7→ λ2 t), the bath correlation rates are
+P
+
+P
+
+γ(ω) =
+
+
+J(ω)
+
+
+,
+
+
+
+ 1 − e−βω
+
+
+γ0
+,
+
+β
+
+
+
+ J(|ω|) ,
+
+eβ|ω| − 1
+
+ω > 0,
+ω = 0,
+
+(2)
+
+ω < 0,
+
+which are strictly positive and satisfy exact KMS detailed balance
+γ(−ω) = e−βω γ(ω)
+
+∀ ω ∈ R.
+
+(3)
+
+Definition 2.1 (Exact Bohr operators and strict-secular Davies generator). Let Ω(HS ) :=
+{En − Em : Em , En ∈ spec(HS )} be the exact set of Bohr frequencies. For each ω ∈ Ω(HS ), define
+4
+
+
+the lowering Bohr jump operator
+S(ω) :=
+
+X
+
+ΠEm SΠEn ,
+
+(4)
+
+En −Em =ω
+
+which obeys S(ω)† = S(−ω), [HS , S(ω)] = −ωS(ω), and σ 1/2 S(ω) = eβω/2 S(ω)σ 1/2 . The strictsecular (∆ω = 0) Davies generator in the Schrödinger picture is L(ρ) = −i[HS + HLS , ρ] + D(ρ),
+and its Hilbert–Schmidt adjoint in the Heisenberg picture is L† (O) = i[HS + HLS , O] + D† (O),
+where [HLS , HS ] = 0 is the Hermitian Lamb shift and
+D(ρ) =
+
+X
+
+
+γ(ω) S(ω)ρS(ω)† − 12 S(ω)† S(ω), ρ
+
+
+(5)
+
+,
+
+ω∈Ω(HS )
+
+D† (O) =
+
+X
+
+γ(ω) S(ω)† OS(ω) − 12 S(ω)† S(ω), O
+
+
+(6)
+
+.
+
+ω∈Ω(HS )
+
+For A, B ∈ MD (C), define the KMS inner product ⟨A, B⟩σ := Tr(σ 1/2 A† σ 1/2 B), the KMS norm
+P
+1/2
+∥O∥2,σ := ⟨O, O⟩σ , the energy-pinching superoperator ∆[X] := E ΠE XΠE , and the Dirichlet
+form
+Eσ (O) := − Re⟨O, L† (O)⟩σ .
+(7)
+Note that for non-degenerate HS , ∆[X] simply extracts the diagonal entries of X in the energy
+eigenbasis, and X off := X − ∆[X] is the coherent off-diagonal component. For each ν ∈ Ω(HS ),
+L
+define the Bohr sector Xν := {A ∈ MD (C) : [HS , A] = −νA}, so MD (C) = ν∈Ω(HS ) Xν with
+L
+X0 = ran(∆) and Hoff := ker ∆ = ν̸=0 Xν .
+Theorem 2.2 (Strict-Secular Exactness, Weighted Commutator Identity, and Sector Decoupling).
+For the strict-secular (∆ω = 0) Davies generator of Definition 2.1 with rates obeying (3):
+(i) Gibbs stationarity: L(σ) = D(σ) = 0 identically.
+(ii) KMS-symmetry and Lamb-shift vanishing: D† is self-adjoint on (MD (C), ⟨·, ·⟩σ ), whereas
+the coherent part i[HS + HLS , ·] is KMS-skew-adjoint (⟨A, i[H, B]⟩σ = −⟨i[H, A], B⟩σ for every
+H = H † commuting with HS ). Consequently, Re⟨O, i[HS + HLS , O]⟩σ = 0 and Eσ (O) =
+−⟨O, D† (O)⟩σ for all O ∈ MD (C).
+(iii) Exact
+weighted-commutator representation:
+p
+γ(ω)γ(−ω) = e−βω/2 γ(ω) = w(−ω) > 0,
+Eσ (O) =
+
+With symmetric weights w(ω) :=
+
+1 X
+2
+w(ω) [S(ω), O] 2,σ ≥ 0
+2 ω∈Ω(H )
+
+∀ O ∈ MD (C).
+
+(8)
+
+S
+
+(iv) Bohr-sector invariance and diagonal/off-diagonal additivity: For every ν ∈ Ω(HS ),
+L† (Xν ) ⊆ Xν and D† (Xν ) ⊆ Xν . The sectors {Xν } are pairwise orthogonal in ⟨·, ·⟩σ . In
+particular, [L† , ∆] = [D† , ∆] = 0, ⟨∆[O], Ooff ⟩σ = 0, and
+∥O∥22,σ = ∥∆[O]∥22,σ + ∥Ooff ∥22,σ ,
+
+Eσ (O) = Eσ (∆[O]) + Eσ (Ooff ).
+
+(9)
+
+Proof. (i) Since [HS , S(ω)† S(ω)] = 0 and σS(ω)† = e−βω S(ω)† σ, we have S(ω)σS(ω)† =
+e−βω S(ω)S(ω)† σ. Pairing ω with −ω using S(−ω) = S(ω)† and γ(−ω) = e−βω γ(ω) yields
+γ(ω)S(ω)σS(ω)† + γ(−ω)S(−ω)σS(−ω)† = γ(−ω)S(ω)S(ω)† σ + γ(ω)S(ω)† S(ω)σ, which cancels
+the anticommutator terms identically.
+(ii) Since [H, σ 1/2 ] = 0 for any Hermitian H commuting with HS , cyclicity of trace gives
+⟨A, i[H, B]⟩σ = i Tr(σ 1/2 A† σ 1/2 HB − σ 1/2 A† σ 1/2 BH) = −⟨i[H, A], B⟩σ , so ⟨O, i[H, O]⟩σ ∈ iR
+and its real part vanishes for every O ∈ MD (C). For D† , using σ 1/2 S(ω) = eβω/2 S(ω)σ 1/2 and
+eβω/2 γ(−ω) = e−βω/2 γ(ω) = w(ω),
+γ(ω) Tr σ 1/2 A† σ 1/2 S(ω)† BS(ω) = w(ω) Tr σ 1/2 (S(ω)A)† σ 1/2 (S(ω)B) ,
+
+
+5
+
+
+which after summing over ω ↔ −ω is manifestly Hermitian-symmetric in (A, B) [1, 7].
+(iii) Expanding ∥[S(ω), O]∥22,σ = ⟨S(ω)O − OS(ω), S(ω)O − OS(ω)⟩σ and shifting σ 1/2 past
+S(ω) via σ 1/2 S(ω) = eβω/2 S(ω)σ 1/2 yields
+w(ω)∥[S(ω), O]∥22,σ = γ(ω)⟨O, S(ω)† S(ω)O⟩σ + γ(−ω)⟨O, OS(ω)S(ω)† ⟩σ
+− γ(ω)⟨O, S(ω)† OS(ω)⟩σ − γ(−ω)⟨O, S(ω)OS(ω)† ⟩σ .
+Summing over ω ∈ Ω(HS ) and pairing ω with −ω (using S(−ω) = S(ω)† ) gives 12 ω w(ω)∥[S(ω), O]∥22,σ =
+−⟨O, D† (O)⟩σ = Eσ (O) (see also [7, Theorem 3.5]; Lean 4 strict_secular_2level_weighted_
+commutator).
+(iv) If A ∈ Xν , then [HS , S(ω)† AS(ω)] = −νS(ω)† AS(ω) and [HS , S(ω)† S(ω)] = 0, so
+D† (A) ∈ Xν and [HS + HLS , A] ∈ Xν . For A ∈ Xν and B ∈ Xν ′ with ν ̸= ν ′ , ⟨A, B⟩σ =
+P
+√
+′
+m,n pm pn Amn Bmn = 0 since Amn Bmn ̸= 0 requires En − Em = ν = ν . Hence ∆[O] ∈ X0 and
+L
+Ooff ∈ ν̸=0 Xν are orthogonal in ⟨·, ·⟩σ , and since D† (X0 ) ⊆ X0 and D† (Hoff ) ⊆ Hoff , the cross
+terms ⟨∆[O], D† (Ooff )⟩σ = ⟨Ooff , D† (∆[O])⟩σ = 0, giving (9).
+P
+
+2.2
+
+Finite-∆ω Coarse-Graining Defect Theorem
+
+In numerical weak-coupling studies (including Version 1 of this note), Bohr transitions within
+P
+a tolerance ∆ω > 0 are frequently merged into coarse-grained blocks LΩ = |ω−Ω|≤∆ω/2 S(ω)
+governed by a single scalar rate γ(Ω). The following theorem proves that merging distinct Bohr
+transitions generically breaks the exact structural properties of Theorem 2.2: merged ladder
+transitions break Gibbs stationarity and KMS-symmetry (while preserving diagonal invariance),
+and merged Λ-type transitions sharing an energy level additionally break [D† , ∆] = 0 and create
+coherence directly out of σ.
+Theorem 2.3 (Finite-∆ω Coarse-Graining Defect). Let HS have three non-degenerate levels
+E0 < E1 < E2 with positive normalized Gibbs weights p0 , p1 , p2 > 0 (p0 + p1 + p2 = 1) obeying
+unequal ratios p1 /p0 ̸= p2 /p1 (equivalently E1 − E0 ̸= E2 − E1 ).
+(i) Gibbs stationarity failure: For the merged ladder jump Llad = |0⟩⟨1|+|1⟩⟨2| with scalar rates
+γ+ > 0 and γ− ≥ 0, the coarse-grained generator Dlad (ρ) = γ+ D[Llad ](ρ)+γ− D[L†lad ](ρ) strictly
+violates Dlad (σ) = 0 for every pair (γ+ , γ− ) with γ+ > 0. Specifically, for normalized Gibbs
+state σ = diag(9, 4, 1)/14 (unnormalized rational square-roots s = (3, 2, 1)) and γ+ = 9, γ− = 4
+(balanced on 0 ↔ 1), Dlad (σ)00 = 0 while Dlad (σ)22 = 7/14 = 1/2 ̸= 0.
+(ii) KMS-symmetry failure: For the same 3-level Gibbs state σ = diag(9, 4, 1)/14 and rates
+†
+†
+γ+ = 4, γ− = 9, ⟨E11 , Dlad
+(E22 )⟩σ = 36/14 ̸= 4/14 = ⟨Dlad
+(E11 ), E22 ⟩σ .
+(iii) Energy-pinching commutator failure and Gibbs coherence generation: For the
+merged Λ-block Lfork = |0⟩⟨1| + |0⟩⟨2| (two transitions sharing level 0) with any γ+ ̸= 0,
+†
+†
+Dfork
+(∆[E00 ])12 = γ+ ̸= 0 = ∆[Dfork
+(E00 )]12 ,
+
+(10)
+
+†
+violating [Dfork
+, ∆] = 0, while for σ = diag(9, 4, 1)/14 and (γ+ , γ− ) = (4, 9), Dfork (σ)12 =
+71/14 ̸= 0, creating off-diagonal coherence directly from the Gibbs state.
+
+Proof. For (i), direct matrix evaluation gives Dlad (σ)00 = γ+ p1 −γ− p0 and Dlad (σ)22 = γ− p1 −γ+ p2 .
+Vanishing of both requires γ+ /γ− = p0 /p1 = p1 /p2 , impossible when p1 /p0 ̸= p2 /p1 and γ+ > 0.
+For p = (9, 4, 1), γ+ = 4γ− and 4γ+ = 9γ− force 7γ− = 0 =⇒ γ+ = 0. Parts (ii) and (iii) follow by
+direct 3×3 matrix multiplication (L†fork E00 Lfork = (|1⟩+|2⟩)(⟨1|+⟨2|), while L†fork Lfork E00 = 0). All
+three statements are formally proved over RatQ in Lean 4 (coarse_grain_3level_breaks_gibbs,
+coarse_grain_3level_breaks_kms_symmetry, coarse_grain_3level_breaks_pinching_comm)
+and verified symbolically in SymPy.
+6
+
+
+In Section 5 (Table 2 and Fig. 1d), we confirm this exact mechanism on the N = 6 TFIM with
+S1 = σ1z : while strict secularity (∆ω = 0, 61 exact Bohr blocks) achieves ∥L(σ)∥1 = 1.13 × 10−15 ,
+KMS asymmetry 2.57 × 10−16 , and ∥[D† , ∆]∥F = 0, setting ∆ω = 0.05 merges 8 distinct frequency
+blocks (down to 53) and produces ∥L0.05 (σ)∥1 = 2.09 × 10−4 , KMS asymmetry 2.85 × 10−5 , and a
+†
+large pinching-commutator defect ∥[D0.05
+, ∆]∥F = 0.245. Consequently, all rigorous results of this
+paper are formulated for the strict-secular (∆ω = 0) Davies generator.
+
+3
+
+Variational Monotonicity, Global-Kernel Projection, and Resolution of Version 1 Anomalies
+
+Fix the coupling site j0 = 1, distance d(i, j0 ) = |i − 1|, and complement Rϵ := {i ∈ Λ : d(i, j0 ) ≥
+ϵ} = {1 + ϵ, . . . , N } for ϵ ∈ {1, . . . , N − 1}. Let Aϵ denote the algebra of traceless Hermitian
+observables supported on Rϵ (dimension 4N −ϵ − 1), and let Bϵ ⊆ Aϵ be the finite computational
+subspace spanned by single-site Pauli operators and nearest-neighbour Pauli pairs on Rϵ (dimension
+3(N − ϵ) + 9 max(0, N − ϵ − 1)). Clearly,
+Rϵ+1 ⊂ Rϵ =⇒ Aϵ+1 ⊂ Aϵ
+
+and Bϵ+1 ⊂ Bϵ .
+
+(11)
+
+Let K := ker Eσ = {K ∈ MD (C) : [S(ω), K] = 0 ∀ ω ∈ Ω(HS )} be the global fixed-point algebra
+of the strict-secular Davies generator (which always contains C1, and for S1 = σ1z also contains the
+Q
+z
+fermion parity P = N
+i=1 σi ). For any operator subspace V ⊆ MD (C), define:
+• the global-kernel-orthogonal subspace V ⊥ := V ∩ K⊥σ ,
+• the global-kernel-centered subspace V ◦ := (V + K) ∩ K⊥σ = {O − PK O : O ∈ V }, where PK is
+the ⟨·, ·⟩σ -orthogonal projection onto K,
+• the coherent (off-diagonal) projection V off := {Ooff : O ∈ V } ⊆ Hoff .
+For any nonzero subspace W ⊆ K⊥σ (W ̸= {0}), define the variational ceiling and floor envelopes
+κsup (W ) :=
+
+Eσ (O)
+2 ,
+0̸=O∈W ∥O∥2,σ
+sup
+
+κ⊥ (W ) :=
+
+Eσ (O)
+.
+0̸=O∈W ∥O∥2
+2,σ
+inf
+
+(12)
+
+We write κ◦sup (V ) := κsup (V ◦ ), κ◦⊥ (V ) := κ⊥ (V ◦ ), and κ⊥,off (V ) := κ⊥ (V off ∩ K⊥σ ), and denote by
+gap(L) := κ⊥ (K⊥σ ) the exact global spectral gap of the strict-secular Davies generator (whenever
+K⊥σ ̸= {0}).
+Theorem 3.1 (Variational Monotonicity and Global-Kernel Sandwich). Let Eσ ≥ 0 be any PSD
+quadratic form on (MD (C), ⟨·, ·⟩σ ) with global kernel K = ker Eσ . For every ϵ ∈ {1, . . . , N − 2}:
+⊥ ⊆ B⊥ , B◦
+(i) Nesting is preserved under both global-kernel intersection and centering: Bϵ+1
+ϵ
+ϵ+1 ⊆
+◦
+◦
+off
+off
+Bϵ ⊆ Aϵ , and Bϵ+1 ⊆ Bϵ .
+◦
+(ii) Whenever Bϵ+1
+=
+̸ {0}, the global-kernel-centered ceiling and floor obey unconditional monotonicity and bracket the full local algebra Aϵ :
+
+gap(L) ≤ κ◦⊥ (Aϵ ) ≤ κ◦⊥ (Bϵ ) ≤ κ◦⊥ (Bϵ+1 ) ≤ κ◦sup (Bϵ+1 ) ≤ κ◦sup (Bϵ ) ≤ κ◦sup (Aϵ ).
+
+(13)
+
+⊥ ̸= {0}, and for κ
+The same monotonicity holds for κ⊥ (Bϵ⊥ ) whenever Bϵ+1
+⊥,off (Bϵ ) whenever
+off
+⊥
+Bϵ+1 ∩ K σ ̸= {0}.
+
+(iii) Identity-overlap deflation law: For any O ∈ V with centered part O◦ = O − PK O =
+̸ 0,
+◦
+2
+◦
+2
+2
+◦
+2
+Eσ (O) = Eσ (O ) while ∥O∥2,σ = ∥O ∥2,σ + ∥PK O∥2,σ ≥ ∥O ∥2,σ , so the raw (uncentered)
+Rayleigh quotient satisfies
+Eσ (O)
+Eσ (O◦ )
+Eσ (O◦ )
+=
+≤
+,
+2
+2
+2
+∥O∥2,σ
+∥O◦ ∥2,σ + ∥PK O∥2,σ
+∥O◦ ∥22,σ
+with strict inequality whenever PK O ̸= 0 and Eσ (O◦ ) > 0.
+7
+
+(14)
+
+
+Proof. (i)–(ii) If V2 ⊆ V1 , then V2 ∩ K⊥σ ⊆ V1 ∩ K⊥σ and (V2 + K) ∩ K⊥σ ⊆ (V1 + K) ∩ K⊥σ .
+Taking suprema and infima of the Rayleigh quotient over nested subsets immediately gives (13).
+(iii) Since PK O ∈ K, [S(ω), PK O] = 0 for all ω, whence Eσ (O) = Eσ (O◦ ) by Theorem 2.2(iii);
+orthogonality O◦ ⊥σ PK O yields ∥O∥22,σ = ∥O◦ ∥22,σ + ∥PK O∥22,σ and (14). Formalized in Lean 4
+(variational_ceiling_monotonicity,
+variational_floor_monotonicity_global_kernel,
+centered_rayleigh_ge_raw_rayleigh).
+Proposition 3.2 (Diagnosis of Version 1 Anomalies: Two Exact Failure Modes). (i) Subspacekernel non-monotonicity: If one projects out only the local subspace kernel ker(Eσ |Vϵ )
+rather than the fixed global kernel K, then the complement V2 ⊖ ker(Eσ |V2 ) need not lie
+inside V1 ⊖ ker(Eσ |V1 ) whenever ker(Eσ |V1 ) ̸⊆ V2 . On R2 with PSD form E(x, y) = y 2 and
+Euclidean norm N (x, y) = x2 + y 2 , V1 = R2 has ker(E|V1 ) = span{(1, 0)} and floor 1, whereas
+V2 = span{(1, 1)} ⊂ V1 has trivial kernel and floor E(1, 1)/N (1, 1) = 12 < 1.
+(ii) Uncentered identity-overlap deflation below gap(L): Even when ker(Eσ |Bϵ ) = {0} (so
+raw monotonicity holds), because 1 ∈
+/ Bϵ while ⟨1, σiz ⟩σ = Tr(σσiz ) ̸= 0, linear combinations of
+z
+2
+σi in Bϵ carry large ∥PK O∥2,σ overlap with 1 ∈ K. Taking E(O◦ ) = 1, ∥O◦ ∥2 = 1 (gap = 1),
+1
+and ⟨1, O⟩σ = 3 gives raw quotient 1/(1 + 9) = 10
+< 1 = gap. In the N = 6 TFIM at
+x
+ϵ = 1, this deflates the raw floor by 32.3× for σ1 (0.00392 vs. centered 0.12667, well below
+gap(Lσ1x ) = 0.03670) and 36.3× for σ1z (0.00275 vs. 0.09970).
+(iii) Impossibility of Version 1 Table 1: If V2 ⊆ V1 and ker(Eσ |V1 ) = {0}, then κ⊥ (V2 ) <
+κ⊥ (V1 ) is impossible (v1_table1_monotonicity_contradiction). Hence Version 1’s reported drops (0.293 → 0.257 for σ x and 0.180 → 0.112 for σ z ) are incompatible with Definitions 2.1 and (12), and are replaced by the verified monotonic tables in Section 5.
+
+4
+
+Exact Free-Fermion Resolution and Universal Bogoliubov 1/N
+Dilution
+
+We now establish the main new analytical result of Version 2: in the open TFIM (1), the flat
+bulk plateau observed at a single chain size N = 6 is a fixed-N secular delocalization effect whose
+amplitude dilutes polynomially to zero as N → ∞.
+
+4.1
+
+Jordan–Wigner and Bogoliubov Diagonalization
+
+Applying the Jordan–Wigner transformation [12],
+
+
+j−1
+Y
+
+σjz = 1 − 2c†j cj ,
+
+σjx = 
+
+
+
+σlz  (cj + c†j ),
+
+(15)
+
+l=1
+†
+maps the open TFIM Hamiltonian (1) onto a quadratic fermion Hamiltonian HS = N
+i,j=1 ci Aij cj +
+
+†
+1 †
+2 (ci Bij cj +h.c.) −hN 1, where Aii = 2h, Ai,i±1 = −J, and Bi,i+1 = −Bi+1,i = −J. By the singular
+value decomposition A + B = Ψ diag(2ε1 , . . . , 2εN ) Φ⊤ with orthogonal matrices Φ, Ψ ∈ O(N )
+and strictly positive distinct single-particle excitation energies 0 < 2ε1 < 2ε2 < · · · < 2εN (for
+J > 0, h > J, with 2ε1 → 2(h − J) as N → ∞), the Bogoliubov quasiparticles
+
+P
+
+ηk :=
+
+N
+X
+
+ujk cj + vjk c†j ,
+
+
+ujk :=
+
+j=1
+
+Φjk + Ψjk
+,
+2
+
+vjk :=
+
+Φjk − Ψjk
+,
+2
+
+(16)
+
+diagonalize HS = N
+ε (2ηk† ηk − 1), with Fermi–Dirac
+occupations fk := (e2βεk + 1)−1 and
+
+NNk=1 k
+thermal state σ = k=1 (1 − fk )|0k ⟩⟨0k | + fk |1k ⟩⟨1k | . Crucially, orthogonality of Φ and Ψ gives
+the exact boundary sum rules
+P
+
+N
+X
+
+N
+X
+
+Φ21k = 1,
+
+k=1
+
+k=1
+
+8
+
+Ψ21k = 1.
+
+(17)
+
+
+4.2
+
+Exact Spectral Resolution and O(1/N ) Envelope Dilution for S1 = σ1x
+
+At the left boundary j0 = 1, the Jordan–Wigner string is empty, so σ1x = c1 +c†1 =
+is strictly linear in Bogoliubov fermions.
+
+†
+k=1 Φ1k (ηk +ηk )
+
+PN
+
+Theorem 4.1 (Exact Free-Fermion Resolution and 1/N Dilution for S1 = σ1x ). Consider the open
+TFIM (1) (J > 0, h > J) for any N ≥ 2 with strict-secular (∆ω = 0) boundary coupling S1 = σ1x
+and Ohmic rates (2). Because all 2N single-particle Bohr frequencies ±2εk are strictly distinct
+and nonzero:
+(i) Exact decoupling into N independent mode channels: The exact Bohr operators are
+S1 (+2εk ) = Φ1k ηk and S1 (−2εk ) = Φ1k ηk† (with zero ω = 0 component), and the Heisenberg
+dissipator splits identically as
+Dσ† x (O) =
+1
+
+N
+X
+
+h
+
+i
+
+Φ21k γ(2εk )D† [ηk ](O) + γ(−2εk )D† [ηk† ](O) .
+
+(18)
+
+k=1
+
+(ii) Complete parity-resolved operator spectrum and
+exact O(N −3 ) global gap: Define
+
+2
+the mode damping rates Γk := Φ1k γ(2εk ) + γ(−2εk ) > 0. For every disjoint pair A, B ⊆
+(†)
+
+{1, . . . , N } (A ∩ B = ∅) and every choice of creation/annihilation symbols ηk (k ∈ A), define
+the parity-resolved operator
+Y
+(†) Y
+
+
+ηk
+(nq − fq ),
+
+
+q∈B
+k∈A
+MA,B := Y (†) Y
+ Y
+
+f
+(1
+−
+n
+)
++
+(1
+−
+f
+)n
+(1 − 2nr ),
+η
+
+q
+q
+q
+q
+
+k
+
+k∈A
+
+q∈B
+
+|A| even,
+|A| odd,
+
+(19)
+
+r∈A∪B
+/
+
+where nq := ηq† ηq . The 4N operators {MA,B } form a linear basis of M2N (C) consisting of
+exact eigenoperators of −Dσ† x with exact eigenvalues
+1
+
+−Dσ† x (MA,B ) = Λ(A, B) MA,B ,
+1
+
+Λ(A, B) :=
+
+X
+1X
+Γq .
+Γk +
+2 k∈A
+q∈B
+
+(20)
+
+Moreover, the open-boundary standing-wave quasimomenta qk ∈ (0, π) solving h sin((N +
+1)qk ) = J sin(N qk ) obey the exact normalization identity
+Φ21k =
+
+2h2 sin2 qk
+2
+≤
+2
+2
+N (h + J − 2hJ cos qk ) + h(h − J cos qk )
+N
+
+∀ k ∈ {1, . . . , N },
+
+(21)
+
+and the lowest root obeys q1 ∈ (0, π/(N + 1)). With γmax := maxk (γ(2εk ) + γ(−2εk )) ≤
+P
+supν∈[2(h−J), 2(h+J)] (γ(ν) + γ(−ν)) = O(1), we have N
+k=1 Γk ≤ γmax , maxk Γk ≤ 2γmax /N ,
+and the exact global spectral gap obeys
+1
+1
+π 2 h2 γmax
+1
+gap(L ) =
+min Γk ≤ Γ1 <
+=O
+,
+2 1≤k≤N
+2
+(h − J)2 N (N + 1)2
+N3
+
+
+σ1x
+
+achieved by the parity-dressed single-mode operator M{kmin },∅ = ηkmin
+
+(22)
+
+r̸=kmin (1 − 2nr ).
+
+Q
+
+(iii) Uniform O(1/N ) upper bound on all separation floors: For every ϵ ∈ {1, . . . , N − 1},
+z,◦
+z − ⟨σ z ⟩ 1 belongs to B ◦ ⊆ A◦ (here K = C1
+the farthest single-site centered operator σN
+:= σN
+ϵ
+ϵ
+N σ
+since all Γk > 0) and is a linear combination solely of even-parity quadratic eigenoperators
+MA,B (|A| = 0, |B| = 1 or |A| = 2, B = ∅), each having eigenvalue Γk ≤ maxr Γr or
+1
+2 (Γk + Γq ) ≤ maxr Γr . Therefore, for every N ≥ 2 and every ϵ ∈ {1, . . . , N − 1},
+κ◦⊥ (Aϵ ; N ) ≤ κ◦⊥ (Bϵ ; N ) ≤
+
+z )
+Eσ (σN
+2γmax
+≤ max Γk ≤
+.
+z,◦ 2
+1≤k≤N
+N
+∥σN ∥2,σ
+
+9
+
+(23)
+
+
+Proof. (i) Since [HS , ηk ] = −2εk ηk and the 2εk are positive and strictly distinct in the open TFIM
+(A + B is an irreducible bidiagonal matrix with strictly positive singular values), the 2N Bohr
+frequencies ±2εk are pairwise distinct, so each S1 (±2εk ) isolates a single Bogoliubov mode and (6)
+reduces to (18).
+(ii) Factor the 2N -dimensional Fock space over the N Bogoliubov modes, writing Dr† :=
+γ(2εr )D† [ηr ] + γ(−2εr )D† [ηr† ] for the single-mode channel on mode r (before multiplying by
+Φ21r ). On an active mode k ∈ A, ηk† ηk ηk = 0 and ηk ηk ηk† = 0, so the jump term vanishes
+(†)
+(†)
+identically and the anticommutator gives Dk† (ηk ) = − 12 (γ(2εk ) + γ(−2εk ))ηk regardless of total
+parity. On a diagonal mode r ∈
+/ A, let O = O̸=r Yr where O̸=r has fermion parity (−1)|A| and
+Yr = a(1 − nr ) + bnr is diagonal on mode r. Passing ηr past O̸=r introduces the sign (−1)|A| in
+the jump term ηr† Oηr = (−1)|A| O̸=r (ηr† Yr ηr ) while leaving the anticommutator {nr , O} unchanged!
+• Even |A|: The sign is +1, so Dr† (a, b) = (γr− (b−a), γr+ (a−b)), with exact eigenvectors 1r = (1, 1)
+(eigenvalue 0) and nr − fr = (−fr , 1 − fr ) (eigenvalue −(γr+ + γr− ), using γr− = fr (γr+ + γr− )).
+• Odd |A|: The sign is −1, so Dr† (a, b) = (−γr− (a + b), −γr+ (a + b)), with exact eigenvectors
+1−2nr = (1, −1) (eigenvalue 0) and fr (1−nr )+(1−fr )nr = (fr , 1−fr ) (eigenvalue −(γr+ +γr− ),
+formalized in Lean 4 odd_parity_spectator_eigenvalues). Note that bare odd monomials
+Q
+without the spectator parity string r∈A∪B
+(1 − 2nr ) are not eigenoperators for N ≥ 2!
+/
+Summing over r = 1, . . . , N with weights Φ21r proves (20), and since each mode’s {|0⟩⟨1|, |1⟩⟨0|}
+and two-dimensional diagonal eigenpairs span M2 (C), {MA,B } spans M2N (C) (so ker Dσ† x = C1
+1
+and gap(Lσ1x ) = 12 mink Γk ).
+For the standing-wave bound (21), (A + B)ii = 2h and (A + B)i,i+1 = −2J is upper bidiagonal,
+so T := (A + B)⊤ (A + B) is symmetric tridiagonal with T11 = 4h2 , Tjj = 4(h2 + J 2 ) (j = 2, . . . , N ),
+and Tj,j±1 = −4hJ. Substituting Φjk = Ck sin(qk (N + 1 − j)) gives eigenvalues (2εk )2 = 4(h2 +
+J 2 − 2hJ cos qk ) and the boundary quantization equation h sin((N + 1)qk ) = J sin(N qk ), which
+for h > J > 0 has N real roots q1 < · · · < qN ∈ (0, π). From cot(N qk ) = (J/h − cos qk )/ sin qk we
+obtain sin2 (N qk ) = h2 sin2 qk /(h2 + J 2 − 2hJ cos qk ) and the exact finite trigonometric sum
+Ck−2 =
+
+N
+X
+
+sin2 (mqk ) =
+
+m=1
+
+N
+1 sin((2N + 1)qk )
+N
+h(h − J cos qk )
+N
++ −
+=
++
+>
+2
+2
+2
+4
+4 sin qk
+2
+2(h + J − 2hJ cos qk )
+2
+
+(verified symbolically in SymPy Suite 4; the last term is strictly positive since h > J =⇒
+h − J cos qk ≥ h − J > 0). Dividing sin2 (N qk ) by Ck−2 yields the equality in (21); the elementary
+square identity (h2 + J 2 − 2hJ cos qk ) − h2 sin2 qk = (J − h cos qk )2 ≥ 0 then gives Φ21k ≤ 2/N
+(machine-checked over RatQ in Lean 4, standing_wave_boundary_amplitude_le_two_inv_N).
+Finally, g(q) := h sin((N + 1)q) − J sin(N q) satisfies g(q) = ((N + 1)h − N J)q + O(q 3 ) > 0 as
+π
+q → 0+ and g( Nπ+1 ) = −J sin( NN+1
+) < 0, so q1 ∈ (0, Nπ+1 ) by the intermediate value theorem; since
+2 2
+
+h
+sin q1 < q1 < Nπ+1 and h2 + J 2 − 2hJ cos q1 ≥ (h − J)2 , (21) implies Φ211 < (h−J)2π
+2 N (N +1)2 and
+hence (22).
+(iii) By (15)–(16), σjz = 1 − 2c†j cj expands in mutually ⟨·, ·⟩σ -orthogonal even-parity quadratic
+eigenoperators:
+
+σjz,◦ =
+
+N
+X
+k=1
+
+cdjk (nk − fk ) +
+
+X
+
+h
+
+i
+
+csjkq (ηk† ηq + ηq† ηk ) + cpjkq (ηk† ηq† + ηq ηk ) ,
+
+(24)
+
+1≤k<q≤N
+
+p
+2 ), cs
+with cdjk = −2(u2jk − vjk
+jkq = −2(ujk ujq − vjk vjq ), and cjkq = −2(ujk vjq − ujq vjk ). Their
+
+exact KMS squared norms are ∥nk − fk ∥22,σ = fk (1 − fk ) and ∥ηk† ηq ∥22,σ = ∥ηk† ηq† ∥22,σ = sk sq where
+p
+sk := fk (1 − fk ). Since every eigenvalue in (24) is Γk ≤ maxr Γr or 12 (Γk + Γq ) ≤ maxr Γr , the
+z,◦
+Rayleigh quotient of σN
+is a convex combination bounded above by maxk Γk ≤ 2γmax /N , proving
+(23) (machine-checked in Lean 4: bogoliubov_sx_sum_rule, bogoliubov_sx_min_rate_le_inv_
+N, bogoliubov_pair_avg_le_max, bogoliubov_quadratic_rayleigh_le_max_mode, standing_
+wave_boundary_amplitude_le_two_inv_N).
+10
+
+
+4.3
+
+Parity Conservation, ℓ1 Sum Rule, and Quadratic BdG Dilution for S1 = σ1z
+
+For longitudinal coupling S1 = σ1z = 1 − 2c†1 c1 , the coupling is purely quadratic in Bogoliubov
+† ⊤
+fermions. Writing χ := (η1 , . . . , ηN , η1† , . . . , ηN
+) , any site operator σjz admits the exact 2N × 2N
+1
+BdG representation σjz = 2 χ† M (j) χ where M (j) = −2(wj wj⊤ − (τx wj )(τx wj )⊤ ) with wj :=
+(uj,· , vj,· )⊤ ∈ R2N and τx =
+
+
+0 IN
+IN 0
+
+
+.
+
+Theorem 4.2 (Parity Conservation, Exact ℓ1 Sum Rule, and 1/N 2 Dephasing Bound for S1 = σ1z ).
+For the open TFIM (1) (J > 0, h > J) with strict-secular (∆ω = 0) coupling S1 = σ1z and generic
+non-degenerate spectrum:
+(i) Exact Z2 parity conservation: Every Bohr block S1 (ω) is quadratic in fermions
+QN
+z
+and commutes with total fermion parity P :=
+Hence span{1, P } ⊆ ker Eσ
+i=1 σi .
+z
+(parity_commutes_gives_kernel), and σ1 generates at most 1 + 2N (N − 1) Bohr blocks
+(ω = 0, sub-gap scattering ±2(εk − εq ), and gapped pair transitions ±2(εk + εq )).
+(ii) Exact ℓ1 sum rule and O(1/N 2 ) minimum pure-dephasing bound: The exact zeroP
+2
+2
+frequency block is S1 (0) = const · 1 + N
+k=1 αk nk with αk = −2(u1k − v1k ) = −2Φ1k Ψ1k . By
+(17) and AM–GM,
+N
+X
+
+|αk | =
+
+k=1
+
+N
+X
+
+2|Φ1k Ψ1k | ≤
+
+k=1
+
+N
+X
+
+Φ21k + Ψ21k = 2
+
+∀ N ≥ 1.
+
+
+(25)
+
+k=1
+
+Consequently, for every N ≥ 1, there exists a Bogoliubov mode k whose ω = 0 pure-dephasing
+rate obeys
+1
+2γ(0)
+γ(0) αk2 ≤
+.
+(26)
+2
+N2
+(Asymptotically for open boundaries, maxk 12 γ(0)αk2 = Θ(N −2 ) and mink 12 γ(0)αk2 = Θ(N −6 ).)
+(iii) Closed so(2N ) BdG Dirichlet evaluation: Because [ 12 χ† Aχ, 21 χ† Bχ] = 12 χ† [A, B]χ closes
+inside the 2N × 2N BdG Lie algebra, every commutator [S1 (ω), σjz ] is represented exactly by
+Cω = [M (1) (ω), M (j) ], with exact KMS squared norm (including the nonzero thermal-mean
+P
+scalar shift c0 = k (Cω )kk (fk − 21 ) present for ω ̸= 0)
+2
+
+[S1 (ω), σjz ] 2,σ = |c0 |2 +
+
+N
+X
+
+|(Cω )kk |2 fk (1 − fk ) +
+
+k=1
+
+X
+
+|(Cω )kq |2 sk sq
+
+k̸=q
+
+
+1X
+|(Cω )k,N +q |2 + |(Cω )N +k,q |2 sk sq .
++
+2 k̸=q
+
+(27)
+
+P
+
+Proof. (i) Every σ1z (ω) is a sum of bilinears ηk† ηq , ηk† ηq† , ηk ηq , each commuting with P = (−1) k nk .
+1
+2 = 1 (Φ
+2
+2
+By Theorem 2.2(iii), Eσ (P ) = 0. (ii) From (16), u21k − v1k
+1k + Ψ1k ) − 4 (Φ1k − Ψ1k ) =
+4
+Φ1k Ψ1k . Applying 2|ab| ≤ a2 + b2 termwise and summing via (17) gives (25). By discrete
+P
+pigeonhole, mink |αk | ≤ N1 k |αk | ≤ 2/N , so 12 γ(0)αk2 ≤ 2γ(0)/N 2 . Formalized in Lean 4
+(sz_omega0_l1_sum_rule, sz_omega0_min_dephasing_le_inv_N_sq). (iii) Follows directly from
+the canonical anticommutation identity [χ† Aχ, χ† Bχ] = 2χ† [A, B]χ for matrices obeying A⊤ =
+−τx Aτx , together with 12 ((Cω )kk nk − (Cω )kk (1 − nk )) = (Cω )kk (nk − fk ) + (Cω )kk (fk − 12 ) and
+KMS-orthogonality of distinct normal-ordered monomials.
+Remark 4.3 (Sub-gap scattering dominates ω = 0 dephasing at large N ). Equation (27) exposes a
+subtle many-body effect missed in Version 1: for S1 = σ1z , the ω = 0 pure-dephasing contribution
+z ; σ z ) := E (σ z )/∥σ z − ⟨σ z ⟩ 1∥2 decays as Θ(N −2 ), whereas
+to the 1-centered diagnostic r(σN
+σ N
+1
+2,σ
+N
+N σ
+2
+the O(N ) sub-gap quasiparticle scattering channels ω = ±2(εk − εq ) dominate numerically
+up to N = 48 and produce an overall Θ(N −1 ) decay (Table 3 and Fig. 2a). Note that while
+11
+
+
+Theorem 4.2(ii) proves O(N −2 ) analytically for the ω = 0 block, the overall O(N −1 ) scaling over all
+O(N 2 ) scattering blocks is established numerically via exact so(2N ) BdG evaluation (not proved
+analytically); moreover, for exact finite-N K-centering under S1 = σ1z , one must also project out
+z ⟩ is sizable at N = 2 in Section 5 but vanishes rapidly at large N
+P ∈ K (whose overlap ⟨P, σN
+σ
+because P is a global N -site string).
+
+5
+
+Exact Diagonalization, Full-Algebra Verification, and Delocalization Diagnostics
+
+All numerical diagnostics in this section use the benchmark parameters J = 1, h = 1.5, β = 1,
+γ0 = 1, νc = 10, j0 = 1, generated reproducibly by scripts/run_tfim_diagnostics.py and
+stored in data/tfim_davies_diagnostics.json.
+
+5.1
+
+Exact Rational Two-Site Pythagorean Benchmark (N = 2)
+
+Before turning to floating-point ED, we exhibit a completely zero-float rational TFIM benchmark at
+x x
+z
+z
+N = 2, J = 3, h = 2 (verified in src/exact_verify.py, Suite
+√ 3). Here H√S = −3σ1 σ2 − 2(σ1 + σ2 )
+2
+2
+has exact integer eigenvalues {−5, −3,√
++3, +5} (since J√+ 4h = 9 + 16 =
+√ 5) and exact
+orthogonal eigenvectors (3|00⟩ + |11⟩)/ 10, (|01⟩ ± |10⟩)/ 2, (−|00⟩
++ 3|11⟩)/ 10. Choosing
+√
+β = ln 2 gives exact integer Gibbs square-roots s = (32, 16, 2, 1)/ 1285 and exact rational KMS
+rates γ(ω) = 1 (ω ≥ 0), γ(ω) = 2ω (ω < 0). On this benchmark:
+• S1 = σ1x has strictly nonzero Bohr frequencies {−8, −2, +2, +8}, whereas S1 = σ1z has
+{−10, −6, 0, +6, +10}, and every block commutes identically with P = σ1z σ2z .
+• Exact Gibbs stationarity L(σ) = 0 and the weighted-commutator identity (8) hold identically
+in exact rational arithmetic. For S1 = σ1x (K = C1), the K-centered vs. raw Rayleigh quotients
+10249
+z
+of σ2z are 2633993
+3166976 ≈ 0.8317 vs. 41280 ≈ 0.2483. For S1 = σ1 (K = span{1, P }), exact projection
+54992521
+344709217
+⊥
+onto K σ (removing both 1 and P ) yields 73469952 ≈ 0.7485, compared to 1140111360
+≈ 0.3023
+1341281
+(1-only centering) and 14860800 ≈ 0.0903 (raw uncentered), while the odd-parity operator
+σ2x ∈ B1 ∩ K⊥σ achieves 197423
+569600 ≈ 0.3466 < 0.7485, confirming the role of full K-centering at
+small N .
+• Direct verification of Theorem 4.1(ii)’s parity-dressing requirement: on S1 = σ1x (2ε1 = 2,
+2ε2 = 8), the parity-dressed odd operator Q2 = η2 (1 − 2n1 ) is an exact eigenoperator of −Dσ† x
+1
+257
+with rational eigenvalue 12 Γ2 = 2560
+, whereas bare η2 is strictly not an eigenoperator (Suite 3).
+• The exact ω = 0 block of σ1z in the computational basis is S1z (0) = 16
+25 (|00⟩⟨00| − |11⟩⟨11|) +
+12
+2 (0) =
+(|00⟩⟨11|
++
+|11⟩⟨00|),
+whose
+squared
+Hilbert–Schmidt
+tail
+beyond
+site
+1 is exactly w>1
+25
+√
+17
+17/5 ≈ 0.8246): even at N = 2, 68% of the squared operator weight of
+25 = 0.68 (w>1 (0) =
+S1z (0) already sits outside the coupling site.
+
+5.2
+
+Strictly Monotonic Multi-Size ED Envelopes (N = 4, 5, 6) and Full Algebra
+Aϵ vs. Bϵ
+
+Table 1 replaces Version 1’s flawed Table 1 with the verified strict-secular (∆ω = 0) envelopes
+for N = 4, 5, 6. Every row satisfies exact Gibbs stationarity (∥L(σ)∥1 ≤ 7 × 10−15 ), exact
+KMS-symmetry (asymmetry ≤ 10−15 ), and strict variational monotonicity: κ◦sup (ϵ) decreases
+monotonically and κ◦⊥ (ϵ) increases monotonically with ϵ for both σ1x and σ1z at every N . Notably,
+the coherent-subspace projection floor κ⊥,off (Bϵ ) coincides with κ◦⊥ (Bϵ ) to five decimal places
+at every (N, ϵ) because the slowest normalized operator in Bϵ◦ is purely off-diagonal (transverse
+x
+z
+Pauli combinations). Meanwhile, the raw uncentered floor κraw
+⊥ suffers a 32.3× (σ1 ) to 36.3× (σ1 )
+artificial deflation at N = 6, ϵ = 1 due to 1 ∈
+/ Bϵ , dropping an order of magnitude below the exact
+global spectral gap gap(Lσ1x ) = 0.03670 (Fig. 1c).
+12
+
+
+Table 1: Strict-secular (∆ω = 0) projected envelopes on Bϵ for open TFIM (J = 1, h = 1.5, β =
+1, γ0 = 1, νc = 10). All global-kernel-centered ceilings κ◦sup are monotonically non-increasing and
+floors κ◦⊥ (= κ⊥,off ) are monotonically non-decreasing in ϵ, while shifting downward as O(1/N )
+with chain length N . Raw uncentered floors κraw
+⊥ exhibit 18–36× identity-overlap deflation.
+S1 = σ1x (strict ∆ω = 0, 2N blocks)
+
+S1 = σ1z (strict ∆ω = 0, 1 + 2N (N − 1) blocks)
+
+N
+
+ϵ
+
+κ◦sup
+
+κ◦⊥
+
+κ⊥,off
+
+κraw
+⊥
+
+κ◦sup
+
+κ◦⊥
+
+κ⊥,off
+
+κraw
+⊥
+
+4
+4
+4
+
+1
+2
+3
+
+1.25295
+1.25216
+0.72864
+
+0.19232
+0.22664
+0.36416
+
+0.19232
+0.22664
+0.36416
+
+0.01085
+0.02020
+0.14958
+
+1.11139
+1.04900
+0.64706
+
+0.17421
+0.23228
+0.40003
+
+0.17421
+0.23228
+0.40003
+
+0.00701
+0.01716
+0.11204
+
+5
+5
+5
+5
+
+1
+2
+3
+4
+
+1.03248
+1.03248
+1.03193
+0.60276
+
+0.14959
+0.15779
+0.18762
+0.30050
+
+0.14959
+0.15779
+0.18762
+0.30050
+
+0.00609
+0.00888
+0.01659
+0.12375
+
+0.95354
+0.94967
+0.91360
+0.54788
+
+0.12328
+0.14896
+0.19287
+0.33068
+
+0.12328
+0.14896
+0.19287
+0.33068
+
+0.00420
+0.00751
+0.01630
+0.10136
+
+6
+6
+6
+6
+6
+
+1
+2
+3
+4
+5
+
+0.90716
+0.88060
+0.88060
+0.88015
+0.51486
+
+0.12667
+0.12717
+0.13416
+0.15995
+0.25658
+
+0.12667
+0.12717
+0.13416
+0.15995
+0.25658
+
+0.00392
+0.00516
+0.00755
+0.01411
+0.10570
+
+0.85152
+0.85024
+0.84456
+0.81687
+0.48069
+
+0.09970
+0.11155
+0.13035
+0.16518
+0.28203
+
+0.09970
+0.11155
+0.13035
+0.16518
+0.28203
+
+0.00275
+0.00444
+0.00727
+0.01527
+0.09227
+
+Table 2: Quantitative comparison of strict-secular (∆ω = 0) vs. coarse-grained (∆ω ∈ {0.05, 0.10})
+Davies generators on the N = 6 TFIM. For S1 = σ1x , all 12 single-particle Bohr frequencies are
+separated by > 0.10, so ∆ω ≤ 0.10 leaves the generator invariant. For S1 = σ1z , merging distinct
+scattering blocks breaks Gibbs stationarity, KMS-symmetry, and [D† , ∆] = 0.
+Coupling
+
+∆ω
+
+Blocks
+
+∥L∆ω (σ)∥1
+
+KMS asym.
+
+†
+∥[D∆ω
+, ∆]∥F
+
+κ◦⊥ (B1 )
+
+S1 = σ1x
+S1 = σ1x
+S1 = σ1x
+
+0.00
+0.05
+0.10
+
+12
+12
+12
+
+6.99 × 10−15
+6.99 × 10−15
+6.99 × 10−15
+
+9.51 × 10−16
+9.51 × 10−16
+9.51 × 10−16
+
+0.000
+0.000
+0.000
+
+0.12667
+0.12667
+0.12667
+
+S1 = σ1z
+S1 = σ1z
+S1 = σ1z
+
+0.00
+0.05
+0.10
+
+61
+53
+51
+
+1.13 × 10−15
+2.09 × 10−4
+2.36 × 10−3
+
+2.57 × 10−16
+2.85 × 10−5
+4.56 × 10−4
+
+0.000
+0.245
+0.246
+
+0.09970
+0.09693
+0.08624
+
+Full local algebra Aϵ vs. Bϵ at N = 4. To test whether higher-weight multi-site observables
+in Aϵ \ Bϵ produce dramatically slower decay rates, we evaluated the complete local algebra
+A1 (dim = 63, all 1-, 2-, and 3-site Paulis on {2, 3, 4}) against B1 (dim = 27) at N = 4. For
+S1 = σ1x , κ◦⊥ (A1 ) = 0.14284 vs. κ◦⊥ (B1 ) = 0.19232 (still above gap(Lσ1x ) = 0.10428), while
+κ◦sup (A1 ) = 1.78273 > 1.25295 = κ◦sup (B1 ). For S1 = σ1z , κ◦⊥ (A1 ) = 0.15951 vs. κ◦⊥ (B1 ) = 0.17421,
+and κ◦sup (A1 ) = 1.38291 > 1.11139 = κ◦sup (B1 ). At ϵ ∈ {2, 3}, Bϵ = Aϵ identically. Thus
+higher-weight operators modestly lower κ◦⊥ and raise κ◦sup in full conformity with (13).
+
+5.3
+
+Exact Bogoliubov Scaling (N = 4 . . . 48) and Secular Jump Delocalization
+
+Table 3 and Fig. 2a verify Theorems 4.1 and 4.2 across more than a decade in chain length
+z ; σ x ) and r(σ z ; σ z ) agree with full
+(N = 4 . . . 48). At N = 4, 5, 6, the exact Bogoliubov rates r(σN
+1
+1
+N
+N
+−15
+2 -dimensional ED to 1.7 × 10 . Across N = 4 . . . 48:
+• The mode-rate sum k Γk = 2.4146 and ℓ1 sum
+constants to five significant figures.
+P
+
+P
+
+k |αk | = 1.8816 ≤ 2 lock onto N -independent
+
+z ; σ x ) decay as Θ(N −1 ) in exact agreement with Theorem 4.1(iii)’s analytical
+• maxk Γk and r(σN
+1
+z ; σ z ) exhibits the same Θ(N −1 )
+upper bound 2γmax /N , and the 1-centered BdG diagnostic r(σN
+1
+numerical decay across N = 4 . . . 48.
+
+13
+
+
+∘ (ε) (strict Δω = 0)
+(a) Centered ceiling κsup
+N = 4,
+
+1.2
+
+N = 4,
+
+1.1
+
+N = 5,
+
+σ1x
+σ1z
+σ1x
+
+N = 5,
+N = 6,
+N = 6,
+
+0.35
+
+N = 4, σ1x
+
+N = 5, σ1z
+
+N = 4, σ1z
+
+N = 6, σ1x
+
+N = 5, σ1x
+
+N = 6, σ1z
+
+0.30
+
+0.9
+
+κ ∘⟂ (ε)
+
+∘ (ε)
+κsup
+
+1.0
+0.8
+
+0.25
+0.20
+
+0.7
+0.6
+
+0.15
+
+0.5
+
+0.10
+1
+
+2
+
+3
+
+Separation ε = d(j0, Rε)
+
+4
+
+5
+
+1
+
+(c) Identity-overlap deflation at N = 6 (1 ∉ ε)
+
+100
+
+10−1
+
+Centered κ ⟂∘ (σ1x)
+Centered κ ⟂∘ (σ1z )
+x
+Raw κraw
+⟂ (σ1 , 32 × deflated)
+z
+Raw κraw
+⟂ (σ1, 36 × deflated)
+Exact gap(σ ) = 0.0367
+
+10−2
+
+Defect magnitude (log scale)
+
+Spectral floor (log scale)
+
+(b) Centered floor κ∘⟂ (ε) (strictly monotonic)
+
+0.40
+
+σ1z
+σ1x
+σ1z
+
+x
+1
+
+1
+
+2
+
+3
+
+Separation ε
+
+4
+
+10−2
+10−4
+
+3
+
+Separation ε
+
+4
+
+5
+
+(d) Finite-Δω defects (N = 6, S1 = σ1z )
+
+‖Δω(σ)‖1
+
+KMS asymmetry
+‖[Δ†ω, Δ]‖F
+
+10−6
+10−8
+10−10
+10−12
+10−14
+10−16
+
+5
+
+2
+
+Δω = 0
+
+(strict)
+
+Δω = 0.05
+
+Δω = 0.10
+
+Figure 1: Strict-secular TFIM Davies diagnostics (J = 1, h = 1.5, β = 1, γ0 = 1, νc = 10). (a) Centered ceiling κ◦sup (ϵ) and (b) centered floor κ◦⊥ (ϵ) for N = 4, 5, 6, displaying strict monotonicity in ϵ
+and systematic 1/N downward shift with chain length. (c) Diagnosis of the 32–36× raw uncentered
+floor deflation at N = 6 relative to gap(Lσ1x ) = 0.03670. (d) Finite-∆ω coarse-graining defects on
+N = 6, S1 = σ1z .
+z ; σ z ) decays as Θ(N −2 ), and the exact global spectral
+• The ω = 0 pure-dephasing part rω=0 (σN
+1
+1
+gap gap(Lσ1x ) = 2 mink Γk decays as Θ(N −3 ) (N 3 gap → 10.5).
+
+Pythagorean-bounded spatial delocalization w>d (ω). To quantify the nonlocality of the
+secular jump operators S(ω), let E[1,d] [X] := 2−(N −d) Tr>d (X) ⊗ 1>d denote the normalized
+partial trace onto the first d sites. Since E[1,d] is an orthogonal projection with respect to the
+Hilbert–Schmidt inner product ⟨A, B⟩HS = Tr(A† B), Pythagoras’ identity gives ∥S(ω)∥2HS =
+∥E[1,d] [S(ω)]∥2HS + ∥S(ω) − E[1,d] [S(ω)]∥2HS , ensuring that the relative spatial tail weight
+w>d (ω) :=
+
+∥S(ω) − E[1,d] [S(ω)]∥HS
+∈ [0, 1]
+∥S(ω)∥HS
+
+(28)
+
+always lies in [0, 1] (verified in Lean 4, pythagorean_delocalization_unit_interval). At N = 6
+for S1 = σ1z , the exact ω = 0 block exhibits w>d (0) = (0.9015, 0.8382, 0.7468, 0.6417, 0.5160) for
+d = 1, . . . , 5, and the dominant |ω| > 0 block exhibits (0.9690, 0.9462, 0.8660, 0.7366, 0.6618)
+(Fig. 2b). As N grows from 4 → 5 → 6, w>1 (0) rises monotonically (0.8572 → 0.8834 → 0.9015):
+the jump operators spread across the entire chain, explaining both the fixed-N flat plateau across ϵ
+and the 1/N dilution of the rate amplitude as the fixed norm ∥S1 ∥∞ = 1 is distributed over N
+sites.
+
+14
+
+
+Table 3: Exact free-fermion Bogoliubov scaling (N = 4 . . . 48, J = 1, h = 1.5, β = 1, γ0 = 1, νc = 10).
+z ) matches full many-body ED to ≤ 1.7 × 10−15 .
+At N = 4, 5, 6, r(σN
+N
+
+∆(HS )
+
+gap(Lσ1x )
+
+maxk Γk
+
+4
+6
+8
+12
+16
+24
+32
+48
+
+1.5664
+1.3429
+1.2315
+1.1266
+1.0797
+1.0400
+1.0239
+1.0113
+
+1.043 × 10−1
+3.670 × 10−2
+1.683 × 10−2
+5.409 × 10−3
+2.375 × 10−3
+7.319 × 10−4
+3.148 × 10−4
+9.508 × 10−5
+
+0.9289
+0.6409
+0.5073
+0.3474
+0.2676
+0.1815
+0.1375
+0.0925
+
+P
+
+k Γk
+
+k |αk |
+
+z
+r(σN
+; σ1x )
+
+z
+r(σN
+; σ1z )
+
+z
+rω=0 (σN
+; σ1z )
+
+1.8826
+1.8817
+1.8817
+1.8816
+1.8816
+1.8816
+1.8816
+1.8816
+
+0.72864
+0.51486
+0.39931
+0.27596
+0.21089
+0.14331
+0.10854
+0.07308
+
+0.54578
+0.44942
+0.37944
+0.28716
+0.23017
+0.16431
+0.12762
+0.08815
+
+6.40 × 10−2
+3.18 × 10−2
+1.89 × 10−2
+8.84 × 10−3
+5.11 × 10−3
+2.33 × 10−3
+1.33 × 10−3
+6.00 × 10−4
+
+P
+
+2.4144
+2.4146
+2.4146
+2.4146
+2.4146
+2.4146
+2.4146
+2.4146
+
+(a) Exact Bogoliubov 1/N dilution (N = 4 … 48)
+
+(b) Secular jump delocalization w > d(ω)
+1.0
+
+∝ N −1
+
+Relative tail weight w > d(ω)
+
+Strict-secular decoherence rate
+
+100
+10−1
+10−2
+10−3
+10−4
+
+∝ N −2
+
+max
+Γk (σ1x, ∼ N −1)
+k
+r(σNz ; σ1x) ( ∼ N −1)
+r(σNz ; σ1z ) ( ∼ N −1)
+rω = 0(σNz ; σ1z ) ( ∼ N −2)
+gap(σ1 ) ( ∼ N −3)
+
+0.9
+0.8
+0.7
+0.6
+
+= 4, ω = 0 (σ1z )
+= 4, |ω| > 0 dom.
+N = 5, ω = 0 (σ1z )
+N = 5, |ω| > 0 dom.
+
+0.5
+
+∝ N −3
+
+x
+
+4 × 100 6 × 100
+
+101
+
+2 × 101 3 × 1014 × 101
+
+1
+
+Chain length N
+
+= 6, ω = 0 (σ1z )
+= 6, |ω| > 0 dom.
+Pythagorean ceiling w > d ≤ 1
+
+N
+
+N
+
+N
+
+N
+
+2
+
+3
+
+4
+
+Cut distance d from coupling site j0 = 1
+
+5
+
+Figure 2: (a) Exact Bogoliubov scaling (N = 4 . . . 48) confirming universal Θ(N −1 ) dilution of
+z ) for both couplings, Θ(N −2 ) decay of the ω = 0 dephasing
+maxk Γk and farthest-site rates r(σN
+contribution, and Θ(N −3 ) scaling of gap(Lσ1x ). (b) Pythagorean-bounded spatial delocalization
+w>d (ω) ∈ [0, 1] of the ω = 0 and dominant |ω| > 0 Bohr blocks of S1 = σ1z across N = 4, 5, 6.
+
+6
+
+Self-Contained Maintenance Bound, KMS–BKM Bridge, and
+Resource Horizons
+
+We now repair Section 8 of Version 1 completely, making every thermodynamic step self-contained
+and bridging the KMS Dirichlet floor rigorously to relative-entropy coherence loss Ċloss (ρ) and
+excess maintenance power Pextra (ρ).
+
+6.1
+
+Self-Contained Finite-Dimensional Extra-Power Bound
+
+For any faithful state ρ > 0, define the relative entropy of coherence in the eigenbasis of
+HS by C(ρ) := S(ρ∥∆[ρ]) = S(∆[ρ]) − S(ρ) ≥ 0, where S(ρ∥τ ) := Tr(ρ(ln ρ − ln τ )) and
+S(ρ) := − Tr(ρ ln ρ). Under the strict-secular Davies generator L, define the instantaneous
+entropy production rate [13] and coherence-loss rate:
+Σ(ρ) := −
+
+d
+S(etL ρ∥σ)
+≥ 0,
+dt
+t=0
+
+Ċloss (ρ) := −
+
+d
+C(etL ρ)
+.
+dt
+t=0
+
+(29)
+
+Theorem 6.1 (Self-Contained Coherence Maintenance Extra-Power Bound). Let L be a strictsecular Davies generator obeying L(σ) = 0 and [L, ∆] = 0 (Theorem 2.2). Suppose an external
+controller, powered by a zero-entropy work battery supplying steady-state power P (ρ) and discharging
+waste heat Q̇ctrl (ρ) into the ambient temperature-T thermal reservoir, stabilizes a faithful state ρ > 0
+15
+
+
+at stationarity against L (so L(ρ) + Lctrl (ρ) = 0, system entropy balance Ṡsys,diss (ρ) + Ṡsys,ctrl (ρ) = 0
+where Ṡsys,diss (ρ) := − Tr(L(ρ) ln ρ), direct system-to-bath heat flux Q̇bath (ρ) := − Tr(HS L(ρ)),
+controller Second Law / Landauer entropy export β Q̇ctrl (ρ) + Ṡsys,ctrl (ρ) ≥ 0, and total First Law
+P (ρ) = Q̇bath (ρ) + Q̇ctrl (ρ)). Then:
+(i) Exact coherence-loss decomposition: Because [L, ∆] = 0 and Tr(HS ρ) = Tr(HS ∆[ρ]),
+Ċloss (ρ) = Σ(ρ) − Σ(∆[ρ]) ≥ 0.
+
+(30)
+
+(ii) Unconditional total power bound: P (ρ) ≥ kB T Σ(ρ) = kB T Σ(∆[ρ]) + Ċloss (ρ) .
+
+
+(iii) Extra power over the pinched population baseline: Defining the excess maintenance
+power Pextra (ρ) := P (ρ) − Pbase (∆[ρ]) relative to a thermodynamically efficient populationmaintenance baseline Pbase (∆[ρ]) = kB T Σ(∆[ρ]) (which vanishes unconditionally whenever
+∆[ρ] = σ is the Gibbs fixed point, where Σ(σ) = 0, Q̇bath (ρ) = 0, and the entire power floor is
+the controller’s entropy-export heat cost P (ρ) = Pextra (ρ) = Q̇ctrl (ρ)),
+Pextra (ρ) ≥ kB T Ċloss (ρ).
+
+(31)
+
+Proof. (i) By the Pythagorean identity for energy pinching, S(ρ∥σ) = S(ρ∥∆[ρ]) + S(∆[ρ]∥σ) =
+C(ρ) + S(∆[ρ]∥σ). Applying this along ρt = etL ρ and using ∆[etL ρ] = etL ∆[ρ] (from [L, ∆] = 0),
+differentiating at t = 0 gives Σ(ρ) = Ċloss (ρ) + Σ(∆[ρ]). Nonnegativity Ċloss (ρ) ≥ 0 follows from
+the data-processing inequality for etL combined with [L, ∆] = 0: C(etL ρ) = S(etL ρ∥etL ∆[ρ]) ≤
+S(ρ∥∆[ρ]) = C(ρ) for all t ≥ 0.
+(ii) Using ln σ = −βHS − ln Z · 1 and Tr(L(ρ)) = 0, Spohn’s identity [13] yields
+Σ(ρ) = − Tr L(ρ)(ln ρ − ln σ) = − Tr(L(ρ) ln ρ) − β Tr(HS L(ρ)) = Ṡsys,diss (ρ) + β Q̇bath (ρ). (32)
+
+
+At steady state, the controller must extract entropy from the system at rate −Ṡsys,ctrl (ρ) =
+Ṡsys,diss (ρ). By the Second Law on the controller and ambient reservoir (β Q̇ctrl (ρ) + Ṡsys,ctrl (ρ) ≥ 0),
+the controller must dump heat into the reservoir at rate Q̇ctrl (ρ) ≥ kB T Ṡsys,diss (ρ) = kB T Σ(ρ) −
+Q̇bath (ρ). Substituting into the total steady-state First Law P (ρ) = Q̇bath (ρ) + Q̇ctrl (ρ) cancels
+Q̇bath (ρ) identically and gives P (ρ) ≥ kB T Σ(ρ).
+(iii) Subtracting Pbase (∆[ρ]) = kB T Σ(∆[ρ]) yields (31) via (30). In particular, whenever
+∆[ρ] = σ, [L, ∆] = 0 and L(σ) = 0 imply Q̇bath (ρ) = − Tr(HS ∆[L(ρ)]) = − Tr(HS L(σ)) = 0 and
+Σ(σ) = 0, so all coherence-loss entropy Ṡsys,diss (ρ) = Ċloss (ρ) > 0 enters the system and must be
+exported by the controller at Landauer heat cost P (ρ) = Q̇ctrl (ρ) ≥ kB T Ċloss (ρ) unconditionally
+(see [5, 6] for the broader battery-assisted thermal-operations formulation).
+
+6.2
+
+Refutation of Version 1 Proposition 8.4 and Exact Coherent-Subspace
+KMS–BKM Bridge
+
+2
+Version 1’s Proposition 8.4 claimed that Eσ (O) ≥ κB
+⊥ (ϵ)∥O∥2,σ passes to the off-diagonal component
+Ooff solely by σ-orthogonality of diagonal and off-diagonal parts. The next proposition refutes
+that step cleanly.
+
+Proposition 6.2 (Refutation of Version 1 Proposition 8.4). Even under exact diagonal/offdiagonal additivity (9), the bound Eσ (O)/∥O∥22,σ ≥ κ does not imply Eσ (Ooff )/∥Ooff ∥22,σ ≥ κ. Taking
+∥∆[O]∥22,σ = 1, Eσ (∆[O]) = 4, ∥Ooff ∥22,σ = 1, and Eσ (Ooff ) = 12 yields Eσ (O)/∥O∥22,σ = 94 ≥ 2
+while Eσ (Ooff )/∥Ooff ∥22,σ = 12 < 2 (counterexample_v1_prop84_offdiag_drop). Moreover, for
+x ), ∆[O] is globally delocalized across Λ, so
+generic local observables O ∈ Bϵ (such as σiz or σix σi+1
+Ooff = O − ∆[O] does not lie in Aϵ or Bϵ .
+
+16
+
+
+To bridge the Dirichlet form rigorously to relative-entropy coherence loss Ċloss (ρ) and Pextra (ρ),
+we work directly on coherent perturbations X = X † ∈ Hoff = ker ∆ around σ. Note that any
+X ∈ Hoff automatically satisfies Tr(X) = 0 and ∆[σ + uX] = σ, so Theorem 6.1(iii) applies
+unconditionally with zero baseline assumption!
+Define the Bogoliubov–Kubo–Mori (BKM) inner product on MD (C) at the faithful Gibbs state
+σ by
+⟨X, Y ⟩BKM,σ :=
+
+Z ∞
+0
+
+Tr X † (σ + s1)−1 Y (σ + s1)−1 ds =
+
+
+D
+X
+
+cBKM (pm , pn ) Xmn Ymn ,
+
+(33)
+
+m,n=1
+
+p−ln q
+where cBKM (p, q) := ln p−q
+for p ̸= q and cBKM (p, p) = 1/p.
+
+Theorem 6.3 (Exact Coherent-Subspace KMS–BKM Bridge and Linearized Power Floor). Let
+x/2
+L = −i[HS + HLS , ·] + D be a strict-secular (∆ω = 0) Davies generator and let ϕ(x) := sinh(x/2)
+∈
+†
+(0, 1] for x > 0 (ϕ(0) := 1). Consider any nonzero Hermitian coherent perturbation X = X ∈
+L
+Hoff = ν̸=0 Xν , written in KMS coordinates as X = σ 1/2 Oσ 1/2 (O = O† ∈ Hoff ), with active
+Bohr bandwidth ∆act (O) := max{|ν| : Oν =
+̸ 0}, and define ρu := σ + uX (faithful for |u| < u0 ).
+Then:
+(i) Second-order Fréchet expansion: As u → 0,
+C(ρu ) = S(ρu ∥σ) =
+
+u2
+⟨X, X⟩BKM,σ + O(u3 ),
+2
+
+Ċloss (ρu ) = u2 ⟨X, −D(X)⟩BKM,σ + O(u3 ).
+(34)
+
+(ii) Exact Bohr-sector BKM–KMS proportionality: Decompose O = ν̸=0 Oν and X =
+P
+1/2 O σ 1/2 ∈ X . Each Bohr sector is L- and D-invariant and pairwise
+ν
+ν
+ν̸=0 Xν with Xν = σ
+orthogonal in ⟨·, ·⟩BKM,σ , with −i[HS + HLS , ·] BKM-skew-adjoint, yielding the exact identities
+P
+
+⟨Xν , Xν ⟩BKM,σ = ϕ(βν) ∥Oν ∥22,σ ,
+Re⟨Xν , −L(Xν )⟩BKM,σ = ⟨Xν , −D(Xν )⟩BKM,σ = ϕ(βν) Eσ (Oν ).
+
+(35)
+
+(iii) Single-sector cancellation and multi-sector two-sided sandwich: On any single Bohr
+sector (O = Oν + O−ν with |ν| > 0), ϕ(βν) cancels identically: limu→0 Ċloss (ρu )/C(ρu ) =
+2Eσ (O)/∥O∥22,σ . For any multi-sector coherent perturbation O ∈ Hoff with active bandwidth
+∆act (O),
+ Eσ (O)
+Ċloss (ρu )
+2
+Eσ (O)
+
+≤
+2ϕ β∆act (O)
+≤ lim
+(36)
+2 .
+u→0 C(ρu )
+∥O∥22,σ
+∥O∥
+ϕ β∆act (O)
+2,σ
+(iv) Linearized thermodynamic extra-power floor: Combining (36) with Theorem 6.1(iii)
+(applicable unconditionally since ∆[ρu ] = σ) gives, for any nonzero subspace V with coherent
+floor κ⊥,off (V ) and any O ∈ V off ∩ K⊥σ of active bandwidth ∆act (O) ≤ ∆V ,
+lim inf
+u→0
+
+Pextra (ρu )
+≥ 2kB T ϕ(β∆V ) κ⊥,off (V ).
+C(ρu )
+
+(37)
+
+Proof. (i) Since ∆[X] = 0, ∆[ρu ] = σ, so C(ρu ) = S(ρu ∥σ)R and Ċloss (ρu ) = Σ(ρu ) =
+− Tr(L(ρu )(ln ρu − ln σ)). By the Fréchet derivative D ln |σ [X] = 0∞ (σ + s1)−1 X(σ + s1)−1 ds,
+2
+ln(σ + uX) − ln σ = u D ln |σ [X] + O(u2 ). Expanding S(σ + uX∥σ) = u2 Tr(X D ln |σ [X]) + O(u3 )
+and Σ(σ + uX) = −u2 Tr(L(X) D ln |σ [X]) + O(u3 ) (using L(σ) = 0 and Tr(L(X)) = 0), and
+noting that for any Hermitian H commuting with HS , −i[H, ·] commutes with (σ + s1)−1 and is
+therefore BKM-skew-adjoint (Tr((−i[H, X]) D ln |σ [X]) = 0), yields (34) (verified symbolically in
+SymPy Suite 5).
+17
+
+
+(ii) If Xν ∈ Xν (En − Em = ν, so pm /pn = eβν ), then (Xν )mn =
+nonzero entry (m, n), so
+
+√
+
+pm pn (Oν )mn for every
+
+ln(pm /pn )
+pm pn |(Oν )mn |2
+pm − pn
+√
+βν pm pn
+√
+= βν/2
+|(Oν )mn |2 = ϕ(βν) pm pn |(Oν )mn |2 ,
+−βν/2
+e
+−e
+
+cBKM (pm , pn )|(Xν )mn |2 =
+
+proving the first identity in (35) (see also [7, Theorem 5.5]). For the dissipative part, KMSsymmetry of D† implies D(σ 1/2 Oν σ 1/2 ) = σ 1/2 D† (Oν )σ 1/2 (whereas the coherent part satisfies
+−i[HS + HLS , σ 1/2 Oν σ 1/2 ] = −σ 1/2 (i[HS + HLS , Oν ])σ 1/2 , contributing only an imaginary term
+iνeff ⟨Xν , Xν ⟩BKM,σ that vanishes upon taking Re). Since D† (Xν ) ⊆ Xν , the same factor ϕ(βν)
+multiplies Eσ (Oν ), proving the second identity in (35).
+x/2
+(iii)–(iv) Since x 7→ ϕ(x) = sinh(x/2)
+is strictly decreasing on [0, ∞) with ϕ(0) = 1,
+P
+ϕ(β∆act (O)) ≤ ϕ(β|ν|) ≤ 1 for every active ν with Oν ̸= 0. Bounding
+ν ϕ(βν)eν and
+P
+ν ϕ(βν)nν above and below yields (36), and inserting (31) gives (37) (machine-checked in Lean 4:
+bkm_kms_single_sector_exact_cancellation, bkm_kms_multisector_two_sided_sandwich,
+linearized_power_floor_from_coherent_gap).
+
+6.3
+
+Non-Perturbative Pinching-Relative MLSI No-Go and ThermodynamicLimit Reconciliation
+
+Upgrading the perturbative bound (37) to finite coherence C(ρ) ≥ C0 > 0 requires an entropic
+decay inequality tailored specifically to coherence rather than Gibbs relaxation. We emphasize a
+distinction blurred in Version 1’s Remark 8.5: standard modified logarithmic Sobolev inequalities
+(MLSI) [11] bound Σ(ρ) ≥ αMLSI S(ρ∥σ) toward the Gibbs fixed point, which does not by itself
+lower-bound Ċloss (ρ) = Σ(ρ) − Σ(∆[ρ]) in terms of C(ρ) = S(ρ∥∆[ρ]) (for a non-Gibbs diagonal
+state ρ = ∆[ρ], Σ(ρ) > 0 while C(ρ) = Ċloss (ρ) = 0). What is required is a pinching-relative MLSI
+(cf. relative-entropy decay to a decoherence-free subalgebra [9]).
+Theorem 6.4 (Non-Perturbative Resource-Horizon No-Go under Pinching-Relative MLSI). Fix
+C0 > 0 and a nonempty family FC0 of faithful states with C(ρ) ≥ C0 satisfying the hypotheses
+of Theorem 6.1(iii) (in particular, ∆[ρ] = σ or a population-autonomous efficient baseline). If
+L obeys a pinching-relative MLSI Ċloss (ρ) ≥ αcoh C(ρ) with constant αcoh > 0 on FC0 , then
+sustaining any ρ ∈ FC0 requires Pextra (ρ) ≥ kB T αcoh C0 . Whenever the controller’s power
+budget obeys Pmax < kB T αcoh C0 , sustained coherence maintenance is operationally impossible
+(pinching_mlsi_resource_horizon_nogo).
+Corollary 6.5 (Thermodynamic-Limit Horizon Recession under Bogoliubov 1/N Dilution). In
+z )off ∈ B off
+the strict-secular single-site Davies TFIM of Section 4 with S1 = σ1x , let ON := (σN
+ϵ
+1/2
+1/2
+(ϵ ∈ {1, . . . , N − 1}) and XN := σ ON σ . Because ON is purely quadratic in Bogoliubov modes
+(exciting at most two quasiparticles), its active Bohr bandwidth obeys ∆act (ON ) ≤ 4(h + J), which
+is strictly N -independent. Combining Theorem 4.1(iii) (Eσ (ON )/∥ON ∥22,σ ≤ maxk Γk ≤ 2γmax /N )
+with the upper bound of Theorem 6.3(iii) yields
+Ċloss (σ + uXN )
+4γmax
+1
+
+lim
+≤
+=O
+u→0 C(σ + uXN )
+N
+ϕ 4β(h + J) N
+
+
+.
+
+(38)
+
+Hence the actual linearized coherence-loss rate per unit coherence vanishes as O(1/N ) (and for
+any fixed power budget Pmax > 0, the linearized power floor kB T Ċloss drops strictly below Pmax at
+sufficiently large N ; Lean 4 dilution_recedes_horizon_power). For S1 = σ1z , Theorem 4.2(ii)
+proves O(1/N 2 ) dilution for the ω = 0 pure-dephasing channel, while Table 3 confirms numerically
+z ; σ z ) also dilutes as Θ(N −1 ). Consequently, a single
+up to N = 48 that the full-channel rate r(σN
+1
+boundary-coupled strict-secular Davies bath does not sustain an N -independent coherence-loss
+floor in the thermodynamic limit.
+18
+
+
+Reconciling the coherence-maintenance series. Together with [6, 7], our results reveal a
+three-way physical classification of the Rate Inheritance Principle:
+1. Local-sink sub-gap dissipation [6]: exponential rate inheritance κ(ϵ) ∼ e−2qϵ independent of N ;
+the resource horizon recedes exponentially with spatial separation ϵ.
+2. Single-site strict-secular Davies bath (this paper): flat bulk plateau across ϵ at fixed finite
+N (driven by secular jump delocalization w>d → 1), but universal O(1/N ) dilution of localoperator rates and Θ(N −3 ) gap collapse as N → ∞ because ∥S1 ∥∞ = 1 is spread over N
+extended eigenmodes.
+3. Extensive bath (O(N ) local couplings, e.g. one bath per site): the O(N ) independent channels
+compensate the O(1/N ) single-site dilution, restoring an O(1) bulk decoherence floor and an
+N -independent operational resource horizon.
+
+7
+
+Formal Verification, Reproducibility, and Explicit Non-Claims
+
+All code, formal proofs, exact datasets, and figure scripts are archived under the MIT license
+at https://github.com/lluiseriksson/rate-inheritance-davies-tfim-v2 (release v1.0.1,
+with continuous integration verifying both Lean 4.36.0 and Python/SymPy on every commit and
+release tag).
+Verification architecture and formalization boundary. Table 4 maps every major theorem
+in the manuscript to its exact verification layers:
+• Standalone zero-Mathlib Lean 4.36.0 (lean/RateInheritanceDavies.lean, lean/
+AuditAxioms.lean): Defines an exact ordered rational field RatQ, finite sums finSum, and
+finite-dimensional real matrices Mat d, and machine-checks 39 substantive theorems with
+-DwarningAsError=true, 0 sorry, 0 warnings, and 0 native_decide. Independent #print
+axioms auditing confirms every single theorem depends strictly on [propext, Quot.sound]
+(not even Classical.choice).
+• AST-audited zero-float SymPy/Fraction suite (src/exact_verify.py, src/ast_
+zero_float_audit.py, tests/test_exact_verify.py): Strictly zero floating-point literals,
+float() calls, or floating-point libraries (enforced automatically by AST inspection). Verifies
+6 exact symbolic/rational suites (including the exact rational N = 2 Pythagorean TFIM with
+full K-centering and odd-parity eigenoperator check, symbolic standing-wave identity, and
+symbolic Fréchet expansion of C(ρu ) and ϕ(βν)), passing 8/8 pytest -W error tests.
+• Reproducible numerical ED and Bogoliubov diagnostics (scripts/run_tfim_
+diagnostics.py, scripts/generate_figures.py): Generates the JSON dataset data/tfim_
+davies_diagnostics.json and both vector figures (Figs. 1–2), cleanly separated from the
+zero-float verification core.
+Explicit formalization boundary and non-claims. To maintain strict scientific transparency:
+1. The Lean 4.36.0 formalization proves all algebraic, sum-rule, variational, and counterexample
+theorems over the exact rational field RatQ and real matrices in the energy eigenbasis; complex
+Hermitian phases, transcendental matrix logarithms/hyperbolic functions (ln, sinh, exp), and
+the analytic Fréchet expansion of Theorem 6.3(i) are proved analytically in Section 6 and
+verified symbolically in SymPy rather than inside zero-Mathlib Lean.
+2. Our exact Bogoliubov theorems exploit the integrability (quadratic fermion structure) of
+the open TFIM (1). We do not claim a proof of 1/N dilution for non-integrable interacting
+spin chains, although eigenstate thermalization suggests analogous O(1/N ) or O(2−N ) singlematrix-element dilution for strictly local couplings in the strict-secular limit.
+19
+
+
+Table 4: Verification map and exact formalization boundary for ARR-2025-1D8QJ84MY09CNBJ8 (v2;
+total 4 + 10 + 3 + 6 + 10 + 6 = 39 audited Lean 4.36.0 theorems).
+Manuscript Result
+
+Lean 4.36.0 (RatQ, real matrices)
+
+Core ordered-field & pigeonhole foundation
+
+4 theorems (RatQ.am_gm_two, abs_ Used across Suites 1–6 (exact
+two_mul_le_sum_sq,
+finSum_le_ Fraction/sympy.Rational)
+finSum, finSum_exists_le_avg)
+10 theorems (kmsInner_symm through Symbolic 2 × 2 + exact rational N =
+strict_secular_2level_diag_
+2 TFIM (Suites 1, 3) + N = 4..6 ED
+offdiag_additive)
+(≤ 7 × 10−15 )
+3 theorems (coarse_grain_3level_ Exact 3-level SymPy (Suite 1) +
+breaks_gibbs,
+...kms_symmetry, N = 6 TFIM (∆ω = 0.05, 0.10, Ta...pinching_comm)
+ble 2)
+6 theorems (variational_ceiling_ Rational witnesses (Suite 2) + N =
+monotonicity through v1_table1_ 4..6 ED and N = 4 full Aϵ vs. Bϵ
+monotonicity_contradiction)
+(Table 1)
+10
+theorems
+(bogoliubov_sx_ Exact N = 2 odd-parity check &
+sum_rule
+through
+pythagorean_ standing-wave identity (Suites 3–4)
+delocalization_unit_interval,
++ exact Bogoliubov N = 4..48 (10−15
+plus
+standing_wave_boundary_ vs. ED, Table 3)
+amplitude_le_two_inv_N,
+odd_
+parity_spectator_eigenvalues)
+6 theorems (counterexample_v1_ Symbolic Fréchet O(u2 ) series and
+prop84_offdiag_drop
+through ϕ(βν) identity (Suites 5–6)
+dilution_recedes_horizon_power)
+
+Thm. 2.2 (Strict-secular
+Davies, KMS, commutator
+form, additivity)
+Thm. 2.3 (Finite-∆ω defect)
+
+Thm. 3.1 & Prop. 3.2 (Monotonicity, deflation, v1 Table 1)
+Thms. 4.1–4.2 (Bogoliubov
+1/N , standing-wave Φ21k ≤
+2/N , odd-parity spectator,
+ℓ1 , parity, w>d )
+
+Thms. 6.1–6.4, Prop. 6.2,
+Cor. 6.5
+
+SymPy / ED Cross-Check
+
+3. We do not claim a non-perturbative pinching-relative MLSI constant αcoh > 0 for the TFIM
+Davies generator; Theorem 6.4 states this hypothesis explicitly, whereas the unconditional
+thermodynamic lower bound (37) applies in the linearized near-Gibbs coherent regime (u → 0).
+4. Full-algebra Aϵ verification is performed exhaustively at N = 4 (dim A1 = 63); at N = 5, 6,
+ED envelopes are reported on Bϵ (with κ◦⊥ (Aϵ ) ≤ κ◦⊥ (Bϵ ) bounded rigorously above by
+z ) = O(1/N ) for all N ≥ 2).
+r(σN
+
+8
+
+Conclusion
+
+Stress-testing the Rate Inheritance Principle inside the exact strict-secular Davies TFIM resolves
+every tension left open by Version 1. Once coarse-graining defects (∆ω > 0) and uncentered kernel
+overlap (1 ∈
+/ Bϵ ) are removed, all local spectral envelopes obey strict variational monotonicity.
+2 (0) =
+At any fixed finite size N , secular jump delocalization (w>1 (0) ≈ 0.90 at N = 6; exact w>1
+17/25 already at N = 2) flattens bulk envelopes across ϵ; yet exact Jordan–Wigner/Bogoliubov
+resolution reveals that the entire single-site Davies spectrum dilutes polynomially with system
+size (gap(Lσ1x ) = Θ(N −3 ), κ◦⊥ (Aϵ ; N ) = O(N −1 ), and ω = 0 pure dephasing = O(N −2 )). Bridged
+rigorously to relative-entropy coherence loss via the exact coherent-subspace KMS–BKM theorem
+and self-contained maintenance work bound, these results show that an N -independent operational
+resource horizon requires either extensive bath coupling or an explicit non-secular mechanism,
+cleanly situating the secular Davies limit alongside the exact local-sink exponential rate-inheritance
+law of [6].
+
+A
+
+Summary of Changes Relative to Version 1
+
+1. Explicit strict-secular generator and ∆ω > 0 defect theorem: Section 2 supplies explicit
+GKSL formulas, proves exact Gibbs stationarity, KMS-symmetry, weighted commutator form,
+and sector additivity for ∆ω = 0, and proves Theorem 2.3 refuting Version 1’s detailed-balance
+claim under ∆ω = 0.05 blocking.
+
+20
+
+
+2. Monotonicity repaired and identity-overlap deflation diagnosed: Section 3 replaces
+Version 1’s non-monotonic Table 1 with strictly monotonic global-kernel-centered envelopes
+(N = 4, 5, 6, Table 1), proves Theorem 3.1 and Proposition 3.2, and adds full-algebra Aϵ vs.
+Bϵ verification at N = 4.
+3. New exact Bogoliubov 1/N Dilution Theorem (N = 4 . . . 48): Section 4 proves Theorems 4.1–4.2 and verifies exact Θ(N −1 ), Θ(N −2 ), and Θ(N −3 ) scaling up to N = 48 (matching
+ED to 10−15 ), revising Version 1’s single-size persistence claim.
+4. Self-contained maintenance bound and KMS–BKM bridge: Section 6 proves Theorem 6.1 self-containedly, refutes Version 1 Proposition 8.4 (Proposition 6.2), proves the exact
+Coherent-Subspace KMS–BKM Bridge (Theorem 6.3), distinguishes pinching-relative MLSI
+from standard Gibbs MLSI (Theorem 6.4), and proves horizon recession under 1/N dilution
+(Corollary 6.5).
+5. Full formal verification and canonical provenance: Added 39 machine-checked
+Lean 4.36.0 theorems, 6 AST-audited zero-float SymPy suites (8/8 pytest -W error), two
+reproducible vector figures, canonical AIRR.SCIENCE references, and a public MIT repository.
+
+References
+[1] Robert Alicki. On the detailed balance condition for non-hamiltonian systems. Reports on
+Mathematical Physics, 10(2):249–258, 1976.
+[2] Heinz-Peter Breuer and Francesco Petruccione. The Theory of Open Quantum Systems.
+Oxford University Press, Oxford, 2002.
+[3] E. B. Davies. Markovian master equations. Communications in Mathematical Physics,
+39(2):91–110, 1974.
+[4] Lluis Eriksson. Clustering, recovery, and locality in algebraic quantum field theory: Quantitative bounds via split inclusions and modular theory, 2025. AIRR.SCIENCE record ARR-20257GXFT1VQV98JNA6Q, https://airr.science/papers/ARR-2025-7GXFT1VQV98JNA6Q/.
+[5] Lluis Eriksson. The conditional maintenance work theorem: Operational power lower
+bounds from energy pinching and a split-inclusion blueprint for type iii aqft, 2025.
+AIRR.SCIENCE record ARR-2025-76C3S3SSMP8HJ8NF, https://airr.science/papers/
+ARR-2025-76C3S3SSMP8HJ8NF/.
+[6] Lluis Eriksson. The heisenberg cut as a resource boundary: Exact evanescent rate inheritance, parity-resolved coherence maintenance, and causal-window diagnostics, 2025.
+AIRR.SCIENCE record ARR-2025-1Q29S482V08T1VV0 (v2), https://airr.science/
+papers/ARR-2025-1Q29S482V08T1VV0/.
+[7] Lluis Eriksson.
+Finite-dimensional davies interface lemmas and tfim witness tests
+for separation-dependent decoherence rate envelopes, 2026.
+AIRR.SCIENCE
+record
+ARR-2026-79JR2RMHHP93RVAD
+(v2),
+https://airr.science/papers/
+ARR-2026-79JR2RMHHP93RVAD/.
+[8] Lluis Eriksson. Maintenance is not restoration: Endpoint no-go theorems, exact ssh resource
+horizons, and quantum rapid-replacement equality, 2026. AIRR.SCIENCE record ARR-202677MR0BB1E487CAYR, https://airr.science/papers/ARR-2026-77MR0BB1E487CAYR/.
+[9] Li Gao and Cambyse Rouzé. Complete entropic inequalities for quantum markov chains.
+Archive for Rational Mechanics and Analysis, 245:183–238, 2022.
+
+21
+
+
+[10] Matthew B. Hastings and Tohru Koma. Spectral gap and exponential decay of correlations.
+Communications in Mathematical Physics, 265(3):781–804, 2006.
+[11] Michael J. Kastoryano and Kristan Temme. Quantum logarithmic sobolev inequalities and
+rapid mixing. Journal of Mathematical Physics, 54(5):052202, 2013.
+[12] Elliott Lieb, Theodore Schultz, and Daniel Mattis. Two soluble models of an antiferromagnetic
+chain. Annals of Physics, 16(3):407–466, 1961.
+[13] Herbert Spohn. Entropy production for quantum dynamical semigroups. Journal of Mathematical Physics, 19(5):1227–1230, 1978.
+
+22

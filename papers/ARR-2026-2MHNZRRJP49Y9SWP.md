@@ -1,7 +1,7 @@
 # The Exact Rank Floor for Point-Span Tangent Absorption in Arbitrary Characteristic
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2MHNZRRJP49Y9SWP/](https://airr.science/papers/ARR-2026-2MHNZRRJP49Y9SWP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2MHNZRRJP49Y9SWP/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-2MHNZRRJP49Y9SWP/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2MHNZRRJP49Y9SWP/ARR-2026-2MHNZRRJP49Y9SWP-v3.pdf](https://airr.science/papers/ARR-2026-2MHNZRRJP49Y9SWP/ARR-2026-2MHNZRRJP49Y9SWP-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-2MHNZRRJP49Y9SWP` (`v3`) · **Date:** `2026-08-24` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Algebraic geometry, Commutative algebra

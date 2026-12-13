@@ -1,17 +1,17 @@
 # Optimal Eigenfunction Bases, Exact Coset Parseval Spectrum, and Multiplicative Fourier Dichotomy for Generalized Paley Graphs GP(q^2, e)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/](https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/ARR-2026-61FSE4D8AA9Q5BDQ-v1.pdf](https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/ARR-2026-61FSE4D8AA9Q5BDQ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-61FSE4D8AA9Q5BDQ` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** generalized Paley graphs, optimal eigenfunctions, semiprimitive Gauss sums, Parseval identity, multiplicative Fourier bases, strongly regular graphs, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 3.85/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202661fse4d8aa9q5bdq.v1](https://n2t.net/ark:/77985/a1arr202661fse4d8aa9q5bdq.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731602](https://doi.org/10.5281/zenodo.24731602) · **ARK:** [ark:/77985/a1arr202661fse4d8aa9q5bdq.v1](https://n2t.net/ark:/77985/a1arr202661fse4d8aa9q5bdq.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Optimal Eigenfunction Bases, Exact Coset Parseval Spectrum, and Multiplicative Fourier Dichotomy for Generalized Paley Graphs GP(q^2, e). AIRR.SCIENCE, ARR-2026-61FSE4D8AA9Q5BDQ (v1). https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/
+> Lluis Eriksson (2026). Optimal Eigenfunction Bases, Exact Coset Parseval Spectrum, and Multiplicative Fourier Dichotomy for Generalized Paley Graphs GP(q^2, e). AIRR.SCIENCE, ARR-2026-61FSE4D8AA9Q5BDQ (v1). https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/ https://doi.org/10.5281/zenodo.24731602
 
 ```bibtex
 @article{arr_2026_61fse4d8aa9q5bdq,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-61FSE4D8AA9Q5BDQ (v1)},
   url     = {https://airr.science/papers/ARR-2026-61FSE4D8AA9Q5BDQ/},
+  doi     = {10.5281/zenodo.24731602},
 }
 ```
 

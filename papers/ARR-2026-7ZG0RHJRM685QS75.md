@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice QCD Chiral-Condensate Susceptibilities and U(1)_A Chiral-Partner Splitting: All-Coupling Spectral Envelopes, Exact 1D SU(2) and SU(3) N_f = 2 Algebraic Solutions, and Volume-Independent 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/](https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/ARR-2026-7ZG0RHJRM685QS75-v1.pdf](https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/ARR-2026-7ZG0RHJRM685QS75-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7ZG0RHJRM685QS75` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** chiral condensate susceptibility, U(1)_A chiral-partner splitting, disconnected chiral susceptibility, staggered axial Ward identity, 1D SU(3) lattice QCD, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.15/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267zg0rhjrm685qs75.v1](https://n2t.net/ark:/77985/a1arr20267zg0rhjrm685qs75.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731274](https://doi.org/10.5281/zenodo.24731274) · **ARK:** [ark:/77985/a1arr20267zg0rhjrm685qs75.v1](https://n2t.net/ark:/77985/a1arr20267zg0rhjrm685qs75.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD Chiral-Condensate Susceptibilities and U(1)_A Chiral-Partner Splitting: All-Coupling Spectral Envelopes, Exact 1D SU(2) and SU(3) N_f = 2 Algebraic Solutions, and Volume-Independent 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-7ZG0RHJRM685QS75 (v1). https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD Chiral-Condensate Susceptibilities and U(1)_A Chiral-Partner Splitting: All-Coupling Spectral Envelopes, Exact 1D SU(2) and SU(3) N_f = 2 Algebraic Solutions, and Volume-Independent 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-7ZG0RHJRM685QS75 (v1). https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/ https://doi.org/10.5281/zenodo.24731274
 
 ```bibtex
 @article{arr_2026_7zg0rhjrm685qs75,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7ZG0RHJRM685QS75 (v1)},
   url     = {https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/},
+  doi     = {10.5281/zenodo.24731274},
 }
 ```
 

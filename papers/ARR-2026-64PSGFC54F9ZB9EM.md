@@ -1,7 +1,7 @@
 # 2-Adic Binomial Inversion, Universal Dimension Sieves, and Exponential Quantum Speedup Separation for Perfect State Transfer on Distance-D Hypercube Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-64PSGFC54F9ZB9EM/](https://airr.science/papers/ARR-2026-64PSGFC54F9ZB9EM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-64PSGFC54F9ZB9EM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-64PSGFC54F9ZB9EM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-64PSGFC54F9ZB9EM/ARR-2026-64PSGFC54F9ZB9EM-v1.pdf](https://airr.science/papers/ARR-2026-64PSGFC54F9ZB9EM/ARR-2026-64PSGFC54F9ZB9EM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-64PSGFC54F9ZB9EM` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

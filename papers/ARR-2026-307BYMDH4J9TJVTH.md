@@ -1,7 +1,7 @@
 # Exact All-SU(N) Schwinger-Dyson Riccati-Bessel Bounds, Edge-Peeling L^{N_p} Character-Positivity Collapse, and Certified Non-Perturbative Osterwalder-Seiler Area-Law and Glueball Mass-Gap Envelopes on Four-Dimensional D4 vs. Z4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/](https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/ARR-2026-307BYMDH4J9TJVTH-v1.pdf](https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/ARR-2026-307BYMDH4J9TJVTH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-307BYMDH4J9TJVTH` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

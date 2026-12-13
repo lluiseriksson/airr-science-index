@@ -1,7 +1,7 @@
 # Orthogonal Minimax Coherence, Conference-Matrix Rigidity, and Cyclotomic MUB Obstructions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5Y9MGC61VC8XTT4G/](https://airr.science/papers/ARR-2026-5Y9MGC61VC8XTT4G/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5Y9MGC61VC8XTT4G/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5Y9MGC61VC8XTT4G/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5Y9MGC61VC8XTT4G/ARR-2026-5Y9MGC61VC8XTT4G-v1.pdf](https://airr.science/papers/ARR-2026-5Y9MGC61VC8XTT4G/ARR-2026-5Y9MGC61VC8XTT4G-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5Y9MGC61VC8XTT4G` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # Certified Lower Bounds on Triangle Degree Sums in Erdős Problem #1033 via Quadratic K3-SOS Flag Algebras and Elementary Finite-n Stability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4T0M5SNG8C9DWSBK/](https://airr.science/papers/ARR-2026-4T0M5SNG8C9DWSBK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4T0M5SNG8C9DWSBK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4T0M5SNG8C9DWSBK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4T0M5SNG8C9DWSBK/ARR-2026-4T0M5SNG8C9DWSBK-v1.pdf](https://airr.science/papers/ARR-2026-4T0M5SNG8C9DWSBK/ARR-2026-4T0M5SNG8C9DWSBK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4T0M5SNG8C9DWSBK` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory, Mathematics

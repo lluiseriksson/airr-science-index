@@ -1,7 +1,7 @@
 # The Stabilizer and Hypergraph-State Chromatic Chasm: Exact Quantum-Classical Coloring Phase Transitions Across Qubit Graph States, Complex Flat Stabilizers, and Odd-Prime Reed-Muller Hierarchies
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2JKT82BDKE9W7RZK/](https://airr.science/papers/ARR-2026-2JKT82BDKE9W7RZK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2JKT82BDKE9W7RZK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2JKT82BDKE9W7RZK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2JKT82BDKE9W7RZK/ARR-2026-2JKT82BDKE9W7RZK-v1.pdf](https://airr.science/papers/ARR-2026-2JKT82BDKE9W7RZK/ARR-2026-2JKT82BDKE9W7RZK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2JKT82BDKE9W7RZK` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Quantum Physics, Quantum Information

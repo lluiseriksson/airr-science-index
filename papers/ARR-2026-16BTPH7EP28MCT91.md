@@ -1,7 +1,7 @@
 # Exact-Q Valiant Coupling-Gadget Certificates, Characteristic-2 Permanent/Hamiltonian Dichotomies, and Machine-Checked Boson-Sampling Permanent Verification
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-16BTPH7EP28MCT91/](https://airr.science/papers/ARR-2026-16BTPH7EP28MCT91/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-16BTPH7EP28MCT91/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-16BTPH7EP28MCT91/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-16BTPH7EP28MCT91/ARR-2026-16BTPH7EP28MCT91-v1.pdf](https://airr.science/papers/ARR-2026-16BTPH7EP28MCT91/ARR-2026-16BTPH7EP28MCT91-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-16BTPH7EP28MCT91` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum physics

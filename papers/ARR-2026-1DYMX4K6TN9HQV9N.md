@@ -1,7 +1,7 @@
 # Machine-Checked Exact-Rational Primal-Dual Cut-Covering and Better-Than-3 Approximation Certificates for 2-Edge-Connected Spanning Subgraphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1DYMX4K6TN9HQV9N/](https://airr.science/papers/ARR-2026-1DYMX4K6TN9HQV9N/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1DYMX4K6TN9HQV9N/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1DYMX4K6TN9HQV9N/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1DYMX4K6TN9HQV9N/ARR-2026-1DYMX4K6TN9HQV9N-v1.pdf](https://airr.science/papers/ARR-2026-1DYMX4K6TN9HQV9N/ARR-2026-1DYMX4K6TN9HQV9N-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1DYMX4K6TN9HQV9N` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences

@@ -1,7 +1,7 @@
 # One-Step Covariant Newton-Pivot Quartic Amplification and All-alpha Davidenko-Newton Homotopy Thresholds, Dimension-Independent Signed-Commutator O(m^-1) Compression on Z^d, and Exact D_4 Multi-Loop Area-Tensor and Octahedral Blocking Laws
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/](https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/ARR-2026-7174GCEW2D8S4TWA-v1.pdf](https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/ARR-2026-7174GCEW2D8S4TWA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7174GCEW2D8S4TWA` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

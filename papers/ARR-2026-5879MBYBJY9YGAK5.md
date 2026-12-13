@@ -1,17 +1,17 @@
 # Euler-Integral Hamming Ball Enclosures, Discretely-Convex Johnson-Plotkin Ceilings, Polar-Split Variance Identities, and Heavy-Prefix Huffman Sandwiches
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/](https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/ARR-2026-5879MBYBJY9YGAK5-v1.pdf](https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/ARR-2026-5879MBYBJY9YGAK5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5879MBYBJY9YGAK5` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Information theory
 - **Keywords:** Hamming ball volume, Gilbert-Varshamov bound, Johnson bound, Plotkin bound, discrete convexity, polar codes, Le Cam discrimination, Huffman redundancy
 - **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265879mbybjy9ygak5.v1](https://n2t.net/ark:/77985/a1arr20265879mbybjy9ygak5.v1)
+- **DataCite DOI:** [10.5281/zenodo.24669127](https://doi.org/10.5281/zenodo.24669127) · **ARK:** [ark:/77985/a1arr20265879mbybjy9ygak5.v1](https://n2t.net/ark:/77985/a1arr20265879mbybjy9ygak5.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Euler-Integral Hamming Ball Enclosures, Discretely-Convex Johnson-Plotkin Ceilings, Polar-Split Variance Identities, and Heavy-Prefix Huffman Sandwiches. AIRR.SCIENCE, ARR-2026-5879MBYBJY9YGAK5 (v1). https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/
+> Lluis Eriksson (2026). Euler-Integral Hamming Ball Enclosures, Discretely-Convex Johnson-Plotkin Ceilings, Polar-Split Variance Identities, and Heavy-Prefix Huffman Sandwiches. AIRR.SCIENCE, ARR-2026-5879MBYBJY9YGAK5 (v1). https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/ https://doi.org/10.5281/zenodo.24669127
 
 ```bibtex
 @article{arr_2026_5879mbybjy9ygak5,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5879MBYBJY9YGAK5 (v1)},
   url     = {https://airr.science/papers/ARR-2026-5879MBYBJY9YGAK5/},
+  doi     = {10.5281/zenodo.24669127},
 }
 ```
 

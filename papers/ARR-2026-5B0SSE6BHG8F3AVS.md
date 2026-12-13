@@ -1,7 +1,7 @@
 # Nonlinear Choi-Jamiolkowski Duality, Projective Unitary d-Designs, and Exponential Growth of the k-Positivity Threshold
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5B0SSE6BHG8F3AVS/](https://airr.science/papers/ARR-2026-5B0SSE6BHG8F3AVS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5B0SSE6BHG8F3AVS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5B0SSE6BHG8F3AVS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5B0SSE6BHG8F3AVS/ARR-2026-5B0SSE6BHG8F3AVS-v1.pdf](https://airr.science/papers/ARR-2026-5B0SSE6BHG8F3AVS/ARR-2026-5B0SSE6BHG8F3AVS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5B0SSE6BHG8F3AVS` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Functional Analysis, Operator Algebras, Representation Theory, Quantum Information

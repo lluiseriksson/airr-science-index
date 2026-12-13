@@ -1,17 +1,17 @@
 # Exact Spectral, Entropic, and Linear-Code Tensorization Theory for Parity-Perturbed Boolean Laws: Strict Entropy-LSI Separation and Marginal Obstructions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/ARR-2026-5HRC3PS9HZ9WDAA5-v3.pdf](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/ARR-2026-5HRC3PS9HZ9WDAA5-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-5HRC3PS9HZ9WDAA5` (`v3`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability theory, Exact computational mathematics
 - **Keywords:** heat-bath spectral gap, entropy tensorization, Log-Sobolev inequality, parity laws, linear codes, marginal certificates, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 5.33/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265hrc3ps9hz9wdaa5.v3](https://n2t.net/ark:/77985/a1arr20265hrc3ps9hz9wdaa5.v3)
+- **DataCite DOI:** [10.5281/zenodo.24659604](https://doi.org/10.5281/zenodo.24659604) · **ARK:** [ark:/77985/a1arr20265hrc3ps9hz9wdaa5.v3](https://n2t.net/ark:/77985/a1arr20265hrc3ps9hz9wdaa5.v3)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Spectral, Entropic, and Linear-Code Tensorization Theory for Parity-Perturbed Boolean Laws: Strict Entropy-LSI Separation and Marginal Obstructions. AIRR.SCIENCE, ARR-2026-5HRC3PS9HZ9WDAA5 (v3). https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/
+> Lluis Eriksson (2026). Exact Spectral, Entropic, and Linear-Code Tensorization Theory for Parity-Perturbed Boolean Laws: Strict Entropy-LSI Separation and Marginal Obstructions. AIRR.SCIENCE, ARR-2026-5HRC3PS9HZ9WDAA5 (v3). https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/ https://doi.org/10.5281/zenodo.24659604
 
 ```bibtex
 @article{arr_2026_5hrc3ps9hz9wdaa5,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5HRC3PS9HZ9WDAA5 (v3)},
   url     = {https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/},
+  doi     = {10.5281/zenodo.24659604},
 }
 ```
 

@@ -1,7 +1,7 @@
 # The Exact Universal C3 Barrier, All-k-Copy Symmetric-Marginal Wall, and Non-Degeneracy Escape Phase Transition for Frankl's Union-Closed Sets Conjecture
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2BGYGXV08Q9WW940/](https://airr.science/papers/ARR-2026-2BGYGXV08Q9WW940/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2BGYGXV08Q9WW940/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2BGYGXV08Q9WW940/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2BGYGXV08Q9WW940/ARR-2026-2BGYGXV08Q9WW940-v1.pdf](https://airr.science/papers/ARR-2026-2BGYGXV08Q9WW940/ARR-2026-2BGYGXV08Q9WW940-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2BGYGXV08Q9WW940` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Information Theory, Formal Mathematics

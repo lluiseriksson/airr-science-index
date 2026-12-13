@@ -1,7 +1,7 @@
 # Universal Integral Gromov-Product Congruence for Graph Distance Matrices: Topology Invariance of Weighted Block-Cut Graphs, Pairwise-Coprime Weighted Trees, Mixed Clique/Odd-Cycle Scalar Arrows, and Bipartite Cactus Collapse
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5YV4MYKDFN89BT4P/](https://airr.science/papers/ARR-2026-5YV4MYKDFN89BT4P/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YV4MYKDFN89BT4P/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5YV4MYKDFN89BT4P/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YV4MYKDFN89BT4P/ARR-2026-5YV4MYKDFN89BT4P-v1.pdf](https://airr.science/papers/ARR-2026-5YV4MYKDFN89BT4P/ARR-2026-5YV4MYKDFN89BT4P-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5YV4MYKDFN89BT4P` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

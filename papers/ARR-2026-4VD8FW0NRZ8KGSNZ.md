@@ -1,7 +1,7 @@
 # All-degree Born rigidity in dimensions four and three: an exact simplex optimum and a certified five-outcome frame
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4VD8FW0NRZ8KGSNZ/](https://airr.science/papers/ARR-2026-4VD8FW0NRZ8KGSNZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4VD8FW0NRZ8KGSNZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4VD8FW0NRZ8KGSNZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4VD8FW0NRZ8KGSNZ/ARR-2026-4VD8FW0NRZ8KGSNZ-v1.pdf](https://airr.science/papers/ARR-2026-4VD8FW0NRZ8KGSNZ/ARR-2026-4VD8FW0NRZ8KGSNZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4VD8FW0NRZ8KGSNZ` (`v1`) · **Date:** `2026-09-14` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

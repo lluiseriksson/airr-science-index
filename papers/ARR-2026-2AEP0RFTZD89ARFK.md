@@ -1,7 +1,7 @@
 # Universal Generalized G-Join Unimodular Compression, Rank-1 Diagonal Perturbation Smith Normal Form, and Complete Integral Classification of Multipartite and Blow-Up Distance Matrices
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2AEP0RFTZD89ARFK/](https://airr.science/papers/ARR-2026-2AEP0RFTZD89ARFK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2AEP0RFTZD89ARFK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2AEP0RFTZD89ARFK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2AEP0RFTZD89ARFK/ARR-2026-2AEP0RFTZD89ARFK-v1.pdf](https://airr.science/papers/ARR-2026-2AEP0RFTZD89ARFK/ARR-2026-2AEP0RFTZD89ARFK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2AEP0RFTZD89ARFK` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

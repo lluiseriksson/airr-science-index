@@ -1,7 +1,7 @@
 # Integral and Prime-Local Smith Normal Forms of Levi Graphs of Symmetric (v, k, lambda)-Designs Across Adjacency, Laplacian, Signless Laplacian, and Distance Operators
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5Z9HKV2YWX9FABNT/](https://airr.science/papers/ARR-2026-5Z9HKV2YWX9FABNT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5Z9HKV2YWX9FABNT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5Z9HKV2YWX9FABNT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5Z9HKV2YWX9FABNT/ARR-2026-5Z9HKV2YWX9FABNT-v1.pdf](https://airr.science/papers/ARR-2026-5Z9HKV2YWX9FABNT/ARR-2026-5Z9HKV2YWX9FABNT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5Z9HKV2YWX9FABNT` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

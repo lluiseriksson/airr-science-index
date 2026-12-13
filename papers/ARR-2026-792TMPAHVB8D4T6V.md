@@ -1,7 +1,7 @@
 # Universal Odd-k Terminal SNF Pyramids, Even-k Composite-h Interior Sub-Pyramids, and the Complete 2-Adic Negacyclic Dichotomy for All k-Path Distance Matrices D(P_n^k)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-792TMPAHVB8D4T6V/](https://airr.science/papers/ARR-2026-792TMPAHVB8D4T6V/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-792TMPAHVB8D4T6V/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-792TMPAHVB8D4T6V/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-792TMPAHVB8D4T6V/ARR-2026-792TMPAHVB8D4T6V-v1.pdf](https://airr.science/papers/ARR-2026-792TMPAHVB8D4T6V/ARR-2026-792TMPAHVB8D4T6V-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-792TMPAHVB8D4T6V` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

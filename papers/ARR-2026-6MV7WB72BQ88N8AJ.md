@@ -1,7 +1,7 @@
 # Strictly Osterwalder-Schrader Reflection-Positive Two-Parameter Anisotropic Blocking Kernel Q_OS(kappa_t, kappa_s) on Four-Dimensional D_4: Exact Schur-Woodbury Equivalence, Gauge-Fixing Independence, and Continuum Maxwell Invariance
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/](https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/ARR-2026-6MV7WB72BQ88N8AJ-v1.pdf](https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/ARR-2026-6MV7WB72BQ88N8AJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6MV7WB72BQ88N8AJ` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,17 +1,17 @@
 # Bellman-Lyapunov Potentials for the Fourier Entropy-Influence Conjecture: Near-Tight Read-Once Formula and Decision-Tree Bounds, Golden-Ratio Obstruction, and Product-Measure Extensions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/](https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/ARR-2026-65BYD2V21B97SAMY-v1.pdf](https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/ARR-2026-65BYD2V21B97SAMY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-65BYD2V21B97SAMY` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Computer Science
 - **Keywords:** Fourier Entropy-Influence conjecture, Friedgut-Kalai conjecture, Boolean function analysis, read-once formulas, read-once decision trees, Bellman-Lyapunov potential, biased Fourier analysis, interval arithmetic, Lean 4
 - **AIRR-RATING-1.4 Screening:** 5.30/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202665byd2v21b97samy.v1](https://n2t.net/ark:/77985/a1arr202665byd2v21b97samy.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731549](https://doi.org/10.5281/zenodo.24731549) · **ARK:** [ark:/77985/a1arr202665byd2v21b97samy.v1](https://n2t.net/ark:/77985/a1arr202665byd2v21b97samy.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Bellman-Lyapunov Potentials for the Fourier Entropy-Influence Conjecture: Near-Tight Read-Once Formula and Decision-Tree Bounds, Golden-Ratio Obstruction, and Product-Measure Extensions. AIRR.SCIENCE, ARR-2026-65BYD2V21B97SAMY (v1). https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/
+> Lluis Eriksson (2026). Bellman-Lyapunov Potentials for the Fourier Entropy-Influence Conjecture: Near-Tight Read-Once Formula and Decision-Tree Bounds, Golden-Ratio Obstruction, and Product-Measure Extensions. AIRR.SCIENCE, ARR-2026-65BYD2V21B97SAMY (v1). https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/ https://doi.org/10.5281/zenodo.24731549
 
 ```bibtex
 @article{arr_2026_65byd2v21b97samy,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-65BYD2V21B97SAMY (v1)},
   url     = {https://airr.science/papers/ARR-2026-65BYD2V21B97SAMY/},
+  doi     = {10.5281/zenodo.24731549},
 }
 ```
 

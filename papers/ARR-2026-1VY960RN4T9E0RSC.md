@@ -1,7 +1,7 @@
 # One Fold if and only if the Overlap Law is Right-Skewed: A Riccati Criterion for Tilted Beta Normalizers, with Consequences for Rank-One Projective Rate–Distortion
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1VY960RN4T9E0RSC/](https://airr.science/papers/ARR-2026-1VY960RN4T9E0RSC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1VY960RN4T9E0RSC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1VY960RN4T9E0RSC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1VY960RN4T9E0RSC/ARR-2026-1VY960RN4T9E0RSC-v1.pdf](https://airr.science/papers/ARR-2026-1VY960RN4T9E0RSC/ARR-2026-1VY960RN4T9E0RSC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1VY960RN4T9E0RSC` (`v1`) · **Date:** `2026-09-14` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

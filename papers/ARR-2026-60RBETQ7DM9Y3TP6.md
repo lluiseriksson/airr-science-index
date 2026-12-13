@@ -1,7 +1,7 @@
 # Exact Recursive Geodesic-Cone Topological Admissibility, Non-Abelian Petrie-Square Bootstrap, and Second Chern Number Reconstruction on the 4D D_4 16-Cell Honeycomb {3,3,4,3}
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/](https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/ARR-2026-60RBETQ7DM9Y3TP6-v1.pdf](https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/ARR-2026-60RBETQ7DM9Y3TP6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-60RBETQ7DM9Y3TP6` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

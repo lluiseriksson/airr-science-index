@@ -1,7 +1,7 @@
 # Gauge-Invariant Dressed Thermodynamics of Ultrastrong-Coupling Mito-Polaritons: Virtual-Photon Passivity, Positive Zero-Point Energy Shifts, and Dipole-vs-Coulomb Dark-Mode Invariance
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-038Y5T8GYG9F7TTR/](https://airr.science/papers/ARR-2026-038Y5T8GYG9F7TTR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-038Y5T8GYG9F7TTR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-038Y5T8GYG9F7TTR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-038Y5T8GYG9F7TTR/ARR-2026-038Y5T8GYG9F7TTR-v1.pdf](https://airr.science/papers/ARR-2026-038Y5T8GYG9F7TTR/ARR-2026-038Y5T8GYG9F7TTR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-038Y5T8GYG9F7TTR` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences, Mathematics, Computer and information sciences

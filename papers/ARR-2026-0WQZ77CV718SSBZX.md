@@ -1,7 +1,7 @@
 # Exact Z_2-Symmetrized Parity-Tilt Compression and Wigner-Semicircle Neyman-Pearson Envelopes, All-Dimension S^d Kantorovich-Rubinstein-to-Poincare Dipole Ratios, and Sharp All-SU(N) K-Staple Quadratic Decimation Hessians
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/](https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/ARR-2026-0WQZ77CV718SSBZX-v1.pdf](https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/ARR-2026-0WQZ77CV718SSBZX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0WQZ77CV718SSBZX` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

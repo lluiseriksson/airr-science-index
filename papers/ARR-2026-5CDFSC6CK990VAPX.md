@@ -1,7 +1,7 @@
 # Exact Closed-Form Copy-Complexity Step Points, the Consecutive-Node Phase Boundary, and Sharpened Blaschke Duals in Local Quantum State Certification
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5CDFSC6CK990VAPX/](https://airr.science/papers/ARR-2026-5CDFSC6CK990VAPX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5CDFSC6CK990VAPX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5CDFSC6CK990VAPX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5CDFSC6CK990VAPX/ARR-2026-5CDFSC6CK990VAPX-v1.pdf](https://airr.science/papers/ARR-2026-5CDFSC6CK990VAPX/ARR-2026-5CDFSC6CK990VAPX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5CDFSC6CK990VAPX` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences, Mathematics, Computer and information sciences

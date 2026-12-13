@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Quark-Number Susceptibility Cumulants, Negative-to-Positive Kurtosis Crossing, and Isovector-Baryon Splitting in SU(N) Lattice QCD
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/](https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/ARR-2026-7W5NCVJYSM944AST-v1.pdf](https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/ARR-2026-7W5NCVJYSM944AST-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7W5NCVJYSM944AST` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** quark-number susceptibility, baryon kurtosis, isovector-baryon splitting, Hasenfratz-Karsch chemical potential, staggered fermions, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267w5ncvjysm944ast.v1](https://n2t.net/ark:/77985/a1arr20267w5ncvjysm944ast.v1)
+- **DataCite DOI:** [10.5281/zenodo.24670971](https://doi.org/10.5281/zenodo.24670971) · **ARK:** [ark:/77985/a1arr20267w5ncvjysm944ast.v1](https://n2t.net/ark:/77985/a1arr20267w5ncvjysm944ast.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Quark-Number Susceptibility Cumulants, Negative-to-Positive Kurtosis Crossing, and Isovector-Baryon Splitting in SU(N) Lattice QCD. AIRR.SCIENCE, ARR-2026-7W5NCVJYSM944AST (v1). https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Quark-Number Susceptibility Cumulants, Negative-to-Positive Kurtosis Crossing, and Isovector-Baryon Splitting in SU(N) Lattice QCD. AIRR.SCIENCE, ARR-2026-7W5NCVJYSM944AST (v1). https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/ https://doi.org/10.5281/zenodo.24670971
 
 ```bibtex
 @article{arr_2026_7w5ncvjysm944ast,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7W5NCVJYSM944AST (v1)},
   url     = {https://airr.science/papers/ARR-2026-7W5NCVJYSM944AST/},
+  doi     = {10.5281/zenodo.24670971},
 }
 ```
 

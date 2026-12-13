@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Stout-Smeared SU(N) Lattice Gauge Theory and Dynamical QCD: Global Diffeomorphism Windows, Exact Single-Plaquette Dynamics, and 4D Bakry-Emery Curvature
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/](https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/ARR-2026-69F7HSKXXS84KR0J-v1.pdf](https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/ARR-2026-69F7HSKXXS84KR0J-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-69F7HSKXXS84KR0J` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** stout link smearing, Morningstar-Peardon smearing, lattice QCD, global diffeomorphism, Duhamel formula, single-plaquette dynamics, Bakry-Emery curvature, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202669f7hskxxs84kr0j.v1](https://n2t.net/ark:/77985/a1arr202669f7hskxxs84kr0j.v1)
+- **DataCite DOI:** [10.5281/zenodo.24665771](https://doi.org/10.5281/zenodo.24665771) · **ARK:** [ark:/77985/a1arr202669f7hskxxs84kr0j.v1](https://n2t.net/ark:/77985/a1arr202669f7hskxxs84kr0j.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Stout-Smeared SU(N) Lattice Gauge Theory and Dynamical QCD: Global Diffeomorphism Windows, Exact Single-Plaquette Dynamics, and 4D Bakry-Emery Curvature. AIRR.SCIENCE, ARR-2026-69F7HSKXXS84KR0J (v1). https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Stout-Smeared SU(N) Lattice Gauge Theory and Dynamical QCD: Global Diffeomorphism Windows, Exact Single-Plaquette Dynamics, and 4D Bakry-Emery Curvature. AIRR.SCIENCE, ARR-2026-69F7HSKXXS84KR0J (v1). https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/ https://doi.org/10.5281/zenodo.24665771
 
 ```bibtex
 @article{arr_2026_69f7hskxxs84kr0j,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-69F7HSKXXS84KR0J (v1)},
   url     = {https://airr.science/papers/ARR-2026-69F7HSKXXS84KR0J/},
+  doi     = {10.5281/zenodo.24665771},
 }
 ```
 

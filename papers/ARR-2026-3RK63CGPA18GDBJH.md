@@ -1,17 +1,17 @@
 # Hybrid Exterior-Power Action No-Go Dichotomy, Global Nonlinear K_4 Coercivity on SU(N)^3, and Antipodal Cut-Locus Burgers Caustics in SU(2) Heat Flows
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/](https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/ARR-2026-3RK63CGPA18GDBJH-v1.pdf](https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/ARR-2026-3RK63CGPA18GDBJH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3RK63CGPA18GDBJH` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, hybrid exterior-power action, K4 coercivity, antipodal Burgers caustic, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263rk63cgpa18gdbjh.v1](https://n2t.net/ark:/77985/a1arr20263rk63cgpa18gdbjh.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731451](https://doi.org/10.5281/zenodo.24731451) · **ARK:** [ark:/77985/a1arr20263rk63cgpa18gdbjh.v1](https://n2t.net/ark:/77985/a1arr20263rk63cgpa18gdbjh.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Hybrid Exterior-Power Action No-Go Dichotomy, Global Nonlinear K_4 Coercivity on SU(N)^3, and Antipodal Cut-Locus Burgers Caustics in SU(2) Heat Flows. AIRR.SCIENCE, ARR-2026-3RK63CGPA18GDBJH (v1). https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/
+> Lluis Eriksson (2026). Hybrid Exterior-Power Action No-Go Dichotomy, Global Nonlinear K_4 Coercivity on SU(N)^3, and Antipodal Cut-Locus Burgers Caustics in SU(2) Heat Flows. AIRR.SCIENCE, ARR-2026-3RK63CGPA18GDBJH (v1). https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/ https://doi.org/10.5281/zenodo.24731451
 
 ```bibtex
 @article{arr_2026_3rk63cgpa18gdbjh,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3RK63CGPA18GDBJH (v1)},
   url     = {https://airr.science/papers/ARR-2026-3RK63CGPA18GDBJH/},
+  doi     = {10.5281/zenodo.24731451},
 }
 ```
 

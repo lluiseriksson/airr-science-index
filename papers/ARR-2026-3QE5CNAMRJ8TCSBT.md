@@ -1,7 +1,7 @@
 # Sharp Non-Asymptotic Shadow-Energy Geometry, Symmetric Splitting Metrics, Nonlinear Peano-Kernel Defects, and Conformal Dissipation for Symplectic Integrators
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3QE5CNAMRJ8TCSBT/](https://airr.science/papers/ARR-2026-3QE5CNAMRJ8TCSBT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3QE5CNAMRJ8TCSBT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3QE5CNAMRJ8TCSBT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3QE5CNAMRJ8TCSBT/ARR-2026-3QE5CNAMRJ8TCSBT-v1.pdf](https://airr.science/papers/ARR-2026-3QE5CNAMRJ8TCSBT/ARR-2026-3QE5CNAMRJ8TCSBT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3QE5CNAMRJ8TCSBT` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

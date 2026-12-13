@@ -1,7 +1,7 @@
 # Complete Four-Operator Integral Smith Normal Forms of Windmill and Friendship Graphs W(t,m) = K_1 v (t K_m)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4H01PRNPJE89KT44/](https://airr.science/papers/ARR-2026-4H01PRNPJE89KT44/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4H01PRNPJE89KT44/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4H01PRNPJE89KT44/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4H01PRNPJE89KT44/ARR-2026-4H01PRNPJE89KT44-v1.pdf](https://airr.science/papers/ARR-2026-4H01PRNPJE89KT44/ARR-2026-4H01PRNPJE89KT44-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4H01PRNPJE89KT44` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

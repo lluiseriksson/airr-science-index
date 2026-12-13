@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice Glueball 0++ vs. 2++ Plaquette Channels, Exact 3D SU(2) Cube Crossover Splitting, and 4D Bakry-Emery Glueball Concentration in SU(N) Lattice Gauge Theory and QCD
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/](https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/ARR-2026-1EQBV0JWTX83Q8V4-v1.pdf](https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/ARR-2026-1EQBV0JWTX83Q8V4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1EQBV0JWTX83Q8V4` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice glueballs, scalar and tensor channels, cubic symmetry reflection positivity, SU(2) elementary cube crossover, Bakry-Emery logarithmic Sobolev inequality, large-N glueball suppression, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261eqbv0jwtx83q8v4.v1](https://n2t.net/ark:/77985/a1arr20261eqbv0jwtx83q8v4.v1)
+- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=4 models)
+- **DataCite DOI:** [10.5281/zenodo.24731186](https://doi.org/10.5281/zenodo.24731186) · **ARK:** [ark:/77985/a1arr20261eqbv0jwtx83q8v4.v1](https://n2t.net/ark:/77985/a1arr20261eqbv0jwtx83q8v4.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice Glueball 0++ vs. 2++ Plaquette Channels, Exact 3D SU(2) Cube Crossover Splitting, and 4D Bakry-Emery Glueball Concentration in SU(N) Lattice Gauge Theory and QCD. AIRR.SCIENCE, ARR-2026-1EQBV0JWTX83Q8V4 (v1). https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice Glueball 0++ vs. 2++ Plaquette Channels, Exact 3D SU(2) Cube Crossover Splitting, and 4D Bakry-Emery Glueball Concentration in SU(N) Lattice Gauge Theory and QCD. AIRR.SCIENCE, ARR-2026-1EQBV0JWTX83Q8V4 (v1). https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/ https://doi.org/10.5281/zenodo.24731186
 
 ```bibtex
 @article{arr_2026_1eqbv0jwtx83q8v4,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1EQBV0JWTX83Q8V4 (v1)},
   url     = {https://airr.science/papers/ARR-2026-1EQBV0JWTX83Q8V4/},
+  doi     = {10.5281/zenodo.24731186},
 }
 ```
 

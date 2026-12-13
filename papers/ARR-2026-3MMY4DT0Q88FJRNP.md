@@ -1,7 +1,7 @@
 # Tightness at n=5 and Breakdown for n >= 10 of Pairwise Overlap Bounds for Quantum Antidistinguishability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3MMY4DT0Q88FJRNP/](https://airr.science/papers/ARR-2026-3MMY4DT0Q88FJRNP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3MMY4DT0Q88FJRNP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3MMY4DT0Q88FJRNP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3MMY4DT0Q88FJRNP/ARR-2026-3MMY4DT0Q88FJRNP-v1.pdf](https://airr.science/papers/ARR-2026-3MMY4DT0Q88FJRNP/ARR-2026-3MMY4DT0Q88FJRNP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3MMY4DT0Q88FJRNP` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical physics, Quantum computers

@@ -1,7 +1,7 @@
 # Matroidal Bayes Bounds for General Quantum Process Discrimination: Canonical Compression, Support Congestion, and Exact Qubit Phase Families
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7CCV86W3Y59VS8PN/](https://airr.science/papers/ARR-2026-7CCV86W3Y59VS8PN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7CCV86W3Y59VS8PN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7CCV86W3Y59VS8PN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7CCV86W3Y59VS8PN/ARR-2026-7CCV86W3Y59VS8PN-v1.pdf](https://airr.science/papers/ARR-2026-7CCV86W3Y59VS8PN/ARR-2026-7CCV86W3Y59VS8PN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7CCV86W3Y59VS8PN` (`v1`) · **Date:** `2026-08-14` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Mathematical physics, Combinatorics

@@ -1,17 +1,17 @@
 # Cellulation-Independent Boundary Gauge Averaging and Sharp Class-Sector Gaps in Two-Dimensional Yang-Mills
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/](https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/ARR-2026-7D2BBEC8MJ8BM80S-v2.pdf](https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/ARR-2026-7D2BBEC8MJ8BM80S-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7D2BBEC8MJ8BM80S` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** two-dimensional Yang--Mills, compact Lie group, heat kernel, cellulation independence, boundary gauge averaging, transfer operator, spectral gap, Casimir eigenvalue
 - **AIRR-RATING-1.4 Screening:** 4.72/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267d2bbec8mj8bm80s.v2](https://n2t.net/ark:/77985/a1arr20267d2bbec8mj8bm80s.v2)
+- **DataCite DOI:** [10.5281/zenodo.24652460](https://doi.org/10.5281/zenodo.24652460) · **ARK:** [ark:/77985/a1arr20267d2bbec8mj8bm80s.v2](https://n2t.net/ark:/77985/a1arr20267d2bbec8mj8bm80s.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Cellulation-Independent Boundary Gauge Averaging and Sharp Class-Sector Gaps in Two-Dimensional Yang-Mills. AIRR.SCIENCE, ARR-2026-7D2BBEC8MJ8BM80S (v2). https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/
+> Lluis Eriksson (2026). Cellulation-Independent Boundary Gauge Averaging and Sharp Class-Sector Gaps in Two-Dimensional Yang-Mills. AIRR.SCIENCE, ARR-2026-7D2BBEC8MJ8BM80S (v2). https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/ https://doi.org/10.5281/zenodo.24652460
 
 ```bibtex
 @article{arr_2026_7d2bbec8mj8bm80s,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7D2BBEC8MJ8BM80S (v2)},
   url     = {https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/},
+  doi     = {10.5281/zenodo.24652460},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Exact Elementary-Symmetric Collapse of the SU(3) One-Link Integral, Jensen Exponential-Tilting Enclosures, and Infinite-Volume Mass Gaps for 4D D4 SU(3) Wilson Yang-Mills up to beta = 527/1000
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/](https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/ARR-2026-3PXESMF1939EBRXQ-v1.pdf](https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/ARR-2026-3PXESMF1939EBRXQ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3PXESMF1939EBRXQ` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

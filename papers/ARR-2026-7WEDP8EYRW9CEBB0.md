@@ -1,7 +1,7 @@
 # Sharp Geometric-Horizon Parameterization, Exact Pairwise Fredman Extremality, and Zero-O(.) Comparison Certificates for Deterministic Linear-Time Minimum Spanning Trees
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7WEDP8EYRW9CEBB0/](https://airr.science/papers/ARR-2026-7WEDP8EYRW9CEBB0/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7WEDP8EYRW9CEBB0/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7WEDP8EYRW9CEBB0/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7WEDP8EYRW9CEBB0/ARR-2026-7WEDP8EYRW9CEBB0-v1.pdf](https://airr.science/papers/ARR-2026-7WEDP8EYRW9CEBB0/ARR-2026-7WEDP8EYRW9CEBB0-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7WEDP8EYRW9CEBB0` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences

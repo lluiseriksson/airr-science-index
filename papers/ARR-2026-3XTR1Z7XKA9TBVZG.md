@@ -1,7 +1,7 @@
 # Exact SU(2) Polar-Blocking Octahedron Bounds, Skew-Symmetric Path-Commutator Spectrum cot(pi/(2m)), Gauge-Free Cosine-Window IMS Kernels, and Exact Two-Hop Star Control on 4D D_4 vs. Z^4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/](https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/ARR-2026-3XTR1Z7XKA9TBVZG-v1.pdf](https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/ARR-2026-3XTR1Z7XKA9TBVZG-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3XTR1Z7XKA9TBVZG` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

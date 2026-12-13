@@ -1,17 +1,17 @@
 # Universal 2x2 Strassen Bilinear Multiplication, Exact Positive-Rational Harmonic Saturation and AM-GM Phase Floors, and Rational Irreducibility of 8e^2 - 40e + 49 in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/](https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/ARR-2026-4HZ8AEZJQJ9S3BHV-v2.pdf](https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/ARR-2026-4HZ8AEZJQJ9S3BHV-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4HZ8AEZJQJ9S3BHV` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Matrix multiplication exponent omega=9/4, rectangular exponent phase transitions, 2D PEPS tensor-network contraction, fine-grained complexity, exact Transformer self-attention, Euclidean mean-width pricing, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 3.60/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264hz8aezjqj9s3bhv.v2](https://n2t.net/ark:/77985/a1arr20264hz8aezjqj9s3bhv.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648905](https://doi.org/10.5281/zenodo.24648905) · **ARK:** [ark:/77985/a1arr20264hz8aezjqj9s3bhv.v2](https://n2t.net/ark:/77985/a1arr20264hz8aezjqj9s3bhv.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal 2x2 Strassen Bilinear Multiplication, Exact Positive-Rational Harmonic Saturation and AM-GM Phase Floors, and Rational Irreducibility of 8e^2 - 40e + 49 in Lean 4. AIRR.SCIENCE, ARR-2026-4HZ8AEZJQJ9S3BHV (v2). https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/
+> Lluis Eriksson (2026). Universal 2x2 Strassen Bilinear Multiplication, Exact Positive-Rational Harmonic Saturation and AM-GM Phase Floors, and Rational Irreducibility of 8e^2 - 40e + 49 in Lean 4. AIRR.SCIENCE, ARR-2026-4HZ8AEZJQJ9S3BHV (v2). https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/ https://doi.org/10.5281/zenodo.24648905
 
 ```bibtex
 @article{arr_2026_4hz8aezjqj9s3bhv,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4HZ8AEZJQJ9S3BHV (v2)},
   url     = {https://airr.science/papers/ARR-2026-4HZ8AEZJQJ9S3BHV/},
+  doi     = {10.5281/zenodo.24648905},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Two-state exact routing: algebraic feasibility and sharp delay-two rigidity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-03PY6WTF258KGSRN/](https://airr.science/papers/ARR-2026-03PY6WTF258KGSRN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-03PY6WTF258KGSRN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-03PY6WTF258KGSRN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-03PY6WTF258KGSRN/ARR-2026-03PY6WTF258KGSRN-v1.pdf](https://airr.science/papers/ARR-2026-03PY6WTF258KGSRN/ARR-2026-03PY6WTF258KGSRN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-03PY6WTF258KGSRN` (`v1`) · **Date:** `2026-09-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Operator theory, Mathematical systems theory

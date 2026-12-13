@@ -1,7 +1,7 @@
 # Unconditional Characteristic-2 Two-Layer Recovery, Even-q Double-Projective-Simplex Batch Codes, and Deterministic Polynomial-Time Locality-2 Recovery
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/](https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/ARR-2026-1QB4NWGYYC82GB9P-v1.pdf](https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/ARR-2026-1QB4NWGYYC82GB9P-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1QB4NWGYYC82GB9P` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics

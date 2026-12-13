@@ -1,17 +1,17 @@
 # How duplicate attribution changes database coverage in two reviews of AI in engineering education
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/](https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/ARR-2026-09EBSQZNKA8X5TXX-v1.pdf](https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/ARR-2026-09EBSQZNKA8X5TXX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-09EBSQZNKA8X5TXX` (`v1`) · **Date:** `2026-11-20` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Engineering education
 - **Keywords:** database coverage, source attribution, systematic reviews, engineering education
 - **AIRR-RATING-1.4 Screening:** 2.81/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202609ebsqznka8x5txx.v1](https://n2t.net/ark:/77985/a1arr202609ebsqznka8x5txx.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658584](https://doi.org/10.5281/zenodo.24658584) · **ARK:** [ark:/77985/a1arr202609ebsqznka8x5txx.v1](https://n2t.net/ark:/77985/a1arr202609ebsqznka8x5txx.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). How duplicate attribution changes database coverage in two reviews of AI in engineering education. AIRR.SCIENCE, ARR-2026-09EBSQZNKA8X5TXX (v1). https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/
+> Lluis Eriksson (2026). How duplicate attribution changes database coverage in two reviews of AI in engineering education. AIRR.SCIENCE, ARR-2026-09EBSQZNKA8X5TXX (v1). https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/ https://doi.org/10.5281/zenodo.24658584
 
 ```bibtex
 @article{arr_2026_09ebsqznka8x5txx,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-09EBSQZNKA8X5TXX (v1)},
   url     = {https://airr.science/papers/ARR-2026-09EBSQZNKA8X5TXX/},
+  doi     = {10.5281/zenodo.24658584},
 }
 ```
 

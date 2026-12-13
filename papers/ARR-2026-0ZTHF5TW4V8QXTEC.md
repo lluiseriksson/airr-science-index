@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice QCD U(1)_A Isovector Scalar-Pseudoscalar Splitting, Two-Propagator Combes-Thomas Envelopes, Exact 1D SU(2) Three-Regime Chiral Restoration, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/](https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/ARR-2026-0ZTHF5TW4V8QXTEC-v1.pdf](https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/ARR-2026-0ZTHF5TW4V8QXTEC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0ZTHF5TW4V8QXTEC` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** U(1)_A axial symmetry restoration, isovector scalar-pseudoscalar splitting, two-propagator Combes-Thomas envelope, Chebyshev sea-quark suppression, Kogut-Susskind staggered fermions, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.05/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260zthf5tw4v8qxtec.v1](https://n2t.net/ark:/77985/a1arr20260zthf5tw4v8qxtec.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731210](https://doi.org/10.5281/zenodo.24731210) · **ARK:** [ark:/77985/a1arr20260zthf5tw4v8qxtec.v1](https://n2t.net/ark:/77985/a1arr20260zthf5tw4v8qxtec.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD U(1)_A Isovector Scalar-Pseudoscalar Splitting, Two-Propagator Combes-Thomas Envelopes, Exact 1D SU(2) Three-Regime Chiral Restoration, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-0ZTHF5TW4V8QXTEC (v1). https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD U(1)_A Isovector Scalar-Pseudoscalar Splitting, Two-Propagator Combes-Thomas Envelopes, Exact 1D SU(2) Three-Regime Chiral Restoration, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-0ZTHF5TW4V8QXTEC (v1). https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/ https://doi.org/10.5281/zenodo.24731210
 
 ```bibtex
 @article{arr_2026_0zthf5tw4v8qxtec,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0ZTHF5TW4V8QXTEC (v1)},
   url     = {https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/},
+  doi     = {10.5281/zenodo.24731210},
 }
 ```
 

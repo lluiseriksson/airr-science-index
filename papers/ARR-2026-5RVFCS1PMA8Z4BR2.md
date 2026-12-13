@@ -1,17 +1,17 @@
 # Formally Verified Fourier–Support Isoperimetric Deficits, Curvature-Radius Bonnesen Bounds, Curve-Shortening Deficit Contraction, and Discrete Wirtinger–Polygon Spectral Identities
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/](https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/ARR-2026-5RVFCS1PMA8Z4BR2-v2.pdf](https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/ARR-2026-5RVFCS1PMA8Z4BR2-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5RVFCS1PMA8Z4BR2` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Differential Geometry
 - **Keywords:** differential geometry, isoperimetric inequality, Bonnesen inequality, curve-shortening flow, Fenchel theorem, discrete Wirtinger inequality
 - **AIRR-RATING-1.4 Screening:** 4.66/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265rvfcs1pma8z4br2.v2](https://n2t.net/ark:/77985/a1arr20265rvfcs1pma8z4br2.v2)
+- **DataCite DOI:** [10.5281/zenodo.24658522](https://doi.org/10.5281/zenodo.24658522) · **ARK:** [ark:/77985/a1arr20265rvfcs1pma8z4br2.v2](https://n2t.net/ark:/77985/a1arr20265rvfcs1pma8z4br2.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Formally Verified Fourier–Support Isoperimetric Deficits, Curvature-Radius Bonnesen Bounds, Curve-Shortening Deficit Contraction, and Discrete Wirtinger–Polygon Spectral Identities. AIRR.SCIENCE, ARR-2026-5RVFCS1PMA8Z4BR2 (v2). https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/
+> Lluis Eriksson (2026). Formally Verified Fourier–Support Isoperimetric Deficits, Curvature-Radius Bonnesen Bounds, Curve-Shortening Deficit Contraction, and Discrete Wirtinger–Polygon Spectral Identities. AIRR.SCIENCE, ARR-2026-5RVFCS1PMA8Z4BR2 (v2). https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/ https://doi.org/10.5281/zenodo.24658522
 
 ```bibtex
 @article{arr_2026_5rvfcs1pma8z4br2,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5RVFCS1PMA8Z4BR2 (v2)},
   url     = {https://airr.science/papers/ARR-2026-5RVFCS1PMA8Z4BR2/},
+  doi     = {10.5281/zenodo.24658522},
 }
 ```
 

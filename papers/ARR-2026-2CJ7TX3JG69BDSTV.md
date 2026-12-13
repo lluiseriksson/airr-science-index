@@ -1,7 +1,7 @@
 # Explicit Sparse Ternary Inversion, Exact Three-Eigenvalue Gram Spectrum, and Rational Lowdin Orthonormalization of Optimal-Eigenfunction Bases in Square-Order Paley Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2CJ7TX3JG69BDSTV/](https://airr.science/papers/ARR-2026-2CJ7TX3JG69BDSTV/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2CJ7TX3JG69BDSTV/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2CJ7TX3JG69BDSTV/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2CJ7TX3JG69BDSTV/ARR-2026-2CJ7TX3JG69BDSTV-v1.pdf](https://airr.science/papers/ARR-2026-2CJ7TX3JG69BDSTV/ARR-2026-2CJ7TX3JG69BDSTV-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2CJ7TX3JG69BDSTV` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

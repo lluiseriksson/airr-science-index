@@ -1,17 +1,17 @@
 # Sharpness, Quantitative Quadratic Stability, 2D/3D Crossing-Rank Obstruction Geometry, 6x/12x Lazy-Walk Amplification, and Exact-Z/F_2 Audit for Asymptotic Tensor Spectra
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/](https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/ARR-2026-5V1FCNJVCD9N2SQZ-v2.pdf](https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/ARR-2026-5V1FCNJVCD9N2SQZ-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5V1FCNJVCD9N2SQZ` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** asymptotic spectrum of tensors, CAT(0) geometry, Euclidean spectral prices, crossing rank, lazy-walk amplification, free-fermion crossing identity, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 5.62/10 (6★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265v1fcnjvcd9n2sqz.v2](https://n2t.net/ark:/77985/a1arr20265v1fcnjvcd9n2sqz.v2)
+- **DataCite DOI:** [10.5281/zenodo.24731850](https://doi.org/10.5281/zenodo.24731850) · **ARK:** [ark:/77985/a1arr20265v1fcnjvcd9n2sqz.v2](https://n2t.net/ark:/77985/a1arr20265v1fcnjvcd9n2sqz.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharpness, Quantitative Quadratic Stability, 2D/3D Crossing-Rank Obstruction Geometry, 6x/12x Lazy-Walk Amplification, and Exact-Z/F_2 Audit for Asymptotic Tensor Spectra. AIRR.SCIENCE, ARR-2026-5V1FCNJVCD9N2SQZ (v2). https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/
+> Lluis Eriksson (2026). Sharpness, Quantitative Quadratic Stability, 2D/3D Crossing-Rank Obstruction Geometry, 6x/12x Lazy-Walk Amplification, and Exact-Z/F_2 Audit for Asymptotic Tensor Spectra. AIRR.SCIENCE, ARR-2026-5V1FCNJVCD9N2SQZ (v2). https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/ https://doi.org/10.5281/zenodo.24731850
 
 ```bibtex
 @article{arr_2026_5v1fcnjvcd9n2sqz,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5V1FCNJVCD9N2SQZ (v2)},
   url     = {https://airr.science/papers/ARR-2026-5V1FCNJVCD9N2SQZ/},
+  doi     = {10.5281/zenodo.24731850},
 }
 ```
 

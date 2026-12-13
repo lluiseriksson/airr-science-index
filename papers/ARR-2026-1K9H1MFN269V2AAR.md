@@ -1,17 +1,17 @@
 # Formally Verified Non-Asymptotic 1D PDE Estimates: Discrete/Spectral Poincaré–Heat Envelopes, Exact CFL Wave-Energy Sandwiches, Unconditional Eyre Convex-Splitting, and Lax–Friedrichs TVD Contraction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/](https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/ARR-2026-1K9H1MFN269V2AAR-v2.pdf](https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/ARR-2026-1K9H1MFN269V2AAR-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-1K9H1MFN269V2AAR` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Analysis of PDEs
 - **Keywords:** Poincare-Friedrichs inequality, heat ultracontractivity, CFL stability, discrete wave energy, Eyre convex splitting, Allen-Cahn equation, viscous Burgers, Lax-Friedrichs TVD
 - **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261k9h1mfn269v2aar.v2](https://n2t.net/ark:/77985/a1arr20261k9h1mfn269v2aar.v2)
+- **DataCite DOI:** [10.5281/zenodo.24663008](https://doi.org/10.5281/zenodo.24663008) · **ARK:** [ark:/77985/a1arr20261k9h1mfn269v2aar.v2](https://n2t.net/ark:/77985/a1arr20261k9h1mfn269v2aar.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Formally Verified Non-Asymptotic 1D PDE Estimates: Discrete/Spectral Poincaré–Heat Envelopes, Exact CFL Wave-Energy Sandwiches, Unconditional Eyre Convex-Splitting, and Lax–Friedrichs TVD Contraction. AIRR.SCIENCE, ARR-2026-1K9H1MFN269V2AAR (v2). https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/
+> Lluis Eriksson (2026). Formally Verified Non-Asymptotic 1D PDE Estimates: Discrete/Spectral Poincaré–Heat Envelopes, Exact CFL Wave-Energy Sandwiches, Unconditional Eyre Convex-Splitting, and Lax–Friedrichs TVD Contraction. AIRR.SCIENCE, ARR-2026-1K9H1MFN269V2AAR (v2). https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/ https://doi.org/10.5281/zenodo.24663008
 
 ```bibtex
 @article{arr_2026_1k9h1mfn269v2aar,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1K9H1MFN269V2AAR (v2)},
   url     = {https://airr.science/papers/ARR-2026-1K9H1MFN269V2AAR/},
+  doi     = {10.5281/zenodo.24663008},
 }
 ```
 

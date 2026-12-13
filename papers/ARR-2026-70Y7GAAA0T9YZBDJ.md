@@ -1,7 +1,7 @@
 # First Degree-8 Disproof of Teschner's Bondage Conjecture via comp(I(PG(3,2))), Exact 210 - 3(L_A + L_B) Phase Cliff, and the 13 -> 11 -> 9 -> 7 Bondage Staircase Across All Five Hall (15,7,3) Hadamard Designs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-70Y7GAAA0T9YZBDJ/](https://airr.science/papers/ARR-2026-70Y7GAAA0T9YZBDJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-70Y7GAAA0T9YZBDJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-70Y7GAAA0T9YZBDJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-70Y7GAAA0T9YZBDJ/ARR-2026-70Y7GAAA0T9YZBDJ-v1.pdf](https://airr.science/papers/ARR-2026-70Y7GAAA0T9YZBDJ/ARR-2026-70Y7GAAA0T9YZBDJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-70Y7GAAA0T9YZBDJ` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory

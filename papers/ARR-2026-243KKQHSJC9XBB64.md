@@ -1,7 +1,7 @@
 # Quantum Persistence and Connected Linear Separation of Spectral Inertia Bounds Across Real, Complex, and Quaternionic Connections
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-243KKQHSJC9XBB64/](https://airr.science/papers/ARR-2026-243KKQHSJC9XBB64/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-243KKQHSJC9XBB64/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-243KKQHSJC9XBB64/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-243KKQHSJC9XBB64/ARR-2026-243KKQHSJC9XBB64-v1.pdf](https://airr.science/papers/ARR-2026-243KKQHSJC9XBB64/ARR-2026-243KKQHSJC9XBB64-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-243KKQHSJC9XBB64` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

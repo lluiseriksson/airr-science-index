@@ -1,7 +1,7 @@
 # Exact All-Coupling Twisted Eguchi-Kawai Matrix Models and 't Hooft Twisted-Torus SU(N) Lattice Yang-Mills Theory: Closed-Form 2D Partition Functions, Graph-Matching Enclosures, and Bakry-Emery Large-N Factorization
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7NCRCYCTE3805S20/](https://airr.science/papers/ARR-2026-7NCRCYCTE3805S20/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7NCRCYCTE3805S20/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7NCRCYCTE3805S20/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7NCRCYCTE3805S20/ARR-2026-7NCRCYCTE3805S20-v1.pdf](https://airr.science/papers/ARR-2026-7NCRCYCTE3805S20/ARR-2026-7NCRCYCTE3805S20-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7NCRCYCTE3805S20` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

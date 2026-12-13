@@ -1,17 +1,17 @@
 # Complete Resolution of Deniskin-Benzi Open Problem 1: Exact Algebraic-Beta Zero-Set Characterization, Sharp Jordan-Block and Girth Boundaries, and Minimal Weighted, Loopless, and Unweighted {0,1} Digraph Counterexamples
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/](https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/ARR-2026-42CJ15WZAG9W3TFS-v1.pdf](https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/ARR-2026-42CJ15WZAG9W3TFS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-42CJ15WZAG9W3TFS` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Linear algebra
 - **Keywords:** subgraph centrality, cospectral vertices, Deniskin-Benzi Open Problem 1, non-diagonalizable digraphs, Jordan canonical form, Lindemann-Weierstrass theorem, Estrada index, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.74/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202642cj15wzag9w3tfs.v1](https://n2t.net/ark:/77985/a1arr202642cj15wzag9w3tfs.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731681](https://doi.org/10.5281/zenodo.24731681) · **ARK:** [ark:/77985/a1arr202642cj15wzag9w3tfs.v1](https://n2t.net/ark:/77985/a1arr202642cj15wzag9w3tfs.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Complete Resolution of Deniskin-Benzi Open Problem 1: Exact Algebraic-Beta Zero-Set Characterization, Sharp Jordan-Block and Girth Boundaries, and Minimal Weighted, Loopless, and Unweighted {0,1} Digraph Counterexamples. AIRR.SCIENCE, ARR-2026-42CJ15WZAG9W3TFS (v1). https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/
+> Lluis Eriksson (2026). Complete Resolution of Deniskin-Benzi Open Problem 1: Exact Algebraic-Beta Zero-Set Characterization, Sharp Jordan-Block and Girth Boundaries, and Minimal Weighted, Loopless, and Unweighted {0,1} Digraph Counterexamples. AIRR.SCIENCE, ARR-2026-42CJ15WZAG9W3TFS (v1). https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/ https://doi.org/10.5281/zenodo.24731681
 
 ```bibtex
 @article{arr_2026_42cj15wzag9w3tfs,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-42CJ15WZAG9W3TFS (v1)},
   url     = {https://airr.science/papers/ARR-2026-42CJ15WZAG9W3TFS/},
+  doi     = {10.5281/zenodo.24731681},
 }
 ```
 

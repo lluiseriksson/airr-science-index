@@ -1,7 +1,7 @@
 # Rank-1 Kummer Perturbation Theory, Exact All-K 3-Adic Valuation Law, Universal 2-Adic Frobenius-Kummer Sharpening, and Multi-Opponent Tangent-Number Prime Suppression for Continuous IAC Condorcet Probabilities
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/](https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/ARR-2026-45T3ASHJ3R9RAVHB-v2.pdf](https://airr.science/papers/ARR-2026-45T3ASHJ3R9RAVHB/ARR-2026-45T3ASHJ3R9RAVHB-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-45T3ASHJ3R9RAVHB` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Number Theory, Combinatorics

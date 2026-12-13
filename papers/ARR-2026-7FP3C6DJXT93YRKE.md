@@ -1,7 +1,7 @@
 # Exact Harmonic Potentials, Palindromic Invariance, and Bias Phase Transitions for Stochastic Synchronization of Cyclic Defect-1 and Ratchet Automata
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7FP3C6DJXT93YRKE/](https://airr.science/papers/ARR-2026-7FP3C6DJXT93YRKE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7FP3C6DJXT93YRKE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7FP3C6DJXT93YRKE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7FP3C6DJXT93YRKE/ARR-2026-7FP3C6DJXT93YRKE-v1.pdf](https://airr.science/papers/ARR-2026-7FP3C6DJXT93YRKE/ARR-2026-7FP3C6DJXT93YRKE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7FP3C6DJXT93YRKE` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

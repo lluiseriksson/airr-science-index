@@ -1,7 +1,7 @@
 # Sharp Non-Commuting Operator Constants, Quantitative One-Shot Converse Sharpenings, and Constructive Lean 4.35.0 Formalization for Universal Quantum Randomness Extraction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-58NB9TJZQD9Y4A0Z/](https://airr.science/papers/ARR-2026-58NB9TJZQD9Y4A0Z/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58NB9TJZQD9Y4A0Z/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-58NB9TJZQD9Y4A0Z/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58NB9TJZQD9Y4A0Z/ARR-2026-58NB9TJZQD9Y4A0Z-v1.pdf](https://airr.science/papers/ARR-2026-58NB9TJZQD9Y4A0Z/ARR-2026-58NB9TJZQD9Y4A0Z-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-58NB9TJZQD9Y4A0Z` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences, Mathematics, Computer and information sciences

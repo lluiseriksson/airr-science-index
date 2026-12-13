@@ -1,7 +1,7 @@
 # Exact Non-Perturbative Bounds for Naik-Improved and HISQ SU(N) Lattice QCD: Periodic Combes-Thomas Floors, Exact 1D Three-Pole Ghost Collision, and 4D Bakry-Emery Curvature
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1RGMV3G27P85PSQ3/](https://airr.science/papers/ARR-2026-1RGMV3G27P85PSQ3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1RGMV3G27P85PSQ3/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1RGMV3G27P85PSQ3/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1RGMV3G27P85PSQ3/ARR-2026-1RGMV3G27P85PSQ3-v1.pdf](https://airr.science/papers/ARR-2026-1RGMV3G27P85PSQ3/ARR-2026-1RGMV3G27P85PSQ3-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1RGMV3G27P85PSQ3` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

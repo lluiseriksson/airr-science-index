@@ -1,7 +1,7 @@
 # Integral Smith Normal Forms of Halved Hypercubes 1/2 Q_d and Folded Hypercubes FQ_d: Exponential Nullity Collapse vs. Closed-Form Walsh-Hadamard Nonsingularity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5RDX85B6MX8MXRD6/](https://airr.science/papers/ARR-2026-5RDX85B6MX8MXRD6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5RDX85B6MX8MXRD6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5RDX85B6MX8MXRD6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5RDX85B6MX8MXRD6/ARR-2026-5RDX85B6MX8MXRD6-v1.pdf](https://airr.science/papers/ARR-2026-5RDX85B6MX8MXRD6/ARR-2026-5RDX85B6MX8MXRD6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5RDX85B6MX8MXRD6` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

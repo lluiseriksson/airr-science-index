@@ -1,17 +1,17 @@
 # Parametric Double-Gadget Capacity, Exact 12-Vertex Forest Minimality, Extremal Transition-Graph Classification, and Exact-Z Realizations for Pseudolinear Polygon Intersections
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/](https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/ARR-2026-7Y0JB8HMBD8VEAWG-v2.pdf](https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/ARR-2026-7Y0JB8HMBD8VEAWG-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7Y0JB8HMBD8VEAWG` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** pseudolinear polygons, maximum polygon intersections, disjointness graph, cycle rank, extremal classification, Star-or-Triangle dichotomy, exact integer geometry, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.87/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267y0jb8hmbd8veawg.v2](https://n2t.net/ark:/77985/a1arr20267y0jb8hmbd8veawg.v2)
+- **DataCite DOI:** [10.5281/zenodo.24731858](https://doi.org/10.5281/zenodo.24731858) · **ARK:** [ark:/77985/a1arr20267y0jb8hmbd8veawg.v2](https://n2t.net/ark:/77985/a1arr20267y0jb8hmbd8veawg.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Parametric Double-Gadget Capacity, Exact 12-Vertex Forest Minimality, Extremal Transition-Graph Classification, and Exact-Z Realizations for Pseudolinear Polygon Intersections. AIRR.SCIENCE, ARR-2026-7Y0JB8HMBD8VEAWG (v2). https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/
+> Lluis Eriksson (2026). Parametric Double-Gadget Capacity, Exact 12-Vertex Forest Minimality, Extremal Transition-Graph Classification, and Exact-Z Realizations for Pseudolinear Polygon Intersections. AIRR.SCIENCE, ARR-2026-7Y0JB8HMBD8VEAWG (v2). https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/ https://doi.org/10.5281/zenodo.24731858
 
 ```bibtex
 @article{arr_2026_7y0jb8hmbd8veawg,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7Y0JB8HMBD8VEAWG (v2)},
   url     = {https://airr.science/papers/ARR-2026-7Y0JB8HMBD8VEAWG/},
+  doi     = {10.5281/zenodo.24731858},
 }
 ```
 

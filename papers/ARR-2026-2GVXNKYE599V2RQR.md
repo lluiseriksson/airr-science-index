@@ -1,17 +1,17 @@
 # Non-Asymptotic Spectral Graph Theory and Extremal Combinatorics: Asymmetric Irregular Expander Mixing, Three-Node Shorting Effective Resistance, Finite-Diameter Alon-Boppana, and Spectral Triangle Supersaturation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/](https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/ARR-2026-2GVXNKYE599V2RQR-v1.pdf](https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/ARR-2026-2GVXNKYE599V2RQR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2GVXNKYE599V2RQR` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Graph theory, Combinatorics
 - **Keywords:** expander mixing lemma, Hoffman chromatic bound, effective resistance, spanning-tree leverage score, Alon-Boppana bound, Cheeger conductance, spectral Turan theorem, triangle supersaturation
 - **AIRR-RATING-1.4 Screening:** 3.08/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262gvxnkye599v2rqr.v1](https://n2t.net/ark:/77985/a1arr20262gvxnkye599v2rqr.v1)
+- **DataCite DOI:** [10.5281/zenodo.24667081](https://doi.org/10.5281/zenodo.24667081) · **ARK:** [ark:/77985/a1arr20262gvxnkye599v2rqr.v1](https://n2t.net/ark:/77985/a1arr20262gvxnkye599v2rqr.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Non-Asymptotic Spectral Graph Theory and Extremal Combinatorics: Asymmetric Irregular Expander Mixing, Three-Node Shorting Effective Resistance, Finite-Diameter Alon-Boppana, and Spectral Triangle Supersaturation. AIRR.SCIENCE, ARR-2026-2GVXNKYE599V2RQR (v1). https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/
+> Lluis Eriksson (2026). Non-Asymptotic Spectral Graph Theory and Extremal Combinatorics: Asymmetric Irregular Expander Mixing, Three-Node Shorting Effective Resistance, Finite-Diameter Alon-Boppana, and Spectral Triangle Supersaturation. AIRR.SCIENCE, ARR-2026-2GVXNKYE599V2RQR (v1). https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/ https://doi.org/10.5281/zenodo.24667081
 
 ```bibtex
 @article{arr_2026_2gvxnkye599v2rqr,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2GVXNKYE599V2RQR (v1)},
   url     = {https://airr.science/papers/ARR-2026-2GVXNKYE599V2RQR/},
+  doi     = {10.5281/zenodo.24667081},
 }
 ```
 

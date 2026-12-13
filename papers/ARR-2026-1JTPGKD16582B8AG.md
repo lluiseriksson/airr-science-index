@@ -1,17 +1,17 @@
 # Exact Early State Exclusion Dichotomies and a Sharp Critical-Dimension Spectral-Clustering Phase Transition in Symmetric Quantum Spin Chains
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/](https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/ARR-2026-1JTPGKD16582B8AG-v1.pdf](https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/ARR-2026-1JTPGKD16582B8AG-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1JTPGKD16582B8AG` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** perfect state transfer, early state exclusion, Jacobi matrices, quantum spin chains, spectral clustering, phase transition, inverse eigenvalue problem, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.58/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261jtpgkd16582b8ag.v1](https://n2t.net/ark:/77985/a1arr20261jtpgkd16582b8ag.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731629](https://doi.org/10.5281/zenodo.24731629) · **ARK:** [ark:/77985/a1arr20261jtpgkd16582b8ag.v1](https://n2t.net/ark:/77985/a1arr20261jtpgkd16582b8ag.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Early State Exclusion Dichotomies and a Sharp Critical-Dimension Spectral-Clustering Phase Transition in Symmetric Quantum Spin Chains. AIRR.SCIENCE, ARR-2026-1JTPGKD16582B8AG (v1). https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/
+> Lluis Eriksson (2026). Exact Early State Exclusion Dichotomies and a Sharp Critical-Dimension Spectral-Clustering Phase Transition in Symmetric Quantum Spin Chains. AIRR.SCIENCE, ARR-2026-1JTPGKD16582B8AG (v1). https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/ https://doi.org/10.5281/zenodo.24731629
 
 ```bibtex
 @article{arr_2026_1jtpgkd16582b8ag,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1JTPGKD16582B8AG (v1)},
   url     = {https://airr.science/papers/ARR-2026-1JTPGKD16582B8AG/},
+  doi     = {10.5281/zenodo.24731629},
 }
 ```
 

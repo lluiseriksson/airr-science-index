@@ -1,7 +1,7 @@
 # Exact Complete Entropic Ricci Curvature of All Finite-Dimensional Conditional Expectations, Entanglement-Drop Dichotomy, and Bound-Entanglement Breaking of PPT Collapse
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-162R2GHEFM9ZG8S4/](https://airr.science/papers/ARR-2026-162R2GHEFM9ZG8S4/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-162R2GHEFM9ZG8S4/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-162R2GHEFM9ZG8S4/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-162R2GHEFM9ZG8S4/ARR-2026-162R2GHEFM9ZG8S4-v1.pdf](https://airr.science/papers/ARR-2026-162R2GHEFM9ZG8S4/ARR-2026-162R2GHEFM9ZG8S4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-162R2GHEFM9ZG8S4` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics

@@ -1,7 +1,7 @@
 # Exact Effective Polyakov-Loop Reduction, Dobrushin Screening Mass Gaps, and Dual-Reflection Peierls Deconfinement Phase Transitions in d-Dimensional SU(N) Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5VB0J0CEGG8RE990/](https://airr.science/papers/ARR-2026-5VB0J0CEGG8RE990/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5VB0J0CEGG8RE990/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5VB0J0CEGG8RE990/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5VB0J0CEGG8RE990/ARR-2026-5VB0J0CEGG8RE990-v1.pdf](https://airr.science/papers/ARR-2026-5VB0J0CEGG8RE990/ARR-2026-5VB0J0CEGG8RE990-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5VB0J0CEGG8RE990` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # Resonant Non-Integer Fourier Duality and a Record Pure-Kernel Lean 4 Formalization of mu >= 761/2000 = 0.3805 for Erdos's Minimum Overlap Problem
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-02YR5FR3EP86VTKB/](https://airr.science/papers/ARR-2026-02YR5FR3EP86VTKB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-02YR5FR3EP86VTKB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-02YR5FR3EP86VTKB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-02YR5FR3EP86VTKB/ARR-2026-02YR5FR3EP86VTKB-v1.pdf](https://airr.science/papers/ARR-2026-02YR5FR3EP86VTKB/ARR-2026-02YR5FR3EP86VTKB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-02YR5FR3EP86VTKB` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Number Theory, Mathematics

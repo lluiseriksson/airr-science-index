@@ -1,7 +1,7 @@
 # The Canonical Stiefel-Lie Synchronization Dichotomy: Nonlinear Real and Quaternionic Stiefel Benignness (St_R, St_H, Sp(d)), Complex Stiefel Bounds, and the Exact SU(4) -> SU(5) Center-Trap Phase Transition
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6RV8JCRV0X9GNAQ9/](https://airr.science/papers/ARR-2026-6RV8JCRV0X9GNAQ9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6RV8JCRV0X9GNAQ9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6RV8JCRV0X9GNAQ9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6RV8JCRV0X9GNAQ9/ARR-2026-6RV8JCRV0X9GNAQ9-v1.pdf](https://airr.science/papers/ARR-2026-6RV8JCRV0X9GNAQ9/ARR-2026-6RV8JCRV0X9GNAQ9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6RV8JCRV0X9GNAQ9` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Dynamical Systems, Differential Geometry, Mathematical Physics

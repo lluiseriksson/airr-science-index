@@ -1,7 +1,7 @@
 # Two-Query Chirality in Tetrahedral Quantum Echoes: Exact Parallel Readout, a Nine-Dimensional Query Defect, and a Certified Adaptive Advantage
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5KS70GV7KK9DYA69/](https://airr.science/papers/ARR-2026-5KS70GV7KK9DYA69/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5KS70GV7KK9DYA69/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5KS70GV7KK9DYA69/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5KS70GV7KK9DYA69/ARR-2026-5KS70GV7KK9DYA69-v1.pdf](https://airr.science/papers/ARR-2026-5KS70GV7KK9DYA69/ARR-2026-5KS70GV7KK9DYA69-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5KS70GV7KK9DYA69` (`v1`) · **Date:** `2026-08-14` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Mathematical physics

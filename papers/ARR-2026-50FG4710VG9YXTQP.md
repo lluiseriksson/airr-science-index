@@ -1,7 +1,7 @@
 # Universal Even-Odd Coherent-Error Parity Dichotomy, Swap-Point Criticality, and Exact-Q Decoding Certificates for CSS Quantum Codes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-50FG4710VG9YXTQP/](https://airr.science/papers/ARR-2026-50FG4710VG9YXTQP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50FG4710VG9YXTQP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-50FG4710VG9YXTQP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50FG4710VG9YXTQP/ARR-2026-50FG4710VG9YXTQP-v1.pdf](https://airr.science/papers/ARR-2026-50FG4710VG9YXTQP/ARR-2026-50FG4710VG9YXTQP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-50FG4710VG9YXTQP` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics

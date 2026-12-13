@@ -1,7 +1,7 @@
 # Polynomial vertex reduction and optimal stability at balanced inertia (4,4)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-54Q3HMFJ0Z8CZB4T/](https://airr.science/papers/ARR-2026-54Q3HMFJ0Z8CZB4T/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-54Q3HMFJ0Z8CZB4T/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-54Q3HMFJ0Z8CZB4T/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-54Q3HMFJ0Z8CZB4T/ARR-2026-54Q3HMFJ0Z8CZB4T-v1.pdf](https://airr.science/papers/ARR-2026-54Q3HMFJ0Z8CZB4T/ARR-2026-54Q3HMFJ0Z8CZB4T-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-54Q3HMFJ0Z8CZB4T` (`v1`) · **Date:** `2026-09-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Operator theory, Exact computational mathematics

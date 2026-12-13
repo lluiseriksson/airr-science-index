@@ -1,7 +1,7 @@
 # Certified Localized Weil Positivity Through Support a = 0.90: Global-Legendre Telescoping Parseval-Schur Complements, Exact Directed-Rounding Intervals, and Standalone Lean 4 Verification
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7XT7AB8WJP9QPTGT/](https://airr.science/papers/ARR-2026-7XT7AB8WJP9QPTGT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7XT7AB8WJP9QPTGT/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7XT7AB8WJP9QPTGT/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7XT7AB8WJP9QPTGT/ARR-2026-7XT7AB8WJP9QPTGT-v2.pdf](https://airr.science/papers/ARR-2026-7XT7AB8WJP9QPTGT/ARR-2026-7XT7AB8WJP9QPTGT-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7XT7AB8WJP9QPTGT` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number theory, Mathematical physics

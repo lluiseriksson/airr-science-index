@@ -1,17 +1,17 @@
 # Dual Chow Polynomials Beyond Paving Matroids: Universal Truncation-Augmentation Equivalence, All-Rank Nullity-<=3 Paving-Plus-Coloop Interlacing, Sharp Rank-4 & Nullity-4 Barriers, Rank-4 Sharpness, and Unbounded Non-Diamond Rigidity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/](https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/ARR-2026-4QBJPPCHQF915APP-v1.pdf](https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/ARR-2026-4QBJPPCHQF915APP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4QBJPPCHQF915APP` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Geometry, Harmonic Analysis
 - **Keywords:** t-design curves, Grassmannian Gr(2,4), SO(3), Agmon inequality, resolvent spectral weights, antipodal quotient, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 3.69/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264qbjppchqf915app.v1](https://n2t.net/ark:/77985/a1arr20264qbjppchqf915app.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731803](https://doi.org/10.5281/zenodo.24731803) · **ARK:** [ark:/77985/a1arr20264qbjppchqf915app.v1](https://n2t.net/ark:/77985/a1arr20264qbjppchqf915app.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Dual Chow Polynomials Beyond Paving Matroids: Universal Truncation-Augmentation Equivalence, All-Rank Nullity-<=3 Paving-Plus-Coloop Interlacing, Sharp Rank-4 & Nullity-4 Barriers, Rank-4 Sharpness, and Unbounded Non-Diamond Rigidity. AIRR.SCIENCE, ARR-2026-4QBJPPCHQF915APP (v1). https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/
+> Lluis Eriksson (2026). Dual Chow Polynomials Beyond Paving Matroids: Universal Truncation-Augmentation Equivalence, All-Rank Nullity-<=3 Paving-Plus-Coloop Interlacing, Sharp Rank-4 & Nullity-4 Barriers, Rank-4 Sharpness, and Unbounded Non-Diamond Rigidity. AIRR.SCIENCE, ARR-2026-4QBJPPCHQF915APP (v1). https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/ https://doi.org/10.5281/zenodo.24731803
 
 ```bibtex
 @article{arr_2026_4qbjppchqf915app,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4QBJPPCHQF915APP (v1)},
   url     = {https://airr.science/papers/ARR-2026-4QBJPPCHQF915APP/},
+  doi     = {10.5281/zenodo.24731803},
 }
 ```
 

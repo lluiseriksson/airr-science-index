@@ -1,7 +1,7 @@
 # All-Dimension Barta Sturm-Liouville Spectral Gaps on S^n(1), Exact S^3 Bessel Quadratic-Form Variance Envelopes, and Certified Infinite-Volume Exponential Decay for Four-Dimensional D_4 SU(2) Wilson Lattice Gauge Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/](https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/ARR-2026-5P1FFB1NXD9KZSD7-v1.pdf](https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/ARR-2026-5P1FFB1NXD9KZSD7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5P1FFB1NXD9KZSD7` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

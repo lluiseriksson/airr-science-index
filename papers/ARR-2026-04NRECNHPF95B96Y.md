@@ -1,7 +1,7 @@
 # Complex-Strip Analyticity, Exact D_4 l_1-Shell Generating Function, and Two-Zone Discrete Summation-by-Parts Combes-Thomas Bounds for the Strictly OS-Reflection-Positive Blocking Kernel Q_OS
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-04NRECNHPF95B96Y/](https://airr.science/papers/ARR-2026-04NRECNHPF95B96Y/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-04NRECNHPF95B96Y/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-04NRECNHPF95B96Y/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-04NRECNHPF95B96Y/ARR-2026-04NRECNHPF95B96Y-v1.pdf](https://airr.science/papers/ARR-2026-04NRECNHPF95B96Y/ARR-2026-04NRECNHPF95B96Y-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-04NRECNHPF95B96Y` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

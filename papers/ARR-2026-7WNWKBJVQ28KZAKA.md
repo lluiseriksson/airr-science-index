@@ -1,17 +1,17 @@
 # Undecidable projection costs for quantum channels with finite tracial ancillas
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/](https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/ARR-2026-7WNWKBJVQ28KZAKA-v1.pdf](https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/ARR-2026-7WNWKBJVQ28KZAKA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7WNWKBJVQ28KZAKA` (`v1`) · **Date:** `2026-10-17` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Operator algebra, Algorithms and complexity
 - **Keywords:** factorizable quantum channels, finite tracial ancillas, projection costs, undecidability, Kraus-space distance
 - **AIRR-RATING-1.4 Screening:** 3.45/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267wnwkbjvq28kzaka.v1](https://n2t.net/ark:/77985/a1arr20267wnwkbjvq28kzaka.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658606](https://doi.org/10.5281/zenodo.24658606) · **ARK:** [ark:/77985/a1arr20267wnwkbjvq28kzaka.v1](https://n2t.net/ark:/77985/a1arr20267wnwkbjvq28kzaka.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Undecidable projection costs for quantum channels with finite tracial ancillas. AIRR.SCIENCE, ARR-2026-7WNWKBJVQ28KZAKA (v1). https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/
+> Lluis Eriksson (2026). Undecidable projection costs for quantum channels with finite tracial ancillas. AIRR.SCIENCE, ARR-2026-7WNWKBJVQ28KZAKA (v1). https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/ https://doi.org/10.5281/zenodo.24658606
 
 ```bibtex
 @article{arr_2026_7wnwkbjvq28kzaka,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7WNWKBJVQ28KZAKA (v1)},
   url     = {https://airr.science/papers/ARR-2026-7WNWKBJVQ28KZAKA/},
+  doi     = {10.5281/zenodo.24658606},
 }
 ```
 

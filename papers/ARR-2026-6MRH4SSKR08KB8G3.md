@@ -1,7 +1,7 @@
 # Integral and Prime-Local Smith Normal Form Reductions of Complete Multipartite Graphs, r-Cones, Arbitrary Joins, and Line Graphs Across Adjacency, Laplacian, and Signless Laplacian Matrices
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6MRH4SSKR08KB8G3/](https://airr.science/papers/ARR-2026-6MRH4SSKR08KB8G3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MRH4SSKR08KB8G3/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6MRH4SSKR08KB8G3/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MRH4SSKR08KB8G3/ARR-2026-6MRH4SSKR08KB8G3-v1.pdf](https://airr.science/papers/ARR-2026-6MRH4SSKR08KB8G3/ARR-2026-6MRH4SSKR08KB8G3-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6MRH4SSKR08KB8G3` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

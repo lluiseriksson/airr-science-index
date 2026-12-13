@@ -1,17 +1,17 @@
 # Exact Timestamp-Offset Sensitivity, Clock-Calendar Aliasing, Manski Partial-Identification Bounds, and Full May 2025 Verification for the Phoenix AI-Cluster Grid-Peak Trial
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/](https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/ARR-2026-719P30AK2R9AGVKP-v2.pdf](https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/ARR-2026-719P30AK2R9AGVKP-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-719P30AK2R9AGVKP` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Electrical engineering, Artificial intelligence
 - **Keywords:** demand response, AI cluster, peak demand, clock alignment, Manski partial identification, clock-calendar aliasing, exact rational verification, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 5.45/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026719p30ak2r9agvkp.v2](https://n2t.net/ark:/77985/a1arr2026719p30ak2r9agvkp.v2)
+- **DataCite DOI:** [10.5281/zenodo.24658564](https://doi.org/10.5281/zenodo.24658564) · **ARK:** [ark:/77985/a1arr2026719p30ak2r9agvkp.v2](https://n2t.net/ark:/77985/a1arr2026719p30ak2r9agvkp.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Timestamp-Offset Sensitivity, Clock-Calendar Aliasing, Manski Partial-Identification Bounds, and Full May 2025 Verification for the Phoenix AI-Cluster Grid-Peak Trial. AIRR.SCIENCE, ARR-2026-719P30AK2R9AGVKP (v2). https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/
+> Lluis Eriksson (2026). Exact Timestamp-Offset Sensitivity, Clock-Calendar Aliasing, Manski Partial-Identification Bounds, and Full May 2025 Verification for the Phoenix AI-Cluster Grid-Peak Trial. AIRR.SCIENCE, ARR-2026-719P30AK2R9AGVKP (v2). https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/ https://doi.org/10.5281/zenodo.24658564
 
 ```bibtex
 @article{arr_2026_719p30ak2r9agvkp,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-719P30AK2R9AGVKP (v2)},
   url     = {https://airr.science/papers/ARR-2026-719P30AK2R9AGVKP/},
+  doi     = {10.5281/zenodo.24658564},
 }
 ```
 

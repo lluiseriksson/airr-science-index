@@ -1,7 +1,7 @@
 # Schur–Weyl SU(d) Quantum Max-Cut: Aldous Conjugation Duality, Free-Fermion Breakdown, Exact Qutrit Closed Forms, and Littlewood–Richardson Dimensional Plateaus
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-00S7WT4NEK9VE9T0/](https://airr.science/papers/ARR-2026-00S7WT4NEK9VE9T0/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-00S7WT4NEK9VE9T0/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-00S7WT4NEK9VE9T0/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-00S7WT4NEK9VE9T0/ARR-2026-00S7WT4NEK9VE9T0-v1.pdf](https://airr.science/papers/ARR-2026-00S7WT4NEK9VE9T0/ARR-2026-00S7WT4NEK9VE9T0-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-00S7WT4NEK9VE9T0` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics, Quantum Information, Mathematics, Combinatorics

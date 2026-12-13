@@ -1,17 +1,17 @@
 # What monthly photovoltaic summaries can identify about sensors and missing days
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/](https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/ARR-2026-3GC0RDTNET9AXREK-v1.pdf](https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/ARR-2026-3GC0RDTNET9AXREK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3GC0RDTNET9AXREK` (`v1`) · **Date:** `2026-11-20` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Photovoltaic
 - **Keywords:** photovoltaics, performance ratio, missing dates, aggregation
 - **AIRR-RATING-1.4 Screening:** 2.95/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263gc0rdtnet9axrek.v1](https://n2t.net/ark:/77985/a1arr20263gc0rdtnet9axrek.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658600](https://doi.org/10.5281/zenodo.24658600) · **ARK:** [ark:/77985/a1arr20263gc0rdtnet9axrek.v1](https://n2t.net/ark:/77985/a1arr20263gc0rdtnet9axrek.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). What monthly photovoltaic summaries can identify about sensors and missing days. AIRR.SCIENCE, ARR-2026-3GC0RDTNET9AXREK (v1). https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/
+> Lluis Eriksson (2026). What monthly photovoltaic summaries can identify about sensors and missing days. AIRR.SCIENCE, ARR-2026-3GC0RDTNET9AXREK (v1). https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/ https://doi.org/10.5281/zenodo.24658600
 
 ```bibtex
 @article{arr_2026_3gc0rdtnet9axrek,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3GC0RDTNET9AXREK (v1)},
   url     = {https://airr.science/papers/ARR-2026-3GC0RDTNET9AXREK/},
+  doi     = {10.5281/zenodo.24658600},
 }
 ```
 

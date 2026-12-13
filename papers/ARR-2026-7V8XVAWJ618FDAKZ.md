@@ -1,7 +1,7 @@
 # Exact Real-Rootedness, Jacobi Christoffel-Darboux Duality, and Universal Weingarten Structure of the Finite Free Anticommutator
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7V8XVAWJ618FDAKZ/](https://airr.science/papers/ARR-2026-7V8XVAWJ618FDAKZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7V8XVAWJ618FDAKZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7V8XVAWJ618FDAKZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7V8XVAWJ618FDAKZ/ARR-2026-7V8XVAWJ618FDAKZ-v1.pdf](https://airr.science/papers/ARR-2026-7V8XVAWJ618FDAKZ/ARR-2026-7V8XVAWJ618FDAKZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7V8XVAWJ618FDAKZ` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Probability, Combinatorics, Operator Algebras

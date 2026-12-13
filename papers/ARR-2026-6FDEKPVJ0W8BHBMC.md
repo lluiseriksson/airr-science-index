@@ -1,7 +1,7 @@
 # A Finite-Dimensional Nonanalytic Spectral Transition and Exact High-Fidelity Rate–Distortion for Rank-r Born Prediction on Complex Grassmannians
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6FDEKPVJ0W8BHBMC/](https://airr.science/papers/ARR-2026-6FDEKPVJ0W8BHBMC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6FDEKPVJ0W8BHBMC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6FDEKPVJ0W8BHBMC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6FDEKPVJ0W8BHBMC/ARR-2026-6FDEKPVJ0W8BHBMC-v1.pdf](https://airr.science/papers/ARR-2026-6FDEKPVJ0W8BHBMC/ARR-2026-6FDEKPVJ0W8BHBMC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6FDEKPVJ0W8BHBMC` (`v1`) · **Date:** `2026-08-13` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physics — Quantum Physics, Information theory, Mathematical physics

@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Spatial Meson Screening Correlators: All-Coupling Matsubara-Combes-Thomas Floors, Exact 2D Thermal Cylinder and 1D SU(2)/SU(3) N_f = 2 Algebraic Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/](https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/ARR-2026-0HA9ZD2SWC9X2B63-v1.pdf](https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/ARR-2026-0HA9ZD2SWC9X2B63-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0HA9ZD2SWC9X2B63` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** spatial meson screening mass, finite-temperature lattice QCD, Matsubara frequency floor, Combes-Thomas localization, 1D SU(3) lattice QCD, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.23/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260ha9zd2swc9x2b63.v1](https://n2t.net/ark:/77985/a1arr20260ha9zd2swc9x2b63.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731172](https://doi.org/10.5281/zenodo.24731172) · **ARK:** [ark:/77985/a1arr20260ha9zd2swc9x2b63.v1](https://n2t.net/ark:/77985/a1arr20260ha9zd2swc9x2b63.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Spatial Meson Screening Correlators: All-Coupling Matsubara-Combes-Thomas Floors, Exact 2D Thermal Cylinder and 1D SU(2)/SU(3) N_f = 2 Algebraic Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-0HA9ZD2SWC9X2B63 (v1). https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Spatial Meson Screening Correlators: All-Coupling Matsubara-Combes-Thomas Floors, Exact 2D Thermal Cylinder and 1D SU(2)/SU(3) N_f = 2 Algebraic Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-0HA9ZD2SWC9X2B63 (v1). https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/ https://doi.org/10.5281/zenodo.24731172
 
 ```bibtex
 @article{arr_2026_0ha9zd2swc9x2b63,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0HA9ZD2SWC9X2B63 (v1)},
   url     = {https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/},
+  doi     = {10.5281/zenodo.24731172},
 }
 ```
 

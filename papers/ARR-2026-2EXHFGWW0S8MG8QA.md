@@ -1,17 +1,17 @@
 # Sharp minimax losses for energy-constrained quantum reset channels
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/](https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/ARR-2026-2EXHFGWW0S8MG8QA-v1.pdf](https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/ARR-2026-2EXHFGWW0S8MG8QA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2EXHFGWW0S8MG8QA` (`v1`) · **Date:** `2026-10-24` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Information theory, Mathematical physics
 - **Keywords:** quantum reset channels, energy constraints, minimax capacity
 - **AIRR-RATING-1.4 Screening:** 4.92/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262exhfgww0s8mg8qa.v1](https://n2t.net/ark:/77985/a1arr20262exhfgww0s8mg8qa.v1)
+- **DataCite DOI:** [10.5281/zenodo.24656993](https://doi.org/10.5281/zenodo.24656993) · **ARK:** [ark:/77985/a1arr20262exhfgww0s8mg8qa.v1](https://n2t.net/ark:/77985/a1arr20262exhfgww0s8mg8qa.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharp minimax losses for energy-constrained quantum reset channels. AIRR.SCIENCE, ARR-2026-2EXHFGWW0S8MG8QA (v1). https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/
+> Lluis Eriksson (2026). Sharp minimax losses for energy-constrained quantum reset channels. AIRR.SCIENCE, ARR-2026-2EXHFGWW0S8MG8QA (v1). https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/ https://doi.org/10.5281/zenodo.24656993
 
 ```bibtex
 @article{arr_2026_2exhfgww0s8mg8qa,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2EXHFGWW0S8MG8QA (v1)},
   url     = {https://airr.science/papers/ARR-2026-2EXHFGWW0S8MG8QA/},
+  doi     = {10.5281/zenodo.24656993},
 }
 ```
 

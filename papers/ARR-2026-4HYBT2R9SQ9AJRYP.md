@@ -1,7 +1,7 @@
 # Exact All-SU(N) Scale-Matched (b = 2) Balaban Polar Blocking on Four-Dimensional D4 vs. Z^4: Sharp Unitary Polar-Angle Contraction, Constructive Van Kampen Curvature Envelopes, and Multi-Scale Inductive Small-Field Stability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/](https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/ARR-2026-4HYBT2R9SQ9AJRYP-v1.pdf](https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/ARR-2026-4HYBT2R9SQ9AJRYP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4HYBT2R9SQ9AJRYP` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

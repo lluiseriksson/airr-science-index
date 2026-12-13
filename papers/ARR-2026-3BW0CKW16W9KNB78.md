@@ -1,7 +1,7 @@
 # Exact Four-Phase Soliton Dynamics, Cubic Preperiod Explosion, and Shadow-Invariance Laws for Three-Element Subtraction Games
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3BW0CKW16W9KNB78/](https://airr.science/papers/ARR-2026-3BW0CKW16W9KNB78/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3BW0CKW16W9KNB78/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3BW0CKW16W9KNB78/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3BW0CKW16W9KNB78/ARR-2026-3BW0CKW16W9KNB78-v1.pdf](https://airr.science/papers/ARR-2026-3BW0CKW16W9KNB78/ARR-2026-3BW0CKW16W9KNB78-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3BW0CKW16W9KNB78` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

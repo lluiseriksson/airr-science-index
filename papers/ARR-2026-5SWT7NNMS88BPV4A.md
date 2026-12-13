@@ -1,7 +1,7 @@
 # Quantum Nikiforov A_alpha-PSD Threshold Collapse, Mod-4 Hadamard Obstructions, and Minimal A_alpha-Spectral Spread Conditioning Across R, C, and H
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5SWT7NNMS88BPV4A/](https://airr.science/papers/ARR-2026-5SWT7NNMS88BPV4A/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5SWT7NNMS88BPV4A/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5SWT7NNMS88BPV4A/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5SWT7NNMS88BPV4A/ARR-2026-5SWT7NNMS88BPV4A-v1.pdf](https://airr.science/papers/ARR-2026-5SWT7NNMS88BPV4A/ARR-2026-5SWT7NNMS88BPV4A-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5SWT7NNMS88BPV4A` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,17 +1,17 @@
 # Universal Gerzon Bound Parity, Odd-q Fixed-Angle Equiangular Compression Equivalence, Dimensions 18-23 Relative Ceilings, and Conference-Matrix Saturation in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/](https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/ARR-2026-5F2W1TC6ZK93CSAG-v2.pdf](https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/ARR-2026-5F2W1TC6ZK93CSAG-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5F2W1TC6ZK93CSAG` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** equiangular lines, semidefinite programming dual certificates, Gegenbauer polynomials, regular two-graphs, strongly regular graphs, conference matrices, Lean 4, zero-float certificates
 - **AIRR-RATING-1.4 Screening:** 4.10/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265f2w1tc6zk93csag.v2](https://n2t.net/ark:/77985/a1arr20265f2w1tc6zk93csag.v2)
+- **DataCite DOI:** [10.5281/zenodo.24652431](https://doi.org/10.5281/zenodo.24652431) · **ARK:** [ark:/77985/a1arr20265f2w1tc6zk93csag.v2](https://n2t.net/ark:/77985/a1arr20265f2w1tc6zk93csag.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Gerzon Bound Parity, Odd-q Fixed-Angle Equiangular Compression Equivalence, Dimensions 18-23 Relative Ceilings, and Conference-Matrix Saturation in Lean 4. AIRR.SCIENCE, ARR-2026-5F2W1TC6ZK93CSAG (v2). https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/
+> Lluis Eriksson (2026). Universal Gerzon Bound Parity, Odd-q Fixed-Angle Equiangular Compression Equivalence, Dimensions 18-23 Relative Ceilings, and Conference-Matrix Saturation in Lean 4. AIRR.SCIENCE, ARR-2026-5F2W1TC6ZK93CSAG (v2). https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/ https://doi.org/10.5281/zenodo.24652431
 
 ```bibtex
 @article{arr_2026_5f2w1tc6zk93csag,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5F2W1TC6ZK93CSAG (v2)},
   url     = {https://airr.science/papers/ARR-2026-5F2W1TC6ZK93CSAG/},
+  doi     = {10.5281/zenodo.24652431},
 }
 ```
 

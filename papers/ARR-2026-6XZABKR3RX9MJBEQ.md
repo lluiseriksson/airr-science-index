@@ -1,7 +1,7 @@
 # The Universal Positive-Grassmannian Plucker Conditioning Theorem, Trilogarithmic Scaling, the Balan-Wang Stability Bound on Gr_{>0}(M, 2M-1), and the Super-Exponential Real-vs-Positive Chasm
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6XZABKR3RX9MJBEQ/](https://airr.science/papers/ARR-2026-6XZABKR3RX9MJBEQ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6XZABKR3RX9MJBEQ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6XZABKR3RX9MJBEQ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6XZABKR3RX9MJBEQ/ARR-2026-6XZABKR3RX9MJBEQ-v1.pdf](https://airr.science/papers/ARR-2026-6XZABKR3RX9MJBEQ/ARR-2026-6XZABKR3RX9MJBEQ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6XZABKR3RX9MJBEQ` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Applied Mathematics

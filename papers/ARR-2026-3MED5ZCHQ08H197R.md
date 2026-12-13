@@ -1,7 +1,7 @@
 # Closing the Level-27 Inertial and F_2 Obstructions on Generalized Fermat-Beal Equations: 98.61% (71/72) Cornering of x^3 + y^{4m} = z^p at p == 17 mod 24, 96.875% (31/32) Dirichlet Coverage of x^3 + y^{6m} = z^p, and Beal-Sharpened X^- Annihilation Across 142 Primes p == 19 mod 24
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3MED5ZCHQ08H197R/](https://airr.science/papers/ARR-2026-3MED5ZCHQ08H197R/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3MED5ZCHQ08H197R/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3MED5ZCHQ08H197R/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3MED5ZCHQ08H197R/ARR-2026-3MED5ZCHQ08H197R-v1.pdf](https://airr.science/papers/ARR-2026-3MED5ZCHQ08H197R/ARR-2026-3MED5ZCHQ08H197R-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3MED5ZCHQ08H197R` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry

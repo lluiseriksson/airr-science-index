@@ -1,7 +1,7 @@
 # Constructive Quark Confinement, Four-Line Ginibre Domination, and All-Coupling Variational Free-Energy Enclosures for Symanzik-Improved (Luscher-Weisz, Iwasaki, and DBW2) Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/ARR-2026-1H7QZH3PZQ8SYSQ0-v1.pdf](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/ARR-2026-1H7QZH3PZQ8SYSQ0-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1H7QZH3PZQ8SYSQ0` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

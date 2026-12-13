@@ -1,7 +1,7 @@
 # The Sophie Germain Double-Supersingularity Collapse for Generalized Fermat-Beal Equations x^{3*ell*r} +- y^{4*ell*m} = z^p: Complete Unconditional Resolution Across All Primes p == 1 (mod 12), Zero-GRH p = 11 & p = 13, and 65/72 (90.278%) All-Prime Dirichlet Coverage
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4XDNMHVE589DNBNQ/](https://airr.science/papers/ARR-2026-4XDNMHVE589DNBNQ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4XDNMHVE589DNBNQ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4XDNMHVE589DNBNQ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4XDNMHVE589DNBNQ/ARR-2026-4XDNMHVE589DNBNQ-v1.pdf](https://airr.science/papers/ARR-2026-4XDNMHVE589DNBNQ/ARR-2026-4XDNMHVE589DNBNQ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4XDNMHVE589DNBNQ` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry

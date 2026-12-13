@@ -1,7 +1,7 @@
 # Exact Hadamard-Square Entropic Ricci Curvature of Schur Multiplier Quantum Markov Semigroups: Zero Entanglement Gap, Veronese-Bezout 2^r Rigidity, and Universal Kubo-Ando Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-509WYBT8PJ953AWW/](https://airr.science/papers/ARR-2026-509WYBT8PJ953AWW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-509WYBT8PJ953AWW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-509WYBT8PJ953AWW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-509WYBT8PJ953AWW/ARR-2026-509WYBT8PJ953AWW-v1.pdf](https://airr.science/papers/ARR-2026-509WYBT8PJ953AWW/ARR-2026-509WYBT8PJ953AWW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-509WYBT8PJ953AWW` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics

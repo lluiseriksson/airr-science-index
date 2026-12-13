@@ -1,7 +1,7 @@
 # Cross-Ratio Hyperbolic Contraction, Fisher-Rao Adversarial Shock Dampening, Renyi Nash-Gap Duality, and Universal Damped Best-Response Laws for Entropic Zero-Sum Matrix Games
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5V2B5Y9RCH9PT8VY/](https://airr.science/papers/ARR-2026-5V2B5Y9RCH9PT8VY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5V2B5Y9RCH9PT8VY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5V2B5Y9RCH9PT8VY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5V2B5Y9RCH9PT8VY/ARR-2026-5V2B5Y9RCH9PT8VY-v1.pdf](https://airr.science/papers/ARR-2026-5V2B5Y9RCH9PT8VY/ARR-2026-5V2B5Y9RCH9PT8VY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5V2B5Y9RCH9PT8VY` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

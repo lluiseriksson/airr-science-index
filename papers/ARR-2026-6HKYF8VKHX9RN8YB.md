@@ -1,7 +1,7 @@
 # Universal Hadamard Graph Invariant-Factor Halving, Sylvester Binomial Laws, and Order-16 Cospectral Switching Separation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6HKYF8VKHX9RN8YB/](https://airr.science/papers/ARR-2026-6HKYF8VKHX9RN8YB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6HKYF8VKHX9RN8YB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6HKYF8VKHX9RN8YB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6HKYF8VKHX9RN8YB/ARR-2026-6HKYF8VKHX9RN8YB-v1.pdf](https://airr.science/papers/ARR-2026-6HKYF8VKHX9RN8YB/ARR-2026-6HKYF8VKHX9RN8YB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6HKYF8VKHX9RN8YB` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

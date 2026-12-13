@@ -1,17 +1,17 @@
 # Exact-Rational Lean 4 Mechanization of Universal Marton Maximal Couplings, Leaf-Restoration Sharpness, Planted-Support GHD Contradictions, and the Two-Thirds Disambiguation Exponent
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/](https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/ARR-2026-08SHSTASY28VGB31-v2.pdf](https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/ARR-2026-08SHSTASY28VGB31-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-08SHSTASY28VGB31` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics
 - **Keywords:** communication complexity, Gap-Hamming Distance, Marton coupling, disambiguation, formal verification, exact rational arithmetic, Lean 4
 - **AIRR-RATING-1.4 Screening:** 4.99/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202608shstasy28vgb31.v2](https://n2t.net/ark:/77985/a1arr202608shstasy28vgb31.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648217](https://doi.org/10.5281/zenodo.24648217) · **ARK:** [ark:/77985/a1arr202608shstasy28vgb31.v2](https://n2t.net/ark:/77985/a1arr202608shstasy28vgb31.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact-Rational Lean 4 Mechanization of Universal Marton Maximal Couplings, Leaf-Restoration Sharpness, Planted-Support GHD Contradictions, and the Two-Thirds Disambiguation Exponent. AIRR.SCIENCE, ARR-2026-08SHSTASY28VGB31 (v2). https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/
+> Lluis Eriksson (2026). Exact-Rational Lean 4 Mechanization of Universal Marton Maximal Couplings, Leaf-Restoration Sharpness, Planted-Support GHD Contradictions, and the Two-Thirds Disambiguation Exponent. AIRR.SCIENCE, ARR-2026-08SHSTASY28VGB31 (v2). https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/ https://doi.org/10.5281/zenodo.24648217
 
 ```bibtex
 @article{arr_2026_08shstasy28vgb31,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-08SHSTASY28VGB31 (v2)},
   url     = {https://airr.science/papers/ARR-2026-08SHSTASY28VGB31/},
+  doi     = {10.5281/zenodo.24648217},
 }
 ```
 

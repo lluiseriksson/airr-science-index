@@ -1,7 +1,7 @@
 # Breaking the Binary and rho=2 SBO Barriers for Woodall's Conjecture: A Non-Binary Twisted-Cover Witness at (3,5), an Infinite 2-Hub Family for All tau >= 6, rho >= 2, and Universal rho = 1 Realizability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6ZHQCDBY409NXRZ7/](https://airr.science/papers/ARR-2026-6ZHQCDBY409NXRZ7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6ZHQCDBY409NXRZ7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6ZHQCDBY409NXRZ7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6ZHQCDBY409NXRZ7/ARR-2026-6ZHQCDBY409NXRZ7-v1.pdf](https://airr.science/papers/ARR-2026-6ZHQCDBY409NXRZ7/ARR-2026-6ZHQCDBY409NXRZ7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6ZHQCDBY409NXRZ7` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Discrete Mathematics, Combinatorics, Graph Theory

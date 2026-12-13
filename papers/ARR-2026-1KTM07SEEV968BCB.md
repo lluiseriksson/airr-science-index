@@ -1,7 +1,7 @@
 # Sparse cyclic Weyl operators in prime-power dimension: an operator extension of the scalar uncertainty law through sparsity 2p-1
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1KTM07SEEV968BCB/](https://airr.science/papers/ARR-2026-1KTM07SEEV968BCB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1KTM07SEEV968BCB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1KTM07SEEV968BCB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1KTM07SEEV968BCB/ARR-2026-1KTM07SEEV968BCB-v1.pdf](https://airr.science/papers/ARR-2026-1KTM07SEEV968BCB/ARR-2026-1KTM07SEEV968BCB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1KTM07SEEV968BCB` (`v1`) · **Date:** `2026-09-14` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

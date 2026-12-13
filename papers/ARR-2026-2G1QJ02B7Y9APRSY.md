@@ -1,7 +1,7 @@
 # Pure Non-Poincare Direct W_1 Optimal Transport on SU(3) via Exact Irrep-IBP: Beating the Haar Poincare Constant and Certifying Zero-Spectral-Gap Mass Gaps on Four-Dimensional D_4 Wilson and Heat-Kernel Yang-Mills
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/](https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/ARR-2026-2G1QJ02B7Y9APRSY-v1.pdf](https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/ARR-2026-2G1QJ02B7Y9APRSY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2G1QJ02B7Y9APRSY` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

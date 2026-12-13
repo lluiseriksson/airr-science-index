@@ -1,7 +1,7 @@
 # Sharpness of the universal capacity bound for amplified determinants
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-418PW0QXGN812RDC/](https://airr.science/papers/ARR-2026-418PW0QXGN812RDC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-418PW0QXGN812RDC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-418PW0QXGN812RDC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-418PW0QXGN812RDC/ARR-2026-418PW0QXGN812RDC-v1.pdf](https://airr.science/papers/ARR-2026-418PW0QXGN812RDC/ARR-2026-418PW0QXGN812RDC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-418PW0QXGN812RDC` (`v1`) · **Date:** `2026-10-17` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Operator algebra, Probability theory, Functional analysis

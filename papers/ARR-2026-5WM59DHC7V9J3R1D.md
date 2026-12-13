@@ -1,7 +1,7 @@
 # Constructive Lean 4 Kernel and Exact Zero-Float Certificates for Unconditional L_N[1/3, 105] Las Vegas Integer Factorization
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5WM59DHC7V9J3R1D/](https://airr.science/papers/ARR-2026-5WM59DHC7V9J3R1D/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5WM59DHC7V9J3R1D/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5WM59DHC7V9J3R1D/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5WM59DHC7V9J3R1D/ARR-2026-5WM59DHC7V9J3R1D-v1.pdf](https://airr.science/papers/ARR-2026-5WM59DHC7V9J3R1D/ARR-2026-5WM59DHC7V9J3R1D-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5WM59DHC7V9J3R1D` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

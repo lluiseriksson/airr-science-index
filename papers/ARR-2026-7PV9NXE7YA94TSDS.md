@@ -1,7 +1,7 @@
 # Two-Sided Spectral Majorization, Degree-k Renyi Scaling, and Golden-Ratio vs. Bernoulli Conditioning for Cut Rank and Harsanyi Interactions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7PV9NXE7YA94TSDS/](https://airr.science/papers/ARR-2026-7PV9NXE7YA94TSDS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7PV9NXE7YA94TSDS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7PV9NXE7YA94TSDS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7PV9NXE7YA94TSDS/ARR-2026-7PV9NXE7YA94TSDS-v1.pdf](https://airr.science/papers/ARR-2026-7PV9NXE7YA94TSDS/ARR-2026-7PV9NXE7YA94TSDS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7PV9NXE7YA94TSDS` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

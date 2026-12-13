@@ -1,17 +1,17 @@
 # Universal Shift-Polynomial Cauchy-Convolution Homomorphisms, Critical Double-Root Secular Annihilation, and Trace-Preserving Discrete Generator Conservation in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/](https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/ARR-2026-52KPQAG60R9SRBQA-v2.pdf](https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/ARR-2026-52KPQAG60R9SRBQA-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-52KPQAG60R9SRBQA` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum physics
 - **Keywords:** Quantum physics
 - **AIRR-RATING-1.4 Screening:** 4.10/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202652kpqag60r9srbqa.v2](https://n2t.net/ark:/77985/a1arr202652kpqag60r9srbqa.v2)
+- **DataCite DOI:** [10.5281/zenodo.24645675](https://doi.org/10.5281/zenodo.24645675) · **ARK:** [ark:/77985/a1arr202652kpqag60r9srbqa.v2](https://n2t.net/ark:/77985/a1arr202652kpqag60r9srbqa.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Shift-Polynomial Cauchy-Convolution Homomorphisms, Critical Double-Root Secular Annihilation, and Trace-Preserving Discrete Generator Conservation in Lean 4. AIRR.SCIENCE, ARR-2026-52KPQAG60R9SRBQA (v2). https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/
+> Lluis Eriksson (2026). Universal Shift-Polynomial Cauchy-Convolution Homomorphisms, Critical Double-Root Secular Annihilation, and Trace-Preserving Discrete Generator Conservation in Lean 4. AIRR.SCIENCE, ARR-2026-52KPQAG60R9SRBQA (v2). https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/ https://doi.org/10.5281/zenodo.24645675
 
 ```bibtex
 @article{arr_2026_52kpqag60r9srbqa,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-52KPQAG60R9SRBQA (v2)},
   url     = {https://airr.science/papers/ARR-2026-52KPQAG60R9SRBQA/},
+  doi     = {10.5281/zenodo.24645675},
 }
 ```
 

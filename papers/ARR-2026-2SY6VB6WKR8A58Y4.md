@@ -1,7 +1,7 @@
 # Breaking Baber's 32/105 Barrier for Single-Edge 3-Cube Inducibility lambda(W_4) via Exact Q_5-Lifted Flag Algebras and a Universal Free-Coordinate Transfer Law
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2SY6VB6WKR8A58Y4/](https://airr.science/papers/ARR-2026-2SY6VB6WKR8A58Y4/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2SY6VB6WKR8A58Y4/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2SY6VB6WKR8A58Y4/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2SY6VB6WKR8A58Y4/ARR-2026-2SY6VB6WKR8A58Y4-v1.pdf](https://airr.science/papers/ARR-2026-2SY6VB6WKR8A58Y4/ARR-2026-2SY6VB6WKR8A58Y4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2SY6VB6WKR8A58Y4` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

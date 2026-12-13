@@ -1,7 +1,7 @@
 # Parity-Splitting Duality, Self-Contained Mod-8 Tetrachotomy, Kummer Unboundedness for p | b, and Cartier-Automaton Classification of p^2-Avoiding Generalized Motzkin Numbers for p in {3, 5, 7}
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-50P2CD4BBB8BHB29/](https://airr.science/papers/ARR-2026-50P2CD4BBB8BHB29/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50P2CD4BBB8BHB29/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-50P2CD4BBB8BHB29/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-50P2CD4BBB8BHB29/ARR-2026-50P2CD4BBB8BHB29-v2.pdf](https://airr.science/papers/ARR-2026-50P2CD4BBB8BHB29/ARR-2026-50P2CD4BBB8BHB29-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-50P2CD4BBB8BHB29` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

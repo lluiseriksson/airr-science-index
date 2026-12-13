@@ -1,7 +1,7 @@
 # Universal Negative Curvature Jumps, Popa Commuting-Square Protection, and Exact 3/2-Ancilla Amplification for Sums of Quantum Conditional Expectations
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-19FNZZM8CH9RBRVW/](https://airr.science/papers/ARR-2026-19FNZZM8CH9RBRVW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-19FNZZM8CH9RBRVW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-19FNZZM8CH9RBRVW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-19FNZZM8CH9RBRVW/ARR-2026-19FNZZM8CH9RBRVW-v1.pdf](https://airr.science/papers/ARR-2026-19FNZZM8CH9RBRVW/ARR-2026-19FNZZM8CH9RBRVW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-19FNZZM8CH9RBRVW` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics

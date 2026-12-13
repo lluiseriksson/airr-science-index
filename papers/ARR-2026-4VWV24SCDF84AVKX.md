@@ -1,7 +1,7 @@
 # Exponential Improvement Over Lu and Zhao (2009) on Turan's Clique Problem pi(K_{r+1}^{(r)}) for Even r == 2 (mod 6) via a Mod-3 Handshaking Obstruction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4VWV24SCDF84AVKX/](https://airr.science/papers/ARR-2026-4VWV24SCDF84AVKX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4VWV24SCDF84AVKX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4VWV24SCDF84AVKX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4VWV24SCDF84AVKX/ARR-2026-4VWV24SCDF84AVKX-v1.pdf](https://airr.science/papers/ARR-2026-4VWV24SCDF84AVKX/ARR-2026-4VWV24SCDF84AVKX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4VWV24SCDF84AVKX` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

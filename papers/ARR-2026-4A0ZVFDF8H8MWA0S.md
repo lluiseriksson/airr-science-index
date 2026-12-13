@@ -1,17 +1,17 @@
 # Good Slopes of Permutations over Finite Commutative Rings: Universal Local Rigidity, Unit-Difference Clique Breakout, and Super-Totient Product Thresholds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/](https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/ARR-2026-4A0ZVFDF8H8MWA0S-v1.pdf](https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/ARR-2026-4A0ZVFDF8H8MWA0S-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4A0ZVFDF8H8MWA0S` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** good slopes, finite commutative rings, finite local rings, orthomorphisms, mutually orthogonal Latin squares, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.40/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264a0zvfdf8h8mwa0s.v1](https://n2t.net/ark:/77985/a1arr20264a0zvfdf8h8mwa0s.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731522](https://doi.org/10.5281/zenodo.24731522) · **ARK:** [ark:/77985/a1arr20264a0zvfdf8h8mwa0s.v1](https://n2t.net/ark:/77985/a1arr20264a0zvfdf8h8mwa0s.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Good Slopes of Permutations over Finite Commutative Rings: Universal Local Rigidity, Unit-Difference Clique Breakout, and Super-Totient Product Thresholds. AIRR.SCIENCE, ARR-2026-4A0ZVFDF8H8MWA0S (v1). https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/
+> Lluis Eriksson (2026). Good Slopes of Permutations over Finite Commutative Rings: Universal Local Rigidity, Unit-Difference Clique Breakout, and Super-Totient Product Thresholds. AIRR.SCIENCE, ARR-2026-4A0ZVFDF8H8MWA0S (v1). https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/ https://doi.org/10.5281/zenodo.24731522
 
 ```bibtex
 @article{arr_2026_4a0zvfdf8h8mwa0s,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4A0ZVFDF8H8MWA0S (v1)},
   url     = {https://airr.science/papers/ARR-2026-4A0ZVFDF8H8MWA0S/},
+  doi     = {10.5281/zenodo.24731522},
 }
 ```
 

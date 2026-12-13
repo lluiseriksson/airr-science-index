@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice QCD Momentum-Projected Meson Correlators and Dispersion Relations: All-Coupling Momentum-Splitting Ward Sandwiches, Exact 2D Rational Benchmarks and Asymmetric Dispersion Crossover, and 4 arcsinh(m) 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/](https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/ARR-2026-0XC8YP5EVA8HWV0M-v1.pdf](https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/ARR-2026-0XC8YP5EVA8HWV0M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0XC8YP5EVA8HWV0M` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice QCD meson dispersion relation, momentum-projected correlators, staggered fermions, Combes-Thomas decay, Parseval point-to-point sum rule, Chebyshev Matsubara Green functions, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.13/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260xc8yp5eva8hwv0m.v1](https://n2t.net/ark:/77985/a1arr20260xc8yp5eva8hwv0m.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731472](https://doi.org/10.5281/zenodo.24731472) · **ARK:** [ark:/77985/a1arr20260xc8yp5eva8hwv0m.v1](https://n2t.net/ark:/77985/a1arr20260xc8yp5eva8hwv0m.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD Momentum-Projected Meson Correlators and Dispersion Relations: All-Coupling Momentum-Splitting Ward Sandwiches, Exact 2D Rational Benchmarks and Asymmetric Dispersion Crossover, and 4 arcsinh(m) 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-0XC8YP5EVA8HWV0M (v1). https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD Momentum-Projected Meson Correlators and Dispersion Relations: All-Coupling Momentum-Splitting Ward Sandwiches, Exact 2D Rational Benchmarks and Asymmetric Dispersion Crossover, and 4 arcsinh(m) 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-0XC8YP5EVA8HWV0M (v1). https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/ https://doi.org/10.5281/zenodo.24731472
 
 ```bibtex
 @article{arr_2026_0xc8yp5eva8hwv0m,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0XC8YP5EVA8HWV0M (v1)},
   url     = {https://airr.science/papers/ARR-2026-0XC8YP5EVA8HWV0M/},
+  doi     = {10.5281/zenodo.24731472},
 }
 ```
 

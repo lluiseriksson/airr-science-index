@@ -1,17 +1,17 @@
 # Formally Verified Non-Asymptotic Queueing Inequalities: Pollaczek--Khinchine Cumulant Towers, Kingman Waiting--Idle Conservation, Erlang-B/C Pooling Bounds, and Open Jackson Entropic Laws in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/](https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/ARR-2026-25H2DE6FGJ8DV9YP-v2.pdf](https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/ARR-2026-25H2DE6FGJ8DV9YP-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-25H2DE6FGJ8DV9YP` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability and Stochastic Processes
 - **Keywords:** queueing theory, Pollaczek-Khinchine, Kingman bound, Erlang-C pooling, Jackson networks, information divergence
 - **AIRR-RATING-1.4 Screening:** 4.76/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202625h2de6fgj8dv9yp.v2](https://n2t.net/ark:/77985/a1arr202625h2de6fgj8dv9yp.v2)
+- **DataCite DOI:** [10.5281/zenodo.24655163](https://doi.org/10.5281/zenodo.24655163) · **ARK:** [ark:/77985/a1arr202625h2de6fgj8dv9yp.v2](https://n2t.net/ark:/77985/a1arr202625h2de6fgj8dv9yp.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Formally Verified Non-Asymptotic Queueing Inequalities: Pollaczek--Khinchine Cumulant Towers, Kingman Waiting--Idle Conservation, Erlang-B/C Pooling Bounds, and Open Jackson Entropic Laws in Lean 4. AIRR.SCIENCE, ARR-2026-25H2DE6FGJ8DV9YP (v2). https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/
+> Lluis Eriksson (2026). Formally Verified Non-Asymptotic Queueing Inequalities: Pollaczek--Khinchine Cumulant Towers, Kingman Waiting--Idle Conservation, Erlang-B/C Pooling Bounds, and Open Jackson Entropic Laws in Lean 4. AIRR.SCIENCE, ARR-2026-25H2DE6FGJ8DV9YP (v2). https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/ https://doi.org/10.5281/zenodo.24655163
 
 ```bibtex
 @article{arr_2026_25h2de6fgj8dv9yp,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-25H2DE6FGJ8DV9YP (v2)},
   url     = {https://airr.science/papers/ARR-2026-25H2DE6FGJ8DV9YP/},
+  doi     = {10.5281/zenodo.24655163},
 }
 ```
 

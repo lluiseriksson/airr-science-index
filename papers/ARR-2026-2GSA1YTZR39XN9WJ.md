@@ -1,7 +1,7 @@
 # Structural Calculus: From Discrete Structural Derivatives to the Structural Spectrum of Integers
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2GSA1YTZR39XN9WJ/](https://airr.science/papers/ARR-2026-2GSA1YTZR39XN9WJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2GSA1YTZR39XN9WJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2GSA1YTZR39XN9WJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2GSA1YTZR39XN9WJ/ARR-2026-2GSA1YTZR39XN9WJ-v1.pdf](https://airr.science/papers/ARR-2026-2GSA1YTZR39XN9WJ/ARR-2026-2GSA1YTZR39XN9WJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2GSA1YTZR39XN9WJ` (`v1`) · **Date:** `2026-09-26` · **License:** `CC-BY-4.0`
 - **Authors:** Abel Liu
 - **Subjects:** Mathematics

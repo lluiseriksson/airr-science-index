@@ -1,7 +1,7 @@
 # Integral Smith Normal Forms of Symplectic and Parabolic Polar Quadrangles, Non-Isomorphic Dual 2-Torsion Splitting (W(q) vs. Q(4,q)), and Grassmann Line Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4BMR0TQJB29E5SFJ/](https://airr.science/papers/ARR-2026-4BMR0TQJB29E5SFJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4BMR0TQJB29E5SFJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4BMR0TQJB29E5SFJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4BMR0TQJB29E5SFJ/ARR-2026-4BMR0TQJB29E5SFJ-v1.pdf](https://airr.science/papers/ARR-2026-4BMR0TQJB29E5SFJ/ARR-2026-4BMR0TQJB29E5SFJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4BMR0TQJB29E5SFJ` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

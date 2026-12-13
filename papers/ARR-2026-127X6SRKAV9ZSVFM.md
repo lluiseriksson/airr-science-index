@@ -1,7 +1,7 @@
 # Proper-Delay Spectra Majorize Subspace Rotation: Exact Finsler Resource Laws, Gap-Free Operator Stability, and Mode-Resolved Obstructions for Passive Networks
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-127X6SRKAV9ZSVFM/](https://airr.science/papers/ARR-2026-127X6SRKAV9ZSVFM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-127X6SRKAV9ZSVFM/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-127X6SRKAV9ZSVFM/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-127X6SRKAV9ZSVFM/ARR-2026-127X6SRKAV9ZSVFM-v2.pdf](https://airr.science/papers/ARR-2026-127X6SRKAV9ZSVFM/ARR-2026-127X6SRKAV9ZSVFM-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-127X6SRKAV9ZSVFM` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics

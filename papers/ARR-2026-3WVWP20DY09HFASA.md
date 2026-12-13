@@ -1,17 +1,17 @@
 # Rank plus Weyl sparsity is at least p + 1: an operator form of the Chebotarev-Tao uncertainty principle in prime dimension
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/](https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/ARR-2026-3WVWP20DY09HFASA-v1.pdf](https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/ARR-2026-3WVWP20DY09HFASA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3WVWP20DY09HFASA` (`v1`) · **Date:** `2026-09-09` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Linear algebra, Harmonic analysis, Quantum information
 - **Keywords:** Rank and Weyl sparsity in prime dimension; exact quantum list decoding
 - **AIRR-RATING-1.4 Screening:** 4.58/10 (5★, n=5 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263wvwp20dy09hfasa.v1](https://n2t.net/ark:/77985/a1arr20263wvwp20dy09hfasa.v1)
+- **DataCite DOI:** [10.5281/zenodo.24648867](https://doi.org/10.5281/zenodo.24648867) · **ARK:** [ark:/77985/a1arr20263wvwp20dy09hfasa.v1](https://n2t.net/ark:/77985/a1arr20263wvwp20dy09hfasa.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Rank plus Weyl sparsity is at least p + 1: an operator form of the Chebotarev-Tao uncertainty principle in prime dimension. AIRR.SCIENCE, ARR-2026-3WVWP20DY09HFASA (v1). https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/
+> Lluis Eriksson (2026). Rank plus Weyl sparsity is at least p + 1: an operator form of the Chebotarev-Tao uncertainty principle in prime dimension. AIRR.SCIENCE, ARR-2026-3WVWP20DY09HFASA (v1). https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/ https://doi.org/10.5281/zenodo.24648867
 
 ```bibtex
 @article{arr_2026_3wvwp20dy09hfasa,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3WVWP20DY09HFASA (v1)},
   url     = {https://airr.science/papers/ARR-2026-3WVWP20DY09HFASA/},
+  doi     = {10.5281/zenodo.24648867},
 }
 ```
 

@@ -1,17 +1,17 @@
 # Universal Checkerboard Parity Balance for Lattice Dominoes, Simultaneous Common-Box Arithmetic-Progression Tilings, and Laurent Polynomial Divisibility Boosting in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/](https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/ARR-2026-2R3DSVVJ2S9H5B1H-v2.pdf](https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/ARR-2026-2R3DSVVJ2S9H5B1H-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2R3DSVVJ2S9H5B1H` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Mathematics
 - **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262r3dsvvj2s9h5b1h.v2](https://n2t.net/ark:/77985/a1arr20262r3dsvvj2s9h5b1h.v2)
+- **DataCite DOI:** [10.5281/zenodo.24646497](https://doi.org/10.5281/zenodo.24646497) · **ARK:** [ark:/77985/a1arr20262r3dsvvj2s9h5b1h.v2](https://n2t.net/ark:/77985/a1arr20262r3dsvvj2s9h5b1h.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Checkerboard Parity Balance for Lattice Dominoes, Simultaneous Common-Box Arithmetic-Progression Tilings, and Laurent Polynomial Divisibility Boosting in Lean 4. AIRR.SCIENCE, ARR-2026-2R3DSVVJ2S9H5B1H (v2). https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/
+> Lluis Eriksson (2026). Universal Checkerboard Parity Balance for Lattice Dominoes, Simultaneous Common-Box Arithmetic-Progression Tilings, and Laurent Polynomial Divisibility Boosting in Lean 4. AIRR.SCIENCE, ARR-2026-2R3DSVVJ2S9H5B1H (v2). https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/ https://doi.org/10.5281/zenodo.24646497
 
 ```bibtex
 @article{arr_2026_2r3dsvvj2s9h5b1h,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2R3DSVVJ2S9H5B1H (v2)},
   url     = {https://airr.science/papers/ARR-2026-2R3DSVVJ2S9H5B1H/},
+  doi     = {10.5281/zenodo.24646497},
 }
 ```
 

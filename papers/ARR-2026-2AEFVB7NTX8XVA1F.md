@@ -1,7 +1,7 @@
 # Exact All-SU(N) 't Hooft Magnetic-Vortex Free Energy, Electric-Magnetic Z_N Fourier Duality via Transfer-Matrix Positivity, Exact Tomboulis-Yaffe Confinement Transfer, and Four-Dimensional D4 vs. Z4 Vortex-Condensation Envelopes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/](https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/ARR-2026-2AEFVB7NTX8XVA1F-v1.pdf](https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/ARR-2026-2AEFVB7NTX8XVA1F-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2AEFVB7NTX8XVA1F` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

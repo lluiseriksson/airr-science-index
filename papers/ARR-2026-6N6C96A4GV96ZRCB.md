@@ -1,7 +1,7 @@
 # Obstructions and Constructive Repairs for Shifted Dimensional MATBG Schemes on Deleted Knodel Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6N6C96A4GV96ZRCB/](https://airr.science/papers/ARR-2026-6N6C96A4GV96ZRCB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6N6C96A4GV96ZRCB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6N6C96A4GV96ZRCB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6N6C96A4GV96ZRCB/ARR-2026-6N6C96A4GV96ZRCB-v1.pdf](https://airr.science/papers/ARR-2026-6N6C96A4GV96ZRCB/ARR-2026-6N6C96A4GV96ZRCB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6N6C96A4GV96ZRCB` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

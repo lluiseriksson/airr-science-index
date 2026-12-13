@@ -1,7 +1,7 @@
 # Projective Memory and Resonant Bottlenecks in Passive Spectral Routing
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6M3VGTXZ6W8JW9C9/](https://airr.science/papers/ARR-2026-6M3VGTXZ6W8JW9C9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6M3VGTXZ6W8JW9C9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6M3VGTXZ6W8JW9C9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6M3VGTXZ6W8JW9C9/ARR-2026-6M3VGTXZ6W8JW9C9-v1.pdf](https://airr.science/papers/ARR-2026-6M3VGTXZ6W8JW9C9/ARR-2026-6M3VGTXZ6W8JW9C9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6M3VGTXZ6W8JW9C9` (`v1`) · **Date:** `2026-08-14` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Systems and control theory, Algebraic geometry

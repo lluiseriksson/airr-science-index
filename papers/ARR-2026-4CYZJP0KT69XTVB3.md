@@ -1,7 +1,7 @@
 # Unimodular Möbius Factorization, Exact Prime-Power vs. Composite F_q-Rank Dichotomy, Lucas Parity Jumps, and Real-Corank Laws for Mod-m Boolean Set-Intersection Matrices
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4CYZJP0KT69XTVB3/](https://airr.science/papers/ARR-2026-4CYZJP0KT69XTVB3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4CYZJP0KT69XTVB3/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4CYZJP0KT69XTVB3/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4CYZJP0KT69XTVB3/ARR-2026-4CYZJP0KT69XTVB3-v2.pdf](https://airr.science/papers/ARR-2026-4CYZJP0KT69XTVB3/ARR-2026-4CYZJP0KT69XTVB3-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4CYZJP0KT69XTVB3` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

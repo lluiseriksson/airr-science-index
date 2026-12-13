@@ -1,7 +1,7 @@
 # Sub-Unit Uniform Gate Lifting, the 1493/1680 PSPACE-Completeness Density Threshold, Kawamura-Dual Barriers, and C5 Prime-Assignment Optimality for Pinwheel Scheduling
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0TQG72VXJ39KWVNJ/](https://airr.science/papers/ARR-2026-0TQG72VXJ39KWVNJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0TQG72VXJ39KWVNJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0TQG72VXJ39KWVNJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0TQG72VXJ39KWVNJ/ARR-2026-0TQG72VXJ39KWVNJ-v1.pdf](https://airr.science/papers/ARR-2026-0TQG72VXJ39KWVNJ/ARR-2026-0TQG72VXJ39KWVNJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0TQG72VXJ39KWVNJ` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics

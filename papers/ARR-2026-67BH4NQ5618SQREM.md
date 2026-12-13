@@ -1,7 +1,7 @@
 # Transcendental-Free Rational Cauchy-Schwarz Decoding, Inverse-Polynomial Approximate NFCE PPAD-Completeness, Exponential Support-Reweighting Barriers, and Subquadratic-Slack Support Thresholds in Extensive-Form Games
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-67BH4NQ5618SQREM/](https://airr.science/papers/ARR-2026-67BH4NQ5618SQREM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-67BH4NQ5618SQREM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-67BH4NQ5618SQREM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-67BH4NQ5618SQREM/ARR-2026-67BH4NQ5618SQREM-v1.pdf](https://airr.science/papers/ARR-2026-67BH4NQ5618SQREM/ARR-2026-67BH4NQ5618SQREM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-67BH4NQ5618SQREM` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Game theory, Algorithms and complexity, Formalized mathematics

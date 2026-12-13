@@ -1,7 +1,7 @@
 # Uniform All-N Zero-Seed Mass Gaps Breaking C_0 < 2.60 on Four-Dimensional D_4 SU(N) Heat-Kernel Lattice Yang-Mills Theory via Exact Degree-3 Character/Gradient Splitting and Chord-Slope Holley-Stroock
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/](https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/ARR-2026-6CD36BY8DY9Q3TDC-v1.pdf](https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/ARR-2026-6CD36BY8DY9Q3TDC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6CD36BY8DY9Q3TDC` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

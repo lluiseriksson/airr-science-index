@@ -1,7 +1,7 @@
 # The Higher-Dimensional Signed and Hermitian Simplicial Brouwer Chasm: Universal Ridge-Degree-2 Realization, Bush-Hadamard Blowups, and Linear-Hypergraph Spectral Ceilings
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3W51NF37VT99BBXD/](https://airr.science/papers/ARR-2026-3W51NF37VT99BBXD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3W51NF37VT99BBXD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3W51NF37VT99BBXD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3W51NF37VT99BBXD/ARR-2026-3W51NF37VT99BBXD-v1.pdf](https://airr.science/papers/ARR-2026-3W51NF37VT99BBXD/ARR-2026-3W51NF37VT99BBXD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3W51NF37VT99BBXD` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Algebraic Topology, Mathematical Physics

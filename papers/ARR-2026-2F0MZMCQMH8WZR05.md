@@ -1,7 +1,7 @@
 # Exact Four-Dimensional D_4 Color-0 Star Hypergraph Tilings and k-Monomial Stein Invariance, All-SU(N) Determinant-Channel Anomalies in Two-Block Courant-Fischer Gaps (N = 4), and Universal 2-Weingarten m_6-Cancellation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2F0MZMCQMH8WZR05/](https://airr.science/papers/ARR-2026-2F0MZMCQMH8WZR05/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2F0MZMCQMH8WZR05/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2F0MZMCQMH8WZR05/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2F0MZMCQMH8WZR05/ARR-2026-2F0MZMCQMH8WZR05-v1.pdf](https://airr.science/papers/ARR-2026-2F0MZMCQMH8WZR05/ARR-2026-2F0MZMCQMH8WZR05-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2F0MZMCQMH8WZR05` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

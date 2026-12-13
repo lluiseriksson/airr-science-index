@@ -1,7 +1,7 @@
 # Sharp Thresholds for Weighted Union-Closed Set Systems: The Exact L-Level Scaling Law, Dynamic-Range Barriers, and Power-Mean Phase Transition
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-21G0J109ZB9CASZE/](https://airr.science/papers/ARR-2026-21G0J109ZB9CASZE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-21G0J109ZB9CASZE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-21G0J109ZB9CASZE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-21G0J109ZB9CASZE/ARR-2026-21G0J109ZB9CASZE-v1.pdf](https://airr.science/papers/ARR-2026-21G0J109ZB9CASZE/ARR-2026-21G0J109ZB9CASZE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-21G0J109ZB9CASZE` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

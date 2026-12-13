@@ -1,7 +1,7 @@
 # Analytical Neel Optimality, Zero-Float Thermal PPT-Bound Entanglement Proofs, and Constructive Lean 4.35.0 Formalization for Symmetric XY-Chain Covariance Criteria
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6NY7DR66YF94TTAR/](https://airr.science/papers/ARR-2026-6NY7DR66YF94TTAR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6NY7DR66YF94TTAR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6NY7DR66YF94TTAR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6NY7DR66YF94TTAR/ARR-2026-6NY7DR66YF94TTAR-v1.pdf](https://airr.science/papers/ARR-2026-6NY7DR66YF94TTAR/ARR-2026-6NY7DR66YF94TTAR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6NY7DR66YF94TTAR` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences, Mathematics, Computer and information sciences

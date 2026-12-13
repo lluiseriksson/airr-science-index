@@ -1,17 +1,17 @@
 # Non-Asymptotic PAC-Bayes KL-Inversion, Ridge Excess-Risk Transfer, Matrix Bennett Concentration, and Self-Bounding Rademacher Envelopes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/](https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/ARR-2026-2KSEW48E6B8E1B6R-v1.pdf](https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/ARR-2026-2KSEW48E6B8E1B6R-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2KSEW48E6B8E1B6R` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical statistics, Machine learning
 - **Keywords:** PAC-Bayes KL inversion, ridge regression excess risk, Matrix Bennett inequality, covariance Loewner concentration, self-bounding Rademacher complexity, statistical learning theory
 - **AIRR-RATING-1.4 Screening:** 3.10/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262ksew48e6b8e1b6r.v1](https://n2t.net/ark:/77985/a1arr20262ksew48e6b8e1b6r.v1)
+- **DataCite DOI:** [10.5281/zenodo.24662197](https://doi.org/10.5281/zenodo.24662197) · **ARK:** [ark:/77985/a1arr20262ksew48e6b8e1b6r.v1](https://n2t.net/ark:/77985/a1arr20262ksew48e6b8e1b6r.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Non-Asymptotic PAC-Bayes KL-Inversion, Ridge Excess-Risk Transfer, Matrix Bennett Concentration, and Self-Bounding Rademacher Envelopes. AIRR.SCIENCE, ARR-2026-2KSEW48E6B8E1B6R (v1). https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/
+> Lluis Eriksson (2026). Non-Asymptotic PAC-Bayes KL-Inversion, Ridge Excess-Risk Transfer, Matrix Bennett Concentration, and Self-Bounding Rademacher Envelopes. AIRR.SCIENCE, ARR-2026-2KSEW48E6B8E1B6R (v1). https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/ https://doi.org/10.5281/zenodo.24662197
 
 ```bibtex
 @article{arr_2026_2ksew48e6b8e1b6r,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2KSEW48E6B8E1B6R (v1)},
   url     = {https://airr.science/papers/ARR-2026-2KSEW48E6B8E1B6R/},
+  doi     = {10.5281/zenodo.24662197},
 }
 ```
 

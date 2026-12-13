@@ -1,7 +1,7 @@
 # Universal All-SU(N) 2-Weingarten Skew-Hermitian Cancellation, Z_N N-ality 3-Block Witten-Schrodinger Spectral Gaps, and Four-Dimensional Lattice Yang-Mills Applications
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7EYWQ171AR8T5AZH/](https://airr.science/papers/ARR-2026-7EYWQ171AR8T5AZH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7EYWQ171AR8T5AZH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7EYWQ171AR8T5AZH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7EYWQ171AR8T5AZH/ARR-2026-7EYWQ171AR8T5AZH-v1.pdf](https://airr.science/papers/ARR-2026-7EYWQ171AR8T5AZH/ARR-2026-7EYWQ171AR8T5AZH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7EYWQ171AR8T5AZH` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,17 +1,17 @@
 # Nilpotent noise and complete reverse data processing
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/](https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/ARR-2026-5A13QJ5MZ98GWVFB-v1.pdf](https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/ARR-2026-5A13QJ5MZ98GWVFB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5A13QJ5MZ98GWVFB` (`v1`) · **Date:** `2026-10-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information
 - **Keywords:** complete reverse data processing, nilpotent quantum noise, amplitude damping, mutual-information contraction, separable quantum references
 - **AIRR-RATING-1.4 Screening:** 3.87/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265a13qj5mz98gwvfb.v1](https://n2t.net/ark:/77985/a1arr20265a13qj5mz98gwvfb.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658539](https://doi.org/10.5281/zenodo.24658539) · **ARK:** [ark:/77985/a1arr20265a13qj5mz98gwvfb.v1](https://n2t.net/ark:/77985/a1arr20265a13qj5mz98gwvfb.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Nilpotent noise and complete reverse data processing. AIRR.SCIENCE, ARR-2026-5A13QJ5MZ98GWVFB (v1). https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/
+> Lluis Eriksson (2026). Nilpotent noise and complete reverse data processing. AIRR.SCIENCE, ARR-2026-5A13QJ5MZ98GWVFB (v1). https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/ https://doi.org/10.5281/zenodo.24658539
 
 ```bibtex
 @article{arr_2026_5a13qj5mz98gwvfb,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5A13QJ5MZ98GWVFB (v1)},
   url     = {https://airr.science/papers/ARR-2026-5A13QJ5MZ98GWVFB/},
+  doi     = {10.5281/zenodo.24658539},
 }
 ```
 

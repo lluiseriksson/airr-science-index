@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms of Signed-Graph Laplacians: Edge-Laplacian Parity Dichotomy, Pure-2-Power Prefixes, Signed k-Subdivision Duality, and Multipartite Blow-Ups
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2ABEW49D1Y8R7SS7/](https://airr.science/papers/ARR-2026-2ABEW49D1Y8R7SS7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2ABEW49D1Y8R7SS7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2ABEW49D1Y8R7SS7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2ABEW49D1Y8R7SS7/ARR-2026-2ABEW49D1Y8R7SS7-v1.pdf](https://airr.science/papers/ARR-2026-2ABEW49D1Y8R7SS7/ARR-2026-2ABEW49D1Y8R7SS7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2ABEW49D1Y8R7SS7` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

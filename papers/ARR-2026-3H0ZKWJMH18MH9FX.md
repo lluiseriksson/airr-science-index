@@ -1,7 +1,7 @@
 # Strictly Scalable Exterior Decoders for Quantum Lists: Exact Full-Spark Widths and Fixed-Probe Weyl Bayes Curves
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3H0ZKWJMH18MH9FX/](https://airr.science/papers/ARR-2026-3H0ZKWJMH18MH9FX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3H0ZKWJMH18MH9FX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3H0ZKWJMH18MH9FX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3H0ZKWJMH18MH9FX/ARR-2026-3H0ZKWJMH18MH9FX-v1.pdf](https://airr.science/papers/ARR-2026-3H0ZKWJMH18MH9FX/ARR-2026-3H0ZKWJMH18MH9FX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3H0ZKWJMH18MH9FX` (`v1`) · **Date:** `2026-08-24` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Mathematical physics, Frame theory

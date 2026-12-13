@@ -1,7 +1,7 @@
 # Sharp Normalization Exponents, a 19x Rescaled-Vandermonde Contraction, Linear-Exponent Bounded-omega(n) Factoring, and Resolution of the c = 1 Endpoint for Abundance-Oracle Factorization
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1ZVBB45HG78WNVDH/](https://airr.science/papers/ARR-2026-1ZVBB45HG78WNVDH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1ZVBB45HG78WNVDH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1ZVBB45HG78WNVDH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1ZVBB45HG78WNVDH/ARR-2026-1ZVBB45HG78WNVDH-v1.pdf](https://airr.science/papers/ARR-2026-1ZVBB45HG78WNVDH/ARR-2026-1ZVBB45HG78WNVDH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1ZVBB45HG78WNVDH` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

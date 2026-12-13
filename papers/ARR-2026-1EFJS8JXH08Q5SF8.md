@@ -1,7 +1,7 @@
 # Prompt-order dominance and question-weight sensitivity in published language-model evaluations
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1EFJS8JXH08Q5SF8/](https://airr.science/papers/ARR-2026-1EFJS8JXH08Q5SF8/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1EFJS8JXH08Q5SF8/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1EFJS8JXH08Q5SF8/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1EFJS8JXH08Q5SF8/ARR-2026-1EFJS8JXH08Q5SF8-v1.pdf](https://airr.science/papers/ARR-2026-1EFJS8JXH08Q5SF8/ARR-2026-1EFJS8JXH08Q5SF8-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1EFJS8JXH08Q5SF8` (`v1`) · **Date:** `2026-11-19` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** AI evaluation and auditing

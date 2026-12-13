@@ -1,7 +1,7 @@
 # Exact Rate–Distortion Theory for Complex-Projective Born Prediction: Finite-Dimensional Bingham Frontiers, Thermodynamic Coexistence, and Worst-State Capacity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1D2QYXPCVY9H7ANB/](https://airr.science/papers/ARR-2026-1D2QYXPCVY9H7ANB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1D2QYXPCVY9H7ANB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1D2QYXPCVY9H7ANB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1D2QYXPCVY9H7ANB/ARR-2026-1D2QYXPCVY9H7ANB-v1.pdf](https://airr.science/papers/ARR-2026-1D2QYXPCVY9H7ANB/ARR-2026-1D2QYXPCVY9H7ANB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1D2QYXPCVY9H7ANB` (`v1`) · **Date:** `2026-08-13` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics, Mathematical Physics

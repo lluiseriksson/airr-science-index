@@ -1,7 +1,7 @@
 # Complete Unconditional Resolution of Rivera Conjecture 1.4, General-Remainder Artin-Hasse p-adic Valuation Laws, Sharp Parity Splits, Complete {2,3,5,7}-Smooth Zero Classification through c=4375, and Universal Prime-Power Non-Monotonicity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2P7XZS5ZK68S4RP1/](https://airr.science/papers/ARR-2026-2P7XZS5ZK68S4RP1/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2P7XZS5ZK68S4RP1/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2P7XZS5ZK68S4RP1/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2P7XZS5ZK68S4RP1/ARR-2026-2P7XZS5ZK68S4RP1-v1.pdf](https://airr.science/papers/ARR-2026-2P7XZS5ZK68S4RP1/ARR-2026-2P7XZS5ZK68S4RP1-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2P7XZS5ZK68S4RP1` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

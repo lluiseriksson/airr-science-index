@@ -1,7 +1,7 @@
 # Universal Homological Braess Dichotomy, Effective-Resistance Invariance, and Exponential Spectral-Torsion Inversion for Combinatorial Hodge Laplacians
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7M6W8M2FQQ8YFBTZ/](https://airr.science/papers/ARR-2026-7M6W8M2FQQ8YFBTZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7M6W8M2FQQ8YFBTZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7M6W8M2FQQ8YFBTZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7M6W8M2FQQ8YFBTZ/ARR-2026-7M6W8M2FQQ8YFBTZ-v1.pdf](https://airr.science/papers/ARR-2026-7M6W8M2FQQ8YFBTZ/ARR-2026-7M6W8M2FQQ8YFBTZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7M6W8M2FQQ8YFBTZ` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

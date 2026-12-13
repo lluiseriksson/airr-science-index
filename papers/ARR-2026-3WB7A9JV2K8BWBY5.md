@@ -1,17 +1,17 @@
 # Vertex-Count-Free Simplicial and Hermitian Brouwer Inequalities: Exact Dimension Thresholds, Quadratic Sharpness on Cones, and Universal Coboundary Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/](https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/ARR-2026-3WB7A9JV2K8BWBY5-v1.pdf](https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/ARR-2026-3WB7A9JV2K8BWBY5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3WB7A9JV2K8BWBY5` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Brouwer Laplacian conjecture, simplicial complex up-Laplacian, Hermitian coboundary operator, Ky Fan inequality, dual suspension identity, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.10/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263wb7a9jv2k8bwby5.v1](https://n2t.net/ark:/77985/a1arr20263wb7a9jv2k8bwby5.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731546](https://doi.org/10.5281/zenodo.24731546) · **ARK:** [ark:/77985/a1arr20263wb7a9jv2k8bwby5.v1](https://n2t.net/ark:/77985/a1arr20263wb7a9jv2k8bwby5.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Vertex-Count-Free Simplicial and Hermitian Brouwer Inequalities: Exact Dimension Thresholds, Quadratic Sharpness on Cones, and Universal Coboundary Bounds. AIRR.SCIENCE, ARR-2026-3WB7A9JV2K8BWBY5 (v1). https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/
+> Lluis Eriksson (2026). Vertex-Count-Free Simplicial and Hermitian Brouwer Inequalities: Exact Dimension Thresholds, Quadratic Sharpness on Cones, and Universal Coboundary Bounds. AIRR.SCIENCE, ARR-2026-3WB7A9JV2K8BWBY5 (v1). https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/ https://doi.org/10.5281/zenodo.24731546
 
 ```bibtex
 @article{arr_2026_3wb7a9jv2k8bwby5,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3WB7A9JV2K8BWBY5 (v1)},
   url     = {https://airr.science/papers/ARR-2026-3WB7A9JV2K8BWBY5/},
+  doi     = {10.5281/zenodo.24731546},
 }
 ```
 

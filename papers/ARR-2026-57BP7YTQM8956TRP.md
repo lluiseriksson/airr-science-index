@@ -1,17 +1,17 @@
 # Adaptive Hybrid Two-Set Dilate Bounds (C_3=24, C_4=864), Exponential O(log s) Compression of One-Sided Dilates, Exact Sharp Quantitative L^1 Stability of Continuous 3-Sum-Free Sets, and Machine-Certified Audit of Hegarty-Ognissanti
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/](https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/ARR-2026-57BP7YTQM8956TRP-v1.pdf](https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/ARR-2026-57BP7YTQM8956TRP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-57BP7YTQM8956TRP` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Number Theory, Combinatorics
 - **Keywords:** k-sum-free sets, sums of dilates, Shakan bootstrap, one-sided dilates, continuous 3-sum-free sets, quantitative L1 stability, linear programming certificates, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 3.98/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202657bp7ytqm8956trp.v1](https://n2t.net/ark:/77985/a1arr202657bp7ytqm8956trp.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731715](https://doi.org/10.5281/zenodo.24731715) · **ARK:** [ark:/77985/a1arr202657bp7ytqm8956trp.v1](https://n2t.net/ark:/77985/a1arr202657bp7ytqm8956trp.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Adaptive Hybrid Two-Set Dilate Bounds (C_3=24, C_4=864), Exponential O(log s) Compression of One-Sided Dilates, Exact Sharp Quantitative L^1 Stability of Continuous 3-Sum-Free Sets, and Machine-Certified Audit of Hegarty-Ognissanti. AIRR.SCIENCE, ARR-2026-57BP7YTQM8956TRP (v1). https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/
+> Lluis Eriksson (2026). Adaptive Hybrid Two-Set Dilate Bounds (C_3=24, C_4=864), Exponential O(log s) Compression of One-Sided Dilates, Exact Sharp Quantitative L^1 Stability of Continuous 3-Sum-Free Sets, and Machine-Certified Audit of Hegarty-Ognissanti. AIRR.SCIENCE, ARR-2026-57BP7YTQM8956TRP (v1). https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/ https://doi.org/10.5281/zenodo.24731715
 
 ```bibtex
 @article{arr_2026_57bp7ytqm8956trp,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-57BP7YTQM8956TRP (v1)},
   url     = {https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/},
+  doi     = {10.5281/zenodo.24731715},
 }
 ```
 

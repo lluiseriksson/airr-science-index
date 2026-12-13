@@ -1,7 +1,7 @@
 # Phase calibration unlocks adaptive tests for renewed quantum noise
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-33GYTDAT5C8THB3M/](https://airr.science/papers/ARR-2026-33GYTDAT5C8THB3M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-33GYTDAT5C8THB3M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-33GYTDAT5C8THB3M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-33GYTDAT5C8THB3M/ARR-2026-33GYTDAT5C8THB3M-v1.pdf](https://airr.science/papers/ARR-2026-33GYTDAT5C8THB3M/ARR-2026-33GYTDAT5C8THB3M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-33GYTDAT5C8THB3M` (`v1`) · **Date:** `2026-10-15` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Mathematical physics, Exact computational mathematics

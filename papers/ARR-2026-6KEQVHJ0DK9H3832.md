@@ -1,7 +1,7 @@
 # Bose-Mesner Hook-Immanant Blindness, the Exact -24 Delta N(K_4)(x-mu) Separation Law for Strongly Regular Graphs, Unconditional Self-Conjugate Determination, and the Sharp n <= 8 Co-Immanantal Hierarchy
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/](https://airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/ARR-2026-6KEQVHJ0DK9H3832-v1.pdf](https://airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/ARR-2026-6KEQVHJ0DK9H3832-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6KEQVHJ0DK9H3832` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory

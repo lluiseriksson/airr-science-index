@@ -1,7 +1,7 @@
 # Prescribed Tjurina Algebras and Complete Spectra in Osculating-Absorbing Gauss Fibres
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4FYHCBAQ0T8FHRBT/](https://airr.science/papers/ARR-2026-4FYHCBAQ0T8FHRBT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4FYHCBAQ0T8FHRBT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4FYHCBAQ0T8FHRBT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4FYHCBAQ0T8FHRBT/ARR-2026-4FYHCBAQ0T8FHRBT-v1.pdf](https://airr.science/papers/ARR-2026-4FYHCBAQ0T8FHRBT/ARR-2026-4FYHCBAQ0T8FHRBT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4FYHCBAQ0T8FHRBT` (`v1`) · **Date:** `2026-08-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Algebraic geometry, Singularity theory, Projective geometry, Commutative algebra

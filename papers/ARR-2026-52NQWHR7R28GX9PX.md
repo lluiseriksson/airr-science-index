@@ -1,7 +1,7 @@
 # Explicit cocycles for graph Hall algebras
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-52NQWHR7R28GX9PX/](https://airr.science/papers/ARR-2026-52NQWHR7R28GX9PX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-52NQWHR7R28GX9PX/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-52NQWHR7R28GX9PX/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-52NQWHR7R28GX9PX/ARR-2026-52NQWHR7R28GX9PX-v1.pdf](https://airr.science/papers/ARR-2026-52NQWHR7R28GX9PX/ARR-2026-52NQWHR7R28GX9PX-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-52NQWHR7R28GX9PX` (`v1`) · **Date:** `2026-11-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Algebraic combinatorics, Algebraic topology

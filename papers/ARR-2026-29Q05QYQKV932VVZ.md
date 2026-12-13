@@ -1,7 +1,7 @@
 # Breaking the 27-Year Chung-Lu Barrier for Turán's 5-Uniform Problem pi(K_6^(5)), Covering Designs C(n, n-5, n-6), and Single-Insertion Covering Codes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-29Q05QYQKV932VVZ/](https://airr.science/papers/ARR-2026-29Q05QYQKV932VVZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-29Q05QYQKV932VVZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-29Q05QYQKV932VVZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-29Q05QYQKV932VVZ/ARR-2026-29Q05QYQKV932VVZ-v1.pdf](https://airr.science/papers/ARR-2026-29Q05QYQKV932VVZ/ARR-2026-29Q05QYQKV932VVZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-29Q05QYQKV932VVZ` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

@@ -1,7 +1,7 @@
 # Exact Quantum Wasserstein-1 Geometry: Error-Correcting Code Distance Laws, Stabilizer Krylov Equalities, Schmidt-Entanglement Formulas, and Entanglement-Assisted Channel Contraction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3GCNVM2FFH8Q888V/](https://airr.science/papers/ARR-2026-3GCNVM2FFH8Q888V/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3GCNVM2FFH8Q888V/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3GCNVM2FFH8Q888V/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3GCNVM2FFH8Q888V/ARR-2026-3GCNVM2FFH8Q888V-v1.pdf](https://airr.science/papers/ARR-2026-3GCNVM2FFH8Q888V/ARR-2026-3GCNVM2FFH8Q888V-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3GCNVM2FFH8Q888V` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Optimal Transport, Linear Algebra

@@ -1,7 +1,7 @@
 # Exact Schur-Complement Zero-IMS Overlapping-Patch Spectral Bounds and Zero-Slack Converse, the All-SU(N) Polar-Averaging Parallelogram Law, and the Exact 4D D4 Radial-Tree Triangle-Depth Law
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/](https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/ARR-2026-72QT3JERPK84DVKA-v1.pdf](https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/ARR-2026-72QT3JERPK84DVKA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-72QT3JERPK84DVKA` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

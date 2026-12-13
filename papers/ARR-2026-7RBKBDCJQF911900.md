@@ -1,7 +1,7 @@
 # Universal Chebyshev Smith Normal Forms of Path Prisms, Cycle Prisms, and Empty or Complete Coronas Across Adjacency, Laplacian, and Signless Laplacian Matrices
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7RBKBDCJQF911900/](https://airr.science/papers/ARR-2026-7RBKBDCJQF911900/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7RBKBDCJQF911900/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7RBKBDCJQF911900/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7RBKBDCJQF911900/ARR-2026-7RBKBDCJQF911900-v1.pdf](https://airr.science/papers/ARR-2026-7RBKBDCJQF911900/ARR-2026-7RBKBDCJQF911900-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7RBKBDCJQF911900` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

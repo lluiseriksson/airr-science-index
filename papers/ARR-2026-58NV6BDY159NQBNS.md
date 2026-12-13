@@ -1,7 +1,7 @@
 # Four-Operator Integral Smith Normal Forms of Cycle Bipyramids 2K_1 v C_n and Double-Hub Cycle Cones K_2 v C_n: Chebyshev R_k/U_{m-1}(2) Critical Groups and Single-Edge Distance Collapse
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-58NV6BDY159NQBNS/](https://airr.science/papers/ARR-2026-58NV6BDY159NQBNS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58NV6BDY159NQBNS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-58NV6BDY159NQBNS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58NV6BDY159NQBNS/ARR-2026-58NV6BDY159NQBNS-v1.pdf](https://airr.science/papers/ARR-2026-58NV6BDY159NQBNS/ARR-2026-58NV6BDY159NQBNS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-58NV6BDY159NQBNS` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

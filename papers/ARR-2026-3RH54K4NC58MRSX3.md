@@ -1,17 +1,17 @@
 # Exact Relaxation Optima, Global Two-Parameter Torus Bounds, Simplex Reweighting to 25/34, and Rational Clarke Stationarity on U(6)^3 for Four-Basis Quantum Measurement Channels
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/](https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/ARR-2026-3RH54K4NC58MRSX3-v3.pdf](https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/ARR-2026-3RH54K4NC58MRSX3-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-3RH54K4NC58MRSX3` (`v3`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Mathematical physics
 - **Keywords:** quantum measurement channel, Hilbert-Schmidt spectral gap, mutually unbiased bases, dimension six, Raynal-Lu-Englert family, Clarke subdifferential stationarity, exact number-field algebra, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 5.37/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263rh54k4nc58mrsx3.v3](https://n2t.net/ark:/77985/a1arr20263rh54k4nc58mrsx3.v3)
+- **DataCite DOI:** [10.5281/zenodo.24659616](https://doi.org/10.5281/zenodo.24659616) · **ARK:** [ark:/77985/a1arr20263rh54k4nc58mrsx3.v3](https://n2t.net/ark:/77985/a1arr20263rh54k4nc58mrsx3.v3)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Relaxation Optima, Global Two-Parameter Torus Bounds, Simplex Reweighting to 25/34, and Rational Clarke Stationarity on U(6)^3 for Four-Basis Quantum Measurement Channels. AIRR.SCIENCE, ARR-2026-3RH54K4NC58MRSX3 (v3). https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/
+> Lluis Eriksson (2026). Exact Relaxation Optima, Global Two-Parameter Torus Bounds, Simplex Reweighting to 25/34, and Rational Clarke Stationarity on U(6)^3 for Four-Basis Quantum Measurement Channels. AIRR.SCIENCE, ARR-2026-3RH54K4NC58MRSX3 (v3). https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/ https://doi.org/10.5281/zenodo.24659616
 
 ```bibtex
 @article{arr_2026_3rh54k4nc58mrsx3,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3RH54K4NC58MRSX3 (v3)},
   url     = {https://airr.science/papers/ARR-2026-3RH54K4NC58MRSX3/},
+  doi     = {10.5281/zenodo.24659616},
 }
 ```
 

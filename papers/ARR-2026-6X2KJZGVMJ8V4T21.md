@@ -1,7 +1,7 @@
 # Exact Binomial-Truncation Factorization, Single-Odd Parity Invariance, Sharp a = 4 vs. a = 6 Gamma-Positivity Phase Transition, Quadratic-Shell Sign Oscillation, and Dimension-33 Counterexamples for Symmetric Edge Polytopes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6X2KJZGVMJ8V4T21/](https://airr.science/papers/ARR-2026-6X2KJZGVMJ8V4T21/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6X2KJZGVMJ8V4T21/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6X2KJZGVMJ8V4T21/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6X2KJZGVMJ8V4T21/ARR-2026-6X2KJZGVMJ8V4T21-v1.pdf](https://airr.science/papers/ARR-2026-6X2KJZGVMJ8V4T21/ARR-2026-6X2KJZGVMJ8V4T21-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6X2KJZGVMJ8V4T21` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics

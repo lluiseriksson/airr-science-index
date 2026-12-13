@@ -1,17 +1,17 @@
 # Sharp Birkhoff-Hopf Contraction, Exact Gap Infimum 1 - tanh(|beta|L), Sylvester Inertia, and Full-Spectrum Analysis of Source-Weighted Hypercube Kernels
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/](https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/ARR-2026-1A608PTGTC9XX9JZ-v3.pdf](https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/ARR-2026-1A608PTGTC9XX9JZ-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-1A608PTGTC9XX9JZ` (`v3`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Exact computational mathematics
 - **Keywords:** Birkhoff-Hopf contraction, Perron-Frobenius spectral gap, hypercube transfer kernel, source-weighted matrices, Sylvester inertia, Walsh-Hadamard spectrum, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 5.23/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261a608ptgtc9xx9jz.v3](https://n2t.net/ark:/77985/a1arr20261a608ptgtc9xx9jz.v3)
+- **DataCite DOI:** [10.5281/zenodo.24659600](https://doi.org/10.5281/zenodo.24659600) · **ARK:** [ark:/77985/a1arr20261a608ptgtc9xx9jz.v3](https://n2t.net/ark:/77985/a1arr20261a608ptgtc9xx9jz.v3)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharp Birkhoff-Hopf Contraction, Exact Gap Infimum 1 - tanh(|beta|L), Sylvester Inertia, and Full-Spectrum Analysis of Source-Weighted Hypercube Kernels. AIRR.SCIENCE, ARR-2026-1A608PTGTC9XX9JZ (v3). https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/
+> Lluis Eriksson (2026). Sharp Birkhoff-Hopf Contraction, Exact Gap Infimum 1 - tanh(|beta|L), Sylvester Inertia, and Full-Spectrum Analysis of Source-Weighted Hypercube Kernels. AIRR.SCIENCE, ARR-2026-1A608PTGTC9XX9JZ (v3). https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/ https://doi.org/10.5281/zenodo.24659600
 
 ```bibtex
 @article{arr_2026_1a608ptgtc9xx9jz,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1A608PTGTC9XX9JZ (v3)},
   url     = {https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/},
+  doi     = {10.5281/zenodo.24659600},
 }
 ```
 

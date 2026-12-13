@@ -1,7 +1,7 @@
 # One Fold, Unique Contact and the Complete Two-Piece Rate–Distortion Function of Rank-One Complex-Projective Born Prediction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-68BH5JDJCQ8XW8GT/](https://airr.science/papers/ARR-2026-68BH5JDJCQ8XW8GT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-68BH5JDJCQ8XW8GT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-68BH5JDJCQ8XW8GT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-68BH5JDJCQ8XW8GT/ARR-2026-68BH5JDJCQ8XW8GT-v1.pdf](https://airr.science/papers/ARR-2026-68BH5JDJCQ8XW8GT/ARR-2026-68BH5JDJCQ8XW8GT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-68BH5JDJCQ8XW8GT` (`v1`) · **Date:** `2026-09-09` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Information theory, Quantum information

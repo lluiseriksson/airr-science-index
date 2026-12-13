@@ -1,7 +1,7 @@
 # Exact All-Momentum Tree-Level Duality, K_4 Hodge-Complement Spectral Radius, O(a^2)-Isotropic Improvement, and Z_2 False-Vacuum Phase Boundary for the 4D D_4 Yang-Mills Gradient Flow
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/](https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/ARR-2026-2Q44JCGQ3Q81W8RN-v1.pdf](https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/ARR-2026-2Q44JCGQ3Q81W8RN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2Q44JCGQ3Q81W8RN` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

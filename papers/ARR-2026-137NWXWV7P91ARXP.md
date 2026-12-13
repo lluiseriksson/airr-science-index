@@ -1,7 +1,7 @@
 # Exact Optimal 3^k Generalized-Toffoli Decomposition, N-Independent Chebyshev Filters, and Minimax Advice for AC0 not subset BQAC0/qpoly
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-137NWXWV7P91ARXP/](https://airr.science/papers/ARR-2026-137NWXWV7P91ARXP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-137NWXWV7P91ARXP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-137NWXWV7P91ARXP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-137NWXWV7P91ARXP/ARR-2026-137NWXWV7P91ARXP-v1.pdf](https://airr.science/papers/ARR-2026-137NWXWV7P91ARXP/ARR-2026-137NWXWV7P91ARXP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-137NWXWV7P91ARXP` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics, Physical sciences

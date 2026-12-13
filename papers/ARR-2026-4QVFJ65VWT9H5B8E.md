@@ -1,7 +1,7 @@
 # Quantum Entropic Metric Geometry: How Entanglement Reshapes Information Distance Cones
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4QVFJ65VWT9H5B8E/](https://airr.science/papers/ARR-2026-4QVFJ65VWT9H5B8E/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4QVFJ65VWT9H5B8E/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4QVFJ65VWT9H5B8E/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4QVFJ65VWT9H5B8E/ARR-2026-4QVFJ65VWT9H5B8E-v1.pdf](https://airr.science/papers/ARR-2026-4QVFJ65VWT9H5B8E/ARR-2026-4QVFJ65VWT9H5B8E-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4QVFJ65VWT9H5B8E` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Information theory, Convex geometry, Information geometry

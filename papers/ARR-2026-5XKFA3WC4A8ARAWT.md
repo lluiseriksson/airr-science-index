@@ -1,7 +1,7 @@
 # Exact Submodular Base-Polytope Diameter Identities, Fujishige-Wolfe Telescoping Certificates, Shapley Dispersion Envelopes, and Hausdorff-Holder Minimum-Norm Stability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5XKFA3WC4A8ARAWT/](https://airr.science/papers/ARR-2026-5XKFA3WC4A8ARAWT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5XKFA3WC4A8ARAWT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5XKFA3WC4A8ARAWT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5XKFA3WC4A8ARAWT/ARR-2026-5XKFA3WC4A8ARAWT-v1.pdf](https://airr.science/papers/ARR-2026-5XKFA3WC4A8ARAWT/ARR-2026-5XKFA3WC4A8ARAWT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5XKFA3WC4A8ARAWT` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Applied mathematics

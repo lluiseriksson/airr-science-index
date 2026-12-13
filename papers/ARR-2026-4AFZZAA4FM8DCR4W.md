@@ -1,17 +1,17 @@
 # Method-of-Moments Impossibility Barriers, Multinomial-Cayley Partition Bounds, Dual-Code Lower Bounds, and Unified Even/Odd Pure-Q Krawtchouk Dual-LP for Derandomized Sunflowers
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/](https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/ARR-2026-4AFZZAA4FM8DCR4W-v2.pdf](https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/ARR-2026-4AFZZAA4FM8DCR4W-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4AFZZAA4FM8DCR4W` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** sunflower lemma, spread lemma, derandomization, t-wise independence, method of moments, Krawtchouk polynomials, Reed-Muller codes, Golay code
 - **AIRR-RATING-1.4 Screening:** 5.57/10 (6★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264afzzaa4fm8dcr4w.v2](https://n2t.net/ark:/77985/a1arr20264afzzaa4fm8dcr4w.v2)
+- **DataCite DOI:** [10.5281/zenodo.24731829](https://doi.org/10.5281/zenodo.24731829) · **ARK:** [ark:/77985/a1arr20264afzzaa4fm8dcr4w.v2](https://n2t.net/ark:/77985/a1arr20264afzzaa4fm8dcr4w.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Method-of-Moments Impossibility Barriers, Multinomial-Cayley Partition Bounds, Dual-Code Lower Bounds, and Unified Even/Odd Pure-Q Krawtchouk Dual-LP for Derandomized Sunflowers. AIRR.SCIENCE, ARR-2026-4AFZZAA4FM8DCR4W (v2). https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/
+> Lluis Eriksson (2026). Method-of-Moments Impossibility Barriers, Multinomial-Cayley Partition Bounds, Dual-Code Lower Bounds, and Unified Even/Odd Pure-Q Krawtchouk Dual-LP for Derandomized Sunflowers. AIRR.SCIENCE, ARR-2026-4AFZZAA4FM8DCR4W (v2). https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/ https://doi.org/10.5281/zenodo.24731829
 
 ```bibtex
 @article{arr_2026_4afzzaa4fm8dcr4w,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4AFZZAA4FM8DCR4W (v2)},
   url     = {https://airr.science/papers/ARR-2026-4AFZZAA4FM8DCR4W/},
+  doi     = {10.5281/zenodo.24731829},
 }
 ```
 

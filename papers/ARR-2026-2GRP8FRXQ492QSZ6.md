@@ -1,7 +1,7 @@
 # Exact-Q Sum-of-Squares Hierarchy on the Normal Cone of Q2222: Rational Extreme-Point Parameterization, Four-Tier NPA Separation, and Machine-Checked Visibility Optimality
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2GRP8FRXQ492QSZ6/](https://airr.science/papers/ARR-2026-2GRP8FRXQ492QSZ6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2GRP8FRXQ492QSZ6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2GRP8FRXQ492QSZ6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2GRP8FRXQ492QSZ6/ARR-2026-2GRP8FRXQ492QSZ6-v1.pdf](https://airr.science/papers/ARR-2026-2GRP8FRXQ492QSZ6/ARR-2026-2GRP8FRXQ492QSZ6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2GRP8FRXQ492QSZ6` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Quantum physics, Quantum information

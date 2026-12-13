@@ -1,7 +1,7 @@
 # The Universal Quantum Divergence Synchronization Dichotomy: Hurwitz-Dyson beta-Kahler-Monge-Birkhoff Identities, Petz f-Divergences, Pure-State Power-Fidelity Thresholds, and Real-vs-Complex Separation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3BSKHCKFX88CJVDF/](https://airr.science/papers/ARR-2026-3BSKHCKFX88CJVDF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3BSKHCKFX88CJVDF/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3BSKHCKFX88CJVDF/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3BSKHCKFX88CJVDF/ARR-2026-3BSKHCKFX88CJVDF-v1.pdf](https://airr.science/papers/ARR-2026-3BSKHCKFX88CJVDF/ARR-2026-3BSKHCKFX88CJVDF-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3BSKHCKFX88CJVDF` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Physics, Differential Geometry, Mathematical Physics

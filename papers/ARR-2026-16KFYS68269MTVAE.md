@@ -1,7 +1,7 @@
 # Hidden Negacyclic Symmetry and Exact Arithmetic Classification of Pretty Good State Transfer on Transitive Tournaments
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-16KFYS68269MTVAE/](https://airr.science/papers/ARR-2026-16KFYS68269MTVAE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-16KFYS68269MTVAE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-16KFYS68269MTVAE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-16KFYS68269MTVAE/ARR-2026-16KFYS68269MTVAE-v1.pdf](https://airr.science/papers/ARR-2026-16KFYS68269MTVAE/ARR-2026-16KFYS68269MTVAE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-16KFYS68269MTVAE` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Graph Theory, Number Theory

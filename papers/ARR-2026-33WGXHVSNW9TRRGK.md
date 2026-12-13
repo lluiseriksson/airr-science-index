@@ -1,17 +1,17 @@
 # Sharp Universal SU(m)^3 Molien-Weyl Pole-Gap Classification, Exact Asymptotic Exponent and Cartan-Integral Constant for Rectangular Kronecker Coefficients, Exact m = 3 Two-Class Decomposition, and Complete Zero-Holes Resolution for m = 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/](https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/ARR-2026-33WGXHVSNW9TRRGK-v1.pdf](https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/ARR-2026-33WGXHVSNW9TRRGK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-33WGXHVSNW9TRRGK` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Representation theory
 - **Keywords:** rectangular Kronecker coefficients, Molien-Weyl integral, invariant theory, pole-order gap, Cartan integral, quasipolynomials, Frobenius monoid, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.50/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202633wgxhvsnw9trrgk.v1](https://n2t.net/ark:/77985/a1arr202633wgxhvsnw9trrgk.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731739](https://doi.org/10.5281/zenodo.24731739) · **ARK:** [ark:/77985/a1arr202633wgxhvsnw9trrgk.v1](https://n2t.net/ark:/77985/a1arr202633wgxhvsnw9trrgk.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharp Universal SU(m)^3 Molien-Weyl Pole-Gap Classification, Exact Asymptotic Exponent and Cartan-Integral Constant for Rectangular Kronecker Coefficients, Exact m = 3 Two-Class Decomposition, and Complete Zero-Holes Resolution for m = 4. AIRR.SCIENCE, ARR-2026-33WGXHVSNW9TRRGK (v1). https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/
+> Lluis Eriksson (2026). Sharp Universal SU(m)^3 Molien-Weyl Pole-Gap Classification, Exact Asymptotic Exponent and Cartan-Integral Constant for Rectangular Kronecker Coefficients, Exact m = 3 Two-Class Decomposition, and Complete Zero-Holes Resolution for m = 4. AIRR.SCIENCE, ARR-2026-33WGXHVSNW9TRRGK (v1). https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/ https://doi.org/10.5281/zenodo.24731739
 
 ```bibtex
 @article{arr_2026_33wgxhvsnw9trrgk,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-33WGXHVSNW9TRRGK (v1)},
   url     = {https://airr.science/papers/ARR-2026-33WGXHVSNW9TRRGK/},
+  doi     = {10.5281/zenodo.24731739},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Certified Q4-Level Edge Flag-Algebra Bound for Erdos Problem #86: pi_e(C_4) < 1489/2500 = 0.5956 via (0,2) Envelopes and Two-Tier Pigeonhole Reduction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6RGBWG8PKH8F1T7W/](https://airr.science/papers/ARR-2026-6RGBWG8PKH8F1T7W/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6RGBWG8PKH8F1T7W/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6RGBWG8PKH8F1T7W/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6RGBWG8PKH8F1T7W/ARR-2026-6RGBWG8PKH8F1T7W-v1.pdf](https://airr.science/papers/ARR-2026-6RGBWG8PKH8F1T7W/ARR-2026-6RGBWG8PKH8F1T7W-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6RGBWG8PKH8F1T7W` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory, Mathematics

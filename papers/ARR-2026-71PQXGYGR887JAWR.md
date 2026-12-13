@@ -1,7 +1,7 @@
 # Sharp entropy-budget laws for Gaussian reset channels
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-71PQXGYGR887JAWR/](https://airr.science/papers/ARR-2026-71PQXGYGR887JAWR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-71PQXGYGR887JAWR/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-71PQXGYGR887JAWR/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-71PQXGYGR887JAWR/ARR-2026-71PQXGYGR887JAWR-v3.pdf](https://airr.science/papers/ARR-2026-71PQXGYGR887JAWR/ARR-2026-71PQXGYGR887JAWR-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-71PQXGYGR887JAWR` (`v3`) · **Date:** `2026-10-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information

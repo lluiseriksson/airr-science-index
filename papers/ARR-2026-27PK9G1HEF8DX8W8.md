@@ -1,7 +1,7 @@
 # Universal Z^k Word-Problem Dissimilarity, End-to-End DFA Myhill-Nerode (L+1)^k State Lower Bounds, Exact Binary-Counter Conservation, and Arbitrary-Dimension l1 Acceptance-Gap Bounds in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-27PK9G1HEF8DX8W8/](https://airr.science/papers/ARR-2026-27PK9G1HEF8DX8W8/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-27PK9G1HEF8DX8W8/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-27PK9G1HEF8DX8W8/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-27PK9G1HEF8DX8W8/ARR-2026-27PK9G1HEF8DX8W8-v2.pdf](https://airr.science/papers/ARR-2026-27PK9G1HEF8DX8W8/ARR-2026-27PK9G1HEF8DX8W8-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-27PK9G1HEF8DX8W8` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum physics

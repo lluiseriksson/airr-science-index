@@ -1,7 +1,7 @@
 # Shattering the 2D Douglas-Kazakov Barrier on Four-Dimensional D_4 SU(13) Heat-Kernel Lattice Yang-Mills Theory and Reaching 99.38% of Douglas-Kazakov on SU(14)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3XH6E98J2W9HGR3M/](https://airr.science/papers/ARR-2026-3XH6E98J2W9HGR3M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3XH6E98J2W9HGR3M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3XH6E98J2W9HGR3M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3XH6E98J2W9HGR3M/ARR-2026-3XH6E98J2W9HGR3M-v1.pdf](https://airr.science/papers/ARR-2026-3XH6E98J2W9HGR3M/ARR-2026-3XH6E98J2W9HGR3M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3XH6E98J2W9HGR3M` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

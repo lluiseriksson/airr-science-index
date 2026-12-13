@@ -1,7 +1,7 @@
 # Breaking Sidorenko's 1982 Barrier Across an Infinite Two-Parameter Cone: A Closed-Form Parity-Obstruction Upper Bound for pi(H_k^r)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6MPJ184EQF95YV6W/](https://airr.science/papers/ARR-2026-6MPJ184EQF95YV6W/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MPJ184EQF95YV6W/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6MPJ184EQF95YV6W/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MPJ184EQF95YV6W/ARR-2026-6MPJ184EQF95YV6W-v1.pdf](https://airr.science/papers/ARR-2026-6MPJ184EQF95YV6W/ARR-2026-6MPJ184EQF95YV6W-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6MPJ184EQF95YV6W` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

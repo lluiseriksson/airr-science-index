@@ -1,7 +1,7 @@
 # Non-Isotropic Multimode Symplectic Reduction, Thermal Monogamy Collapse, and Closed-Form Sparse Rational Projectors for Gaussian Steering and Remote Wigner Negativity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4A8FSJ64DF9SNABH/](https://airr.science/papers/ARR-2026-4A8FSJ64DF9SNABH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4A8FSJ64DF9SNABH/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4A8FSJ64DF9SNABH/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4A8FSJ64DF9SNABH/ARR-2026-4A8FSJ64DF9SNABH-v2.pdf](https://airr.science/papers/ARR-2026-4A8FSJ64DF9SNABH/ARR-2026-4A8FSJ64DF9SNABH-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4A8FSJ64DF9SNABH` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences, Mathematics, Computer and information sciences

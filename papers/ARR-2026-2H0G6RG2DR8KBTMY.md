@@ -1,7 +1,7 @@
 # Integral Smith Normal Forms of Threshold Graphs and Modular Blowups Across Adjacency, Seidel, Distance, and Laplacian Matrices
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2H0G6RG2DR8KBTMY/](https://airr.science/papers/ARR-2026-2H0G6RG2DR8KBTMY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2H0G6RG2DR8KBTMY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2H0G6RG2DR8KBTMY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2H0G6RG2DR8KBTMY/ARR-2026-2H0G6RG2DR8KBTMY-v1.pdf](https://airr.science/papers/ARR-2026-2H0G6RG2DR8KBTMY/ARR-2026-2H0G6RG2DR8KBTMY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2H0G6RG2DR8KBTMY` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

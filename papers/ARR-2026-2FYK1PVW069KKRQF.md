@@ -1,7 +1,7 @@
 # Fibre-Resolved Skew-Bollobas Reset Bounds for Synchronizing Automata: Unconditional Reduction to Simple Automata Above 5/96, Sharpening of the 1/8 Barrier to 1/12, and Universal Monolith Realizability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2FYK1PVW069KKRQF/](https://airr.science/papers/ARR-2026-2FYK1PVW069KKRQF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2FYK1PVW069KKRQF/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2FYK1PVW069KKRQF/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2FYK1PVW069KKRQF/ARR-2026-2FYK1PVW069KKRQF-v2.pdf](https://airr.science/papers/ARR-2026-2FYK1PVW069KKRQF/ARR-2026-2FYK1PVW069KKRQF-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2FYK1PVW069KKRQF` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

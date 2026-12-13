@@ -1,7 +1,7 @@
 # Exact Toeplitz-Skew Congruence, Half-Dimensional Cauchy-Binet Kernel Reduction, Odd-k Path-Laplacian Core, and Universal Half-Period Sign Laws for All k-Path Distance Matrices D(P_n^k)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6QFB9P2CKV8E8VCA/](https://airr.science/papers/ARR-2026-6QFB9P2CKV8E8VCA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6QFB9P2CKV8E8VCA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6QFB9P2CKV8E8VCA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6QFB9P2CKV8E8VCA/ARR-2026-6QFB9P2CKV8E8VCA-v1.pdf](https://airr.science/papers/ARR-2026-6QFB9P2CKV8E8VCA/ARR-2026-6QFB9P2CKV8E8VCA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6QFB9P2CKV8E8VCA` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

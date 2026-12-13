@@ -1,17 +1,17 @@
 # Exact All-Coupling Non-Perturbative Bounds for 5D Domain-Wall (Cayley-Mobius) Lattice QCD under Luscher's Admissibility Condition
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/](https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/ARR-2026-3XKHH0DHP09HYBDM-v1.pdf](https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/ARR-2026-3XKHH0DHP09HYBDM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3XKHH0DHP09HYBDM` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** domain-wall fermions, Cayley-Mobius, Ginsparg-Wilson relation, residual mass, overlap QCD, Luscher admissibility, HMC fermion force, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263xkhh0dhp09hybdm.v1](https://n2t.net/ark:/77985/a1arr20263xkhh0dhp09hybdm.v1)
+- **AIRR-RATING-1.4 Screening:** 3.82/10 (4★, n=4 models)
+- **DataCite DOI:** [10.5281/zenodo.24662188](https://doi.org/10.5281/zenodo.24662188) · **ARK:** [ark:/77985/a1arr20263xkhh0dhp09hybdm.v1](https://n2t.net/ark:/77985/a1arr20263xkhh0dhp09hybdm.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact All-Coupling Non-Perturbative Bounds for 5D Domain-Wall (Cayley-Mobius) Lattice QCD under Luscher's Admissibility Condition. AIRR.SCIENCE, ARR-2026-3XKHH0DHP09HYBDM (v1). https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/
+> Lluis Eriksson (2026). Exact All-Coupling Non-Perturbative Bounds for 5D Domain-Wall (Cayley-Mobius) Lattice QCD under Luscher's Admissibility Condition. AIRR.SCIENCE, ARR-2026-3XKHH0DHP09HYBDM (v1). https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/ https://doi.org/10.5281/zenodo.24662188
 
 ```bibtex
 @article{arr_2026_3xkhh0dhp09hybdm,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3XKHH0DHP09HYBDM (v1)},
   url     = {https://airr.science/papers/ARR-2026-3XKHH0DHP09HYBDM/},
+  doi     = {10.5281/zenodo.24662188},
 }
 ```
 

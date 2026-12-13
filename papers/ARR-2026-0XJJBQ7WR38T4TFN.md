@@ -1,7 +1,7 @@
 # Asymmetric Stage-Dimension Bounds, Pointed Block Transfer, and the Exact Staircase Barrier for k-Sunflowers
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0XJJBQ7WR38T4TFN/](https://airr.science/papers/ARR-2026-0XJJBQ7WR38T4TFN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0XJJBQ7WR38T4TFN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0XJJBQ7WR38T4TFN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0XJJBQ7WR38T4TFN/ARR-2026-0XJJBQ7WR38T4TFN-v1.pdf](https://airr.science/papers/ARR-2026-0XJJBQ7WR38T4TFN/ARR-2026-0XJJBQ7WR38T4TFN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0XJJBQ7WR38T4TFN` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Mathematics

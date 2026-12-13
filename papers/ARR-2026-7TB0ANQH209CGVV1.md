@@ -1,7 +1,7 @@
 # Non-Poincare Two-Stage (alpha, phi) Direct W_1 Optimal Transport Coupling on S^3, Exact Haar Kantorovich Ceiling 9*pi/128, and Partner-Disjoint Multi-Star Vector-Cancelled B_16 Heat-Bath Stein Certification Pushing 4D D_4 SU(2) Wilson Mass Gap to beta = 0.3167
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7TB0ANQH209CGVV1/](https://airr.science/papers/ARR-2026-7TB0ANQH209CGVV1/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7TB0ANQH209CGVV1/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7TB0ANQH209CGVV1/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7TB0ANQH209CGVV1/ARR-2026-7TB0ANQH209CGVV1-v1.pdf](https://airr.science/papers/ARR-2026-7TB0ANQH209CGVV1/ARR-2026-7TB0ANQH209CGVV1-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7TB0ANQH209CGVV1` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

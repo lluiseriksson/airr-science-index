@@ -1,17 +1,17 @@
 # Exact 4D O_h to SO(4) Nearest-Slice Anisotropy Conservation Law and Reflection-Positive Isotropic Triangle, Universal All-SU(N) Luscher-Weisz Temporal-Rectangle Obstruction, and Amplitude-Free OS Continuum Mass-Gap Persistence
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/](https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/ARR-2026-744YDHZRMD90KTHZ-v1.pdf](https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/ARR-2026-744YDHZRMD90KTHZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-744YDHZRMD90KTHZ` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** 4D O_h isotropy, D_4 lattice Laplacian, reflection positivity, Luscher-Weisz obstruction, Osterwalder-Schrader mass gap, Hankel-Chebyshev exclusion, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.12/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026744ydhzrmd90kthz.v1](https://n2t.net/ark:/77985/a1arr2026744ydhzrmd90kthz.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731239](https://doi.org/10.5281/zenodo.24731239) · **ARK:** [ark:/77985/a1arr2026744ydhzrmd90kthz.v1](https://n2t.net/ark:/77985/a1arr2026744ydhzrmd90kthz.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact 4D O_h to SO(4) Nearest-Slice Anisotropy Conservation Law and Reflection-Positive Isotropic Triangle, Universal All-SU(N) Luscher-Weisz Temporal-Rectangle Obstruction, and Amplitude-Free OS Continuum Mass-Gap Persistence. AIRR.SCIENCE, ARR-2026-744YDHZRMD90KTHZ (v1). https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/
+> Lluis Eriksson (2026). Exact 4D O_h to SO(4) Nearest-Slice Anisotropy Conservation Law and Reflection-Positive Isotropic Triangle, Universal All-SU(N) Luscher-Weisz Temporal-Rectangle Obstruction, and Amplitude-Free OS Continuum Mass-Gap Persistence. AIRR.SCIENCE, ARR-2026-744YDHZRMD90KTHZ (v1). https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/ https://doi.org/10.5281/zenodo.24731239
 
 ```bibtex
 @article{arr_2026_744ydhzrmd90kthz,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-744YDHZRMD90KTHZ (v1)},
   url     = {https://airr.science/papers/ARR-2026-744YDHZRMD90KTHZ/},
+  doi     = {10.5281/zenodo.24731239},
 }
 ```
 

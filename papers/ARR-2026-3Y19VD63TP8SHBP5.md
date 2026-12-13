@@ -1,7 +1,7 @@
 # A transfer theorem and an effective series for the restricted sparse-ruler constant
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/](https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/ARR-2026-3Y19VD63TP8SHBP5-v1.pdf](https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/ARR-2026-3Y19VD63TP8SHBP5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3Y19VD63TP8SHBP5` (`v1`) · **Date:** `2026-12-03` · **License:** `CC0-1.0`
 - **Authors:** Anonymous
 - **Subjects:** Mathematics, Combinatorics, Number theory

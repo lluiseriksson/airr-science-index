@@ -1,7 +1,7 @@
 # Exact All-SU(N) Wilson-Plaquette Lie-Derivative Hierarchy, 3-/4-Gluon BCH Square-Completion, Split-Basepoint Hessian-Lipschitz Background-Field Contraction, and Non-Gaussian Stability Radii on Four-Dimensional D4 vs. Z4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/](https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/ARR-2026-0F0YCNK55F9ZN8EY-v1.pdf](https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/ARR-2026-0F0YCNK55F9ZN8EY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0F0YCNK55F9ZN8EY` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

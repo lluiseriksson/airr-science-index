@@ -1,7 +1,7 @@
 # Weighted Turán Unit-Step Monotonicity, Exact Wronskian-Chebyshev Factorization, Positive Bessel Integral Identities, and Partial Global / Unconditional pi-Local Resolution of the Alternating-Parity Positivity Problem
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/](https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/ARR-2026-72G1SSCNNG8YDVC2-v3.pdf](https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/ARR-2026-72G1SSCNNG8YDVC2-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-72G1SSCNNG8YDVC2` (`v3`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Exact computational mathematics, Mathematics

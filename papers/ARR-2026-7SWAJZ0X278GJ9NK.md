@@ -1,7 +1,7 @@
 # Sharp entropy budgets for communication with unknown resets and optical loss
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7SWAJZ0X278GJ9NK/](https://airr.science/papers/ARR-2026-7SWAJZ0X278GJ9NK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7SWAJZ0X278GJ9NK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7SWAJZ0X278GJ9NK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7SWAJZ0X278GJ9NK/ARR-2026-7SWAJZ0X278GJ9NK-v1.pdf](https://airr.science/papers/ARR-2026-7SWAJZ0X278GJ9NK/ARR-2026-7SWAJZ0X278GJ9NK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7SWAJZ0X278GJ9NK` (`v1`) · **Date:** `2026-10-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information

@@ -1,7 +1,7 @@
 # Arbitrary-Prime Characteristic-p Cartier Operator, Laurent Pole-Order Contraction, and d x d Residue-Pin Eigenvector Invariance in Standalone Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1NH5K9B7DW9YV96Q/](https://airr.science/papers/ARR-2026-1NH5K9B7DW9YV96Q/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1NH5K9B7DW9YV96Q/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-1NH5K9B7DW9YV96Q/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1NH5K9B7DW9YV96Q/ARR-2026-1NH5K9B7DW9YV96Q-v2.pdf](https://airr.science/papers/ARR-2026-1NH5K9B7DW9YV96Q/ARR-2026-1NH5K9B7DW9YV96Q-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-1NH5K9B7DW9YV96Q` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics

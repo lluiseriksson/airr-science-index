@@ -1,7 +1,7 @@
 # Unconditional Stoimenow Log-Concavity and Sharp Hirasawa-Murasugi Plateau Bounds for Two-Block Alternating Closed 3-Braids, with Twist-Concentrated Reductions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5ZPFJFNXYV9PVBDN/](https://airr.science/papers/ARR-2026-5ZPFJFNXYV9PVBDN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5ZPFJFNXYV9PVBDN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5ZPFJFNXYV9PVBDN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5ZPFJFNXYV9PVBDN/ARR-2026-5ZPFJFNXYV9PVBDN-v1.pdf](https://airr.science/papers/ARR-2026-5ZPFJFNXYV9PVBDN/ARR-2026-5ZPFJFNXYV9PVBDN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5ZPFJFNXYV9PVBDN` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

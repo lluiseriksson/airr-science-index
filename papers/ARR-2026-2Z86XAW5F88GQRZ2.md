@@ -1,7 +1,7 @@
 # The inverse self-commutator cost at inertia (m,3): tiling certificates, 3×3-block shifts and a padding phase
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2Z86XAW5F88GQRZ2/](https://airr.science/papers/ARR-2026-2Z86XAW5F88GQRZ2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2Z86XAW5F88GQRZ2/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2Z86XAW5F88GQRZ2/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2Z86XAW5F88GQRZ2/ARR-2026-2Z86XAW5F88GQRZ2-v1.pdf](https://airr.science/papers/ARR-2026-2Z86XAW5F88GQRZ2/ARR-2026-2Z86XAW5F88GQRZ2-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2Z86XAW5F88GQRZ2` (`v1`) · **Date:** `2026-09-14` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

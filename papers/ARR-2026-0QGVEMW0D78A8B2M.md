@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Finite-Temperature Spatial Screening Correlators and Thermal Screening Masses in Lattice QCD: Non-Vanishing Chiral-Limit Matsubara Floor, Z_N Center-Sector Splitting, and 4 arcsinh(m) Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/](https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/ARR-2026-0QGVEMW0D78A8B2M-v1.pdf](https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/ARR-2026-0QGVEMW0D78A8B2M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0QGVEMW0D78A8B2M` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** thermal screening mass, spatial pion correlator, finite-temperature lattice QCD, Matsubara frequency, Z_N center symmetry, Combes-Thomas estimate, Chebyshev polynomials, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.20/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260qgvemw0d78a8b2m.v1](https://n2t.net/ark:/77985/a1arr20260qgvemw0d78a8b2m.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731554](https://doi.org/10.5281/zenodo.24731554) · **ARK:** [ark:/77985/a1arr20260qgvemw0d78a8b2m.v1](https://n2t.net/ark:/77985/a1arr20260qgvemw0d78a8b2m.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Finite-Temperature Spatial Screening Correlators and Thermal Screening Masses in Lattice QCD: Non-Vanishing Chiral-Limit Matsubara Floor, Z_N Center-Sector Splitting, and 4 arcsinh(m) Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-0QGVEMW0D78A8B2M (v1). https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Finite-Temperature Spatial Screening Correlators and Thermal Screening Masses in Lattice QCD: Non-Vanishing Chiral-Limit Matsubara Floor, Z_N Center-Sector Splitting, and 4 arcsinh(m) Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-0QGVEMW0D78A8B2M (v1). https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/ https://doi.org/10.5281/zenodo.24731554
 
 ```bibtex
 @article{arr_2026_0qgvemw0d78a8b2m,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0QGVEMW0D78A8B2M (v1)},
   url     = {https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/},
+  doi     = {10.5281/zenodo.24731554},
 }
 ```
 

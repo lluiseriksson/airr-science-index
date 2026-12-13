@@ -1,7 +1,7 @@
 # Lower k-Hitting Edge Densities of the 3-Cube and Doubly-Edge-Punctured Q_3 Separations via Exact Rational Flag Algebras
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-590HPBX4ZF8AQ9PJ/](https://airr.science/papers/ARR-2026-590HPBX4ZF8AQ9PJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-590HPBX4ZF8AQ9PJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-590HPBX4ZF8AQ9PJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-590HPBX4ZF8AQ9PJ/ARR-2026-590HPBX4ZF8AQ9PJ-v1.pdf](https://airr.science/papers/ARR-2026-590HPBX4ZF8AQ9PJ/ARR-2026-590HPBX4ZF8AQ9PJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-590HPBX4ZF8AQ9PJ` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

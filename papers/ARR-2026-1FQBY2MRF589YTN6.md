@@ -1,7 +1,7 @@
 # Exact 16-Cell Bochner-Weitzenbock Dominance, Infinite-Volume 1D Landau-Slab IMS Eradication of the Savvidy Tachyon under b=2 Balaban Blocking, and m^2=0 IR-Finite All-SU(N) One-Loop RG Flow on 4D tilde-D4 vs. Z^4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/](https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/ARR-2026-1FQBY2MRF589YTN6-v1.pdf](https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/ARR-2026-1FQBY2MRF589YTN6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1FQBY2MRF589YTN6` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

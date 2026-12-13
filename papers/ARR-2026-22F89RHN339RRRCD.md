@@ -1,7 +1,7 @@
 # Exact Complete and PPT Entropic Ricci Curvature of Quantum Depolarizing Semigroups, Universal Conserved-Weight Boundary Linearization, and Non-Tracial Gibbs Curvature Laws
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-22F89RHN339RRRCD/](https://airr.science/papers/ARR-2026-22F89RHN339RRRCD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-22F89RHN339RRRCD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-22F89RHN339RRRCD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-22F89RHN339RRRCD/ARR-2026-22F89RHN339RRRCD-v1.pdf](https://airr.science/papers/ARR-2026-22F89RHN339RRRCD/ARR-2026-22F89RHN339RRRCD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-22F89RHN339RRRCD` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics

@@ -1,7 +1,7 @@
 # Symplectic Clique-Cover Duality, Signed Frustration Atoms, and Zero-Enumeration Exact-Q Robustness-of-Magic Certificates for Multi-Qubit Quantum States
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-07TSMME6JX9MR9QC/](https://airr.science/papers/ARR-2026-07TSMME6JX9MR9QC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-07TSMME6JX9MR9QC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-07TSMME6JX9MR9QC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-07TSMME6JX9MR9QC/ARR-2026-07TSMME6JX9MR9QC-v1.pdf](https://airr.science/papers/ARR-2026-07TSMME6JX9MR9QC/ARR-2026-07TSMME6JX9MR9QC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-07TSMME6JX9MR9QC` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Quantum physics, Quantum information

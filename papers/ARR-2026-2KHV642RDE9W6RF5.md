@@ -1,7 +1,7 @@
 # Homological Phase Transitions of Higher-Order Hodge Laplacians: Exact Block Green-Operator Laws, Universal Factor-of-2 Spectral-Gap Collapse, Integral Torsion-Lattice Duality, and Kirchhoff-Hodge Extremality
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2KHV642RDE9W6RF5/](https://airr.science/papers/ARR-2026-2KHV642RDE9W6RF5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2KHV642RDE9W6RF5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2KHV642RDE9W6RF5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2KHV642RDE9W6RF5/ARR-2026-2KHV642RDE9W6RF5-v1.pdf](https://airr.science/papers/ARR-2026-2KHV642RDE9W6RF5/ARR-2026-2KHV642RDE9W6RF5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2KHV642RDE9W6RF5` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

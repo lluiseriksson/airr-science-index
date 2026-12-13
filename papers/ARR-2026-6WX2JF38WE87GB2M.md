@@ -1,7 +1,7 @@
 # Algebraic Query Support for Unitary Oracles: Exact Hilbert Laws, Harmonic Spectra, and General-Tester Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6WX2JF38WE87GB2M/](https://airr.science/papers/ARR-2026-6WX2JF38WE87GB2M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WX2JF38WE87GB2M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6WX2JF38WE87GB2M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WX2JF38WE87GB2M/ARR-2026-6WX2JF38WE87GB2M-v1.pdf](https://airr.science/papers/ARR-2026-6WX2JF38WE87GB2M/ARR-2026-6WX2JF38WE87GB2M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6WX2JF38WE87GB2M` (`v1`) · **Date:** `2026-08-14` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Mathematical physics, Algebraic geometry

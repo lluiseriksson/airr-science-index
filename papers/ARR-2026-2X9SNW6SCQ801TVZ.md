@@ -1,7 +1,7 @@
 # Automatic Hall Surplus, Exact Tropical Farkas Duality, and the Sharp (tau, rho) Realizability Phase Boundary for Woodall's Conjecture
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2X9SNW6SCQ801TVZ/](https://airr.science/papers/ARR-2026-2X9SNW6SCQ801TVZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2X9SNW6SCQ801TVZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2X9SNW6SCQ801TVZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2X9SNW6SCQ801TVZ/ARR-2026-2X9SNW6SCQ801TVZ-v1.pdf](https://airr.science/papers/ARR-2026-2X9SNW6SCQ801TVZ/ARR-2026-2X9SNW6SCQ801TVZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2X9SNW6SCQ801TVZ` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Discrete Mathematics, Combinatorics, Graph Theory

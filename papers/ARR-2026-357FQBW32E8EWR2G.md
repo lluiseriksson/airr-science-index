@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice QCD Static-Light B-Meson Correlators and String-Breaking Matrix Elements: All-Coupling Combes-Thomas Ceilings, Exact 1D SU(2) and SU(3) N_f = 2 Algebraic Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/](https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/ARR-2026-357FQBW32E8EWR2G-v1.pdf](https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/ARR-2026-357FQBW32E8EWR2G-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-357FQBW32E8EWR2G` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** static-light B-meson correlator, string breaking in lattice QCD, Combes-Thomas localization, 1D SU(3) lattice QCD, Bakry-Emery logarithmic Sobolev inequality, Herbst concentration, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.25/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026357fqbw32e8ewr2g.v1](https://n2t.net/ark:/77985/a1arr2026357fqbw32e8ewr2g.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731190](https://doi.org/10.5281/zenodo.24731190) · **ARK:** [ark:/77985/a1arr2026357fqbw32e8ewr2g.v1](https://n2t.net/ark:/77985/a1arr2026357fqbw32e8ewr2g.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD Static-Light B-Meson Correlators and String-Breaking Matrix Elements: All-Coupling Combes-Thomas Ceilings, Exact 1D SU(2) and SU(3) N_f = 2 Algebraic Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-357FQBW32E8EWR2G (v1). https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD Static-Light B-Meson Correlators and String-Breaking Matrix Elements: All-Coupling Combes-Thomas Ceilings, Exact 1D SU(2) and SU(3) N_f = 2 Algebraic Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-357FQBW32E8EWR2G (v1). https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/ https://doi.org/10.5281/zenodo.24731190
 
 ```bibtex
 @article{arr_2026_357fqbw32e8ewr2g,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-357FQBW32E8EWR2G (v1)},
   url     = {https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/},
+  doi     = {10.5281/zenodo.24731190},
 }
 ```
 

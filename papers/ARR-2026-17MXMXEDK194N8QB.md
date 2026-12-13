@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice QCD N-Quark Baryon Correlators: All-Coupling Weingarten-Combes-Thomas Floors, Exact All-N 1D SU(N) Schur-Orthogonality Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/](https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/ARR-2026-17MXMXEDK194N8QB-v1.pdf](https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/ARR-2026-17MXMXEDK194N8QB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-17MXMXEDK194N8QB` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice QCD baryon correlator, Weingarten nucleon-pion inequality, Combes-Thomas exponential decay, Schur orthogonality exterior powers, fermionic midpoint zero, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.28/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202617mxmxedk194n8qb.v1](https://n2t.net/ark:/77985/a1arr202617mxmxedk194n8qb.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731231](https://doi.org/10.5281/zenodo.24731231) · **ARK:** [ark:/77985/a1arr202617mxmxedk194n8qb.v1](https://n2t.net/ark:/77985/a1arr202617mxmxedk194n8qb.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD N-Quark Baryon Correlators: All-Coupling Weingarten-Combes-Thomas Floors, Exact All-N 1D SU(N) Schur-Orthogonality Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-17MXMXEDK194N8QB (v1). https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD N-Quark Baryon Correlators: All-Coupling Weingarten-Combes-Thomas Floors, Exact All-N 1D SU(N) Schur-Orthogonality Solutions, and Exponentially Distance-Decaying 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-17MXMXEDK194N8QB (v1). https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/ https://doi.org/10.5281/zenodo.24731231
 
 ```bibtex
 @article{arr_2026_17mxmxedk194n8qb,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-17MXMXEDK194N8QB (v1)},
   url     = {https://airr.science/papers/ARR-2026-17MXMXEDK194N8QB/},
+  doi     = {10.5281/zenodo.24731231},
 }
 ```
 

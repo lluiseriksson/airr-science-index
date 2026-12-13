@@ -1,7 +1,7 @@
 # Measurement-Induced Resource Convertibility, Exact Measured-Entropy Superadditivity, BKM-Tightened Thermodynamic Sensitivity, and Spectral-Span Operational Quantum Speed Limits for Quantum-State Rugosity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4TMBJHBW8A9QH8S8/](https://airr.science/papers/ARR-2026-4TMBJHBW8A9QH8S8/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4TMBJHBW8A9QH8S8/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4TMBJHBW8A9QH8S8/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4TMBJHBW8A9QH8S8/ARR-2026-4TMBJHBW8A9QH8S8-v1.pdf](https://airr.science/papers/ARR-2026-4TMBJHBW8A9QH8S8/ARR-2026-4TMBJHBW8A9QH8S8-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4TMBJHBW8A9QH8S8` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Formalized mathematics

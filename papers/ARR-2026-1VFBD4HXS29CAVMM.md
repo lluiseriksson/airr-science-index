@@ -1,17 +1,17 @@
 # Exact All-Coupling Non-Perturbative Bounds for Exceptional G_2 Lattice Yang-Mills Theory: Weyl-Bessel Triple-Product Identities, Octonion-Gluelump Fundamental String Breaking, and Bakry-Emery Curvature
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/](https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/ARR-2026-1VFBD4HXS29CAVMM-v1.pdf](https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/ARR-2026-1VFBD4HXS29CAVMM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1VFBD4HXS29CAVMM` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** exceptional G2 gauge theory, lattice Yang-Mills, octonion 3-form, fundamental string breaking, Weyl-Bessel character expansion, Casimir scaling, Bakry-Emery Ricci curvature, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.70/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261vfbd4hxs29cavmm.v1](https://n2t.net/ark:/77985/a1arr20261vfbd4hxs29cavmm.v1)
+- **DataCite DOI:** [10.5281/zenodo.24659499](https://doi.org/10.5281/zenodo.24659499) · **ARK:** [ark:/77985/a1arr20261vfbd4hxs29cavmm.v1](https://n2t.net/ark:/77985/a1arr20261vfbd4hxs29cavmm.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact All-Coupling Non-Perturbative Bounds for Exceptional G_2 Lattice Yang-Mills Theory: Weyl-Bessel Triple-Product Identities, Octonion-Gluelump Fundamental String Breaking, and Bakry-Emery Curvature. AIRR.SCIENCE, ARR-2026-1VFBD4HXS29CAVMM (v1). https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/
+> Lluis Eriksson (2026). Exact All-Coupling Non-Perturbative Bounds for Exceptional G_2 Lattice Yang-Mills Theory: Weyl-Bessel Triple-Product Identities, Octonion-Gluelump Fundamental String Breaking, and Bakry-Emery Curvature. AIRR.SCIENCE, ARR-2026-1VFBD4HXS29CAVMM (v1). https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/ https://doi.org/10.5281/zenodo.24659499
 
 ```bibtex
 @article{arr_2026_1vfbd4hxs29cavmm,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1VFBD4HXS29CAVMM (v1)},
   url     = {https://airr.science/papers/ARR-2026-1VFBD4HXS29CAVMM/},
+  doi     = {10.5281/zenodo.24659499},
 }
 ```
 

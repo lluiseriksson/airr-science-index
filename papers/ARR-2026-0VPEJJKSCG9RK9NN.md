@@ -1,7 +1,7 @@
 # 7.5x Sharper Non-Scalar Border-Rank Constant (4 q_ns), Exact Single-Gate Border-Rank Tightness via Strassen's Equation, and Sharp Bilinear/PIT Verification Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0VPEJJKSCG9RK9NN/](https://airr.science/papers/ARR-2026-0VPEJJKSCG9RK9NN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0VPEJJKSCG9RK9NN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0VPEJJKSCG9RK9NN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0VPEJJKSCG9RK9NN/ARR-2026-0VPEJJKSCG9RK9NN-v1.pdf](https://airr.science/papers/ARR-2026-0VPEJJKSCG9RK9NN/ARR-2026-0VPEJJKSCG9RK9NN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0VPEJJKSCG9RK9NN` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics

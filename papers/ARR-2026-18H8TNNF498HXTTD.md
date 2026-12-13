@@ -1,17 +1,17 @@
 # Switch-Indexed Multigraph Matroid Intersection, Edmonds Duality, and Machine-Checked Certificates for Minimum-Weight Global-Con Switching
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/](https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/ARR-2026-18H8TNNF498HXTTD-v2.pdf](https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/ARR-2026-18H8TNNF498HXTTD-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-18H8TNNF498HXTTD` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Global-Con Switching, matroid intersection, Edmonds duality, switch-indexed multigraph, graphic matroid, partition matroid, Lean 4, zero-float verification
 - **AIRR-RATING-1.4 Screening:** 4.60/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202618h8tnnf498hxttd.v2](https://n2t.net/ark:/77985/a1arr202618h8tnnf498hxttd.v2)
+- **DataCite DOI:** [10.5281/zenodo.24646507](https://doi.org/10.5281/zenodo.24646507) · **ARK:** [ark:/77985/a1arr202618h8tnnf498hxttd.v2](https://n2t.net/ark:/77985/a1arr202618h8tnnf498hxttd.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Switch-Indexed Multigraph Matroid Intersection, Edmonds Duality, and Machine-Checked Certificates for Minimum-Weight Global-Con Switching. AIRR.SCIENCE, ARR-2026-18H8TNNF498HXTTD (v2). https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/
+> Lluis Eriksson (2026). Switch-Indexed Multigraph Matroid Intersection, Edmonds Duality, and Machine-Checked Certificates for Minimum-Weight Global-Con Switching. AIRR.SCIENCE, ARR-2026-18H8TNNF498HXTTD (v2). https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/ https://doi.org/10.5281/zenodo.24646507
 
 ```bibtex
 @article{arr_2026_18h8tnnf498hxttd,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-18H8TNNF498HXTTD (v2)},
   url     = {https://airr.science/papers/ARR-2026-18H8TNNF498HXTTD/},
+  doi     = {10.5281/zenodo.24646507},
 }
 ```
 

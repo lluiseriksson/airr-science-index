@@ -1,7 +1,7 @@
 # Exact Distance Spectrum, Universal Graham-Pollak Impossibility, Pell-Lucas Smith Normal Form, and 2-Adic Cyclotomic Pseudodeterminant Laws of Generalized k-Power Mobius Ladders M_{2n}^{(k)}
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3FRAF1JZN79X0TCH/](https://airr.science/papers/ARR-2026-3FRAF1JZN79X0TCH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3FRAF1JZN79X0TCH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3FRAF1JZN79X0TCH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3FRAF1JZN79X0TCH/ARR-2026-3FRAF1JZN79X0TCH-v1.pdf](https://airr.science/papers/ARR-2026-3FRAF1JZN79X0TCH/ARR-2026-3FRAF1JZN79X0TCH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3FRAF1JZN79X0TCH` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

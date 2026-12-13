@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms of Cvetkovic's R-Graphs, Generalized (a,k)-Parallel-Subdivision Operators, and Generalized Mycielskians: Local-Global Cut/Flow Coupling, Bipartite/Non-Bipartite Rigidity, and Iterated Congruence Splitting
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0B7KM8V45E8Y3SHC/](https://airr.science/papers/ARR-2026-0B7KM8V45E8Y3SHC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0B7KM8V45E8Y3SHC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0B7KM8V45E8Y3SHC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0B7KM8V45E8Y3SHC/ARR-2026-0B7KM8V45E8Y3SHC-v1.pdf](https://airr.science/papers/ARR-2026-0B7KM8V45E8Y3SHC/ARR-2026-0B7KM8V45E8Y3SHC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0B7KM8V45E8Y3SHC` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

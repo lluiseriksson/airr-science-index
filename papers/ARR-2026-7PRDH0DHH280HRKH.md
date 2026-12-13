@@ -1,17 +1,17 @@
 # From the Gibbs Weight to the Spectral Gap (v4): Exact Transfer-Matrix Reconstruction, Multi-Time OS GNS Quotients, Arbitrary-q Potts Chains, and 2-Leg Coupled Ising Ladders
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/versions/v4/paper.pdf](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/versions/v4/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/ARR-2026-7PRDH0DHH280HRKH-v4.pdf](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/ARR-2026-7PRDH0DHH280HRKH-v4.pdf)
 - **AIRR Identifier:** `ARR-2026-7PRDH0DHH280HRKH` (`v4`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Exact computational mathematics
 - **Keywords:** transfer matrix, Osterwalder-Seiler reflection positivity, GNS Hilbert space, q-state Potts chain, 2-leg Ising ladder, spectral mass gap, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 5.40/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267prdh0dhh280hrkh.v4](https://n2t.net/ark:/77985/a1arr20267prdh0dhh280hrkh.v4)
+- **DataCite DOI:** [10.5281/zenodo.24659586](https://doi.org/10.5281/zenodo.24659586) · **ARK:** [ark:/77985/a1arr20267prdh0dhh280hrkh.v4](https://n2t.net/ark:/77985/a1arr20267prdh0dhh280hrkh.v4)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). From the Gibbs Weight to the Spectral Gap (v4): Exact Transfer-Matrix Reconstruction, Multi-Time OS GNS Quotients, Arbitrary-q Potts Chains, and 2-Leg Coupled Ising Ladders. AIRR.SCIENCE, ARR-2026-7PRDH0DHH280HRKH (v4). https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/
+> Lluis Eriksson (2026). From the Gibbs Weight to the Spectral Gap (v4): Exact Transfer-Matrix Reconstruction, Multi-Time OS GNS Quotients, Arbitrary-q Potts Chains, and 2-Leg Coupled Ising Ladders. AIRR.SCIENCE, ARR-2026-7PRDH0DHH280HRKH (v4). https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/ https://doi.org/10.5281/zenodo.24659586
 
 ```bibtex
 @article{arr_2026_7prdh0dhh280hrkh,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7PRDH0DHH280HRKH (v4)},
   url     = {https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/},
+  doi     = {10.5281/zenodo.24659586},
 }
 ```
 

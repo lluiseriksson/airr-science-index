@@ -1,17 +1,17 @@
 # Breaking the 3/5 Barrier for Erdős Problem #86: A Formally Verified Flag-Algebra Bound on ex(Q_n, C_4)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/](https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/ARR-2026-4WCE218Y8P9ZMTG6-v1.pdf](https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/ARR-2026-4WCE218Y8P9ZMTG6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4WCE218Y8P9ZMTG6` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph theory, Mathematics
 - **Keywords:** Erdos Problem 86, hypercube Turan number, C4-free subgraphs, flag algebras, glued partial 4-cube, double-coset averaging, Lean 4, Mathlib
 - **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264wce218y8p9zmtg6.v1](https://n2t.net/ark:/77985/a1arr20264wce218y8p9zmtg6.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731531](https://doi.org/10.5281/zenodo.24731531) · **ARK:** [ark:/77985/a1arr20264wce218y8p9zmtg6.v1](https://n2t.net/ark:/77985/a1arr20264wce218y8p9zmtg6.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Breaking the 3/5 Barrier for Erdős Problem #86: A Formally Verified Flag-Algebra Bound on ex(Q_n, C_4). AIRR.SCIENCE, ARR-2026-4WCE218Y8P9ZMTG6 (v1). https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/
+> Lluis Eriksson (2026). Breaking the 3/5 Barrier for Erdős Problem #86: A Formally Verified Flag-Algebra Bound on ex(Q_n, C_4). AIRR.SCIENCE, ARR-2026-4WCE218Y8P9ZMTG6 (v1). https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/ https://doi.org/10.5281/zenodo.24731531
 
 ```bibtex
 @article{arr_2026_4wce218y8p9zmtg6,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4WCE218Y8P9ZMTG6 (v1)},
   url     = {https://airr.science/papers/ARR-2026-4WCE218Y8P9ZMTG6/},
+  doi     = {10.5281/zenodo.24731531},
 }
 ```
 

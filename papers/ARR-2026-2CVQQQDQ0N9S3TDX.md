@@ -1,7 +1,7 @@
 # Universal Trifferent Coding Theory, Exact Binary-Box Double-Counting, F_9 / AGL(1,9) Sharp 2-Transitivity, and Exact-Integer Artanh Enclosures in Standalone Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2CVQQQDQ0N9S3TDX/](https://airr.science/papers/ARR-2026-2CVQQQDQ0N9S3TDX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2CVQQQDQ0N9S3TDX/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2CVQQQDQ0N9S3TDX/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2CVQQQDQ0N9S3TDX/ARR-2026-2CVQQQDQ0N9S3TDX-v2.pdf](https://airr.science/papers/ARR-2026-2CVQQQDQ0N9S3TDX/ARR-2026-2CVQQQDQ0N9S3TDX-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2CVQQQDQ0N9S3TDX` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

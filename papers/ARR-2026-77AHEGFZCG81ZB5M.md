@@ -1,7 +1,7 @@
 # Uniform All-Dimension Theta(q^{-2}) Breaking of the 1 - 1/q Coprime Barrier, Exact Determination lambda*_q(d, 1) = c_q(d, 0) Down to q >= 4,900, and Quantitative L^1 Stability of Parallel s-Coset Unions in F_q^n
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-77AHEGFZCG81ZB5M/](https://airr.science/papers/ARR-2026-77AHEGFZCG81ZB5M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-77AHEGFZCG81ZB5M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-77AHEGFZCG81ZB5M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-77AHEGFZCG81ZB5M/ARR-2026-77AHEGFZCG81ZB5M-v1.pdf](https://airr.science/papers/ARR-2026-77AHEGFZCG81ZB5M/ARR-2026-77AHEGFZCG81ZB5M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-77AHEGFZCG81ZB5M` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

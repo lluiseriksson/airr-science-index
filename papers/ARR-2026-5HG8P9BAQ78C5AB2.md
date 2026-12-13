@@ -1,7 +1,7 @@
 # Self-Contained Petz Recoverability, Accardi-Cecchini Trace-Predual Duality, Takesaki Obstructions, and Split-Factor CMI Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5HG8P9BAQ78C5AB2/](https://airr.science/papers/ARR-2026-5HG8P9BAQ78C5AB2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5HG8P9BAQ78C5AB2/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5HG8P9BAQ78C5AB2/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5HG8P9BAQ78C5AB2/ARR-2026-5HG8P9BAQ78C5AB2-v2.pdf](https://airr.science/papers/ARR-2026-5HG8P9BAQ78C5AB2/ARR-2026-5HG8P9BAQ78C5AB2-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5HG8P9BAQ78C5AB2` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics

@@ -1,17 +1,17 @@
 # Weight sensitivity of leadership in the CAIDP AI Index
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/](https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/ARR-2026-7S4DYK6VRE8A9RF8-v1.pdf](https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/ARR-2026-7S4DYK6VRE8A9RF8-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7S4DYK6VRE8A9RF8` (`v1`) · **Date:** `2026-11-19` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Public administration, Artificial intelligence
 - **Keywords:** AI governance, composite indicators, sensitivity analysis, rank robustness
 - **AIRR-RATING-1.4 Screening:** 2.95/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267s4dyk6vre8a9rf8.v1](https://n2t.net/ark:/77985/a1arr20267s4dyk6vre8a9rf8.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658526](https://doi.org/10.5281/zenodo.24658526) · **ARK:** [ark:/77985/a1arr20267s4dyk6vre8a9rf8.v1](https://n2t.net/ark:/77985/a1arr20267s4dyk6vre8a9rf8.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Weight sensitivity of leadership in the CAIDP AI Index. AIRR.SCIENCE, ARR-2026-7S4DYK6VRE8A9RF8 (v1). https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/
+> Lluis Eriksson (2026). Weight sensitivity of leadership in the CAIDP AI Index. AIRR.SCIENCE, ARR-2026-7S4DYK6VRE8A9RF8 (v1). https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/ https://doi.org/10.5281/zenodo.24658526
 
 ```bibtex
 @article{arr_2026_7s4dyk6vre8a9rf8,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7S4DYK6VRE8A9RF8 (v1)},
   url     = {https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/},
+  doi     = {10.5281/zenodo.24658526},
 }
 ```
 

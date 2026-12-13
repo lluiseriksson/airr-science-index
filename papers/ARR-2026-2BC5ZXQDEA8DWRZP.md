@@ -1,12 +1,12 @@
 # Exact Non-Perturbative Bounds for Bifundamental SU(N_c) x SU(N_w) Product-Group Lattice Gauge Theory: Trace-Sum-Rule Free-Energy Sandwiches, Exact 1D SU(2) x SU(2) Inter-Sector Polyakov Locking, and 4D Product-Manifold Bakry-Emery Decoupling
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2BC5ZXQDEA8DWRZP/](https://airr.science/papers/ARR-2026-2BC5ZXQDEA8DWRZP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2BC5ZXQDEA8DWRZP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2BC5ZXQDEA8DWRZP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2BC5ZXQDEA8DWRZP/ARR-2026-2BC5ZXQDEA8DWRZP-v1.pdf](https://airr.science/papers/ARR-2026-2BC5ZXQDEA8DWRZP/ARR-2026-2BC5ZXQDEA8DWRZP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2BC5ZXQDEA8DWRZP` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** bifundamental fermions, product-group lattice gauge theory, Polyakov-loop locking, trace sum rule, Combes-Thomas decay, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.67/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.68/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24668988](https://doi.org/10.5281/zenodo.24668988) · **ARK:** [ark:/77985/a1arr20262bc5zxqdea8dwrzp.v1](https://n2t.net/ark:/77985/a1arr20262bc5zxqdea8dwrzp.v1)
 
 ## How to Cite

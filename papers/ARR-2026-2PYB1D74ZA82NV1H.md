@@ -1,7 +1,7 @@
 # Universal Arbitrary-n Boolean Fourier Inversion, Parseval Identity, Parity Top-Degree Concentration, Low-Degree Orthogonality, and n-Qubit Pauli Symplectic Weight Laws in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2PYB1D74ZA82NV1H/](https://airr.science/papers/ARR-2026-2PYB1D74ZA82NV1H/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2PYB1D74ZA82NV1H/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2PYB1D74ZA82NV1H/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2PYB1D74ZA82NV1H/ARR-2026-2PYB1D74ZA82NV1H-v2.pdf](https://airr.science/papers/ARR-2026-2PYB1D74ZA82NV1H/ARR-2026-2PYB1D74ZA82NV1H-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2PYB1D74ZA82NV1H` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

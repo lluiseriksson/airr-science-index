@@ -1,7 +1,7 @@
 # The Universal Coadjoint Orbit, Mixed Quantum State, and Flag-Manifold Synchronization Dichotomy
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1ZKFJKHDMN8A3965/](https://airr.science/papers/ARR-2026-1ZKFJKHDMN8A3965/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1ZKFJKHDMN8A3965/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1ZKFJKHDMN8A3965/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1ZKFJKHDMN8A3965/ARR-2026-1ZKFJKHDMN8A3965-v1.pdf](https://airr.science/papers/ARR-2026-1ZKFJKHDMN8A3965/ARR-2026-1ZKFJKHDMN8A3965-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1ZKFJKHDMN8A3965` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Differential Geometry, Dynamical Systems, Quantum Physics

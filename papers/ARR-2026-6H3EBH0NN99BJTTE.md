@@ -1,7 +1,7 @@
 # Exact Dilogarithm Higher-Loop Collapse, All-Moments Gravitational-Clock Tauberian Law, and Matter-Content Sign Barrier in Null-Cone Quantum Gravity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/](https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/ARR-2026-6H3EBH0NN99BJTTE-v1.pdf](https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/ARR-2026-6H3EBH0NN99BJTTE-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6H3EBH0NN99BJTTE` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum physics

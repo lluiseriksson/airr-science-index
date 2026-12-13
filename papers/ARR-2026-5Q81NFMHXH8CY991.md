@@ -1,7 +1,7 @@
 # Exact Graham-Lovasz Inverse, Smith Normal Form Collapse, and Mod-4/Mod-12 Circulant Inertia Dichotomy for Distance Matrices of 2-Paths P_n^2 and Cycle Squares C_n^2
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5Q81NFMHXH8CY991/](https://airr.science/papers/ARR-2026-5Q81NFMHXH8CY991/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5Q81NFMHXH8CY991/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5Q81NFMHXH8CY991/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5Q81NFMHXH8CY991/ARR-2026-5Q81NFMHXH8CY991-v1.pdf](https://airr.science/papers/ARR-2026-5Q81NFMHXH8CY991/ARR-2026-5Q81NFMHXH8CY991-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5Q81NFMHXH8CY991` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

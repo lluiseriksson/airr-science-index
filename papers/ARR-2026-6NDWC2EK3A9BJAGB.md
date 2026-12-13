@@ -1,7 +1,7 @@
 # Integral Smith Normal Forms of Kneser and Bipartite Kneser Graphs: K_n Cycle-Space Distance Annihilation and Exact n=8 Perron Collapse
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6NDWC2EK3A9BJAGB/](https://airr.science/papers/ARR-2026-6NDWC2EK3A9BJAGB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6NDWC2EK3A9BJAGB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6NDWC2EK3A9BJAGB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6NDWC2EK3A9BJAGB/ARR-2026-6NDWC2EK3A9BJAGB-v1.pdf](https://airr.science/papers/ARR-2026-6NDWC2EK3A9BJAGB/ARR-2026-6NDWC2EK3A9BJAGB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6NDWC2EK3A9BJAGB` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

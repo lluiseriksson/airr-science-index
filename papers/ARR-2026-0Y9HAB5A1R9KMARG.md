@@ -1,7 +1,7 @@
 # Birational Quartic Descent, Infinite Duplication Towers, Elementary 2-Descent Rank-Zero Proofs, Group-Law Duality, and Constructive Fermat Descent for Pythapotent Hypotenuse-Leg Pairs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0Y9HAB5A1R9KMARG/](https://airr.science/papers/ARR-2026-0Y9HAB5A1R9KMARG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0Y9HAB5A1R9KMARG/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0Y9HAB5A1R9KMARG/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0Y9HAB5A1R9KMARG/ARR-2026-0Y9HAB5A1R9KMARG-v1.pdf](https://airr.science/papers/ARR-2026-0Y9HAB5A1R9KMARG/ARR-2026-0Y9HAB5A1R9KMARG-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0Y9HAB5A1R9KMARG` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number theory, Formalized mathematics

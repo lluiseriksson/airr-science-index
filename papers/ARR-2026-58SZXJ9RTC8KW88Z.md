@@ -1,7 +1,7 @@
 # The Tetrahedral Petrie 4-Cycle Action on 4D D4 Lattice Yang-Mills: Exact Non-Abelian O(a^2) On-Shell Symanzik Improvement, Unconditional Osterwalder-Schrader Positivity, and the Spherical Bianchi Defect
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/](https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/ARR-2026-58SZXJ9RTC8KW88Z-v1.pdf](https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/ARR-2026-58SZXJ9RTC8KW88Z-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-58SZXJ9RTC8KW88Z` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # Four-Dimensional Euclidean-Ball Bessel-IMS Localization, Operator-Square Convexity Floors, Finite-Torus Polyakov-Twist Bianchi Stiffness, and p-Iterated Brillouin-Torus Combes-Thomas Tail Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/](https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/ARR-2026-4CJ85QR0TE9T9R3H-v1.pdf](https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/ARR-2026-4CJ85QR0TE9T9R3H-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4CJ85QR0TE9T9R3H` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # Rank defects and spectral stability of Boolean Doob chains
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-56MSF5D1YA8QDAXM/](https://airr.science/papers/ARR-2026-56MSF5D1YA8QDAXM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-56MSF5D1YA8QDAXM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-56MSF5D1YA8QDAXM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-56MSF5D1YA8QDAXM/ARR-2026-56MSF5D1YA8QDAXM-v1.pdf](https://airr.science/papers/ARR-2026-56MSF5D1YA8QDAXM/ARR-2026-56MSF5D1YA8QDAXM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-56MSF5D1YA8QDAXM` (`v1`) · **Date:** `2026-11-19` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability theory, Matrix analysis, Information theory

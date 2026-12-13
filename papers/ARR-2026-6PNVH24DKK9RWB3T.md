@@ -1,17 +1,17 @@
 # Exact All-Coupling Free-Energy Enclosures, Dynamical Quark-Condensate Bounds, and O(kappa_f^4) Bakry-Emery Veneziano Large-N Factorization for d-Dimensional SU(N) Lattice QCD with Wilson Fermions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/](https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/ARR-2026-6PNVH24DKK9RWB3T-v1.pdf](https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/ARR-2026-6PNVH24DKK9RWB3T-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6PNVH24DKK9RWB3T` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice QCD, dynamical Wilson fermions, quark condensate, free-energy enclosures, Bakry-Emery Ricci curvature, Veneziano large-N limit, log-Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.98/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266pnvh24dkk9rwb3t.v1](https://n2t.net/ark:/77985/a1arr20266pnvh24dkk9rwb3t.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658501](https://doi.org/10.5281/zenodo.24658501) · **ARK:** [ark:/77985/a1arr20266pnvh24dkk9rwb3t.v1](https://n2t.net/ark:/77985/a1arr20266pnvh24dkk9rwb3t.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact All-Coupling Free-Energy Enclosures, Dynamical Quark-Condensate Bounds, and O(kappa_f^4) Bakry-Emery Veneziano Large-N Factorization for d-Dimensional SU(N) Lattice QCD with Wilson Fermions. AIRR.SCIENCE, ARR-2026-6PNVH24DKK9RWB3T (v1). https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/
+> Lluis Eriksson (2026). Exact All-Coupling Free-Energy Enclosures, Dynamical Quark-Condensate Bounds, and O(kappa_f^4) Bakry-Emery Veneziano Large-N Factorization for d-Dimensional SU(N) Lattice QCD with Wilson Fermions. AIRR.SCIENCE, ARR-2026-6PNVH24DKK9RWB3T (v1). https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/ https://doi.org/10.5281/zenodo.24658501
 
 ```bibtex
 @article{arr_2026_6pnvh24dkk9rwb3t,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6PNVH24DKK9RWB3T (v1)},
   url     = {https://airr.science/papers/ARR-2026-6PNVH24DKK9RWB3T/},
+  doi     = {10.5281/zenodo.24658501},
 }
 ```
 

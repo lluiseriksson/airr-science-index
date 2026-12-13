@@ -1,7 +1,7 @@
 # Universal Odd-k Nonsingular 2-Elementary Torsion Pyramids and Complete Closed-Form Integral Smith Normal Forms of D(P_n^5) and D(P_n^6)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-771SF3VWNH8WSTV9/](https://airr.science/papers/ARR-2026-771SF3VWNH8WSTV9/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-771SF3VWNH8WSTV9/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-771SF3VWNH8WSTV9/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-771SF3VWNH8WSTV9/ARR-2026-771SF3VWNH8WSTV9-v1.pdf](https://airr.science/papers/ARR-2026-771SF3VWNH8WSTV9/ARR-2026-771SF3VWNH8WSTV9-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-771SF3VWNH8WSTV9` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

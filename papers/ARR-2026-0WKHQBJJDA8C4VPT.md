@@ -1,17 +1,17 @@
 # Universal Nonnegative Slack-Matrix Factorization Heredity, Cartesian-Product Extension Complexity Subadditivity xc(P x Q) <= xc(P) + xc(Q), and Fooling-Set Nonnegative Rank Lower Bounds in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/](https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/ARR-2026-0WKHQBJJDA8C4VPT-v2.pdf](https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/ARR-2026-0WKHQBJJDA8C4VPT-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-0WKHQBJJDA8C4VPT` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** extension complexity, extended formulations, Cartesian products, nonnegative rank, Lean 4, zero-float certificates
 - **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260wkhqbjjda8c4vpt.v2](https://n2t.net/ark:/77985/a1arr20260wkhqbjjda8c4vpt.v2)
+- **DataCite DOI:** [10.5281/zenodo.24651623](https://doi.org/10.5281/zenodo.24651623) · **ARK:** [ark:/77985/a1arr20260wkhqbjjda8c4vpt.v2](https://n2t.net/ark:/77985/a1arr20260wkhqbjjda8c4vpt.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Nonnegative Slack-Matrix Factorization Heredity, Cartesian-Product Extension Complexity Subadditivity xc(P x Q) <= xc(P) + xc(Q), and Fooling-Set Nonnegative Rank Lower Bounds in Lean 4. AIRR.SCIENCE, ARR-2026-0WKHQBJJDA8C4VPT (v2). https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/
+> Lluis Eriksson (2026). Universal Nonnegative Slack-Matrix Factorization Heredity, Cartesian-Product Extension Complexity Subadditivity xc(P x Q) <= xc(P) + xc(Q), and Fooling-Set Nonnegative Rank Lower Bounds in Lean 4. AIRR.SCIENCE, ARR-2026-0WKHQBJJDA8C4VPT (v2). https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/ https://doi.org/10.5281/zenodo.24651623
 
 ```bibtex
 @article{arr_2026_0wkhqbjjda8c4vpt,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0WKHQBJJDA8C4VPT (v2)},
   url     = {https://airr.science/papers/ARR-2026-0WKHQBJJDA8C4VPT/},
+  doi     = {10.5281/zenodo.24651623},
 }
 ```
 

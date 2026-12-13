@@ -1,17 +1,17 @@
 # A Self-Contained Unconditional Proof of beta(G) <= (1/40) n^2 for Erdos Problem #128 via Self-Bootstrapping Flag Algebras and rho-Coupled Two-Stage Certificates
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/](https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/ARR-2026-2V7YEC5KJJ8M1S46-v1.pdf](https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/ARR-2026-2V7YEC5KJJ8M1S46-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2V7YEC5KJJ8M1S46` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics
 - **Keywords:** Erdos Problem 128, sparse halves, triangle-free graphs, flag algebras, Max-Cut, pipage rounding, zero-float certificates, Lean 4
 - **AIRR-RATING-1.4 Screening:** 6.32/10 (6★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262v7yec5kjj8m1s46.v1](https://n2t.net/ark:/77985/a1arr20262v7yec5kjj8m1s46.v1)
+- **DataCite DOI:** [10.5281/zenodo.24827757](https://doi.org/10.5281/zenodo.24827757) · **ARK:** [ark:/77985/a1arr20262v7yec5kjj8m1s46.v1](https://n2t.net/ark:/77985/a1arr20262v7yec5kjj8m1s46.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). A Self-Contained Unconditional Proof of beta(G) <= (1/40) n^2 for Erdos Problem #128 via Self-Bootstrapping Flag Algebras and rho-Coupled Two-Stage Certificates. AIRR.SCIENCE, ARR-2026-2V7YEC5KJJ8M1S46 (v1). https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/
+> Lluis Eriksson (2026). A Self-Contained Unconditional Proof of beta(G) <= (1/40) n^2 for Erdos Problem #128 via Self-Bootstrapping Flag Algebras and rho-Coupled Two-Stage Certificates. AIRR.SCIENCE, ARR-2026-2V7YEC5KJJ8M1S46 (v1). https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/ https://doi.org/10.5281/zenodo.24827757
 
 ```bibtex
 @article{arr_2026_2v7yec5kjj8m1s46,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2V7YEC5KJJ8M1S46 (v1)},
   url     = {https://airr.science/papers/ARR-2026-2V7YEC5KJJ8M1S46/},
+  doi     = {10.5281/zenodo.24827757},
 }
 ```
 

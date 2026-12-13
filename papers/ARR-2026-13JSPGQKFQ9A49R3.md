@@ -1,7 +1,7 @@
 # Exact Multilinear Birkhoff-Hopf Contraction, Sharp Z-Eigenvalue Pitchfork Thresholds, Collatz-Wielandt Duality, and Hypergraph Sinkhorn Scaling for Nonnegative Tensors
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-13JSPGQKFQ9A49R3/](https://airr.science/papers/ARR-2026-13JSPGQKFQ9A49R3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-13JSPGQKFQ9A49R3/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-13JSPGQKFQ9A49R3/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-13JSPGQKFQ9A49R3/ARR-2026-13JSPGQKFQ9A49R3-v1.pdf](https://airr.science/papers/ARR-2026-13JSPGQKFQ9A49R3/ARR-2026-13JSPGQKFQ9A49R3-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-13JSPGQKFQ9A49R3` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

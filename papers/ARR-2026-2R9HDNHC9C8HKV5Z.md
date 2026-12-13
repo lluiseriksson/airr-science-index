@@ -1,7 +1,7 @@
 # Hexagon-Free Zero-Propagator-Distortion O(a^4) Bent-Tetrahedron Symanzik Gauge Family on Four-Dimensional D_4: Exact Dispersion Invariance, Analytical Covariant Derivative Cancellation, and Record Zero-Seed V_24 Uniqueness Frontiers
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/](https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/ARR-2026-2R9HDNHC9C8HKV5Z-v1.pdf](https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/ARR-2026-2R9HDNHC9C8HKV5Z-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2R9HDNHC9C8HKV5Z` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

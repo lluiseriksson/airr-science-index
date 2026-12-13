@@ -1,7 +1,7 @@
 # Exact Schatten-p Finsler Contraction Constants of the Discrete Algebraic Riccati Map: Process-Measurement Noise-Floor Splitting, Sharp Global Lipschitz Law, and Three-Phase Invariant-Box Transitions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1S1CPXM3AE91HREP/](https://airr.science/papers/ARR-2026-1S1CPXM3AE91HREP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1S1CPXM3AE91HREP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1S1CPXM3AE91HREP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1S1CPXM3AE91HREP/ARR-2026-1S1CPXM3AE91HREP-v1.pdf](https://airr.science/papers/ARR-2026-1S1CPXM3AE91HREP/ARR-2026-1S1CPXM3AE91HREP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1S1CPXM3AE91HREP` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

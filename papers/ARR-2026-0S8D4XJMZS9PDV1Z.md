@@ -1,7 +1,7 @@
 # Sharp Signal-Count Threshold (n_min = 5), Coherent-Over-Measured Calibration Amplification, and Causal-Order Cliffs in Frozen-versus-Renewed Quantum Dephasing Tests
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0S8D4XJMZS9PDV1Z/](https://airr.science/papers/ARR-2026-0S8D4XJMZS9PDV1Z/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0S8D4XJMZS9PDV1Z/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-0S8D4XJMZS9PDV1Z/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0S8D4XJMZS9PDV1Z/ARR-2026-0S8D4XJMZS9PDV1Z-v2.pdf](https://airr.science/papers/ARR-2026-0S8D4XJMZS9PDV1Z/ARR-2026-0S8D4XJMZS9PDV1Z-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-0S8D4XJMZS9PDV1Z` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Exact computational mathematics

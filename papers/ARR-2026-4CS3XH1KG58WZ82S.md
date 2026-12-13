@@ -1,7 +1,7 @@
 # Non-Commutative Baudoin-Garofalo Curvature-Dimension Theory for Compact Symmetric-Space Quantum Sub-Laplacians: Exact All-theta Complete CD_theta^cb(rho_1, rho_2, kappa), Dimension-Free Sub-Riemannian Hypocoercivity, Multi-Weight CP^n Enhancement, Exact d >= 3 Sharpness with PPT Ancilla Drop, and SU(3) Adjoint Depth-3 Collapse
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4CS3XH1KG58WZ82S/](https://airr.science/papers/ARR-2026-4CS3XH1KG58WZ82S/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4CS3XH1KG58WZ82S/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4CS3XH1KG58WZ82S/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4CS3XH1KG58WZ82S/ARR-2026-4CS3XH1KG58WZ82S-v1.pdf](https://airr.science/papers/ARR-2026-4CS3XH1KG58WZ82S/ARR-2026-4CS3XH1KG58WZ82S-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4CS3XH1KG58WZ82S` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics

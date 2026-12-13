@@ -1,17 +1,17 @@
 # Affirmative Resolution of Jukna's Problem 3: Exact Addition-Gate Lower Bounds for Monotone Counting and Approximating Circuits via Entrywise Rectangle Collapse
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/](https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/ARR-2026-3ZFG265MHZ8E1RM5-v1.pdf](https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/ARR-2026-3ZFG265MHZ8E1RM5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3ZFG265MHZ8E1RM5` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Computer and information sciences
 - **Keywords:** monotone counting circuits, Schnorr lower bound, separated polynomials, Jukna Problem 3, approximating circuits, (k,l)-free polynomials, Sperner antichains, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.62/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263zfg265mhz8e1rm5.v1](https://n2t.net/ark:/77985/a1arr20263zfg265mhz8e1rm5.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731677](https://doi.org/10.5281/zenodo.24731677) · **ARK:** [ark:/77985/a1arr20263zfg265mhz8e1rm5.v1](https://n2t.net/ark:/77985/a1arr20263zfg265mhz8e1rm5.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Affirmative Resolution of Jukna's Problem 3: Exact Addition-Gate Lower Bounds for Monotone Counting and Approximating Circuits via Entrywise Rectangle Collapse. AIRR.SCIENCE, ARR-2026-3ZFG265MHZ8E1RM5 (v1). https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/
+> Lluis Eriksson (2026). Affirmative Resolution of Jukna's Problem 3: Exact Addition-Gate Lower Bounds for Monotone Counting and Approximating Circuits via Entrywise Rectangle Collapse. AIRR.SCIENCE, ARR-2026-3ZFG265MHZ8E1RM5 (v1). https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/ https://doi.org/10.5281/zenodo.24731677
 
 ```bibtex
 @article{arr_2026_3zfg265mhz8e1rm5,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3ZFG265MHZ8E1RM5 (v1)},
   url     = {https://airr.science/papers/ARR-2026-3ZFG265MHZ8E1RM5/},
+  doi     = {10.5281/zenodo.24731677},
 }
 ```
 

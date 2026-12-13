@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Quark-Gluon Plasma Energy Density, Pressure, and Enthalpy Anisotropy: Chiral Static-Magnetic Floors, Exact 2D and 1D SU(2)/SU(3) Algebraic Equations of State, and Volume-Independent 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/](https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/ARR-2026-4KD9JT8Z049YBTE3-v1.pdf](https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/ARR-2026-4KD9JT8Z049YBTE3-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4KD9JT8Z049YBTE3` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** quark-gluon plasma equation of state, lattice QCD enthalpy anisotropy, finite-temperature staggered fermions, chiral static-magnetic Matsubara floor, 1D SU(3) thermal pressure, Peter-Weyl Parseval positivity, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.07/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264kd9jt8z049ybte3.v1](https://n2t.net/ark:/77985/a1arr20264kd9jt8z049ybte3.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731148](https://doi.org/10.5281/zenodo.24731148) · **ARK:** [ark:/77985/a1arr20264kd9jt8z049ybte3.v1](https://n2t.net/ark:/77985/a1arr20264kd9jt8z049ybte3.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Quark-Gluon Plasma Energy Density, Pressure, and Enthalpy Anisotropy: Chiral Static-Magnetic Floors, Exact 2D and 1D SU(2)/SU(3) Algebraic Equations of State, and Volume-Independent 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-4KD9JT8Z049YBTE3 (v1). https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Finite-Temperature Lattice QCD Quark-Gluon Plasma Energy Density, Pressure, and Enthalpy Anisotropy: Chiral Static-Magnetic Floors, Exact 2D and 1D SU(2)/SU(3) Algebraic Equations of State, and Volume-Independent 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-4KD9JT8Z049YBTE3 (v1). https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/ https://doi.org/10.5281/zenodo.24731148
 
 ```bibtex
 @article{arr_2026_4kd9jt8z049ybte3,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4KD9JT8Z049YBTE3 (v1)},
   url     = {https://airr.science/papers/ARR-2026-4KD9JT8Z049YBTE3/},
+  doi     = {10.5281/zenodo.24731148},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms under Twin-Module Contraction: Exact GL_N(Z) Similarity Compression, Tree-Quotient Blow-Up Laws, and Closed-Form Split and Generalized Windmill Critical Groups
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3W4QWH1Q2R8QKV62/](https://airr.science/papers/ARR-2026-3W4QWH1Q2R8QKV62/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3W4QWH1Q2R8QKV62/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3W4QWH1Q2R8QKV62/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3W4QWH1Q2R8QKV62/ARR-2026-3W4QWH1Q2R8QKV62-v1.pdf](https://airr.science/papers/ARR-2026-3W4QWH1Q2R8QKV62/ARR-2026-3W4QWH1Q2R8QKV62-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3W4QWH1Q2R8QKV62` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,7 +1,7 @@
 # Beyond the 3/20 Barrier for 4-Cube Hitting Sets, pi_v(Q_4), Boolean-Lattice Chain Covers, and (4,15)-Erasure Codes via an Exact Q_5 Dichotomy
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4YJ1CWZ5XM9FFREP/](https://airr.science/papers/ARR-2026-4YJ1CWZ5XM9FFREP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4YJ1CWZ5XM9FFREP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4YJ1CWZ5XM9FFREP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4YJ1CWZ5XM9FFREP/ARR-2026-4YJ1CWZ5XM9FFREP-v1.pdf](https://airr.science/papers/ARR-2026-4YJ1CWZ5XM9FFREP/ARR-2026-4YJ1CWZ5XM9FFREP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4YJ1CWZ5XM9FFREP` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

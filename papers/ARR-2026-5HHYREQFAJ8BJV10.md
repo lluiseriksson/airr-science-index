@@ -1,7 +1,7 @@
 # First-Principles Manin M-Symbol Decomposition of S_2(Gamma_0(864))^new, Breaking the Non-Split Cartan Wall on x^3 + y^{6m} = z^p (13/16 Classes for All p >= 11), and the Universal Bezout-Noether Classification of Beal Frobenius Gaps
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5HHYREQFAJ8BJV10/](https://airr.science/papers/ARR-2026-5HHYREQFAJ8BJV10/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5HHYREQFAJ8BJV10/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5HHYREQFAJ8BJV10/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5HHYREQFAJ8BJV10/ARR-2026-5HHYREQFAJ8BJV10-v1.pdf](https://airr.science/papers/ARR-2026-5HHYREQFAJ8BJV10/ARR-2026-5HHYREQFAJ8BJV10-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5HHYREQFAJ8BJV10` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry

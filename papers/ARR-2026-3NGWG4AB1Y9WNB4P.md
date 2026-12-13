@@ -1,7 +1,7 @@
 # Universal Kantorovich Weak Duality, Exact Lin-Lu-Yau Curvature of Extremal Joins K_{t-1} vee bar{K}_m, Bonnet-Myers Bounds, and Girth-5 Obstructions in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3NGWG4AB1Y9WNB4P/](https://airr.science/papers/ARR-2026-3NGWG4AB1Y9WNB4P/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3NGWG4AB1Y9WNB4P/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-3NGWG4AB1Y9WNB4P/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3NGWG4AB1Y9WNB4P/ARR-2026-3NGWG4AB1Y9WNB4P-v2.pdf](https://airr.science/papers/ARR-2026-3NGWG4AB1Y9WNB4P/ARR-2026-3NGWG4AB1Y9WNB4P-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-3NGWG4AB1Y9WNB4P` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

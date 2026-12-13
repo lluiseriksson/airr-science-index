@@ -1,7 +1,7 @@
 # Shattering the Four-Dimensional D4 SU(11) and SU(12) Douglas-Kazakov Threshold via Exact Z_N N-ality Binomial Telescoping, Rational Asymmetric Holder Bounds, and Degree-3/4 Tensor-Product Character Norms
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/](https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/ARR-2026-34YNCGS7808J6BDN-v1.pdf](https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/ARR-2026-34YNCGS7808J6BDN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-34YNCGS7808J6BDN` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

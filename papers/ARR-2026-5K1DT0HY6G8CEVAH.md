@@ -1,17 +1,17 @@
 # Exact All-Coupling Non-Perturbative Bounds for Lattice Yang-Mills Theory with Topological theta-Term: Exact 2D theta-Vacua, Dashen Transitions, and Large-N 4D Susceptibility Controls
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/](https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/ARR-2026-5K1DT0HY6G8CEVAH-v1.pdf](https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/ARR-2026-5K1DT0HY6G8CEVAH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5K1DT0HY6G8CEVAH` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** theta-vacuum, topological susceptibility, Dashen transition, Vafa-Witten theorem, Witten-Veneziano scaling, clover topological charge, Bakry-Emery curvature, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265k1dt0hy6g8cevah.v1](https://n2t.net/ark:/77985/a1arr20265k1dt0hy6g8cevah.v1)
+- **DataCite DOI:** [10.5281/zenodo.24662181](https://doi.org/10.5281/zenodo.24662181) · **ARK:** [ark:/77985/a1arr20265k1dt0hy6g8cevah.v1](https://n2t.net/ark:/77985/a1arr20265k1dt0hy6g8cevah.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact All-Coupling Non-Perturbative Bounds for Lattice Yang-Mills Theory with Topological theta-Term: Exact 2D theta-Vacua, Dashen Transitions, and Large-N 4D Susceptibility Controls. AIRR.SCIENCE, ARR-2026-5K1DT0HY6G8CEVAH (v1). https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/
+> Lluis Eriksson (2026). Exact All-Coupling Non-Perturbative Bounds for Lattice Yang-Mills Theory with Topological theta-Term: Exact 2D theta-Vacua, Dashen Transitions, and Large-N 4D Susceptibility Controls. AIRR.SCIENCE, ARR-2026-5K1DT0HY6G8CEVAH (v1). https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/ https://doi.org/10.5281/zenodo.24662181
 
 ```bibtex
 @article{arr_2026_5k1dt0hy6g8cevah,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5K1DT0HY6G8CEVAH (v1)},
   url     = {https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/},
+  doi     = {10.5281/zenodo.24662181},
 }
 ```
 

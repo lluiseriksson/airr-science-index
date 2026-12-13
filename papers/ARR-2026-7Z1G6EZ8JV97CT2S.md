@@ -1,17 +1,17 @@
 # Mirror-Anchored Reflection-Positive Block-Spin Averaging, the All-b 4D SU(2) Wilson-Bessel vs. Heat-Kernel RG Sign Dichotomy, All-SU(N) Character Curvature Exponents, and Exact SO(3) Adjoint Haar t-Design Agmon Bounds
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/](https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/ARR-2026-7Z1G6EZ8JV97CT2S-v1.pdf](https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/ARR-2026-7Z1G6EZ8JV97CT2S-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7Z1G6EZ8JV97CT2S` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, reflection positivity, renormalization group, Haar t-design, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.60/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267z1g6ez8jv97ct2s.v1](https://n2t.net/ark:/77985/a1arr20267z1g6ez8jv97ct2s.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731783](https://doi.org/10.5281/zenodo.24731783) · **ARK:** [ark:/77985/a1arr20267z1g6ez8jv97ct2s.v1](https://n2t.net/ark:/77985/a1arr20267z1g6ez8jv97ct2s.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Mirror-Anchored Reflection-Positive Block-Spin Averaging, the All-b 4D SU(2) Wilson-Bessel vs. Heat-Kernel RG Sign Dichotomy, All-SU(N) Character Curvature Exponents, and Exact SO(3) Adjoint Haar t-Design Agmon Bounds. AIRR.SCIENCE, ARR-2026-7Z1G6EZ8JV97CT2S (v1). https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/
+> Lluis Eriksson (2026). Mirror-Anchored Reflection-Positive Block-Spin Averaging, the All-b 4D SU(2) Wilson-Bessel vs. Heat-Kernel RG Sign Dichotomy, All-SU(N) Character Curvature Exponents, and Exact SO(3) Adjoint Haar t-Design Agmon Bounds. AIRR.SCIENCE, ARR-2026-7Z1G6EZ8JV97CT2S (v1). https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/ https://doi.org/10.5281/zenodo.24731783
 
 ```bibtex
 @article{arr_2026_7z1g6ez8jv97ct2s,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7Z1G6EZ8JV97CT2S (v1)},
   url     = {https://airr.science/papers/ARR-2026-7Z1G6EZ8JV97CT2S/},
+  doi     = {10.5281/zenodo.24731783},
 }
 ```
 

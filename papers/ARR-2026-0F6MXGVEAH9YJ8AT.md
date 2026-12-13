@@ -1,7 +1,7 @@
 # Walsh-Hadamard Hyperplane Separators and Sub-Volume Collapse of Scramble Number and Screewidth on Hypercubes and Cartesian Powers
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/](https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/ARR-2026-0F6MXGVEAH9YJ8AT-v1.pdf](https://airr.science/papers/ARR-2026-0F6MXGVEAH9YJ8AT/ARR-2026-0F6MXGVEAH9YJ8AT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0F6MXGVEAH9YJ8AT` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

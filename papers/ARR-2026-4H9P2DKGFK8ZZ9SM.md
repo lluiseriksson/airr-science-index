@@ -1,17 +1,17 @@
 # Exact All-Coupling SO(N) and Sp(n) Lattice Yang-Mills Theory: Center-Symmetry Confinement-vs.-Breaking Dichotomy, Exact Andreief Free-Energy Enclosures, and Bakry-Emery Negative-Dimension Duality
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/](https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/ARR-2026-4H9P2DKGFK8ZZ9SM-v1.pdf](https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/ARR-2026-4H9P2DKGFK8ZZ9SM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4H9P2DKGFK8ZZ9SM` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, orthogonal gauge group, symplectic gauge group, center symmetry, string breaking, Andreief determinant, Bakry-Emery Ricci curvature, negative-dimension duality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.17/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264h9p2dkgfk8zz9sm.v1](https://n2t.net/ark:/77985/a1arr20264h9p2dkgfk8zz9sm.v1)
+- **DataCite DOI:** [10.5281/zenodo.24659518](https://doi.org/10.5281/zenodo.24659518) · **ARK:** [ark:/77985/a1arr20264h9p2dkgfk8zz9sm.v1](https://n2t.net/ark:/77985/a1arr20264h9p2dkgfk8zz9sm.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact All-Coupling SO(N) and Sp(n) Lattice Yang-Mills Theory: Center-Symmetry Confinement-vs.-Breaking Dichotomy, Exact Andreief Free-Energy Enclosures, and Bakry-Emery Negative-Dimension Duality. AIRR.SCIENCE, ARR-2026-4H9P2DKGFK8ZZ9SM (v1). https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/
+> Lluis Eriksson (2026). Exact All-Coupling SO(N) and Sp(n) Lattice Yang-Mills Theory: Center-Symmetry Confinement-vs.-Breaking Dichotomy, Exact Andreief Free-Energy Enclosures, and Bakry-Emery Negative-Dimension Duality. AIRR.SCIENCE, ARR-2026-4H9P2DKGFK8ZZ9SM (v1). https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/ https://doi.org/10.5281/zenodo.24659518
 
 ```bibtex
 @article{arr_2026_4h9p2dkgfk8zz9sm,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4H9P2DKGFK8ZZ9SM (v1)},
   url     = {https://airr.science/papers/ARR-2026-4H9P2DKGFK8ZZ9SM/},
+  doi     = {10.5281/zenodo.24659518},
 }
 ```
 

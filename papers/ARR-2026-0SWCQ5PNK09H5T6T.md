@@ -1,17 +1,17 @@
 # Exact Extremal Rigidity and a Dimensional Phase Transition for Diamond-Saturated Families in Boolean Lattices and Hypergrids
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/](https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/ARR-2026-0SWCQ5PNK09H5T6T-v1.pdf](https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/ARR-2026-0SWCQ5PNK09H5T6T-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0SWCQ5PNK09H5T6T` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** induced poset saturation, diamond poset, Boolean lattice, extremal rigidity, hypergrid saturation, dimensional phase transition, distributive lattices, Birkhoff representation theorem, Lean 4
 - **AIRR-RATING-1.4 Screening:** 4.88/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260swcq5pnk09h5t6t.v1](https://n2t.net/ark:/77985/a1arr20260swcq5pnk09h5t6t.v1)
+- **DataCite DOI:** [10.5281/zenodo.24658510](https://doi.org/10.5281/zenodo.24658510) · **ARK:** [ark:/77985/a1arr20260swcq5pnk09h5t6t.v1](https://n2t.net/ark:/77985/a1arr20260swcq5pnk09h5t6t.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Extremal Rigidity and a Dimensional Phase Transition for Diamond-Saturated Families in Boolean Lattices and Hypergrids. AIRR.SCIENCE, ARR-2026-0SWCQ5PNK09H5T6T (v1). https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/
+> Lluis Eriksson (2026). Exact Extremal Rigidity and a Dimensional Phase Transition for Diamond-Saturated Families in Boolean Lattices and Hypergrids. AIRR.SCIENCE, ARR-2026-0SWCQ5PNK09H5T6T (v1). https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/ https://doi.org/10.5281/zenodo.24658510
 
 ```bibtex
 @article{arr_2026_0swcq5pnk09h5t6t,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0SWCQ5PNK09H5T6T (v1)},
   url     = {https://airr.science/papers/ARR-2026-0SWCQ5PNK09H5T6T/},
+  doi     = {10.5281/zenodo.24658510},
 }
 ```
 

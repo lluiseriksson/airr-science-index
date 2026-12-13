@@ -1,7 +1,7 @@
 # Non-Tracial sigma-GNS One-Qubit Ancilla Collapse of Entropic Ricci Curvature, Exact Complete Curvature of Biased Complete Graphs and Quantum Replacer Channels, and Minimal Two-State Curvature Drop
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2Z7PX9W2PE9EQBHA/](https://airr.science/papers/ARR-2026-2Z7PX9W2PE9EQBHA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2Z7PX9W2PE9EQBHA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2Z7PX9W2PE9EQBHA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2Z7PX9W2PE9EQBHA/ARR-2026-2Z7PX9W2PE9EQBHA-v1.pdf](https://airr.science/papers/ARR-2026-2Z7PX9W2PE9EQBHA/ARR-2026-2Z7PX9W2PE9EQBHA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2Z7PX9W2PE9EQBHA` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics, Functional Analysis

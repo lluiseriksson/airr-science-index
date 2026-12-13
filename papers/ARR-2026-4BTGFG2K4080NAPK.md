@@ -1,7 +1,7 @@
 # Integral Smith Normal Forms of Strongly Regular Diameter-2 Families: Four-Operator Solution of Cocktail Party Graphs CP(n), Distance Classification of Johnson J(n,2), and Spectral-Divisibility Laws for Kneser KG(n,2)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4BTGFG2K4080NAPK/](https://airr.science/papers/ARR-2026-4BTGFG2K4080NAPK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4BTGFG2K4080NAPK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4BTGFG2K4080NAPK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4BTGFG2K4080NAPK/ARR-2026-4BTGFG2K4080NAPK-v1.pdf](https://airr.science/papers/ARR-2026-4BTGFG2K4080NAPK/ARR-2026-4BTGFG2K4080NAPK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4BTGFG2K4080NAPK` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

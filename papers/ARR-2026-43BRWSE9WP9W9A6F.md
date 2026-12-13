@@ -1,7 +1,7 @@
 # Sharp Monotonicity Boundaries, Monotone-Forbidden Spurious Quantum Mpemba Effects, Analytic Ordered-SWAP Phase Transitions, and Mixed-State Duality Laws for Rényi Entanglement Asymmetry
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-43BRWSE9WP9W9A6F/](https://airr.science/papers/ARR-2026-43BRWSE9WP9W9A6F/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-43BRWSE9WP9W9A6F/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-43BRWSE9WP9W9A6F/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-43BRWSE9WP9W9A6F/ARR-2026-43BRWSE9WP9W9A6F-v1.pdf](https://airr.science/papers/ARR-2026-43BRWSE9WP9W9A6F/ARR-2026-43BRWSE9WP9W9A6F-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-43BRWSE9WP9W9A6F` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Information theory, Formalized mathematics

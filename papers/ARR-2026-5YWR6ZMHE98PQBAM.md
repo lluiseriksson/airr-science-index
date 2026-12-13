@@ -1,7 +1,7 @@
 # Universal Arbitrary-Dimension Lagrange-Cauchy-Schwarz Convexity, Kovari-Sos-Turan Supersaturation, Constructive Link-Density Pigeonhole Averaging, and Iterative Hypergraph Blow-Up Counting in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5YWR6ZMHE98PQBAM/](https://airr.science/papers/ARR-2026-5YWR6ZMHE98PQBAM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YWR6ZMHE98PQBAM/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5YWR6ZMHE98PQBAM/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YWR6ZMHE98PQBAM/ARR-2026-5YWR6ZMHE98PQBAM-v2.pdf](https://airr.science/papers/ARR-2026-5YWR6ZMHE98PQBAM/ARR-2026-5YWR6ZMHE98PQBAM-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5YWR6ZMHE98PQBAM` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences

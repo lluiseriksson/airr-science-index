@@ -1,7 +1,7 @@
 # Exact Positive-Inertia Phase Diagram, Peak-Ridge Finite-n Law, Universal Bulk Limit 1/3, and Antipodal Unimodular Reduction of Singular Cycle-Power Distance Matrices D(C_n^k)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5JN6KY5Q7T8VF9AH/](https://airr.science/papers/ARR-2026-5JN6KY5Q7T8VF9AH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5JN6KY5Q7T8VF9AH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5JN6KY5Q7T8VF9AH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5JN6KY5Q7T8VF9AH/ARR-2026-5JN6KY5Q7T8VF9AH-v1.pdf](https://airr.science/papers/ARR-2026-5JN6KY5Q7T8VF9AH/ARR-2026-5JN6KY5Q7T8VF9AH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5JN6KY5Q7T8VF9AH` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

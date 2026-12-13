@@ -1,7 +1,7 @@
 # Complete Rank-Two Born-Prediction Rate–Distortion on Gr_C(2,4): All-Field Matrix–Bingham Rigidity and a Unique Coexistence Transition
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-61Y0FFA39M8KMBJ5/](https://airr.science/papers/ARR-2026-61Y0FFA39M8KMBJ5/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-61Y0FFA39M8KMBJ5/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-61Y0FFA39M8KMBJ5/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-61Y0FFA39M8KMBJ5/ARR-2026-61Y0FFA39M8KMBJ5-v1.pdf](https://airr.science/papers/ARR-2026-61Y0FFA39M8KMBJ5/ARR-2026-61Y0FFA39M8KMBJ5-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-61Y0FFA39M8KMBJ5` (`v1`) · **Date:** `2026-08-13` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Physics — Quantum Physics, Information theory

@@ -1,7 +1,7 @@
 # Exact Cyclotomic and Constructive Lean 4 Certificates for Symmetric Identities and Determinants of Legendre-Symbol Matrices
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5PYF357CCN84DRP8/](https://airr.science/papers/ARR-2026-5PYF357CCN84DRP8/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5PYF357CCN84DRP8/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5PYF357CCN84DRP8/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5PYF357CCN84DRP8/ARR-2026-5PYF357CCN84DRP8-v1.pdf](https://airr.science/papers/ARR-2026-5PYF357CCN84DRP8/ARR-2026-5PYF357CCN84DRP8-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5PYF357CCN84DRP8` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

@@ -1,7 +1,7 @@
 # Exact Entropic Stability Exponents, Catalan-Clausen Circular Rearrangement, Paley-Seidel Equiangular Frame Separation, and Grassmannian Plucker-Ptolemy Obstructions for Real Phase Retrieval
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3FB6PCY6CV8NZ8EV/](https://airr.science/papers/ARR-2026-3FB6PCY6CV8NZ8EV/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3FB6PCY6CV8NZ8EV/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3FB6PCY6CV8NZ8EV/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3FB6PCY6CV8NZ8EV/ARR-2026-3FB6PCY6CV8NZ8EV-v1.pdf](https://airr.science/papers/ARR-2026-3FB6PCY6CV8NZ8EV/ARR-2026-3FB6PCY6CV8NZ8EV-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3FB6PCY6CV8NZ8EV` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Applied Mathematics, Probability Theory

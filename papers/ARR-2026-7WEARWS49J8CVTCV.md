@@ -1,17 +1,17 @@
 # Constructing rational Lyapunov certificates for planar homogeneous fields
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/](https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/ARR-2026-7WEARWS49J8CVTCV-v1.pdf](https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/ARR-2026-7WEARWS49J8CVTCV-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7WEARWS49J8CVTCV` (`v1`) · **Date:** `2026-10-24` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Dynamical systems
 - **Keywords:** rational Lyapunov functions, planar homogeneous fields, bit complexity
 - **AIRR-RATING-1.4 Screening:** 4.25/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267wearws49j8cvtcv.v1](https://n2t.net/ark:/77985/a1arr20267wearws49j8cvtcv.v1)
+- **DataCite DOI:** [10.5281/zenodo.24660089](https://doi.org/10.5281/zenodo.24660089) · **ARK:** [ark:/77985/a1arr20267wearws49j8cvtcv.v1](https://n2t.net/ark:/77985/a1arr20267wearws49j8cvtcv.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Constructing rational Lyapunov certificates for planar homogeneous fields. AIRR.SCIENCE, ARR-2026-7WEARWS49J8CVTCV (v1). https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/
+> Lluis Eriksson (2026). Constructing rational Lyapunov certificates for planar homogeneous fields. AIRR.SCIENCE, ARR-2026-7WEARWS49J8CVTCV (v1). https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/ https://doi.org/10.5281/zenodo.24660089
 
 ```bibtex
 @article{arr_2026_7wearws49j8cvtcv,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7WEARWS49J8CVTCV (v1)},
   url     = {https://airr.science/papers/ARR-2026-7WEARWS49J8CVTCV/},
+  doi     = {10.5281/zenodo.24660089},
 }
 ```
 

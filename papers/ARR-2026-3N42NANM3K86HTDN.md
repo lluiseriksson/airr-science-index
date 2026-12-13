@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Gauge-Invariant Chromoelectric Flux-Tube Profiles, Michael Action Sum Rules, and 4D Bakry-Emery Flux-Tube Concentration in SU(N) Lattice Gauge Theory and QCD
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/](https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/ARR-2026-3N42NANM3K86HTDN-v1.pdf](https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/ARR-2026-3N42NANM3K86HTDN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3N42NANM3K86HTDN` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** chromoelectric flux tube, Michael action sum rules, plaquette-Polyakov correlator, Riccati barrier inequality, large-N factorization, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.50/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263n42nanm3k86htdn.v1](https://n2t.net/ark:/77985/a1arr20263n42nanm3k86htdn.v1)
+- **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=4 models)
+- **DataCite DOI:** [10.5281/zenodo.24671509](https://doi.org/10.5281/zenodo.24671509) · **ARK:** [ark:/77985/a1arr20263n42nanm3k86htdn.v1](https://n2t.net/ark:/77985/a1arr20263n42nanm3k86htdn.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Gauge-Invariant Chromoelectric Flux-Tube Profiles, Michael Action Sum Rules, and 4D Bakry-Emery Flux-Tube Concentration in SU(N) Lattice Gauge Theory and QCD. AIRR.SCIENCE, ARR-2026-3N42NANM3K86HTDN (v1). https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Gauge-Invariant Chromoelectric Flux-Tube Profiles, Michael Action Sum Rules, and 4D Bakry-Emery Flux-Tube Concentration in SU(N) Lattice Gauge Theory and QCD. AIRR.SCIENCE, ARR-2026-3N42NANM3K86HTDN (v1). https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/ https://doi.org/10.5281/zenodo.24671509
 
 ```bibtex
 @article{arr_2026_3n42nanm3k86htdn,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3N42NANM3K86HTDN (v1)},
   url     = {https://airr.science/papers/ARR-2026-3N42NANM3K86HTDN/},
+  doi     = {10.5281/zenodo.24671509},
 }
 ```
 

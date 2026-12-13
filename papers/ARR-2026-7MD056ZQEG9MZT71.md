@@ -1,7 +1,7 @@
 # Exact All-Coupling SU(2) Georgi-Glashow (Adjoint-Higgs) Lattice Yang-Mills Theory: kappa-Uniform Fundamental Confinement, beta-Independent Adjoint String Breaking, Compact U(1) London Enclosures, and Sharp Bakry-Emery Curvature
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7MD056ZQEG9MZT71/](https://airr.science/papers/ARR-2026-7MD056ZQEG9MZT71/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7MD056ZQEG9MZT71/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7MD056ZQEG9MZT71/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7MD056ZQEG9MZT71/ARR-2026-7MD056ZQEG9MZT71-v1.pdf](https://airr.science/papers/ARR-2026-7MD056ZQEG9MZT71/ARR-2026-7MD056ZQEG9MZT71-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7MD056ZQEG9MZT71` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # Constructive Z_2-Center Confinement vs. All-Coupling Adjoint Screening and Two-Parameter Variational Free-Energy Enclosures in d-Dimensional SU(2) Fundamental-Adjoint (Bhanot-Creutz) Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2REP33AHMC8FMVFC/](https://airr.science/papers/ARR-2026-2REP33AHMC8FMVFC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2REP33AHMC8FMVFC/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2REP33AHMC8FMVFC/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2REP33AHMC8FMVFC/ARR-2026-2REP33AHMC8FMVFC-v1.pdf](https://airr.science/papers/ARR-2026-2REP33AHMC8FMVFC/ARR-2026-2REP33AHMC8FMVFC-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2REP33AHMC8FMVFC` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

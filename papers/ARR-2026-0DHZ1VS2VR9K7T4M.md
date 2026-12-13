@@ -1,17 +1,17 @@
 # Sharp positivity orders for reduction maps on perfect-tensor codes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/](https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/ARR-2026-0DHZ1VS2VR9K7T4M-v1.pdf](https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/ARR-2026-0DHZ1VS2VR9K7T4M-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0DHZ1VS2VR9K7T4M` (`v1`) · **Date:** `2026-10-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Matrix analysis
 - **Keywords:** positive maps, quantum error correction, perfect tensors, positivity order
 - **AIRR-RATING-1.4 Screening:** 4.03/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260dhz1vs2vr9k7t4m.v1](https://n2t.net/ark:/77985/a1arr20260dhz1vs2vr9k7t4m.v1)
+- **DataCite DOI:** [10.5281/zenodo.24660091](https://doi.org/10.5281/zenodo.24660091) · **ARK:** [ark:/77985/a1arr20260dhz1vs2vr9k7t4m.v1](https://n2t.net/ark:/77985/a1arr20260dhz1vs2vr9k7t4m.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Sharp positivity orders for reduction maps on perfect-tensor codes. AIRR.SCIENCE, ARR-2026-0DHZ1VS2VR9K7T4M (v1). https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/
+> Lluis Eriksson (2026). Sharp positivity orders for reduction maps on perfect-tensor codes. AIRR.SCIENCE, ARR-2026-0DHZ1VS2VR9K7T4M (v1). https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/ https://doi.org/10.5281/zenodo.24660091
 
 ```bibtex
 @article{arr_2026_0dhz1vs2vr9k7t4m,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0DHZ1VS2VR9K7T4M (v1)},
   url     = {https://airr.science/papers/ARR-2026-0DHZ1VS2VR9K7T4M/},
+  doi     = {10.5281/zenodo.24660091},
 }
 ```
 

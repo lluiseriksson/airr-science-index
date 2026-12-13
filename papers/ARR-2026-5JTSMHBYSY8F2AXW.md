@@ -1,91 +1,107 @@
-# All-Diameter Doob Linearity and Universal Degree-(n-2m) Pole-Rank Collapse for Distance-Regular Graphs, Bipartite 4-Regular 1-Factorization Parity, Complete e(G^c)=6 Hook-Immanant Determination, and the Unique n=9 Self-Conjugate Phi_5-Co-Immanantal Pair
+# All-Diameter Doob Linearity and Degree-(n-2m) Pole-Rank Bounds for Distance-Regular Graphs, Bipartite 4-Regular 1-Factorization Parity, Complete e(G^c)=6 Hook-Immanant Determination, and the Unique n=9 Self-Conjugate Phi_5-Co-Immanantal Pair
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/](https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/versions/v1/paper.pdf)
-- **AIRR Identifier:** `ARR-2026-5JTSMHBYSY8F2AXW` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/ARR-2026-5JTSMHBYSY8F2AXW-v2.pdf](https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/ARR-2026-5JTSMHBYSY8F2AXW-v2.pdf)
+- **AIRR Identifier:** `ARR-2026-5JTSMHBYSY8F2AXW` (`v2`) · **Date:** `2026-12-08` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
-- **Subjects:** Combinatorics, Graph Theory
+- **Subjects:** Mathematics
 - **Keywords:** Hook immanantal polynomials, Distance-regular graphs, Doob graphs, 1-factorizations, Bipartite 4-regular graphs, Laplacian spectral determination, Self-conjugate hook characters, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.45/10 (3★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265jtsmhbysy8f2axw.v1](https://n2t.net/ark:/77985/a1arr20265jtsmhbysy8f2axw.v1)
+- **AIRR-RATING-1.4 Screening:** 6.10/10 (6★, n=2 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265jtsmhbysy8f2axw.v2](https://n2t.net/ark:/77985/a1arr20265jtsmhbysy8f2axw.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). All-Diameter Doob Linearity and Universal Degree-(n-2m) Pole-Rank Collapse for Distance-Regular Graphs, Bipartite 4-Regular 1-Factorization Parity, Complete e(G^c)=6 Hook-Immanant Determination, and the Unique n=9 Self-Conjugate Phi_5-Co-Immanantal Pair. AIRR.SCIENCE, ARR-2026-5JTSMHBYSY8F2AXW (v1). https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/
+> Lluis Eriksson (2026). All-Diameter Doob Linearity and Degree-(n-2m) Pole-Rank Bounds for Distance-Regular Graphs, Bipartite 4-Regular 1-Factorization Parity, Complete e(G^c)=6 Hook-Immanant Determination, and the Unique n=9 Self-Conjugate Phi_5-Co-Immanantal Pair. AIRR.SCIENCE, ARR-2026-5JTSMHBYSY8F2AXW (v2). https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/
 
 ```bibtex
 @article{arr_2026_5jtsmhbysy8f2axw,
   author  = {Lluis Eriksson},
-  title   = {{All-Diameter Doob Linearity and Universal Degree-(n-2m) Pole-Rank Collapse for Distance-Regular Graphs, Bipartite 4-Regular 1-Factorization Parity, Complete e(G^c)=6 Hook-Immanant Determination, and the Unique n=9 Self-Conjugate Phi_5-Co-Immanantal Pair}},
+  title   = {{All-Diameter Doob Linearity and Degree-(n-2m) Pole-Rank Bounds for Distance-Regular Graphs, Bipartite 4-Regular 1-Factorization Parity, Complete e(G^c)=6 Hook-Immanant Determination, and the Unique n=9 Self-Conjugate Phi_5-Co-Immanantal Pair}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
-  note    = {Identifier: ARR-2026-5JTSMHBYSY8F2AXW (v1)},
+  note    = {Identifier: ARR-2026-5JTSMHBYSY8F2AXW (v2)},
   url     = {https://airr.science/papers/ARR-2026-5JTSMHBYSY8F2AXW/},
 }
 ```
 
 ## Abstract
 
-We resolve four open structural problems governing the hook-immanantal polynomials Φ_k(M, x):= d_(k,1^(n-k))(xI - M) = ∑_(r=0)ⁿ (-1)^r c_r^(n,k)(M) x^(n-r) (M ∈ {L, A, Q}, 1 ≤ k ≤ n) posed in the companion preprints ARR-2026-6KEQVHJ0DK9H3832 and ARR-2026-10P0H93CS38VEVKG. First, for every diameter-D distance-regular graph pair with identical intersection array and identical (m-1)-vertex distance-colored profiles (m ≥ 4), we prove a universal pole-rank and degree bound: on L(G), the simple rank-1 pole R_L(x) = 1/nxJ_n + L⁺ + O(x) forces x^(m-1) to cancel identically out of D_L(x)^m / x, while the Neumann expansion (xI-M)⁻¹ = ∑_(t ≥ 0) x^(-(t+1)) M^t gives β_r(x) = O(x^(-(r+1))) and forces deg_x ΔΦ_(m+1)(M,x) ≤ n - 2m universally for M ∈ {L, A, Q}. For Cartesian products (S₁ square G_B, S₂ square G_B) of co-parameter primitive strongly regular graphs with Δ N(K₄)=δ and any vertex-transitive distance-regular graph G_B with distance-sphere sizes v_r(G_B), we prove an exact all-diameter closed form for Δ T₄ whose specialization to the infinite Doob family D(m, n') = Sh^(square m) square K₄^(square n') (D = 2m + n', n = 4^D) is strictly linear in m (Δ² T₄ ≡ 0), verified explicitly through D=4 (n=256, degree 248) and D=5 (n=1024, degree 1016). Second, for every bipartite 4-regular graph H on m=2k vertices we prove the exact 1-factorization parity law D₂(H) = (-1)^k · 8(3n_(4:0)(H) - n_(2:2)(H)), disproving universal bipartite vanishing via K_(5,5)-5K₂ (D₂ = -384) and completing the census across all six bipartite 4-regular graphs on m ∈ {8,10,12} plus m=14 Cayley examples. Third, we prove unconditionally that for every n ≥ 1 and every 2 ≤ k ≤ n (including the permanent k=n), every n-vertex graph G with e(G^c)=6 is uniquely determined among all n-vertex graphs by Φ_k(L(G),x), in sharp contrast to Φ₁=det(xI-L), which fails for all n ≥ 7. Fourth, we establish a multiplicative direct-sum generating function F(B₁ ⊕ B₂; t) = F(B₁; t) F(B₂; t), yielding the Pascal isolated-vertex suspension law Φ_k(rK₁ ∪ H, x) = x^r ∑_(i=0)^(r-1) C(r-1,i) E_(k-1-i)(xI-M(H)), and complete an exhaustive ℤ[x]-audited census of all 274,668 unlabeled 9-vertex graphs across all nine hooks Φ₁,…,Φ₉(L,x): there are zero collisions for k ∈ {3,4,6,7,8}, exactly 502 pairs for k=2 (376 connected, 126 suspended, all 502 Laplacian cospectral), 131 permanent buckets (k=9), and a unique pair at the self-conjugate hook k=5 (K₁ ∪ H₁ vs.\ K₁ ∪ H₂, simultaneously Φ₅-co-immanantal on L and A), proving n_min(5) = 9 and n_min(k) ≥ 10 for k ∈ {3,4,6,7,8}, while suspension yields an n=11, k=6 adjacency pair (3K₁ ∪ H₁, 3K₁ ∪ H₂). All algebraic, combinatorial, and Diophantine cores are certified by a zero-import constructive Lean~4.36.0 module (31 theorems, 0 sorry, 0 Classical.choice), a pure-stdlib zero-float Python suite (AST=(0,0,0)), and standalone C++20 census and 128-bit ℤ[x] audit code.
+Upgrades ARR-2026-5JTSMHBYSY8F2AXW v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/OV92DoobLinearityE6AndN9Hooks.lean, 41/41 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an exact-Z/Q stdlib-only Python verifier (src/verify_ov92.py, pytest -W error).
 
 ## Full Text
 
-All-Diameter Doob Linearity and Universal
-Degree-(n − 2m) Pole-Rank Collapse for
-Distance-Regular Graphs, Bipartite 4-Regular
-1-Factorization Parity, Complete e(Gc) = 6
-Hook-Immanant Determination, and the Unique n = 9
-Self-Conjugate Φ5-Co-Immanantal Pair
-Lluı́s Eriksson
-AI Research Repository (airr.science)
-Record ARR-2026-5JTSMHBYSY8F2AXW (v1)
+AIRR.SCIENCE · ARR-2026-5JTSMHBYSY8F2AXW v2 · arr:version:fb614e54-ab4b-442a-a90f-c467d34e9d4c
 
-December 6, 2026
+All-Diameter Doob Linearity and Degree-(n − 2m)
+Pole-Rank Bounds for Distance-Regular Graphs,
+Bipartite 4-Regular 1-Factorization Parity, Complete
+e(Gc) = 6 Hook-Immanant Determination, and the
+Unique n = 9 Self-Conjugate Φ5-Co-Immanantal Pair
+Lluis Eriksson
+Independent Researcher, Östersund, Sweden
+editor@airr.science · Record ARR-2026-5JTSMHBYSY8F2AXW (v2)
+Version ID: arr:version:fb614e54-ab4b-442a-a90f-c467d34e9d4c
+
+December 8, 2026
 
 Abstract
-We resolve four open structural problems governing the hook-immanantal polynomials
+We study four structural problems governing the hook-immanantal polynomials Φk (M, x) :=
 Pn
-(n,k)
-Φk (M, x) := d(k,1n−k ) (xI − M ) = r=0 (−1)r cr (M ) xn−r (M ∈ {L, A, Q}, 1 ≤ k ≤ n) posed
-in the companion preprints ARR-2026-6KEQVHJ0DK9H3832 and ARR-2026-10P0H93CS38VEVKG.
-First, for every diameter-D distance-regular graph pair with identical intersection array and
-identical (m − 1)-vertex distance-colored profiles (m ≥ 4), we prove a universal pole-rank and
+r (n,k)
+d(k,1n−k ) (xI − M ) =
+(M ) xn−r (M ∈ {L, A, Q}, 1 ≤ k ≤ n) posed in the
+r=0 (−1) cr
+companion preprints ARR-2026-6KEQVHJ0DK9H3832 and ARR-2026-10P0H93CS38VEVKG. First,
+(s)
+(s)
+giving a self-contained proof of derivative collapse (∂y ∆Tm = ∂β0 ∆Tm ≡ 0) on symmetric
+association schemes, we prove that for every pair of connected diameter-D distance-regular
+graphs with identical intersection array and identical (m − 1)-vertex distance-colored profiles
 1
-degree bound: on L(G), the simple rank-1 pole RL (x) = nx
-Jn + L+ + O(x) forces xm−1 to cancel
+(m ≥ 4), the rank-1 Laplacian pole RL (x) = nx
+Jn − L+ + O(x) makes Pm (β1 + u, . . . , βD + u)
+m−1
+affine-linear
+in u and forces x
+| Pm (β̃1 , . . . , β̃D ), while the Neumann expansion (xI − M )−1 =
 P
-identically out of DL (x)m /x, while the Neumann expansion (xI − M )−1 = t≥0 x−(t+1) M t
-gives βr (x) = O(x−(r+1) ) and forces degx ∆Φm+1 (M, x) ≤ n − 2m universally for M ∈ {L, A, Q}.
-For Cartesian products (S1 □GB , S2 □GB ) of co-parameter primitive strongly regular graphs
-with ∆N (K4 ) = δ and any vertex-transitive distance-regular graph GB with distance-sphere
-sizes vr (GB ), we prove an exact all-diameter closed form for ∆T4 whose specialization to the
+−(t+1)
+t
+M implies degx ∆Φm+1 (M, x) ≤ n − 2m for all M ∈ {L, A, Q}. For Cartesian
+t≥0 x
+products (S1 □GB , S2 □GB ) of co-parameter primitive strongly regular graphs with ∆N (K4 ) = δ
+and any distance-regular graph GB with distance-sphere sizes vr (GB ), we give a self-contained
+proof of an exact all-diameter closed form for ∆T4 ; specializing to the infinite Doob family
 ′
-infinite Doob family D(m, n′ ) = Sh□m □K4□n (D = 2m + n′ , n = 4D ) is strictly linear in m
-2
-(∆ T4 ≡ 0), verified explicitly through D = 4 (n = 256, degree 248) and D = 5 (n = 1024,
+D(m, n′ ) = Sh□m □K4□n (D = 2m + n′ , n = 4D ) shows that ∆T4 and ∆Φ5 (M, x) are strictly
+linear in m (∆2 T4 ≡ 0), verified directly by distance-profile convolution and exact Krawtchouk
+arithmetic for both m = 1 and m = 2 at D = 4 (n = 256, degree 248) and D = 5 (n = 1024,
 degree 1016). Second, for every bipartite 4-regular graph H on m = 2k vertices we prove the
 exact 1-factorization parity law D2 (H) = (−1)k · 8(3n4:0 (H) − n2:2 (H)), disproving universal
-bipartite vanishing via K5,5 − 5K2 (D2 = −384) and completing the census across all six bipartite 4-regular graphs on m ∈ {8, 10, 12} plus m = 14 Cayley examples. Third, we prove
-unconditionally that for every n ≥ 1 and every 2 ≤ k ≤ n (including the permanent k = n),
-every n-vertex graph G with e(Gc ) = 6 is uniquely determined among all n-vertex graphs by
-Φk (L(G), x), in sharp contrast to Φ1 = det(xI − L), which fails for all n ≥ 7. Fourth, we establish
-a multiplicative direct-sum generating function F (B1 ⊕ B2 ; t) = F (B
- 1 ; t)F (B2 ; t), yielding the
+bipartite vanishing via K5,5 − 5K2 (D2 = −384) and completing the census across all six bipartite
+4-regular graphs on m ∈ {8, 10, 12} plus two m = 14 bipartite bi-circulants BiCirc(7; {0, 1, 2, 3})
+and BiCirc(7; {0, 1, 2, 4}). Third, we prove that for every n ≥ 1 and every 2 ≤ k ≤ n (including
+the permanent k = n), every n-vertex graph G with e(Gc ) = 6 is uniquely determined among all
+n-vertex graphs by Φk (L(G), x), in contrast to Φ1 = det(xI − L), which fails for all n ≥ 7; the
+proof combines exact algebraic/Diophantine analysis with a standalone-exact integer Sylvesterresultant and Rational-Root-Theorem certification of all 213 same-M1 pairs (archived per pair in
+data/e6_pair_certificates.json). Fourth, we establish a multiplicative direct-sum generating
+function F (B1 ⊕ B2 ; t) = F (B1; t)F (B2 ; t), yielding the Pascal isolated-vertex suspension law
 Pr−1
-Pascal isolated-vertex suspension law Φk (rK1 ∪ H, x) = xr i=0 r−1
-i Ek−1−i (xI − M (H)), and
-complete an exhaustive Z[x]-audited census of all 274,668 unlabeled 9-vertex graphs across all
-nine hooks Φ1 , . . . , Φ9 (L, x): there are zero collisions for k ∈ {3, 4, 6, 7, 8}, exactly 502 pairs for
-k = 2 (376 connected, 126 suspended, all 502 Laplacian cospectral), 131 permanent buckets
-(k = 9), and a unique pair at the self-conjugate hook k = 5 (K1 ∪ H1 vs. K1 ∪ H2 , simultaneously
-Φ5 -co-immanantal on L and A), proving nmin (5) = 9 and nmin (k) ≥ 10 for k ∈ {3, 4, 6, 7, 8},
-while suspension yields an n = 11, k = 6 adjacency pair (3K1 ∪ H1 , 3K1 ∪ H2 ). All algebraic,
-combinatorial, and Diophantine cores are certified by a zero-import constructive Lean 4.36.0
-module (31 theorems, 0 sorry, 0 Classical.choice), a pure-stdlib zero-float Python suite
-(AST=(0,0,0)), and standalone C++20 census and 128-bit Z[x] audit code.
+Φk (rK1 ∪ H, x) = xr i=0 r−1
+i Ek−1−i (xI − M (H)), and execute an exhaustive Z[x]-audited
+census of all 274,668 unlabeled 9-vertex graphs across all nine hooks Φ1 , . . . , Φ9 (L, x): there
+are zero collisions for k ∈ {3, 4, 6, 7, 8}, 502 pairs for k = 2 (376 connected, 126 suspended,
+all 502 Laplacian cospectral), 131 permanent buckets (k = 9), and a unique pair at the selfconjugate hook k = 5 (K1 ∪ H1 vs. K1 ∪ H2 , simultaneously Φ5 -co-immanantal on L and A).
+Combined with the n ≤ 8 census of ARR-2026-6KEQVHJ0DK9H3832, this establishes nmin (5) = 9
+and nmin (k) ≥ 10 for k ∈ {3, 4, 6, 7, 8}, while triple suspension yields an n = 11, k = 6 adjacency
+pair (3K1 ∪ H1 , 3K1 ∪ H2 ). Key algebraic, combinatorial, Diophantine, and explicit 8 × 8 matrix
+cores are certified by a zero-import constructive Lean 4.36.0 module (41 theorems, 0 sorry,
 
 1
 
+
+0 Classical.choice), paired with a pure-stdlib zero-float Python suite (AST=(0,0,0)) and
+dynamic C++20 census and 128-bit Z[x] audit code.
 
 1
 
@@ -94,47 +110,61 @@ Introduction and Preliminaries
 For an n-vertex simple graph G = (V, E) with adjacency matrix A(G), degree matrix D(G),
 combinatorial Laplacian L(G) = D(G) − A(G), and signless Laplacian Q(G) = D(G) + A(G), the
 k-th hook immanantal polynomial (1 ≤ k ≤ n) of M ∈ {L, A, Q} is
-Φk (M, x) := d(k,1n−k ) (xIn − M ) =
+Φk (M, x) := d(k,1n−k ) (xIn −M ) =
 
 X
 
-n
+χ(k,1n−k ) (σ)
+
 n
 Y
-X
-χ(k,1n−k ) (σ) (xIn − M )i,σ(i) =
+
+(xIn −M )i,σ(i) =
+
 (−1)r c(n,k)
-(M ) xn−r ,
+(M ) xn−r , (1)
 r
+
+r=0
+
 i=1
 
 σ∈Sn
 
-r=0
+n
+X
 
-(1)
 where χ(k,1n−k ) is the irreducible Sn -character of the hook partition (k, 1n−k ) of degree dim(k, 1n−k ) =
-
 n−1
-k−1 [7, 8]. Thus Φ1 (M, x) = det(xIn − M ) is the characteristic polynomial, Φn (M, x) = per(xIn −
+k−1 [6, 7]. Thus Φ1 (M, x) = det(xIn −M ) is the characteristic polynomial, Φn (M, x) = per(xIn −M )
 (n,k)
 
-M ) is the permanental polynomial, and cr (M ) denotes the coefficient of (−1)r xn−r counted from
-the top degree. Writing
+is the permanental polynomial, and cr
+top degree. Writing
 X
+
 Ej (B) :=
+
+(M ) denotes the coefficient of (−1)r xn−r counted from the
+
 per(B[S]) det(B[S c ])
+
 (0 ≤ j ≤ n),
+
 (2)
+
 S⊆[n]
 |S|=j
 
 the Littlewood–Merris–Watkins hook relation Ej (B) = Φj (B) + Φj+1 (B) (1 ≤ j ≤ n − 1, with
 E0 = Φ1 and En = Φn ) inverts by alternating telescoping to
+Φk (M, x) =
+
 k−1
 X
-Φk (M, x) =
+
 (−1)k−1−j Ej (xIn − M ),
+
 j=0
 
 Ej (xIn − M ) = det(xIn − M )
@@ -147,117 +177,313 @@ per (xIn − M )[S] det RM (x)[S] ,
 
 |S|=j
 
-where RM (x) := (xIn − M )−1 is the resolvent (valid wherever det(xIn − M ) ̸= 0).
-In
-the
-companion
-preprints
-[4]
-(ARR-2026-6KEQVHJ0DK9H3832)
-and
-[5]
-(ARR-2026-10P0H93CS38VEVKG), this subset-Jacobi formalism established: (i) universal Φ1 , . . . , Φ4 blindness of co-parameter primitive strongly regular graphs (SRGs) and the exact Φ5 -separation law
-∆Φ5 (L, x) = −24∆N (K4 )(x − µ)(x − θ1 )m1 −4 (x − θ2 )m2 −4 ; (ii) universal all-m derivative collapse
-(s)
-(s)
-(∂y ∆Tm ≡ 0, ∂α ∆Tm ≡ 0) on arbitrary D-class symmetric association schemes with matching
-(m − 1)-vertex distance-colored profiles, together with the critical 4-regular signed 2-factor Möbius
-weight D2 (H0 ); (iii) complete all-(n, k) determination of all graphs with e(Gc ) ≤ 5; and (iv) an
-exhaustive n ≤ 8 census showing zero Φk (L, x)-collisions for 3 ≤ k ≤ n − 1.
-Those two studies left four sharp open questions:
-1. (Open Problem 3 of [5] ) Does xm−1 always cancel out of DL (x)m /x and does
-degx ∆Φm+1 (M, x) ≤ n − 2m hold universally for all diameter-D distance-regular graphs
-(DRGs)? What is the closed form for higher-diameter Doob graphs beyond D = 3?
-2. (Open Problem 2 of [5] ) Does D2 (H0 ) vanish for all bipartite 4-regular graphs H0 , or what
+where RM (x) := (xIn − M )−1 is the resolvent (valid wherever det(xIn − M ) ̸= 0, via Jacobi’s
+complementary minor theorem det(B[S c ]) = det(B) det(B −1 [S])).
+In the companion preprints [3] (ARR-2026-6KEQVHJ0DK9H3832) and [4] (ARR-2026-10P0H93CS38
+VEVKG), this subset-Jacobi formalism established: (i) Φ1 , . . . , Φ4 -blindness of co-parameter primitive
+strongly regular graphs (SRGs) and the exact Φ5 -separation law ∆Φ5 (L, x) = −24 ∆N (K4 )(x −
+µ)(x − θ1 )m1 −4 (x − θ2 )m2 −4 ; (ii) derivative collapse on symmetric association schemes together with
+the 4-regular signed 2-factor Möbius weight D2 (H0 ); (iii) all-(n, k) determination of graphs with
+e(Gc ) ≤ 5; and (iv) an exhaustive n ≤ 8 census showing zero Φk (L, x)-collisions for 3 ≤ k ≤ n − 1.
+Those studies left four open questions:
+1. (Open Problem 3 of [4]) Does xm−1 always cancel out of DL (x)m /x, and does the degree bound
+degx ∆Φm+1 (M, x) ≤ n − 2m hold for all diameter-D distance-regular graphs (DRGs)? What
+is the closed form for higher-diameter Doob graphs beyond D = 3?
+2. (Open Problem 2 of [4]) Does D2 (H0 ) vanish for all bipartite 4-regular graphs H0 , or what
 governs its sign and magnitude?
-3. (Open Problem 3 of [4] ) Does Φk (L(G), x) (2 ≤ k ≤ n) determine every graph with e(Gc ) = 6,
+3. (Open Problem 3 of [3]) Does Φk (L(G), x) (2 ≤ k ≤ n) determine every graph with e(Gc ) = 6,
 even though Φ1 = det fails for all n ≥ 7?
-4. (Open Problem 1 of [4] ) What is the smallest order nmin (k) of a non-isomorphic Φk (L, x)-coimmanantal pair for 3 ≤ k ≤ n − 1?
-The present paper resolves all four questions completely:
- Section 2 (Theorems 2.1 and 2.2): We prove the universal pole-rank cancellation and
-degx ∆Φm+1 (M, x) ≤ n − 2m bound for every diameter-D DRG and every m ≥ 4, and derive
-the exact Cartesian-product ∆T4 law proving that ∆T4 (D(m, n′ ) − H(D, 4)) is strictly linear
-in m for every diameter D = 2m + n′ ≥ 2 and order n = 4D .
+4. (Open Problem 1 of [3]) What is the smallest order nmin (k) of a non-isomorphic Φk (L, x)-coimmanantal pair for 3 ≤ k ≤ n − 1?
+The present paper addresses all four questions in a self-contained framework:
 
 2
 
 
- Section 3 (Theorem 3.1): We prove the exact bipartite 4-regular 1-factorization parity
-identity D2 (H) = (−1)k · 8(3n4:0 (H) − n2:2 (H)), disprove universal vanishing at m = 10 via
-K5,5 − 5K2 (D2 = −384), and give the complete census for m ∈ {8, 10, 12} plus m = 14 Cayley
-examples.
- Section 4 (Theorem 4.1): We prove unconditionally that every graph with e(Gc ) = 6 is
-uniquely determined among all n-vertex graphs by Φk (L(G), x) for all n ≥ 1 and all 2 ≤ k ≤ n,
-including the permanent k = n.
- Section 5 (Theorem 5.2 and Corollary 5.3): We prove the multiplicative direct-sum
-generating function F (B1 ⊕ B2 ; t) = F (B1 ; t)F (B2 ; t) and Pascal isolated-vertex suspension
-formula, execute an exhaustive Z[x]-audited n = 9 census (274,668 graphs, all nine hooks
-Φ1 , . . . , Φ9 ), discover the unique n = 9 intermediate-hook pair at the self-conjugate hook
-k = 5 (nmin (5) = 9, nmin (k) ≥ 10 for k ∈ {3, 4, 6, 7, 8}), and construct via triple suspension an
-n = 11, k = 6 adjacency co-immanantal pair.
+• Section 2 (Lemmas 2.1 and 2.3, Theorems 2.2 and 2.4): We give a self-contained proof of
+derivative collapse, establish the xm−1 pole-rank divisibility and degx ∆Φm+1 (M, x) ≤ n − 2m
+bound for every diameter-D DRG and m ≥ 4, prove 4-vertex non-K4 subgraph invariance on
+co-parameter SRGs, and derive the exact Cartesian-product ∆T4 law proving strict linearity
+in m for all Doob graphs D(m, n′ ) (D = 2m + n′ ≥ 2), directly verified through D = 4, 5 for
+both m = 1 and m = 2.
+• Section 3 (Theorem 3.1): We prove the exact bipartite 4-regular 1-factorization parity
+identity D2 (H) = (−1)k · 8(3n4:0 (H) − n2:2 (H)), disprove universal vanishing at m = 10
+via K5,5 − 5K2 (D2 = −384), and classify all m ∈ {8, 10, 12} plus two m = 14 bipartite
+bi-circulants.
+• Section 4 (Theorem 4.1): We prove that every n-vertex graph with e(Gc ) = 6 is uniquely
+determined among all n-vertex graphs by Φk (L(G), x) for all n ≥ 1 and all 2 ≤ k ≤ n, archiving
+explicit per-pair certificates for all 213 same-M1 pairs.
+• Section 5 (Proposition 5.1, Theorem 5.2, Corollary 5.4): We prove the multiplicative
+direct-sum generating function and Pascal suspension law, execute an exhaustive Z[x]-audited
+n = 9 census (274,668 graphs, all nine hooks Φ1 , . . . , Φ9 ), discover and directly certify from
+8 × 8 matrices the unique n = 9 intermediate-hook pair at k = 5 (giving nmin (5) = 9 and
+nmin (k) ≥ 10 for k ∈ {3, 4, 6, 7, 8}), and construct an n = 11, k = 6 adjacency pair via triple
+suspension.
 
 2
 
-Universal Pole-Rank Cancellation, Degree-(n − 2m) Collapse, and
-All-Diameter Doob Linearity
+Self-Contained Derivative Collapse, Pole-Rank Degree Bounds,
+and All-Diameter Doob Linearity
 
-Let G1 , G2 be two distance-regular graphs of diameter D on n vertices sharing the same intersection array {b0 , . . . , bD−1 ; c1 , . . . , cD } (hence the same Bose–Mesner algebra A = span{A0 = In , A1 , . . . , AD },
-distance-sphere sizes vr , distinct Laplacian eigenvalues 0 =Qθ0 < θ1 < · · · < θD with multiplicities
-m0 = 1, m1 , . . . , mD , and minimal polynomial DL (x) := D
-j=0 (x − θj )) [2]. For M ∈ {L, A, Q},
-write xIn − M = yIn + sA1 (with (y, s) = (x − v1 , +1) for L, (x, −1)Pfor A, and (x − v1 , −1) for
-Q) and expand the resolvent in the Bose–Mesner basis as RM (x) = D
-r=0 βr (x)Ar . By [5, Theorem 2.1], whenever G1 , G2 share identical (m − 1)-vertex distance-colored induced profiles (m ≥ 4),
-∆Φk (M, x) ≡ 0 for 1 ≤ k ≤ m, and at k = m + 1,
+Recall [1] that a symmetric D-class association scheme X = (X, {R0 , . . . , RD }) on |X| = n vertices
+P
+has symmetric 0–1 adjacency matrices A0 = In , A1 , . . . , AD satisfying D
+r=0 Ar = Jn and Ai Aj =
+PD
+k
+k
+k=0 pij Ak for nonnegative integers pij . For S ⊆ X, the relation-colored induced substructure X [S]
+assigns color r(u, v) ∈ {1, . . . , D} to each pair {u, v} ⊆ S whenever (u, v) ∈ Rr . A connected
+distance-regular graph (DRG) of diameter D with intersection array {b0 , . . . , bD−1 ; c1 , . . . , cD } is the
+metric scheme with Rr = {(u, v) : dG (u, v) = r}, distance-sphere sizes vr = p0r,r , distinct Laplacian
+eigenvalues 0 = θ0 < θ1 < · · · < θD with multiplicities m0 = 1, m1 , . . . , mD , and minimal polynomial
+Q
+DL (x) := D
+j=0 (x − θj ).
+For formal commuting indeterminates y, β0 , β1 , . . . , βD , a 0–1 symmetric union-of-relations
+P
+adjacency matrix A∗ := r∈R Ar (∅ =
+̸ R ⊆ {1, . . . , D}, e.g. A∗ = A1 for a DRG or A∗ = A(1,0) +A(0,1)
+for a Cartesian product), and s ∈ {+1, −1}, define
 (s)
-∆Φm+1 (M, x) = det(xIn − M ) ∆Tm
-,
+Tm
+(X ; y, β0 , β1 , . . . , βD ) :=
 
-(s)
-∆Tm
-= sm Pm (β1 (x), . . . , βD (x)),
+X
+
+
+per (yIn + sA∗ )[S] det
+
+
+β0 In +
+
+D
+X
+
+
+βr Ar [S] .
 
 (4)
 
-where Pm is a homogeneous degree-m polynomial in (β1 , . . . , βD ) independent of y and β0 , given by
-X 
+r=1
 
-◦
-Pm (β1 , . . . , βD ) =
-∆ per(A1 [S]) det RM
-[S] ,
-(5)
+S⊆X
 |S|=m
-◦ :=
-with RM
+
+For M ∈ {L, A, Q} of the graph with adjacency matrix A∗ (regular of degree d∗ := r∈R vr ), we
+have xIn − M = y(x)In + sA∗ with (y, s) = (x − d∗ , +1) for L, (x, −1) for A, and (x − d∗ , −1) for Q,
+P
+and RM (x) = (xIn − M )−1 = D
+r=0 βr (x)Ar , where βr (x) ∈ Q(x) depend solely on the intersection
+numbers pkij (since A∗ ∈ A). To keep Section 2 self-contained, we first prove the derivative-collapse
+identity (cf. [4, Theorem 2.1]).
+P
+
+Lemma 2.1 (Self-Contained Derivative Collapse on Symmetric Association Schemes). Let X1 , X2
+be two D-class symmetric association schemes on n vertices sharing all intersection numbers pkij ,
+P
+with 0–1 adjacency matrix A∗ = r∈R Ar (∅ ̸= R ⊆ {1, . . . , D}), and suppose X1 and X2 have
+identical j-vertex relation-colored induced profiles for all 1 ≤ j ≤ m − 1 (2 ≤ m ≤ n − 1). Set
+(s)
+(s)
+(s)
+∆Tm := Tm (X1 ) − Tm (X2 ). Then:
+
+3
+
+
+(a) ∆Φk (M, x) ≡ 0 for all 1 ≤ k ≤ m and M ∈ {L, A, Q}, and
+(s)
+∆Φm+1 (M, x) = det(xIn − M ) ∆Tm
+y(x), β0 (x), β1 (x), . . . , βD (x) .
+
+
+(5)
+
+(b) As a formal polynomial in Z[y, β0 , β1 , . . . , βD ],
+∂
+(s)
+∆Tm
+≡0
+∂y
+
+and
+
+∂
+(s)
+∆Tm
+≡ 0.
+∂β0
 
 (s)
-r=1 βr Ar obtained by setting β0 = 0 (since ∂β0 ∆Tm ≡ 0).
+
+Consequently ∆Tm = sm Pm (β1 , . . . , βD ), where Pm ∈ Z[β1 , . . . , βD ] is homogeneous of degree
+m, independent of y, β0 , and s, and given by
+Pm (β1 , . . . , βD ) =
+
+X
+
+
+∆ per(A∗ [S]) det R◦ [S] ,
+
+R◦ :=
+
+D
+X
+
+βr Ar .
+
+(6)
+
+r=1
+
+|S|=m
+
+Proof. (a) Since X1 and X2 share all pkij , they share det(xIn − M ) and all resolvent weights βr (x).
+(s)
+
+By (3), Ej (xIn − M ) = det(xIn − M ) Tj (y(x), β0 (x), . . . , βD (x)). For every 0 ≤ j ≤ m − 1, each
+(s)
+
+summand of Tj depends only on the colored isomorphism type of X [S], so matching j-vertex profiles
+give ∆Ej ≡ 0 (0 ≤ j ≤ m − 1). Alternating telescoping (3) then yields ∆Φk ≡ 0 for 1 ≤ k ≤ m and
+(s)
+∆Φm+1 = ∆Em = det(xIn − M ) ∆Tm .
+P
+(b) Let P := yIn +sA∗ and R := β0 In + D
+r=1 βr Ar over the rational function field Q(y, β0 , . . . , βD ),
+|S ′ |
+′
+where every principal minor det(R[S ]) is nonzero (its leading term in β0 is β0 ).
+(s)
+Vanishing of ∂y ∆Tm : Differentiating per(P [S]) in the diagonal entry y gives ∂y per(P [S]) =
+P
+′
+v∈S per(P [S \ {v}]). Re-indexing by S := S \ {v} of size m − 1 yields
+(s)
+
+X
+X
+
+∂Tm (X )
+det R[S ′ ∪ {v}] .
+per(P [S ′ ])
+=
+∂y
+v ∈S
+/ ′
+|S ′ |=m−1
+′
+
+For fixed S ′ and v ∈
+/ S ′ , let wv ∈ Q(β1 , . . . , βD )S be the column (wv )u := Ru,v =
+(u ∈ S ′ ). By the Schur complement formula,
+
+
+det R[S ′ ∪ {v}] = det(R[S ′ ]) β0 −
+
+
+X
 
 PD
 
-Theorem 2.1 (Universal Pole-Rank Cancellation and Degree-(n − 2m) Law). Let G1 , G2 be any
+r=1 βr (Ar )u,v
+
+
+(R[S ′ ]−1 )u1 ,u2 (wv )u1 (wv )u2 .
+
+u1 ,u2 ∈S ′
+
+Summing over v ∈
+/ S ′ pulls (R[S ′ ]−1 )u1 ,u2 outside, leaving only the sums
+X
+
+1 ,u2 )
+(Ar1 )u1 ,v (Ar2 )u2 ,v = pr(u
+− {w ∈ S ′ : (u1 , w) ∈ Rr1 , (u2 , w) ∈ Rr2 }
+r1 ,r2
+
+v ∈S
+/ ′
+
+(with p0r1 ,r2 = δr1 ,r2 vr1 when u1 = u2 ). Every right-hand side depends solely on X [S ′ ] and pkij , so
+P
+′
+′
+v ∈S
+/ ′ det(R[S ∪ {v}]) is an invariant of X [S ]. Matching (m − 1)-vertex colored profiles therefore
+(s)
+force ∂y ∆Tm ≡ 0.
+P
+(s)
+Vanishing of ∂β0 ∆Tm : Similarly, ∂β0 det(R[S]) = v∈S det(R[S \ {v}]), so
+(s)
+
+X
+X
+
+∂Tm (X )
+=
+det(R[S ′ ])
+per P [S ′ ∪ {v}] .
+∂β0
+|S ′ |=m−1
+v ∈S
+/ ′
+
+Expanding per(P [S ′ ∪ {v}]) over permutations π of S ′ ∪ {v} by the cycle containing v: (i) if
+π(v) = v, the term is y per(P [S ′ ]) (degree 0 in (A∗ )·,v ); (ii) if (v, u) is a 2-cycle (u ∈ S ′ ), the term
+is s2 (A∗ )2u,v per(P [S ′ \ {u}]) = (A∗ )u,v per(P [S ′ \ {u}]) (degree 1, using A∗ ∈ {0, 1}n×n ); (iii) if
+π −1 (v) = u1 ̸= u2 = π(v) in S ′ , the term is s2 (A∗ )u1 ,v (A∗ )u2 ,v times the permanent of P [S ′ ] with row
+u1 and column u2 removed (degree 2). Summing over v ∈
+/ S ′ , these three cases evaluate respectively
+P
+r(u1 ,u2 )
+to n − (m − 1), d∗ − degS ′ (u), and r1 ,r2 ∈R pr1 ,r2 − |NS ′ (u1 ) ∩ NS ′ (u2 )|, all completely determined
+(s)
+
+(s)
+
+by X [S ′ ] and pkij . Hence ∂β0 ∆Tm ≡ 0. Because Tm is homogeneous of degree m in (y, s) and of
+(s)
+
+degree m in (β0 , β1 , . . . , βD ), independence from y and β0 forces ∆Tm = sm Pm (β1 , . . . , βD ), and
+setting y = β0 = 0 gives (6).
+4
+
+
+Theorem 2.2 (Laplacian Pole-Rank Divisibility and Degree-(n − 2m) Bound). Let G1 , G2 be any
 two connected diameter-D distance-regular graphs on n vertices with identical intersection array and
-identical (m − 1)-vertex distance-colored induced profiles (m ≥ 4). Then:
-(a) (Universal xm−1 pole-rank cancellation on L) For every u ∈ C, the shifted polynomial
-Pm (β1 + u, . . . , βD + u) has degree at most 1 in u. Consequently, setting β̃r (x) := DL (x)βr (x) ∈
-divisible by xm−1 in
-so xm−1 cancels idenQ[x], the polynomial Pm (β̃1 (x), . . . , β̃D (x)) is Q
- Q[x],
+identical j-vertex distance-colored induced profiles for all 1 ≤ j ≤ m − 1 (m ≥ 4). Then:
+(a) (xm−1 pole-rank divisibility on L) For every u ∈ C, the shifted polynomial Pm (β1 +
+u, . . . , βD + u) has degree at most 1 in u. Consequently, setting β̃r (x) := DL (x)βr (x) ∈ Q[x],
+the polynomial Pm (β̃1 (x), . . . , β̃D (x)) is divisible by xm−1 in Q[x]. In particular,
+∆Φm+1 (L, x) =
 
 D
-m
-m
-−m
-m
-j
-tically out of DL (x) /x in ∆Φm+1 (L, x) =
-· s Pm (β̃1 , . . . , β̃D )/xm−1 .
-j=1 (x − θj )
-(b) (Universal degree bound and leading coefficient across L, A, Q) For every M ∈
-{L, A, Q},
+Y
+
+!
+
+(x − θj )
+
+max(mj −m,0)
+
+·
+
+j=1
+
+sm Pm (β̃1 (x), . . . , β̃D (x))
+Q
+,
+xm−1 j: mj <m (x − θj )m−mj
+
+(7)
+
+where xm−1 cancels algebraically from DL (x)m /x by the rank-1 pole at x = 0, and any factors
+(x − θj )m−mj with mj < m (which can occur for general DRGs, e.g. cycles with mj = 2 and
+m ≥ 4) likewise divide Pm (β̃1 , . . . , β̃D ) by polynomiality of ∆Φm+1 (L, x).
+(b) (Degree bound and leading coefficient across L, A, Q) For every M ∈ {L, A, Q},
 degx ∆Φm+1 (M, x) ≤ n − 2m,
-(6)
 (n,m+1)
 
 so the top 2m coefficients c0
@@ -270,68 +496,69 @@ coefficient is
 
 , . . . , c2m−1
 
+(8)
+
 coincide, and the first potentially differing
 
 (M ) = (−1)m Pm (1, 0, . . . , 0) = (−1)m
 
 X
-|S|=m
-
-independent of M ∈ {L, A, Q} up to (−1)m (note s2m = 1).
-3
 
 
 ∆ per(A1 [S]) det(A1 [S]) ,
 
-(7)
+(9)
 
+|S|=m
 
+independent of M ∈ {L, A, Q} (since s2m = 1).
 Proof. (a) Because Gi is connected, 0 = θ0 is a simple eigenvalue of L(Gi ) with rank-1 orthogonal
 1
 projector E0 = n1 Jn . Hence the Laplacian resolvent has the Laurent expansion RL (x) = nx
-Jn +
+Jn −
 +
 +
-L + O(x) around x = 0, where L is the Moore–Penrose pseudoinverse of L. For any m-subset
-1
-S ⊆ V , writing RL (x)[S] = L+ [S] + nx
-Jm + O(x), the matrix determinant lemma gives
-
-1 ⊤
-det RL (x)[S] = det(L+ [S]) +
-1 adj(L+ [S])1m + O(x) = O(x−1 )
-nx m
-
-(x → 0).
-
-More generally, adding uJm to any m × m matrix B yields det(B + uJm ) = det(B) + u 1⊤
-m adj(B)1m ,
+L + O(x) around x = 0, where L is the Moore–Penrose pseudoinverse of L. Adding uJm to
+any m × m matrix B yields det(B + uJm ) = det(B) + u 1⊤
+m adj(B)1m , which is affine-linear in u.
 (s)
-which is affine-linear in u. Because ∂β0 ∆Tm ≡ 0, shifting all β0 , β1 , . . . , βD simultaneously by u
 (s)
-leaves ∆Tm unchanged in its β0 -dependence and shifts RM [S] 7→ RM [S] + uJm , so
+By Lemma 2.1(b), ∂β0 ∆Tm ≡ 0, so shifting all β0 , β1 , . . . , βD simultaneously by u leaves ∆Tm
+invariant in its β0 -dependence while shifting R[S] 7→ R[S] + uJm . Thus
+Pm (β1 + u, . . . , βD + u) =
+
 X
 
-◦
-Pm (β1 + u, . . . , βD + u) =
-∆ per(A1 [S]) det(RM
-[S] + uJm )
+∆ per(A1 [S]) det(R◦ [S] + uJm )
+
+
 |S|=m
 D′ (0)
 
-D′ (0)
-
-has degree at most 1 in u. Writing β̃r (x) = Ln + x β̂r (x) with β̂r (x) ∈ Q[x] and setting u = Ln ,
-every term of Pm (β̃1 (x), . . . , β̃D (x)) = Pm (xβ̂1 + u, . . . , xβ̂D + u) contains at least m − 1 factors of
-xβ̂r , proving xm−1 | Pm (β̃1 , . . . , β̃D ).
+has degree at most 1 in u. Since β̃r (x) = DL (x)βr (x) satisfies β̃r (0) = Ln =: u0 identically for
+P
+all r = 1, . . . , D (as E0 = n1 D
+r=0 Ar ), we write β̃r (x) = u0 + x β̂r (x) with β̂r (x) ∈ Q[x]. Expanding
+Pm (xβ̂1 + u0 , . . . , xβ̂D + u0 ) in powers of u0 yields terms of degree at most 1 in u0 , so every term
+carries at least m − 1 factors of xβ̂r (x), proving xm−1 | Pm (β̃1 , . . . , β̃D ) in Q[x]. Substituting
+Q
+mj and D (x) = x QD (x − θ ) into (5) yields (7), and because
+det(xIn − L) = x D
+j
+L
+j=1 (x − θj )
+j=1
+∆Φm+1 (L, x) ∈ Z[x], any remaining denominator factor (x − θj )m−mj with mj < m must also divide
+Pm (β̃1 , . . . , β̃D ).
 P
 −(t+1) M t holds for |x| > ∥M ∥.
 (b) For M ∈ {L, A, Q}, the Neumann series (xIn − M )−1 = ∞
 t=0 x
-Since M = dM In − sA1 (with dL = dQ = v1 , dA = 0, s ∈ {+1, −1}) has support on distance ≤ 1, the
-matrix M t vanishes on all vertex pairs at graph distance r > t, while at t = r the entry (M r )uv for
-d(u, v) = r equals (−s)r times the numberPof shortest paths of length r between u and v. Therefore,
-in the Bose–Mesner expansion RM (x) = D
+Since M = dM In − sA1 (with dL = dQ = v1 , dA = 0, s ∈ {+1, −1}) is supported on graph distance
+≤ 1, the matrix M t vanishes on all pairs at distance r > t, while at t = r the entry (M r )uv for
+d(u, v) = r equals (−s)r times the number of shortest paths of length r between u and v. Hence in
+P
+RM (x) = D
 r=0 βr (x)Ar ,
 βr (x) =
 
@@ -341,62 +568,192 @@ xr+1
 
 (x → ∞, 1 ≤ r ≤ D),
 
-(8)
+(10)
 
-and in particular β1 (x) = (−s)x−2 + O(x−3 ) and βr (x) = O(x−3 ) for every r ≥ 2. Since
+so β1 (x) = (−s)x−2 + O(x−3 ) and βr (x) = O(x−3 ) for r ≥ 2.PSince Pm is homogeneous of degree
+D
+
 aD
-Pm (β1 , . . . , βD ) is homogeneous of degree m in (β1 , . . . , βD ), every monomial β1a1 · · · βD
-with
-PD
-r=1 ar = m satisfies
- PD
+m, every monomial β1a1 · · · βD
+( ar = m) decays as O(x− r=1 (r+1)ar ) = O(x−2m ), with strict
+O(x−(2m+1) ) decay whenever some ar > 0 for r ≥ 2. Thus as x → ∞,
 
-β1 (x)a1 · · · βD (x)aD = O x− r=1 (r+1)ar = O(x−2m ),
-with strict O(x−(2m+1) ) decay whenever any ar > 0 for r ≥ 2. Hence as x → ∞,
+P
 
 (s)
 ∆Tm
 = sm Pm (−s)x−2 , 0, . . . , 0 + O(x−(2m+1) ) = (−1)m Pm (1, 0, . . . , 0) x−2m + O(x−(2m+1) ).
-Multiplying by det(xIn − M ) = xn + O(xn−1 ) and noting s2m = 1 gives degx ∆Φm+1 (M, x) ≤ n − 2m
+
+
+5
+
+
 (n,m+1)
-◦ =A ,
-and ∆c2m
-(M ) = (−1)m Pm (1, 0, . . . , 0). Setting β1 = 1, β2 = · · · = βD = 0 in (5) sets RM
+
+Multiplying by det(xIn −M ) = xn +O(xn−1 ) gives degx ∆Φm+1 (M, x) ≤ n−2m and ∆c2m
+(−1)m Pm (1, 0, . . . , 0), yielding (9).
+
+(M ) =
+
+To make our Cartesian-product and Doob-linearity theorem completely self-contained, we next
+record the elementary fact that on a strongly regular graph, every 4-vertex non-K4 non-induced
+(s)
+subgraph count is determined by the parameters (n, k, λ, µ), leaving only K4 in ∆T4 .
+Lemma 2.3 (4-Vertex Subgraph Invariance and Exact K4 Möbius Weight
+on Co-Parameter SRGs).
+
+Let S be a strongly regular graph SRG(n, k, λ, µ) with e = 12 nk, ē = n2 − e, and t3 := Nsub (K3 , S) =
 1
-yielding (7).
-We now determine the exact quartic P4 for arbitrary Cartesian products of co-parameter
-primitive SRGs with any vertex-transitive distance-regular graph, resolving the infinite Doob family
+6 nkλ.
+̸ K4 (isolated vertices permitted) has non-induced subgraph
+(a) Every unlabeled 4-vertex graph H0 ∼
+=
+count Nsub (H0 , S) uniquely determined by (n, k, λ, µ):
+!
+
+Nsub (K4 ) =
+
+!
+
+n−2
+Nsub (K2 ∪ 2K1 ) = e
+,
+2
+
+n
+,
+4
+!
+
+!
+
+k
+Nsub (P3 ∪ K1 ) = n
+(n − 3),
+2
+
+Nsub (2K2 ) =
+
+Nsub (K3 ∪ K1 ) = t3 (n − 3),
+
+k
+Nsub (K1,3 ) = n
+,
+3
+
+!
+
+e
+k
+−n
+,
+2
+2
+!
+
+Nsub (P4 ) = e (k − 1)2 − λ ,
+
+
+Nsub (paw) = 3t3 (k − 2),
+
+!
+
+λ
+,
+Nsub (K4 − e) = e
+2
+
+Nsub (C4 ) = 12
+
+
+!
+
+!
+
+λ
+µ 
+e
++ ē
+.
+2
+2
+
+Consequently, for any co-parameter pair (S1 , S2 ) with ∆N (K4 ) = δ, ∆Nsub (H0 ) = 0 for all
+H0 ∼
+̸ K4 .
+=
+(b) For all b0 , b1 , b2 ∈ Z, the 64-term Boolean-lattice Möbius sum over spanning subgraphs F ⊆
+E(K4 ) satisfies
+X
+
+(−1)6−|F | per(AF ) det b0 I4 + b1 AF + b2 (J4 − I4 − AF ) = −24 b1 (b1 − b2 )3 .
+
+
+(11)
+
+F ⊆E(K4 )
+(s)
+
+Hence for any co-parameter SRGs (S1 , S2 ) with ∆N (K4 ) = δ, ∆T4 (S1 − S2 ) = −24 δ b1 (b1 −
+b2 )3 .
+Proof. (a) Each of the ten formulas follows by direct counting from regularity k and constant
+common-neighbor counts λ (adjacent pairs) and µ (non-adjacent pairs): a P4 is uniquely determined
+by its central edge uv (e choices) plus distinct non-shared neighbors u′ ∈ N (u) \ {v}, v ′ ∈ N (v) \ {u}
+((k − 1)2 − λ pairs); a paw (K3 plus pendant edge) has a unique triangle (t3 choices), a unique
+degree-3 vertex (3 choices), and k − 2 external neighbors; a diamond K4 − e has a unique chord
+between its degree-3 vertices (e choices) and λ2 pairs of common neighbors; and each C4 has two
+
+
+pairs of opposite vertices, each pair having λ2 (if adjacent) or µ2 (if non-adjacent) pairs of common
+neighbors.
+P
+(s)
+(b) Expanding T4 (Si ; 0, b0 , b1 , b2 ) = H0 Nsub (H0 , Si ) ΣH0 (b0 , b1 , b2 ) by Boolean-lattice Möbius
+∼ K4 in the difference S1 − S2 , leaving ∆T (s) =
+inversion over E(Si [S]), part (a) cancels all H0 ̸=
+4
+
+δ ΣK4 (b0 , b1 , b2 ). Identity (11) is an exact polynomial identity over Z[b0 , b1 , b2 ], certified constructively
+in Lean 4 by OV92.srg_k4_mobius_exact.
+We now establish the exact quartic P4 for Cartesian products of co-parameter primitive SRGs with
+any distance-regular graph GB (without assuming vertex-transitivity), yielding strict all-diameter
 ′
-D(m, n′ ) = Sh□m □K4□n (D = 2m + n′ ≥ 2, n = 4D ) [3, 2] to all diameters D.
-Theorem 2.2 (Cartesian-Product ∆T4 Law and All-Diameter Doob Linearity). Let (S1 , S2 ) be any
+linearity in m for the infinite Doob family D(m, n′ ) = Sh□m □K4□n (D = 2m + n′ ≥ 2, n = 4D )
+[2, 1].
+6
+
+
+Theorem 2.4 (Cartesian-Product ∆T4 Law and All-Diameter Doob Linearity). Let (S1 , S2 ) be any
 pair of co-parameter primitive strongly regular graphs with ∆N (K4 ) := NS1 (K4 ) − NS2 (K4 ) = δ, and
-let GB be any vertex-transitive distance-regular graph of diameter DB on nB = |V (GB )| vertices with
-distance-sphere sizes v0 = 1, v1 , . . . , vDB . In the product symmetric association scheme on Si □GB
-with resolvent weights β(a,r) (a ∈ {0, 1, 2}, 0 ≤ r ≤ DB ):
+let GB be any distance-regular graph of diameter DB on nB = |V (GB )| vertices with distance-sphere
+sizes v0 = 1, v1 , . . . , vDB . In the product symmetric association scheme on Si □GB with resolvent
+weights β(a,r) (a ∈ {0, 1, 2}, 0 ≤ r ≤ DB ):
 (a) S1 □GB and S2 □GB share identical 3-vertex relation-colored induced profiles (so ∆Φ1 = · · · =
 ∆Φ4 ≡ 0 across L, A, Q), and at m = 4,
 "
 
-3
 (s)
-∆T4 (S1 □GB ) − (S2 □GB ) = −6 δ nB 4 β(1,0) β(1,0) − β(2,0)
+∆T4 (S1 □GB ) − (S2 □GB ) = −6 δ nB
+
 +
 
+4 β(1,0) β(1,0) − β(2,0)
 DB
 X
-r=1
 
-4
+3
 
-(9)
-
-#
 vr (GB ) β(1,r) − β(2,r)
 
 4
 
+(12)
+
+#
+
 .
 
+r=1
 
 (b) (All-Diameter Doob Linearity) For every diameter D ≥ 2 and every Doob graph D(m, n′ ) =
 ′
@@ -406,21 +763,23 @@ the distance-D Hamming scheme (β(a,r) = βa+r ), and
 
 (s)
 ∆T4 D(m, n′ ) − H(D, 4) = m · 48 · 4D−2
-+
 
-4 β1 (β1 − β2 )3
++
 
 D−2
 X
 r=1
 
+4 β1 (β1 − β2 )3
+!
+
 #
+
+(13)
 
 D−2 r
 3 (βr+1 − βr+2 )4 .
 r
-
-(10)
 
 (s)
 
@@ -432,196 +791,284 @@ leading coefficient is ∆c8
 
 (M ) = 192 m · 4D−2 with exact degree degx ∆Φ5 (M, x) = 4D − 8.
 
-Proof. (a) Because S1 and S2 are co-parameter SRGs, they have identical 3-vertex distance-colored
-induced profiles [4, Theorem 3.1], and the product Si □GB is a symmetric association scheme whose
-intersection numbers depend only on those of Si and GB . Hence S1 □GB and S2 □GB share all
-(s)
-intersection numbers and all 3-vertex colored profiles. By [5, Theorem 2.1], ∆T4 is independent of
-P
-(s)
-y and β(0,0) , so we may evaluate ∆T4 = s4 |S|=4 ∆(per(A1 [S]) det(R[S])) with y = 0 and s4 = 1.
-Write a 4-subset S = {(a1 , b1 ), . . . , (a4 , b4 )} ⊆ V (Si ) × V (GB ). Any 4-tuple (a1 , a2 , a3 , a4 ) with
-a repeated vertex ap = aq spans at most 3 vertices in Si , so its count in S1 equals its count in S2 ;
-hence every term with a repeated ap cancels identically in the difference S1 □GB − S2 □GB . We
-therefore restrict to 4-subsets with all four a1 , a2 , a3 , a4 ∈ V (Si ) distinct. For such S, two vertices
-(ap , bp ) and (aq , bq ) are adjacent in Si □GB if and only if bp = bq and ap ∼Si aq . Partition {1, 2, 3, 4}
-by equality of the GB -coordinates bp :
- Partitions (3, 1), (2, 1, 1), (1, 1, 1, 1): At least one vertex (ap , bp ) sits in a singleton GB -fiber,
-so it has degree 0 in A1 [S], forcing per(A1 [S]) = 0. All three partitions contribute 0.
- Partition (4) (b1 = b2 = b3 = b4 = b, nB choices of b): Every pair has GB -distance 0, so
-the induced 4-subset contributes exactly the SRG quartic −24 δ β(1,0) (β(1,0) − β(2,0) )3 from [4,
-Theorem 3.1] per fiber b, totaling −24 δ nB β(1,0) (β(1,0) − β(2,0) )3 .
- Partition (2, 2) (b1 = b2 = u, b3 = b4 = v with dGB (u, v) = r ≥ 1): There are 12 nB vr (GB )
-unordered pairs {u, v} at distance r in GB . Since per(A1 [S]) = 1 if a1 ∼ a2 and a3 ∼ a4
-(and 0 otherwise), each surviving S has two disjoint edges a1 a2 and a3 a4 in Si , and four
-cross-pairs between {a1 , a2 } and {a3 , a4 } taking resolvent entries cpq ∈ {β(1,r) , β(2,r) }. Writing
-
-
-β(0,0) β(1,0)
-B C
-R[S] =
-with B =
-, the Boolean-lattice Möbius expansion over
-β(1,0) β(0,0)
-C⊤ B
-the four cross-edges {e00 , e01 , e10 , e11 } leaves only the top coefficient ∆N (K4 ) = δ (since all
-proper 4-vertex subgraphs of K4 have count differences determined by Möbius inversion of
-δ): specifically, for each K4 -copy there are 3 unordered partitions into two disjoint pairs
-{{a1 , a2 }, {a3 , a4 }} and 2 assignments of (u, v) to the two pairs (cancelling the factor 12 in
+Proof. (a) Distance-regularity of GB alone ensures that GB carries a DB -class symmetric association
+scheme with constant distance-sphere sizes vr (GB ), so the direct product of the schemes of Si and
+GB is a symmetric association scheme on V (Si ) × V (GB ) whose intersection numbers depend only
+on those of Si and GB [1]. Because co-parameter
+SRGs S1 , S2 have identical 3-vertex induced counts
+k
 1
-2 nB vr (GB )), giving 3 nB vr (GB ) δ times the 16-term alternating determinant sum
+(Nsub (K3 ) = 6 nkλ, Nsub (P3 ) = n 2 , Nsub (K2 ∪ K1 ) = e(n − 2), Nsub (K3 ) = n3 ), S1 □GB and
+S2 □GB share all 3-vertex relation-colored profiles. By Lemma 2.1 applied to the product-scheme
+(s)
+adjacency matrix A∗ = A(1,0) + A(0,1) , ∆Φ1 = · · · = ∆Φ4 ≡ 0, and ∆T4 is independent of y and
+(s)
 
-X
+β(0,0) , so we evaluate ∆T4 = |S|=4 ∆(per(A∗ [S]) det(R[S])) with y = 0 and s4 = 1.
+Write a 4-subset S = {(a1 , b1 ), . . . , (a4 , b4 )} ⊆ V (Si ) × V (GB ). Any S with a repeated Si coordinate ap = aq spans at most 3 vertices in Si , so its count in S1 □GB equals its count in S2 □GB
+and cancels identically. We thus restrict to 4-subsets with all four a1 , a2 , a3 , a4 ∈ V (Si ) distinct. For
+such S, two vertices (ap , bp ) and (aq , bq ) are adjacent in Si □GB iff bp = bq and ap ∼Si aq . Partition
+{1, 2, 3, 4} by equality of the GB -coordinates bp :
+P
 
-
-4
-B CF
-(−1)4−|F | det
-= −2 β(1,r) − β(2,r) ,
-⊤
-CF B
-2
-
-(11)
-
-F ⊆{0,1}
-
-where (CF )ij = β(1,r) if (i, j) ∈ F and β(2,r) otherwise.
-Identity (11) holds
-identically over Z[β(0,0) , β(1,0) , β(1,r) , β(2,r) ] (since only the cross-monomial −2 c00 c01 c10 c11
-contains all four entries of C, and is certified constructively in Lean 4 by
-OV92.cartesian block22 mobius exact). Multiplying 3 nB vr (GB ) δ by −2(β(1,r) − β(2,r) )4
-yields −6 δ nB vr (GB )(β(1,r) − β(2,r) )4 , establishing (9).
-
-5
+• Partitions (3, 1), (2, 1, 1), (1, 1, 1, 1): At least one vertex (ap , bp ) sits in a singleton GB -fiber
+and hence has degree 0 in A∗ [S], forcing per(A∗ [S]) = 0.
+• Partition (4) (b1 = b2 = b3 = b4 = b, nB choices of b): Every pair has GB distance 0. By Lemma 2.3(b), each fiber b contributes −24 δ β(1,0) (β(1,0) − β(2,0) )3 , totaling
+−24 δ nB β(1,0) (β(1,0) − β(2,0) )3 .
+• Partition (2, 2) (b1 = b2 = u, b3 = b4 = v with dGB (u, v) = r ≥ 1): Because GB is distanceregular, there are exactly 12 nB vr (GB ) unordered pairs {u, v} at distance r in GB . Since
+per(A∗ [S]) = 1 iff a1 ∼ a2 and a3 ∼ a4 (and 0 otherwise), each surviving S has two disjoint
+edges e1 = a1 a2 and e2 = a3 a4 in Si , and four cross-pairs between {a1 , a2 } and {a3 , a4 } carrying
+7
 
 
-Table 1: Verification of Theorems 2.1 and 2.2 across the Doob family D(m, D − 2m) − H(D, 4)
-(m = 1; for D = 4, m = 2, Doob2 (256) − Doob1 (256) gives the identical polynomial, confirming
-∆2 T4 ≡ 0).
+Table 1: Verification of Theorems 2.2 and 2.4 across the Doob family D(m, D − 2m) − H(D, 4) for
+all valid m ∈ {1, 2} through D = 5 (n = 1024). Direct distance-profile convolutions at both D = 4
+and D = 5 confirm ∆2 T4 ≡ 0 identically.
+m
+
 D
+
+n = 4D
+
+Laplacian spectrum θj j
+
+x3 | P4 (β̃)
+
+degx ∆Φ5
+
+∆c8 (m = 1; m = 2)
+
 2
 3
 4
 5
 
-n = 4D
 16
 64
 256
 1024
 
-Laplacian eigenvalues θj
+01 , 46 , 89
+0 , 49 , 827 , 1227
 1
-
-6
-
-x3 | P4 (β̃)
-
-degx ∆Φ5 (L, x)
-
-Leading coeff. ∆c8
-
-Yes
-Yes
-Yes
-Yes
-
-8 = 16 − 8
-56 = 64 − 8
-248 = 256 − 8
-1016 = 1024 − 8
-
-192
-768
-3,072
-12,288
-
-9
-
-0 ,4 ,8
-01 , 49 , 827 , 1227
-01 , 412 , 854 , 12108 , 1681
+0 , 412 , 854 , 12108 , 1681
 1
 0 , 415 , 890 , 12270 , 16405 , 20243
 
-(b) For S1 = Sh and S2 = H(2, 4) (both SRG(16, 6, 2, 2)), we have δ = NSh (K4 ) − NH(2,4) (K4 ) =
-(j)
+Yes
+Yes
+Yes
+Yes
 
+8
+56
+248
+1016
+
+192
+768
+3,072; 6,144
+12,288; 24,576
+
+1
+
+!
+
+!
+
+β(0,0) β(1,0)
+B C
+resolvent entries cpq ∈ {β(1,r) , β(2,r) }. Writing R[S] =
+with B =
+,
+⊤
+β(1,0) β(0,0)
+C
+B
+apply Boolean-lattice Möbius inversion over the four cross-pairs F ⊆ {0, 1}2 : for every proper
+subset F ⊊ {0, 1}2 , the spanning 4-vertex graph HF with edge set {e1 , e2 } ∪ F has at most
+5 edges (HF ∼
+̸ K4 ), so ∆Nsub (HF ) = 0 by Lemma 2.3(a). Only F = {0, 1}2 (HF ∼
+=
+= K4 )
+survives! Each K4 admits 3 unordered pairings into two disjoint edges {{a1 , a2 }, {a3 , a4 }} and
+2 assignments of (u, v) to those two edges (cancelling 12 in 12 nB vr (GB )), giving 3 nB vr (GB ) δ
+times the 16-term alternating determinant sum
+X
+
+4−|F |
+
+(−1)
+
+F ⊆{0,1}2
+
+B CF
+det
+CF⊤ B
+
+!
+
+4
+
+= −2 β(1,r) − β(2,r) ,
+
+(14)
+
+where (CF )ij = β(1,r) if (i, j) ∈ F and β(2,r) otherwise. Identity (14) holds over
+Z[β(0,0) , β(1,0) , β(1,r) , β(2,r) ] (certified constructively in Lean 4 by OV92.cartesian_block22_m
+obius_exact). Multiplying 3 nB vr (GB ) δ by −2(β(1,r) − β(2,r) )4 gives −6 δ nB vr (GB )(β(1,r) −
+β(2,r) )4 , establishing (12).
+(b) For S1 = Sh and S2 = H(2, 4) (both SRG(16, 6, 2, 2)), δ = 0 − 8 = −8, so −6δ = +48. Let
+(j)
 □(D−2j)
-
 (j)
-
-0 − 8 = −8, so −6δ = +48. Let GB := Sh□(j−1) □K4
-for 1 ≤ j ≤ m. Every GB is a
-Doob (or Hamming) distance-regular graph of diameter D − 2, order nB = 4D−2 , and identical
+GB := Sh□(j−1) □K4
+for 1 ≤ j ≤ m. Every GB is a Doob (or Hamming) DRG of diameter
  r
 (j)
-Hamming sphere sizes vr (GB ) = D−2
-3 independent of j. Applying (a) to the single-factor swap
-r
+D − 2, order nB = 4D−2 , and identical Hamming sphere sizes vr (GB ) = D−2
+r 3 independent of j.
 (j)
-
-D(j, D − 2j) − D(j − 1, D − 2j + 2) = (Sh − H(2, 4))□GB produces the exact same polynomial
-for every j = 1, . . . , m. Telescoping over j = 1, . . . , m yields (10). Finally, by Theorem 2.1(b),
+Applying (a) to the single-factor swap D(j, D − 2j) − D(j − 1, D − 2j + 2) = (Sh − H(2, 4))□GB
+yields the identical polynomial for every j = 1, . . . , m. Telescoping over j = 1, . . . , m yields (13).
 (4D ,5)
 
-∆c8
-(M ) = P4 (1, 0, . . . , 0) = m · 48 · 4D−2 · 4 = 192 m · 4D−2 =
-̸ 0, confirming exact degree
-D
-4 − 8.
-At D = 4 (n = 256), direct 16-vertex distance-matrix convolution confirms that Doob1 (256) −
-H(4, 4) has 146 nonzero canonical 4-vertex distance profiles and Doob2 (256) − Doob1 (256) has 150
-nonzero profiles, yet both collapse identically to
-∆Φ5 (L, x) = 3072 (x − 4)8 (x − 8)50 (x − 12)104 (x − 16)77 q9 (x),
-where q9 (x) = x9 − 66x8 + 1868x7 − 29596x6 + 287256x5 − 1753640x4 + 6622944x3 −
-14430192x2 + 15072108x − 3779136 (certified identically over Z[x] in Lean 4 by
-OV92.doob D4 laplacian x3 cancellation and in verify ov92.py).
+Finally, by Theorem 2.2(b), ∆c8
+degree 4D − 8.
+
+(M ) = P4 (1, 0, . . . , 0) = 192 m · 4D−2 ̸= 0, confirming exact
+
+Direct distance-matrix convolution in src/verify_ov92.py independently confirms Theorem 2.4
+for both m = 1 and m = 2 at D = 4 (146 nonzero canonical 4-vertex profiles for D(1, 2) − H(4, 4) and
+150 for D(2, 0)−D(1, 2), both collapsing to ∆Φ5 (L, x) = 3072 (x−4)8 (x−8)50 (x−12)104 (x−16)77 q9 (x)
+with q9 (x) = x9 − 66x8 + 1868x7 − 29596x6 + 287256x5 − 1753640x4 + 6622944x3 − 14430192x2 +
+15072108x − 3779136) and at D = 5 (393 nonzero profiles for D(1, 3) − H(5, 4) and 405 for the
+increment D(2, 1) − D(1, 3), both collapsing identically to 12288 (x − 4)11 (x − 8)86 (x − 12)266 (x −
+16)401 (x − 20)239 q13 (x), so that ∆Φ5 (D(m, 5 − 2m) − H(5, 4); L, x) = 12288 m (x − 4)11 (x − 8)86 (x −
+12)266 (x − 16)401 (x − 20)239 q13 (x) for m ∈ {1, 2}, where
+q13 (x) = x13 − 122x12 + 6686x11 − 217432x10 + 4668840x9 − 69676248x8 + 740517512x7
+− 5644903264x6 + 30634542700x5 − 115560403904x4 + 288649629888x3
+− 433414720512x2 + 311100198912x − 36415733760,
+certified identically over Z[x] in Lean 4 for both m = 1 and m = 2 by OV92.doob_D4_laplaci
+an_x3_cancellation and OV92.doob_D5_laplacian_x3_cancellation_m1_m2, and archived in
+data/ov92_results.json).
+
+8
+
 
 3
 
 Bipartite 4-Regular 1-Factorization Parity Law
 
-In [5, Theorem 3.1(b)], the Boolean-lattice Möbius weight of any 4-regular graph H on m vertices
+In [4, Theorem 3.1(b)], the Boolean-lattice Möbius weight of any 4-regular graph H on m vertices
 (s)
 was shown to equal ΣH = sm β m D2 (H), where
 X
+
 D2 (H) :=
+
 sgn(σ)
-(12)
+
+(15)
+
 π,σ∈Sm
 E(π)⊔E(σ)=E(H)
 
 sums sgn(σ) over all ordered pairs (π, σ) of derangements whose undirected edge supports partition
-E(H). Open Problem 2 of [5] observed D2 (K4,4 ) = 0 and asked whether D2 (H) = 0 for all bipartite
-4-regular graphs H. We derive the exact closed-form law for every bipartite 4-regular graph and
-disprove universal vanishing at the very next order m = 10.
+E(H). Open Problem 2 of [4] observed D2 (K4,4 ) = 0 and asked whether D2 (H) = 0 for all bipartite
+4-regular graphs H. We prove the exact closed-form law and disprove universal vanishing at the
+next order m = 10.
 Theorem 3.1 (Bipartite 4-Regular 1-Factorization Parity Law). Let H = (L ⊔ R, E) be any
 bipartite 4-regular graph on m = 2k vertices (|L| = |R| = k). Identify each perfect matching
 M of H with its bijection pM : L → R (after fixing bijections L ∼
 = [k], R ∼
 = [k]) and write
 s(M ) := sgn(pM ) ∈ {−1, +1}. Then:
-h
-i
-X
-2
 D2 (H) = (−1)k · 2
-s(M1 ) + s(M2 ) + s(M3 ) + s(M4 ) − 4
-{M1 ,M2 ,M3 ,M4 }
-(13)
 
+X
+
+h
+
+2
+
+s(M1 ) + s(M2 ) + s(M3 ) + s(M4 )
+
+i
+
+−4
+
+(16)
+
+{M1 ,M2 ,M3 ,M4 }
 k
+
+
 = (−1) · 8 3 n4:0 (H) − n2:2 (H) ,
 where the sum ranges over all unordered 1-factorizations {M1 , M2 , M3 , M4 } of H, and n4:0 (H) (resp.
 n3:1 (H), n2:2 (H)) counts those 1-factorizations whose four matching signs have split (4, 0) (resp.
 (3, 1), (2, 2)).
-6
+Proof. Because H is bipartite and 4-regular on 2k vertices, |E(H)| = 4k, and every permutation
+π ∈ S2k supported on E(H) maps L → R and R → L bijectively, so π is a union of even-length
+directed cycles. Any 2-cycle (u, v) would traverse the single undirected edge {u, v} twice, forcing
+|E(π)| ≤ 2k − 1 and |E(π) ∪ E(σ)| ≤ 4k − 1 < 4k, impossible. Thus neither π nor σ has any 2-cycle
+or fixed point.
+Consequently, π decomposes uniquely into two edge-disjoint perfect matchings p1 : L → R and
+p−1
+2 : R → L, and σ decomposes uniquely into two edge-disjoint perfect matchings p3 : L → R and
+2
+p−1
+4 : R → L, so (M1 , M2 , M3 , M4 ) is an ordered 1-factorization of H. The restriction of σ to L is
+−1
+p−1
+4 ◦ p3 ∈ Sk ; if p4 ◦ p3 has c cycles on L, then σ has c even-length cycles on 2k vertices, so
+k
+sgn(σ) = (−1)2k−c = (−1)c = (−1)k · (−1)k−c = (−1)k sgn(p−1
+4 ◦ p3 ) = (−1) s(M3 )s(M4 ).
+
+Relabeling L or R multiplies all s(Mi ) by the same sign ε ∈ {±1}, leaving s(M3 )s(M4 ) invariant. Summing (−1)k s(M3 )s(M4 ) over all 4! = 24 orderings of a fixed unordered 1-factorization
+{M1 , M2 , M3 , M4 }, each unordered pair {i, j} occurs as {M3 , M4 } in exactly 4 orderings (2 choices
+for (M3 , M4 ) times 2 choices for (M1 , M2 )), yielding
+X
+
+X
+
+(−1)k s(M3 )s(M4 ) = (−1)k · 4
+
+24 orderings
+
+1≤i<j≤4
+
+4
+h X
+
+si sj = (−1)k · 2
+
+si
+
+2
+
+i
+
+−4 ,
+
+i=1
+
+using s2i = 1 (certified in Lean 4 by OV92.bip_1fac_24ordering_identity). Evaluating 2(S 2 − 4)
+on |S| ∈ {4, 2, 0} gives +24 on (4:0), 0 on (3:1), and −8 on (2:2), yielding (16).
+Definition 3.2 (Bipartite Bi-Circulant BiCirc(k; S)). For k ≥ 4 and a 4-element subset S ⊆ Zk , let
+BiCirc(k; S) denote the 2k-vertex bipartite 4-regular graph with vertex bipartition L = Zk , R = Zk
+and edge set {(i, i + d mod k) : i ∈ Zk , d ∈ S}.
+Table 2 gives the complete classification for m ∈ {8, 10, 12}: every bipartite 4-regular graph
+on 2k vertices is the complement in Kk,k of a (k − 4)-regular bipartite graph, so there is a unique
+graph at m = 8 (K4,4 ), a unique graph at m = 10 (K5,5 − 5K2 ), and exactly four graphs at m = 12
+corresponding to the four 2-factors of K6,6 (C12 , 2C6 , C8 ∪ C4 , 3C4 ). Thus:
+9
 
 
-Table 2: Complete census of all six bipartite 4-regular graphs on m ∈ {8, 10, 12} vertices plus
-two m = 14 Cayley graphs under Theorem 3.1 (#M : perfect matchings; #1-fac: unordered 1factorizations).
+Table 2: Complete census of all six bipartite 4-regular graphs on m ∈ {8, 10, 12} vertices plus two
+m = 14 bipartite bi-circulants under Theorem 3.1 (#M : perfect matchings; #1-fac: unordered
+1-factorizations).
 m = 2k
 
 #M
@@ -692,8 +1139,8 @@ K6,6 − 3C4
 +128
 +256
 
-Circ(7; {0, 1, 2, 3})
-Circ(7; {0, 1, 2, 4}) (QR/Fano comp.)
+BiCirc(7; {0, 1, 2, 3})
+BiCirc(7; {0, 1, 2, 4}) (Fano comp.)
 
 14
 14
@@ -718,161 +1165,149 @@ Circ(7; {0, 1, 2, 4}) (QR/Fano comp.)
 
 Bipartite 4-regular graph H
 
-Proof. Because H is bipartite and 4-regular on 2k vertices, |E(H)| = 4k, and every permutation
-π ∈ S2k supported on E(H) must map L → R and R → L bijectively, so π is a union of even-length
-directed cycles. If π contained any 2-cycle (u, v), that 2-cycle would traverse the single undirected
-edge {u, v} twice, forcing |E(π)| ≤ 2k − 1; since |E(σ)| ≤ 2k, this would give |E(π) ∪ E(σ)| ≤
-4k − 1 < 4k = |E(H)|, impossible. Thus neither π nor σ has any 2-cycle or fixed point.
-Consequently, π decomposes uniquely into two edge-disjoint perfect matchings p1 : L → R and
-−1
-p2 : R → L, and σ decomposes uniquely into two edge-disjoint perfect matchings p3 : L → R
-and p−1
-4 : R → L, such that (M1 , M2 , M3 , M4 ) is an ordered 1-factorization of H. On L ⊔ R, the
-−1
-restriction of σ 2 to L is the permutation p−1
-4 ◦ p3 ∈ Sk ; if p4 ◦ p3 has c cycles on L, then σ has c
-even-length cycles on 2k vertices, so
-k
-sgn(σ) = (−1)2k−c = (−1)c = (−1)k · (−1)k−c = (−1)k sgn(p−1
-4 ◦ p3 ) = (−1) s(M3 )s(M4 ).
-
-Notice that changing the labeling of L or R multiplies every s(Mi ) by the same sign ε ∈ {±1}, leaving
-s(M3 )s(M4 ) invariant. Summing (−1)k s(M3 )s(M4 ) over all 4! = 24 orderings of a fixed unordered 1factorization {M1 , M2 , M3 , M4 }, each unordered pair {i, j} occurs as {M3 , M4 } in exactly 4 orderings
-(2 choices for (M3 , M4 ) times 2 choices for (M1 , M2 )), yielding
-X
-
-k
-
-X
-
-k
-
-(−1) s(M3 )s(M4 ) = (−1) · 4
-
-24 orderings
-
-1≤i<j≤4
-
-4
-h X
-2
-i
-si sj = (−1) · 2
-si − 4 ,
-k
-
-i=1
-
-using s2i = 1 (certified in Lean 4 by OV92.bip 1fac 24ordering identity). Evaluating 2(S 2 − 4)
-on |S| ∈ {4, 2, 0} gives +24 on (4:0), 0 on (3:1), and −8 on (2:2), yielding (13).
-Table 2 gives the complete classification for m ∈ {8, 10, 12}: every bipartite 4-regular graph
-on 2k vertices is the complement in Kk,k of a (k − 4)-regular bipartite graph, so there is a unique
-graph at m = 8 (K4,4 ), a unique graph at m = 10 (K5,5 − 5K2 ), and exactly four graphs at m = 12
-corresponding to the four 2-factors of K6,6 (C12 , 2C6 , C8 ∪ C4 , 3C4 ). Thus:
- K5,5 − 5K2 has D2 = −384 ̸= 0 (with n2:2 = 0), disproving universal bipartite vanishing (Open
-Problem 2 of [5]).
- For K4,4 , unordered 1-factorizations correspond bijectively to reduced order-4 Latin squares
-(24 = 4! × 4/4, cf. Alon–Tarsi [1]): the 6 factorizations of type (4:0) arise from the Z22
-Cayley table while the 18 of type (2:2) arise from Z4 , giving an exact 1:3 balance 3(6) −
-18 = 0 (proved constructively in Lean 4 by OV92.k44 exact 1fac census and vanishing).
-Remarkably, K6,6 − 2C6 exhibits a second exact 1:3 balance (12, 144, 36) =⇒ D2 = 0.
-
-7
-
+• K5,5 − 5K2 has D2 = −384 ̸= 0 (with n2:2 = 0), disproving universal bipartite vanishing (Open
+Problem 2 of [4]).
+• For K4,4 , there are 576 labeled order-4 Latin squares; quotienting by the 4! = 24 permutations
+of the four matching labels yields 576/4! = 24 unordered 1-factorizations, equivalently the
+24 first-row-normalized order-4 Latin squares (ordering the four matchings by the partner
+of vertex 0 ∈ L). By contrast, normalizing both first row and first column leaves 24/3! = 4
+reduced order-4 Latin squares (1 from Z22 and 3 from Z4 ). Permuting the remaining three
+rows produces 1 × 3! = 6 factorizations of type (4:0) from Z22 and 3 × 3! = 18 of type (2:2)
+from Z4 , giving the exact 1:3 balance 3(6) − 18 = 0 (certified constructively in Lean 4 by
+OV92.k44_exact_1fac_census_and_vanishing). At m = 12, K6,6 − 2C6 exhibits a second
+exact 1:3 balance (12, 144, 36) =⇒ D2 = 0.
 
 4
 
 Complete All-(n, k) Determination of Graphs with e(Gc ) = 6
 
-It is a classical result of spectral graph theory that every graph with e(Gc ) ≤ 5 is determined by its
-Laplacian characteristic polynomial Φ1 (L(G), x), whereas at e(Gc ) = 6, Φ1 fails for every n ≥ 7 (via
-explicit Laplacian-cospectral pairs at n ≥ 7 and triples at n ≥ 8; see [9, 6, 4]). In [4, Theorem 4.2],
-we proved self-contained determination for e(Gc ) ≤ 5 across all 1 ≤ k ≤ n, and showed that the
-known e(Gc ) = 6 Laplacian-cospectral pair and triple separate for 2 ≤ k ≤ n, leaving open whether
-every pair with e(Gc ) = 6 separates for all 2 ≤ k ≤ n (Open Problem 3 of [4]). We now prove that
-e(Gc ) = 6 exhibits a sharp spectral-versus-hook phase transition.
+Every graph with e(Gc ) ≤ 5 is determined by its Laplacian characteristic polynomial Φ1 (L(G), x),
+whereas at e(Gc ) = 6, Φ1 fails for every n ≥ 7 (via Laplacian-cospectral pairs at n ≥ 7 and triples at
+n ≥ 8; see [8, 5, 3]). In [3, Theorem 4.2], we proved determination for e(Gc ) ≤ 5 across all 1 ≤ k ≤ n
+and separated the known e(Gc ) = 6 Laplacian-cospectral pair and triple for 2 ≤ k ≤ n, leaving open
+whether every pair with e(Gc ) = 6 separates for all 2 ≤ k ≤ n (Open Problem 3 of [3]).
 Theorem 4.1 (Complete All-(n, k) Determination for e(Gc ) = 6). For every n ≥ 1 and every
 2 ≤ k ≤ n (every higher hook immanant, including the permanental polynomial Φn ), every n-vertex
 simple graph G with e(Gc ) = 6 is uniquely determined among all n-vertex simple graphs by its
 Laplacian hook-immanantal polynomial Φk (L(G), x).
-Proof. First, for every n-vertex graph G and every 1 ≤ k ≤ n, the trace coefficient satis
+Proof. First, for every n-vertex graph G and every 1 ≤ k ≤ n, the trace coefficient satisfies
 
 (n,k)
-(n,k)
-fies c1 (L(G))/ n−1
-= 2e(G), and c2 (L(G))/ n−1
-= 12 (4e(G)2 − M1 (G)) +
-k−1 = tr(L(G))
+c1 (L(G))/ n−1
+= tr(L(G)) = 2e(G). At degree n − 2, the identity permutation contributes
 k−1
 P
-ρ(2) (n, k) e(G), where M1 (G) = v dG (v)2 is the first Zagreb index and ρ(2) (n, k) = 2k−n−1
-n−1 . There′
-′
-′
-fore any graph G with Φk (L(G ), x) = Φk (L(G), x) must satisfy e(G ) = e(G) (hence e(G′c ) = 6)
-and M1 (G′ ) = M1 (G) (equivalently
-M1 (G′c ) = M1 (Gc )).
-
-n
-c
-Since e(G ) = 6 requires 2 ≥ 6, we have n ≥ 4. At n = 4 there is a unique graph (K4 ). For
-n = 5 (6 graphs with e(Gc ) = 6) and n = 6 (21 graphs with e(Gc ) = 6), direct exact integer evaluation
-of Φk (L(G), x) at x ∈ {0, . . . , n} for every 2 ≤ k ≤ n confirms zero collisions (verify ov92.py).
-Assume now n ≥ 7. Deleting isolated vertices from H = Gc maps G bijectively onto one of the
-exactly 68 unlabeled edge-minimal graphs H with 6 edges (spanning vmin (H) ≤ 12 non-isolated
-vertices). Grouping the 68 graphs by M1 (H) yields exactly 213 pairs (H1 , H2 ) sharing (c1 , c2 )
-
-(n,k)
-identically. For each graph H, the normalized coefficients cr (H; n, k) := cr (L(Kn − H))/ n−1
-k−1
-(r ∈ {3, 4, 5}) are exact rational functions in Q(n, k) obtained by summing Mλ (L(Kn − H)) ρλ (n, k)
-over non-trivial cycle types λ of size ≤ r, where ρλ (n, k) is given by the Murnaghan–Nakayama hook
-formula
-
-Q
+P 2
+P
+1 P
 1
-[tk−1 ] 1+t
-(1 + t)n−|λ| c∈λ (tc + (−1)c−1 )
+2
+2
+2
+1≤i<j≤n di dj = 2 (( i di ) −
+i di ) = 2 (4e(G) − M1 (G)) (where M1 (G) =
+v dG (v) is the
+2
+first Zagreb index), while each transposition (i, j) contributes Lij Lji = Aij = Aij weighted by
+2
+ρ(2) (n, k) = 2k−n−1
+n−1 , totaling ρ(2) (n, k) e(G). Since tr(L(G) ) = M1 (G) + 2e(G), we obtain the
+equivalent identities
+(n,k)
 
-ρλ (n, k) =
-.
+c2
+
+(L(G))
+
 n−1
 k−1
 
-Let Q
-Nr (n, k) ∈ Z[n, k] denote the cleared numerator of ∆cr (H1 , H2 ; n, k) over the common denominae
-tor r−1
-d=1 (n−d), and let Nr (n, k) be obtained from Nr by dividing out all factors of (k −1) (valid since
+=
+
+
+1
+4e(G)2 − M1 (G) + ρ(2) (n, k) e(G)
+2
+
+(17)
+
+
+1
+= 4e(G)2 − M1 (G) − 2e(G) + 1 + ρ(2) (n, k) e(G),
+2
+
+which specialize at k = 1 (ρ(2) = −1) to 12 (tr(L)2 − tr(L2 )) = 12 (4e2 − M1 − 2e) (certified in Lean 4 by OV92.c2_laplacian_trL2_identity and checked directly against Φk (L, x) in
+10
+
+
+src/verify_ov92.py). Therefore any graph G′ with Φk (L(G′ ), x) = Φk (L(G), x) must satisfy
+e(G′ ) = e(G) (hence e(G′c ) = 6) and M1 (G′ ) = M1 (G) (equivalently M1 (G′c ) = M1 (Gc )).
+Since e(Gc ) = 6 requires n2 ≥ 6, we have n ≥ 4. At n = 4 there is a unique graph (K4 ). For n = 5
+(6 graphs with e(Gc ) = 6) and n = 6 (21 graphs with e(Gc ) = 6), direct exact integer evaluation of
+Φk (L(G), x) at x ∈ {0, . . . , n} for every 2 ≤ k ≤ n confirms zero collisions (src/verify_ov92.py).
+Assume now n ≥ 7. Deleting isolated vertices from H = Gc maps G bijectively onto one of the
+68 unlabeled edge-minimal graphs H with 6 edges (spanning vmin (H) ≤ 12 non-isolated vertices).
+Grouping the 68 graphs by M1 (H) yields 213 pairs (H1 , H2 ) sharing (c1 , c2 ) identically. For each
+
+(n,k)
+graph H, the normalized coefficients cr (H; n, k) := cr (L(Kn − H))/ n−1
+k−1 (r ∈ {3, 4, 5}) are exact
+rational functions in Q(n, k) obtained by summing Mλ (L(Kn − H)) ρλ (n, k) over non-trivial cycle
+types λ of size ≤ r, where
+ρλ (n, k) =
+
+1
+[tk−1 ] 1+t
+(1 + t)n−|λ|
+
+Q
+
+c∈λ (t
+
+c + (−1)c−1 )
+
+
+n−1
+k−1
+
+.
+
+In src/verify_ov92.py, the single-graph polynomial coefficients of c3 , c4 (degree ≤ 8 in n) and c5
+(degree ≤ 10 in n) are computed by standalone-exact Newton interpolation over 10 and 12 consecutive
+integers respectively (cross-checked directly against brute-force Φk evaluation on an individual graph
+across all 1 ≤ k ≤ 6). Let Nr (n, k) ∈ Z[n, k] denote the cleared numerator of ∆cr (H1 , H2 ; n, k)
+Q
+e
+over the common denominator r−1
+d=1 (n − d), and let Nr (n, k) strip all factors of (k − 1) (valid since
 er , N
 er+1 ) ∈ Z[n]
 k ≥ 2). Auditing all 213 same-M1 pairs via exact integer Sylvester resultants Resk (N
 and exact Rational Root Theorem extraction of all integer roots n ≥ max(vmin (H1 ), vmin (H2 ), 5)
-partitions the 213 pairs exhaustively into three classes (verify ov92.py):
+partitions the 213 pairs exhaustively into three classes (complete per-pair certificates archived in
+data/e6_pair_certificates.json):
 e3 ̸≡ 0, Resk (N
 e3 , N
-e4 ) ̸≡ 0, and no integer pair (n, k)
+e4 ) ̸≡ 0, and no integer pair
 1. 176 pairs resolved by (c3 , c4 ) alone: N
 e3 and N
-e4 . Note that for the four
-with n ≥ max(vmin , 5) and 2 ≤ k ≤ n annihilates both N
+e4 . For the four
+(n, k) with n ≥ max(vmin , 5) and 2 ≤ k ≤ n annihilates both N
 Laplacian-cospectral pairs sharing (k−1) | gcd(N3 , N4 ) (indices (7, 22), (7, 29), (18, 25), (28, 43)),
-∆c3 = −6(k − 1)(k − n)/((n − 2)(n − 1)), so after stripping (k − 1) the sole root is the permanent
-k = n, where ∆c4 evaluates identically to the nonzero constants −18, −6, +6, +10 (certified in
-Lean 4 by OV92.e6 permanent constants).
-2. 36 pairs resolved by (c3 , c4 , c5 ): This includes one finite-hit pair (1, 4) whose sole (c3 , c4 )e4 ̸≡ 0. Among
-collision at (n, k) = (5, 3) has ∆c5 = 23 ̸= 0, plus 35 pairs with ∆c3 ≡ 0 and N
-the latter, the pair (22, 29) (K3 ∪ K1,3 vs. (K3 + e) ∪ P3 ) has N4 = 2(k − 1)(8k 2 − 3kn − 31k +
-n2 + n + 36), whose quadratic discriminant in k is −23n2 + 154n − 191 < 0 for all n ≥ 6 (Lean 4:
-OV92.pair 22 29 disc neg), leaving zero real roots for k ≥ 2; and for all 34 remaining pairs
-(including two pairs with self-conjugate roots n = 2k − 1 and two pairs with isolated cubic
+∆c3 = −6(k − 1)(k − n)/((n − 2)(n − 1)), so after stripping (k − 1) the sole root is
+k = n, where ∆c4 evaluates identically to the nonzero constants −18, −6, +6, +10 (Lean 4:
+OV92.e6_permanent_constants).
+
+2. 36 pairs resolved by (c3 , c4 , c5 ): This includes one finite-hit pair (1, 4) whose sole (c3 , c4 )e4 ̸≡ 0.
+collision at (n, k) = (5, 3) has ∆c5 = 23 =
+̸ 0, plus 35 pairs with ∆c3 ≡ 0 and N
+2
+Among the latter, Pair (22, 29) (K3 ∪ K1,3 vs. (K3 + e) ∪ P3 ) has N4 = 2(k − 1)(8k − 3kn −
+31k + n2 + n + 36), whose k-discriminant is −23n2 + 154n − 191 < 0 for all n ≥ 6 (Lean 4:
+OV92.pair_22_29_disc_neg), leaving zero real roots for k ≥ 2; and for all 34 remaining pairs,
 e4 , N
-e5 ) ̸≡ 0 has no integer
-Diophantine roots (9, 4), (35, 13) and (7, 2), (10, 3) in ∆c4 ), Resk (N
-(n, k) root with n ≥ max(vmin , 5) and 2 ≤ k ≤ n.
-
-8
-
-
+e5 ) ̸≡ 0 has no integer (n, k) root with n ≥ max(vmin , 5) and 2 ≤ k ≤ n.
+Resk (N
 3. The unique (c1 , . . . , c4 )-identical pair (50, 53): H1 = P3 ∪ P5 and H2 = P4 ∪ P4 (vmin = 8)
 satisfy ∆c1 = ∆c2 = ∆c3 = ∆c4 ≡ 0 identically for all (n, k), and
 ∆c5 (H1 , H2 ; n, k) =
@@ -882,55 +1317,63 @@ satisfy ∆c1 = ∆c2 = ∆c3 = ∆c4 ≡ 0 identically for all (n, k), and
 (n − 4)(n − 3)(n − 2)(n − 1)
 
 Q5 (n, k) := 5k 2 −2kn−27k+n2 −n+48.
-(14)
+(18)
 
 For all n ≥ 8 and 3 ≤ k ≤ n, the exact sum-of-squares decomposition
 4 Q5 (n, k) = (2n − 2k − 1)2 + 4(2k − 7)2 − 5 > 0
-holds strictly (if k ≥ 5, 4(2k − 7)2 ≥ 36 > 5; if k = 4, (2n − 9)2 ≥ 49 > 5; if k = 3,
-(2n − 7)2 ≥ 81 > 5; certified unconditionally in Lean 4 by OV92.p3p5 c5 quad pos all),
-forcing ∆c5 ̸= 0. Finally, for k = 2 and every n ≥ 8, write u := x − n so xIn − L(Kn − Hi ) =
-(uI8 + L(Hi )) ⊕ uIn−8 + Jn . Since L(Hi )18 = 0, the matrix determinant lemma gives
+holds strictly: (i) if k ≥ 5, then 4(2k − 7)2 − 5 ≥ 36 − 5 = 31 > 0; (ii) if k = 4, then 4 Q5 (n, 4) =
+(2n − 9)2 + 4 − 5 = (2n − 9)2 − 1 ≥ 72 − 1 = 48 > 0 (Lean 4: OV92.p3p5_c5_k4_positivity);
+(iii) if k = 3, then 4 Q5 (n, 3) = (2n − 7)2 + 4 − 5 = (2n − 7)2 − 1 ≥ 92 − 1 = 80 > 0 (certified
+across all n ≥ 8, 3 ≤ k ≤ n in Lean 4 by OV92.p3p5_c5_quad_pos_all), forcing ∆c5 ̸= 0.
+Finally, for k = 2 and every n ≥ 8, write u := x − n so xIn − L(Kn − Hi ) = (uI8 + L(Hi )) ⊕
+uIn−8 + Jn . Since L(Hi )18 = 0, the matrix determinant lemma gives
 
 
 n
 Φ1 (L(Kn − Hi ), x) = det(uIn + L(Hi )) 1 +
 = x un−9 det uI8 + L(Hi ) .
 u
-Direct expansion of the path-Laplacian determinants det(uI3 + L(P3 )) det(uI5 + L(P5 )) =
-u2 (u + 1)(u + 3)(u4 + 8u3 + 21u2 + 20u + 5) and det(uI4 + L(P4 ))2 = u2 (u + 2)2 (u2 + 4u + 2)2
-2
-yields the exact cancellation det(uI
-P8n+ L(P3 ∪ P5 )) − det(uI8 +cL(P4 ∪ P4 )) = −u , proving (15)
-for all n ≥ 8. Similarly, in Φ2 = v=1 (x − dv ) det((xI − L)[v ]) − Φ1 , the n − 8 twin vertices
-v > 8 contribute −(n − 8)(u + 1)(x − 1)un−8 to ∆Φ2 , while for each active vertex v ∈ [8] the
-matrix determinant lemma on Bv := uI7 + L(Hi )[v c ] yields
+11
+
+
+Direct expansion of det(uI3 +L(P3 )) det(uI5 +L(P5 )) = u2 (u+1)(u+3)(u4 +8u3 +21u2 +20u+5)
+and det(uI4 +L(P4 ))2 = u2 (u+2)2 (u2 +4u+2)2 yields det(uI8 +L(P3 ∪P5 ))−det(uI8 +L(P4 ∪
+P
+P4 )) = −u2 , proving (19) for all n ≥ 8. Similarly, in Φ2 = nv=1 (x − dv ) det((xI − L)[v c ]) − Φ1 ,
+the n − 8 twin vertices v > 8 contribute −(n − 8)(u + 1)(x − 1)un−8 to ∆Φ2 , while for each
+active vertex v ∈ [8] the matrix determinant lemma on Bv := uI7 + L(Hi )[v c ] gives
+
+
+det (xI − L)[v c ] = un−8 det(Bv ) + 1⊤
+7 adj(Bv )17 +
 
 
 n−8
-det (xI − L)[v c ] = un−8 det(Bv ) + 1⊤
-adj(B
-)1
-+
-det(B
-)
-v 7
-v ,
-7
+det(Bv ) ,
 u
-so ∆Φ2 /un−8 is an exact polynomial in (u, n) of degree at most 1 in n. Evaluating this
-affine-in-n polynomial (verified identically at n = 8, 9, 10, 11 in verify ov92.py) establishes
-the exact all-n ≥ 8 closed forms
 
+so ∆Φ2 /un−8 is a polynomial in (u, n) of degree at most 2 in n (since x − 1 = u + n − 1
+multiplies n − 8 in the twin-vertex term). Evaluating this quadratic-in-n polynomial at the
+four distinct values n ∈ {8, 9, 10, 11} (uniquely fixing and overdetermining every polynomial of
+degree ≤ 2 in n; verified in src/verify_ov92.py) establishes the exact all-n ≥ 8 closed forms
 ∆Φ1 (P3 ∪ P5 )c , (P4 ∪ P4 )c ; L, x = −x(x − n)n−7 ,
-(15)
+
+
+(19)
+
 h
 
 ∆Φ2 (P3 ∪ P5 )c , (P4 ∪ P4 )c ; L, x = −(x − n)n−8 (n − 5)x2 − (n2 − 5n + 2)x
+
+
 i
+
 + (n − 4)(n + 3) .
-(16)
+
+(20)
+
 Since n − 5 ≥ 3 > 0 and (n − 4)(n + 3) ≥ 44 > 0 for all n ≥ 8 (Lean 4:
-OV92.p3p5 phi2 nonzero all n), ∆Φ2 is never identically zero.
+OV92.p3p5_phi2_nonzero_all_n), ∆Φ2 never vanishes.
 This exhausts all n ≥ 1 and all 2 ≤ k ≤ n.
 
 5
@@ -938,95 +1381,82 @@ This exhausts all n ≥ 1 and all 2 ≤ k ≤ n.
 Direct-Sum Suspension, Exhaustive n = 9 All-Hook Census, and
 the Unique Self-Conjugate Φ5 -Co-Immanantal Pair
 
-We first record a general generating-function identity for block-diagonal matrices (i.e., disjoint unions
-of graphs) that governs how co-immanantal pairs propagate under isolated-vertex suspension.
-Proposition 5.1 P
-(Multiplicative Direct-Sum and Pascal Suspension Law). For any n × n matrix B,
+We first record a general generating-function identity for block-diagonal matrices governing how
+co-immanantal pairs propagate under isolated-vertex suspension.
+Proposition 5.1 (Multiplicative Direct-Sum and Pascal Suspension Law). For any n × n matrix B,
+P
 define F (B; t) := nj=0 Ej (B) tj . Then:
-(a) For any block-diagonal matrix B1 ⊕
-PB2 , F (B1 ⊕ B2 ; t) = F (B1 ; t) F (B2 ; t), and in terms of
+(a) For any block-diagonal matrix B1 ⊕ B2 , F (B1 ⊕ B2 ; t) = F (B1 ; t) F (B2 ; t), and in terms of
+P
 hook immanants, F (B; t) = (1 + t) nk=1 Φk (B) tk−1 .
 (b) For any m-vertex graph H, M ∈ {L, A, Q}, and r ≥ 1 isolated vertices (n = m + r),
 Φk (rK1 ∪ H; M, x) = x
 
 r
 
-
-r−1 
-X
 r−1
+X
 i=0
 
-i
+!
 
 
+r−1
 Ek−1−i xIm − M (H)
-
-9
+i
 
 (1 ≤ k ≤ m + r),
 
-(17)
-
+(21)
 
 with the convention Ej = 0 for j < 0 or j > m. In particular, for r = 1:
 
 
 Φk (K1 ∪ H; M, x) = x Ek−1 xIm − M (H) = x Φk−1 (H; M, x) + Φk (H; M, x) .
 
-(18)
+(22)
 
 Proof. (a) Every subset S ⊆ V1 ⊔ V2 splits uniquely as S = S1 ⊔ S2 , with per((B1 ⊕
-c
-c
-c
-B2 )[S]) = per(BP
-1 [S1 ]) per(B2 [S2 ]) and det((B1 ⊕ B2 )[S ]) = det(B1 [S1 ]) det(B2 [S2 ]), giving
-E (B1 )Eb (B2 ), i.e., F (B1 ⊕ B2 ; t) = F (B1 ; t)F (B2 ; t). The identity
+B2 )[S]) = per(B1 [S1 ]) per(B2 [S2 ]) and det((B1 ⊕ B2 )[S c ]) = det(B1 [S1c ]) det(B2 [S2c ]), giving
+P
 Ej (B1 ⊕ B2 ) =
-Pna+b=j a k−1
-F (B; t) = (1 + t) k=1 Φk (B)t
-is the generating-function form
-Since
-P of Ej = Φj + Φj+1 . (b) k−1
+a+b=j Ea (B1 )Eb (B2 ), i.e., F (B1 ⊕ B2 ; t) = F (B1 ; t)F (B2 ; t). The identity
+Pn
+F (B; t) = (1 + t) k=1 Φk (B)tk−1 is the generating-function form of Ej = Φj + Φj+1 . (b) Since
+P
+k−1 =
 xIr − M (rK1 ) = xIr has F (xIr ; t) = xr (1 + t)r , part (a) gives m+r
-Φ
-(rK
-∪
-H;
-M,
-x)
-t
-=
-1
-k
-k=1
-r
-r−1
-k−1
-F (xIr ⊕ (xIm − M (H)); t)/(1 + t) = x (1 + t) F (xIm − M (H); t), whose coefficient of t
-is
-(17).
-To attack Open Problem 1 of [4], we implemented a standalone multi-threaded C++20 exhaustive generator and evaluator (src/census n9 hooks.cpp) that generates all 274,668 unlabeled 9-vertex graphs (matching OEIS A000088 exactly in 0.28 s on OVH Limburgo) and computes all nine P
-Laplacian hook immanants Φ1 , . . . , Φ9 (L, x) via the O(n3 ) Jacobi inversion trick
-(Ej = det(A) |S|=j per(A[S]) det(A−1 [S]) for j ≤ 4, direct 4 × 4 minors for j ≥ 5, with the
-exact Merris checksum Φ9 = E9 verified on all 274,668 graphs!) at two independent prime
-moduli (p1 = 109 + 7, x = 17; p2 = 109 + 9, x = 29). Every candidate colliding bucket for
-k ∈ {2, 5, 9} was then audited 100% exactly over Z[x] by a separate 128-bit Bareiss/Ryser auditor
-(src/audit n9 exact.cpp) across all 10 integer interpolation points x ∈ {0, . . . , 9}, confirming zero
-false positives.
+k=1 Φk (rK1 ∪ H; M, x) t
+F (xIr ⊕ (xIm − M (H)); t)/(1 + t) = xr (1 + t)r−1 F (xIm − M (H); t), whose coefficient of tk−1 is
+(21).
+
+12
+
+
+To investigate Open Problem 1 of [3], we implemented standalone multi-threaded C++20
+exhaustive generators and auditors (src/census_n9_hooks.cpp, src/audit_n9_exact.cpp) that
+generate all 274,668 unlabeled 9-vertex graphs (matching OEIS A000088), evaluate all nine Laplacian
+hook immanants Φ1 , . . . , Φ9 (L, x) via O(n3 ) Jacobi inversion (with an explicit direct-minor fallback
+whenever det(xI − L) ≡ 0 (mod P ), encountering 0 singular fallbacks, and verifying the exact Merris
+checksum Φ9 = E9 with 0 failures across all 274,668 graphs) at two independent prime moduli
+(p1 = 109 + 7, x = 17; p2 = 109 + 9, x = 29), dynamically discover every colliding bucket across
+all k = 1, . . . , 9 with zero hardcoded graph codes, and audit every colliding bucket for 2 ≤ k ≤ 9
+100% exactly over Z[x] via 128-bit Bareiss/Ryser arithmetic at all 10 integer points x ∈ {0, . . . , 9}
+(archiving the complete raw output in data/n9_census_audit.json).
 Theorem 5.2 (Exhaustive n = 9 All-Hook Census and Unique Self-Conjugate Φ5 -Pair). Across all
 274,668 unlabeled graphs on n = 9 vertices, the exact Z[x] collision counts of Φk (L(G), x) (1 ≤ k ≤ 9)
 are given in Table 3. In particular:
-(a) Every 9-vertex graph is uniquely determined by Φk (L(G), x) for each k ∈ {3, 4, 6, 7, 8}. Combined with [4, Theorem 5.1], nmin (k) ≥ 10 for every k ∈ {3, 4, 6, 7, 8}.
+(a) Every 9-vertex graph is uniquely determined by Φk (L(G), x) for each k ∈ {3, 4, 6, 7, 8}. Combined with the exhaustive n ≤ 8 census of [3, Theorem 5.1], this establishes nmin (k) ≥ 10 for
+every k ∈ {3, 4, 6, 7, 8}.
 (b) For k = 2, there are exactly 502 co-immanantal pairs (1,004 graphs, max bucket size 2), all 502
 of which are also Φ1 -cospectral: 376 pairs consist of two connected graphs, and the remaining
 126 pairs are precisely the 1-vertex suspensions (K1 ∪ Ga , K1 ∪ Gb ) of the 126 Φ2 -co-immanantal
-(and Φ1 -cospectral) pairs at n = 8 from [4].
+(and Φ1 -cospectral) pairs at n = 8 from [3].
 (c) At the self-conjugate hook k = 5 (n = 2k − 1 = 9), there is a unique non-isomorphic
-co-immanantal pair (G1 , G2 ) = (K1 ∪ H1 , K1 ∪ H2 ), establishing nmin (5) = 9. Here H1 and
-H2 are asymmetric (| Aut(H1 )| = | Aut(H2 )| = 1), non-isomorphic 8-vertex, 15-edge graphs
-with degree sequence (2, 3, 3, 4, 4, 4, 5, 5), sharing 12 edges
+co-immanantal pair (G1 , G2 ) = (K1 ∪ H1 , K1 ∪ H2 ) (dynamically discovered canonical codes
+65,726,325,380 and 66,800,061,188). Combined with [3, Theorem 5.1] (n ≤ 8), this establishes
+nmin (5) = 9. Here H1 and H2 are asymmetric (| Aut(H1 )| = | Aut(H2 )| = 1), non-isomorphic
+8-vertex, 15-edge graphs with degree sequence (2, 3, 3, 4, 4, 4, 5, 5), sharing 12 edges
 Eshared = {01, 16, 23, 26, 35, 37, 45, 46, 47, 56, 57, 67}
 and differing by a single alternating 6-cycle rotation (0, 3, 1, 7, 2, 4):
 E(H1 ) \ Eshared = {03, 17, 24},
@@ -1036,22 +1466,30 @@ E(H2 ) \ Eshared = {04, 13, 27}.
 Moreover, (K1 ∪ H1 , K1 ∪ H2 ) is simultaneously Φ5 -co-immanantal on both L(G) and A(G),
 Φ1 -cospectral on L(G), and Φ9 -co-permanental on Q(G):
 Φ5 (L(Gi ), x) = 2x 35x8 − 1050x7 + 13650x6 − 100310x5 + 454955x4
-
 − 1300990x3 + 2283510x2 − 2239734x + 934171 ,
 
+
 Φ5 (A(Gi ), x) = 2x 35x8 − 70x5 − 300x4 − 80x2 − 56x + 26 .
-The appearance of the unique n = 9 intermediate-hook collision precisely at k = 5 (n = 2k − 1) is
-structurally explained by the self-conjugate
-even-cycle vanishing band identified in [4] (ρ(2) = ρ(4) =
+
+
+Non-isomorphism (0 of 24 degree-preserving bijections), | Aut(H1 )| = | Aut(H2 )| = 1, and
+direct 8 × 8 matrix evaluations E4 (−L(Hi )) = 1,868,342, E4 (−A(Hi )) = 52, and det(I8 −
+L(Hi )) = −848 (via 70-term 4 × 4 generalized Laplace expansion) are certified directly from
+the explicit adjacency lists in Lean 4 (OV 92 .h 1_ h2 _m at ri x_ de gr ee _a nd _n on is o , OV
+92 .h 1_ h2 _d ir ec t_ E4 _l ap la ci an _e q , OV 92 .h 1_ h2 _d ir ec t_ E4 _a dj ac en cy _e q ,
+OV 92 .h 1_ h2 _d ir ec t_ de t8 _l ap la ci an _e q ), while full 9-point Z[x] polynomial equality
+across x ∈ {0, . . . , 8} is verified in sr c/ ve ri fy _o v9 2. py .
+Remark 5.3 (Role of Self-Conjugate Parity Symmetry). For the self-conjugate hook k = 5
+(n = 2k − 1 = 9), the hook character χ(5,14 ) vanishes on every odd permutation in S9 (in particular
 P
-· · · = 0): on 8 vertices, E4 (B) = |S|=4 per(B[S]) det(B[S c ]) is symmetric under per ↔ det, and by
-(18), ∆Φ5 (K1 ∪ Hi ; M, x) = x ∆E4 (M (Hi )). Furthermore, inspecting rows j = 3, 4, 5 of Table 4 on
-A(G) immediately unlocks an n = 11 self-conjugate adjacency pair:
-10
+ρ(2r) = 0 for all even-length cycles; cf. [3]), and on 8 vertices E4 (B) = |S|=4 per(B[S]) det(B[S c ]) is
+invariant under swapping per ↔ det. This symmetry restricts ∆Φ5 (K1 ∪ Hi ; M, x) = x ∆E4 (M (Hi ))
+13
 
 
-Table 3: Complete exhaustive n = 9 all-hook census on L(G) (274,668 unlabeled graphs). Buckets
-for k ∈ {2, 5, 9} are 100% audited over Z[x] with 0 false positives.
+Table 3: Complete exhaustive n = 9 all-hook census on L(G) (274,668 unlabeled graphs; archived
+in data/n9_census_audit.json). All buckets for 2 ≤ k ≤ 9 are dynamically discovered and 100%
+audited over Z[x] with 0 false positives.
 k
 1
 2
@@ -1070,8 +1508,7 @@ Partition λ
 (2, 17 )
 (3, 16 )
 (4, 15 )
-4
-(5, 1 ) (self-conj.)
+(5, 14 ) (self-conj.)
 (6, 13 )
 (7, 12 )
 (8, 1)
@@ -1123,7 +1560,7 @@ Unique pair (K1 ∪ H1 , K1 ∪ H2 )
 Unique determination
 Unique determination
 Unique determination
-3 (112 both-connected buckets)
+3 (112 both-connected; 17 with iso. v.; 98 Φ1 -cospec.)
 
 Table 4: Exact Z[x] differences ∆Ej (xI8 − M (H1 , H2 )) (0 ≤ j ≤ 8) for the 8-vertex core (H1 , H2 ) of
 the unique n = 9 Φ5 -co-immanantal pair.
@@ -1175,14 +1612,22 @@ j
 −2(x − 10)(x − 2)
 0
 
-Corollary 5.3 (n = 11, k = 6 Adjacency Self-Conjugate Suspension Pair). Because
-∆E3 (A(H1 , H2 )) = −2x, ∆E4 (A(H1 , H2 )) = 0, and ∆E5 (A(H1 , H2 )) = +2x, Proposition 5.1(b) at
-r = 3 gives
-
+strictly to even-permutation terms, narrowing the space of distinguishing invariants relative to nonself-conjugate intermediate hooks k ∈ {3, 4, 6, 7, 8}. We emphasize that odd-permutation vanishing
+alone does not force ∆E4 (M (H1 )) = ∆E4 (M (H2 )); rather, the exact equalities ∆E4 (L(H1 , H2 )) = 0
+and ∆E4 (A(H1 , H2 )) = 0 are proved by full 9-point Z[x] matrix evaluation in src/verify_ov92.py
+(with direct 8 × 8 matrix point evaluations at x ∈ {0, 1} and non-isomorphism certified in Lean 4).
+Inspecting rows j = 3, 4, 5 of Table 4 on A(G) immediately yields an n = 11 self-conjugate
+adjacency pair:
+Corollary 5.4 (n = 11, k = 6 Adjacency Self-Conjugate Suspension Pair). Since ∆E3 (A(H1 , H2 )) =
+−2x, ∆E4 (A(H1 , H2 )) = 0, and ∆E5 (A(H1 , H2 )) = +2x, applying Proposition 5.1(b) with r = 3
+yields
 ∆Φ6 (3K1 ∪ H1 , 3K1 ∪ H2 ; A, x) = x3 ∆E3 (A) + 2 ∆E4 (A) + ∆E5 (A) = x3 (−2x + 0 + 2x) = 0.
+
+
 Hence (3K1 ∪ H1 , 3K1 ∪ H2 ) is a non-isomorphic pair of 11-vertex graphs co-immanantal at the
-self-conjugate hook Φ6 (A, x) (certified in Lean 4 by OV92.unique n9 and n11 vanishing and directly
-over Z[x] in verify ov92.py).
+self-conjugate hook Φ6 (A, x) (the triple-suspension algebra is certified for all x ∈ Z in Lean 4 by
+OV 92 .s us pe nd 3_ ph i6 _p as ca l and OV 92 .u ni qu e_ n9 _a nd _n 11 _v an is hi ng , and full Z[x]
+evaluation is verified over x ∈ {0, . . . , 11} in sr c/ ve ri fy _o v9 2. py ).
 
 6
 
@@ -1191,73 +1636,85 @@ Formal Verification, Reproducibility, and Honest Scope
 All computational and formal claims are backed by three independent, reproducible artifact layers
 included in the deposit:
 1. Zero-Import Constructive Lean 4.36.0 (lean/OV92DoobLinearityE6AndN9Hooks.lean):
-Compiles with lean -DwarningAsError=true with zero imports, 0 sorry, and 0
-Classical.choice across all 31 audited theorems (data/lean axioms audit.txt), covering
-the 5-variable polynomial reflection engine (11 soundness theorems), the (2, 2) Cartesianproduct 4 × 4 block Möbius identity −2(c1 − c2 )4 , the D = 4 Doob(256) quartic expansion,
-D = 4 affine shift linearity and exact Laplacian x3 -cancellation with q9 (x), the universal 24ordering 1-factorization parity identity, the constructive 24-factorization census of K4,4 proving
-D2 (K4,4 ) = 0, the exact SOS positivity Q5 (n, k) > 0 (∀n ≥ 8, 3 ≤ k ≤ n), non-vanishing of
-∆Φ2 ((P3 ∪ P5 )c , (P4 ∪ P4 )c ) (∀n ≥ 8), the negative discriminant of Pair (22, 29), the permanent
-constants (−18, −6, +6, +10), and the 1- and 3-vertex Pascal suspension identities certifying
-both (K1 ∪ H1 , K1 ∪ H2 ) at n = 9 and (3K1 ∪ H1 , 3K1 ∪ H2 ) at n = 11.
-
-11
+Compiles with lean -DwarningAsError=true with zero imports, 0 sorry, 0 native_decide,
+14
 
 
-2. Pure-Stdlib Zero-Float Python Suite (src/verify ov92.py, tests/test ov92.py):
-Passes AST self-audit AST=(0,0,0) (zero float literals, zero float() calls, zero / divisions), runs end-to-end under pytest -B -p no:cacheprovider -W error matching
-data/ov92 results.json (SHA-256 prefix 9984e751f356c589), and independently verifies
-Theorems 2.2–5.2 and Corollary 5.3 from first principles using exact integer arithmetic, Sylvester
-resultants, and Rational Root Theorem extraction.
-3. Standalone C++20 Exhaustive n = 9 Census and Exact Z[x] Auditor
-(src/census n9 hooks.cpp, src/audit n9 exact.cpp): Generates all 274,668 unlabeled 9vertex graphs, evaluates all nine hooks via O(n3 ) Jacobi inversion with the exact Merris
-Φ9 = E9 checksum, and audits all 502 (k = 2), 1 (k = 5), and 131 (k = 9) buckets over Z[x]
-via 128-bit Bareiss/Ryser arithmetic with 0 false positives.
-Remark 6.1 (Honest Scope). The Lean 4 module formally certifies the algebraic, combinatorial, and
-Diophantine theorem cores listed above, rather than formalizing general association-scheme graph
-theory, the 274,668-graph C++20 enumeration, or the 213-pair Sylvester resultant loop (which are
-verified directly by exact integer arithmetic in src/verify ov92.py and src/audit n9 exact.cpp).
-Likewise, the m = 12 and m = 14 1-factorization tallies are enumerated from first principles in
-src/verify ov92.py, while Lean 4 verifies the K4,4 enumeration constructively and checks the
-parity formula on the recorded tallies.
+and 0 Classical.choice across all 41 audited theorems (data/lean_axioms_audit.txt),
+covering: (A) the 5-variable polynomial reflection engine (11 soundness theorems); (B) the
+16-term (2, 2) Cartesian-product block Möbius identity −2(c1 − c2 )4 , the 64-term K4 SRG
+Möbius identity −24b1 (b1 − b2 )3 , the D = 4 and D = 5 Doob quartic expansions and affine-shift
+linearity, exact D = 4 (q9 ) and D = 5 (q13 , both m = 1 and m = 2) Laplacian x3 -cancellations,
+and leading-coefficient/multiplicity accounting (10 theorems); (C) the universal 24-ordering
+1-factorization parity identity, constructive 24-factorization enumeration of K4,4 , and the
+m ∈ {8, 10, 12, 14} census formula checks (3 theorems); (D) the exact Laplacian c2 / dim and
+tr(L2 ) = M1 + 2e identity, the SOS decomposition, explicit k = 4 bound (2n − 9)2 + 4 − 5 =
+(2n − 9)2 − 1 ≥ 48, strict positivity Q5 (n, k) > 0 (∀n ≥ 8, 3 ≤ k ≤ n), non-vanishing of
+∆Φ2 ((P3 ∪ P5 )c , (P4 ∪ P4 )c ) (∀n ≥ 8), Pair (22, 29) negative discriminant, permanent constants
+(−18, −6, +6, +10), and pair accounting (9 theorems); (E) the 1- and 3-vertex Pascal suspension
+identities, direct 8 × 8 matrix proofs of non-isomorphism, | Aut(H1 )| = | Aut(H2 )| = 1,
+E4 (−L(Hi )) = 1,868,342, E4 (−A(Hi )) = 52, and det(I8 − L(Hi )) = −848, symbolic n = 9 and
+n = 11 suspension vanishing for all x ∈ Z, and census dimension accounting (8 theorems).
+2. Pure-Stdlib Zero-Float Python Suite (src/verify_ov92.py, tests/test_ov92.py):
+Passes AST self-audit AST=(0,0,0) (zero float literals, zero float() calls, zero / divisions),
+runs side-effect-free under python3 -B -m pytest -p no:cacheprovider -W error, independently verifies Theorems 2.4–5.2 and Corollary 5.4 (including both D = 4 and D = 5 direct
+m = 1, 2 convolutions, standalone-exact 10-point/12-point (c3 , c4 , c5 ) interpolation, per-pair
+certificates for all 213 same-M1 pairs in data/e6_pair_certificates.json, and independent
+unpacking of the C++20 canonical codes in data/n9_census_audit.json).
+3. Standalone C++20 Exhaustive n = 9 Census and Dynamic Exact Z[x] Auditor
+(src/census_n9_hooks.cpp, src/audit_n9_exact.cpp): Compiles warning-free under -Wall
+-Wextra -Werror -O3 -std=c++20, generates all 274,668 unlabeled 9-vertex graphs, evaluates
+all nine hooks with an explicit singularity fallback and Merris Φ9 = E9 checksum (0 failures),
+dynamically discovers every colliding bucket without hardcoded codes, audits all 502 (k = 2),
+1 (k = 5), and 131 (k = 9) buckets over Z[x] via 128-bit Bareiss/Ryser arithmetic (0 false
+positives), and archives the full summary in data/n9_census_audit.json (indexed together
+with all SHA-256 digests in data/verification_report.json).
+Remark 6.1 (Honest Scope). The Lean 4 module formally certifies the algebraic, combinatorial, Diophantine, and explicit 8 × 8 matrix cores enumerated above; it does not formalize general associationscheme graph theory (proved analytically in Section 2), the 274,668-graph C++20 enumeration
+(audited over Z[x] in src/audit_n9_exact.cpp and archived in data/n9_census_audit.json), the
+213-pair Sylvester resultant loop (verified in exact integer arithmetic in src/verify_ov92.py and
+archived per pair in data/e6_pair_certificates.json), or the m ∈ {10, 12, 14} 1-factorization
+enumerations (computed from first principles in src/verify_ov92.py). Additionally, the lower
+bounds nmin (5) = 9 and nmin (k) ≥ 10 (k ∈ {3, 4, 6, 7, 8}) combine our exhaustive n = 9 census with
+the exhaustive n ≤ 8 census of [3].
 
 7
 
 Open Problems for the Distributed Frontier
 
-Open Problem 7.1 (Exact Smallest Order nmin (3) and Connected n = 10 Self-Conjugate Pairs).
-Theorem 5.2 proves nmin (5) = 9 and nmin (k) ≥ 10 for k ∈ {3, 4, 6, 7, 8}, while K1 ∪ H1 vs. K1 ∪ H2
-is disconnected. Does there exist a connected Φk (L, x)-co-immanantal pair for any 3 ≤ k ≤ n − 1 at
-n = 10 (12,005,168 graphs), and what is the exact value of nmin (3)?
-Open Problem 7.2 (Higher-Hook Doob Interaction at Φ6 and Φ7 ). Theorem 2.2 proves that
+Open Problem 7.1 (Exact Smallest Order nmin (3) and Connected n = 10 Pairs). Theorem 5.2
+proves nmin (5) = 9 and nmin (k) ≥ 10 for k ∈ {3, 4, 6, 7, 8}, while K1 ∪ H1 vs. K1 ∪ H2 is disconnected.
+Does there exist a connected Φk (L, x)-co-immanantal pair for any 3 ≤ k ≤ n−1 at n = 10 (12,005,168
+graphs), and what is the exact value of nmin (3)?
+Open Problem 7.2 (Higher-Hook Doob Interaction at Φ6 and Φ7 ). Theorem 2.4 proves that
 ∆T4 (D(m, n′ ) − H(D, 4)) is strictly linear in the number m of Shrikhande factors at Φ5 . Does a nontrivial quadratic interaction ∆2 T5 or ∆2 T6 emerge at Φ6 or Φ7 on Doob2 (256)−2 Doob1 (256)+H(4, 4),
-or does linearity persist until m-factor cross-cycles first couple at k = 7?
+or does linearity persist until cross-factor cycles couple?
+15
+
+
 Open Problem 7.3 (Complete e(Gc ) = 7 Threshold and Asymmetric Bipartite D2 Divisibility).
 Does Theorem 4.1 extend to e(Gc ) = 7 for all 3 ≤ k ≤ n−1, or does the first higher-hook complementsparse co-immanantal pair appear at e(Gc ) = 7? Independently, every symmetric bipartite 4-regular
 graph in Table 2 satisfies 128 | D2 (H); does there exist an asymmetric bipartite 4-regular graph on
 m ≥ 14 vertices with D2 (H) ̸≡ 0 (mod 128) (testing the sharpness of 8 | D2 (H) in Theorem 3.1)?
 
 References
-[1] N. Alon and M. Tarsi, Colorings and orientations of graphs, Combinatorica 12 (1992), 125–134.
-[2] A. E. Brouwer, A. M. Cohen, and A. Neumaier, Distance-Regular Graphs, Ergebnisse der
-Mathematik und ihrer Grenzgebiete (3), Vol. 18, Springer-Verlag, Berlin, 1989.
-[3] M. Doob, On characterizing certain graphs with four eigenvalues by their spectra, Linear Algebra
-Appl. 3 (1970), 461–482.
-[4] L. Eriksson, Bose–Mesner Hook-Immanant Blindness, the Exact −24 ∆N (K4 )(x − µ) Separation
-Law for Strongly Regular Graphs, Unconditional Self-Conjugate Determination, and the Sharp
-n ≤ 8 Co-Immanantal Hierarchy, AI Research Repository ARR-2026-6KEQVHJ0DK9H3832 (2026).
-[5] L. Eriksson, Universal Derivative Collapse of Higher Hook Immanants on Symmetric Association Schemes, the Two-Integer Separation Law for Strongly Regular Graphs, Critical
-12
+[1] A. E. Brouwer, A. M. Cohen, and A. Neumaier. Distance-Regular Graphs, volume 18 of Ergebnisse
+der Mathematik und ihrer Grenzgebiete (3). Springer-Verlag, Berlin, 1989.
+[2] M. Doob. On characterizing certain graphs with four eigenvalues by their spectra. Linear Algebra
+and its Applications, 3(4):461–482, 1970.
+[3] L. Eriksson. Bose–Mesner hook-immanant blindness, the exact −24 ∆N (K4 )(x − µ) separation
+law for strongly regular graphs, unconditional self-conjugate determination, and the sharp
+n ≤ 8 co-immanantal hierarchy. AI Research Repository ARR-2026-6KEQVHJ0DK9H3832, https:
+//airr.science/papers/ARR-2026-6KEQVHJ0DK9H3832/, 2026.
+[4] L. Eriksson. Universal derivative collapse of higher hook immanants on symmetric association
+schemes, the two-integer separation law for strongly regular graphs, critical 4-regular 2-factor obstructions, and exact Φ6 /Φ7 resolutions. AI Research Repository ARR-2026-10P0H93CS38VEVKG,
+https://airr.science/papers/ARR-2026-10P0H93CS38VEVKG/, 2026.
+[5] X. Li and W. Wang. On the Laplacian spectral determination of graphs with few missing edges.
+Preprint, 2026.
+[6] D. E. Littlewood. The Theory of Group Characters and Matrix Representations of Groups.
+Oxford University Press, Oxford, 1940.
+[7] R. Merris and W. Watkins. Inequalities and identities for generalized matrix functions. Linear
+Algebra and its Applications, 64:223–242, 1985.
+[8] E. R. van Dam and W. H. Haemers. Which graphs are determined by their spectrum? Linear
+Algebra and its Applications, 373:241–272, 2003.
 
-
-4-Regular 2-Factor Obstructions, and Exact Φ6 /Φ7 Resolutions, AI Research Repository
-ARR-2026-10P0H93CS38VEVKG (2026).
-[6] X. Li and W. Wang, On the Laplacian spectral determination of graphs with few missing edges,
-preprint (2026).
-[7] D. E. Littlewood, The Theory of Group Characters and Matrix Representations of Groups, Oxford
-University Press, 1940.
-[8] R. Merris and W. Watkins, Inequalities and identities for generalized matrix functions, Linear
-Algebra Appl. 64 (1985), 223–242.
-[9] E. R. van Dam and W. H. Haemers, Which graphs are determined by their spectrum?, Linear
-Algebra Appl. 373 (2003), 241–272.
-
-13
+16

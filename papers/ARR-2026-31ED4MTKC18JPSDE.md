@@ -1,17 +1,17 @@
 # Elementary Dyadic Norm-Boost, Quantitative Finite-Time Spectral Gap Stability, and Sharp Counterexamples for the Dense-Family Transfer-Operator Clustering Criterion
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/](https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/ARR-2026-31ED4MTKC18JPSDE-v3.pdf](https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/ARR-2026-31ED4MTKC18JPSDE-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-31ED4MTKC18JPSDE` (`v3`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics, Operator Theory, Functional Analysis, Formalized Mathematics
 - **Keywords:** transfer operator, spectral gap, exponential clustering, dyadic Cauchy-Schwarz inequality, local spectral radius, non-normal similarity distortion, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 6.60/10 (6★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202631ed4mtkc18jpsde.v3](https://n2t.net/ark:/77985/a1arr202631ed4mtkc18jpsde.v3)
+- **DataCite DOI:** [10.5281/zenodo.24652408](https://doi.org/10.5281/zenodo.24652408) · **ARK:** [ark:/77985/a1arr202631ed4mtkc18jpsde.v3](https://n2t.net/ark:/77985/a1arr202631ed4mtkc18jpsde.v3)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Elementary Dyadic Norm-Boost, Quantitative Finite-Time Spectral Gap Stability, and Sharp Counterexamples for the Dense-Family Transfer-Operator Clustering Criterion. AIRR.SCIENCE, ARR-2026-31ED4MTKC18JPSDE (v3). https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/
+> Lluis Eriksson (2026). Elementary Dyadic Norm-Boost, Quantitative Finite-Time Spectral Gap Stability, and Sharp Counterexamples for the Dense-Family Transfer-Operator Clustering Criterion. AIRR.SCIENCE, ARR-2026-31ED4MTKC18JPSDE (v3). https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/ https://doi.org/10.5281/zenodo.24652408
 
 ```bibtex
 @article{arr_2026_31ed4mtkc18jpsde,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-31ED4MTKC18JPSDE (v3)},
   url     = {https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/},
+  doi     = {10.5281/zenodo.24652408},
 }
 ```
 

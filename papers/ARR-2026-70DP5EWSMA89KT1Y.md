@@ -1,7 +1,7 @@
 # Integral Smith Normal Forms of Levi Laplacians and Diameter-4 Distance Matrices of Affine Planes and Asymmetric 2-Designs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-70DP5EWSMA89KT1Y/](https://airr.science/papers/ARR-2026-70DP5EWSMA89KT1Y/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-70DP5EWSMA89KT1Y/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-70DP5EWSMA89KT1Y/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-70DP5EWSMA89KT1Y/ARR-2026-70DP5EWSMA89KT1Y-v1.pdf](https://airr.science/papers/ARR-2026-70DP5EWSMA89KT1Y/ARR-2026-70DP5EWSMA89KT1Y-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-70DP5EWSMA89KT1Y` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

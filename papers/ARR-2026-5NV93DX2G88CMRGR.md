@@ -1,7 +1,7 @@
 # Exact Finite-N Borodin-Okounkov Discrete Bessel Enclosures, Winding-Sector SU(N)-U(N) Splitting, and Constructive Non-Asymptotic Bounds for the Gross-Witten-Wadia Third-Order Phase Transition in 2D Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/](https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/ARR-2026-5NV93DX2G88CMRGR-v1.pdf](https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/ARR-2026-5NV93DX2G88CMRGR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5NV93DX2G88CMRGR` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

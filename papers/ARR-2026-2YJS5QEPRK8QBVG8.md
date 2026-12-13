@@ -1,7 +1,7 @@
 # Certified Q4-Level Flag-Algebra Bound for the Alon-Krech-Szabo Conjecture: c(Q_3) > 1699/10000 > 1/6 (pi_e(Q_3) < 5/6) via Two-Tier Pigeonhole Reduction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2YJS5QEPRK8QBVG8/](https://airr.science/papers/ARR-2026-2YJS5QEPRK8QBVG8/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2YJS5QEPRK8QBVG8/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2YJS5QEPRK8QBVG8/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2YJS5QEPRK8QBVG8/ARR-2026-2YJS5QEPRK8QBVG8-v1.pdf](https://airr.science/papers/ARR-2026-2YJS5QEPRK8QBVG8/ARR-2026-2YJS5QEPRK8QBVG8-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2YJS5QEPRK8QBVG8` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory, Mathematics

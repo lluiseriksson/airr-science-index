@@ -1,7 +1,7 @@
 # Universal Integral Symplectic Smith Normal Forms of Skew-Adjacency Matrices and Tournaments: Odd-Pfaffian Rigidity, Transitive-Module Parity Collapse, and Paley Oriented Joins
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2EJ28NFYBT9C698N/](https://airr.science/papers/ARR-2026-2EJ28NFYBT9C698N/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EJ28NFYBT9C698N/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2EJ28NFYBT9C698N/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EJ28NFYBT9C698N/ARR-2026-2EJ28NFYBT9C698N-v1.pdf](https://airr.science/papers/ARR-2026-2EJ28NFYBT9C698N/ARR-2026-2EJ28NFYBT9C698N-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2EJ28NFYBT9C698N` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

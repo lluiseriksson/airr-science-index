@@ -1,17 +1,17 @@
 # Concave Hoeffding-Bennett Cumulants, Minorized TV-Chi^2 Mixing Envelopes, and Two-Moment Stieltjes Hitting and Survival Bounds for Markov Chains
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/](https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/ARR-2026-6JPYZJA1YW8FWVCF-v1.pdf](https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/ARR-2026-6JPYZJA1YW8FWVCF-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6JPYZJA1YW8FWVCF` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Probability theory, Mathematical analysis
 - **Keywords:** Freedman inequality, Hoeffding-Bennett cumulant, Doeblin minorization, Markov chain mixing, hitting times, Kemeny constant, Stieltjes moment bounds, quasi-stationary survival
 - **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266jpyzja1yw8fwvcf.v1](https://n2t.net/ark:/77985/a1arr20266jpyzja1yw8fwvcf.v1)
+- **DataCite DOI:** [10.5281/zenodo.24670979](https://doi.org/10.5281/zenodo.24670979) · **ARK:** [ark:/77985/a1arr20266jpyzja1yw8fwvcf.v1](https://n2t.net/ark:/77985/a1arr20266jpyzja1yw8fwvcf.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Concave Hoeffding-Bennett Cumulants, Minorized TV-Chi^2 Mixing Envelopes, and Two-Moment Stieltjes Hitting and Survival Bounds for Markov Chains. AIRR.SCIENCE, ARR-2026-6JPYZJA1YW8FWVCF (v1). https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/
+> Lluis Eriksson (2026). Concave Hoeffding-Bennett Cumulants, Minorized TV-Chi^2 Mixing Envelopes, and Two-Moment Stieltjes Hitting and Survival Bounds for Markov Chains. AIRR.SCIENCE, ARR-2026-6JPYZJA1YW8FWVCF (v1). https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/ https://doi.org/10.5281/zenodo.24670979
 
 ```bibtex
 @article{arr_2026_6jpyzja1yw8fwvcf,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6JPYZJA1YW8FWVCF (v1)},
   url     = {https://airr.science/papers/ARR-2026-6JPYZJA1YW8FWVCF/},
+  doi     = {10.5281/zenodo.24670979},
 }
 ```
 

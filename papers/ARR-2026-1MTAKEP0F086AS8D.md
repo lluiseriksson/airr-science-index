@@ -1,17 +1,17 @@
 # Universal Cut-and-Choose Envy-Freeness, Arbitrary-n Contiguous Partition Telescoping, Lipschitz Grid-Snapping eps-Envy-Free Preservation, and Approximate Proportionality in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/](https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/ARR-2026-1MTAKEP0F086AS8D-v2.pdf](https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/ARR-2026-1MTAKEP0F086AS8D-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-1MTAKEP0F086AS8D` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Computer and information sciences
 - **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261mtakep0f086as8d.v2](https://n2t.net/ark:/77985/a1arr20261mtakep0f086as8d.v2)
+- **DataCite DOI:** [10.5281/zenodo.24651619](https://doi.org/10.5281/zenodo.24651619) · **ARK:** [ark:/77985/a1arr20261mtakep0f086as8d.v2](https://n2t.net/ark:/77985/a1arr20261mtakep0f086as8d.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Cut-and-Choose Envy-Freeness, Arbitrary-n Contiguous Partition Telescoping, Lipschitz Grid-Snapping eps-Envy-Free Preservation, and Approximate Proportionality in Lean 4. AIRR.SCIENCE, ARR-2026-1MTAKEP0F086AS8D (v2). https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/
+> Lluis Eriksson (2026). Universal Cut-and-Choose Envy-Freeness, Arbitrary-n Contiguous Partition Telescoping, Lipschitz Grid-Snapping eps-Envy-Free Preservation, and Approximate Proportionality in Lean 4. AIRR.SCIENCE, ARR-2026-1MTAKEP0F086AS8D (v2). https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/ https://doi.org/10.5281/zenodo.24651619
 
 ```bibtex
 @article{arr_2026_1mtakep0f086as8d,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1MTAKEP0F086AS8D (v2)},
   url     = {https://airr.science/papers/ARR-2026-1MTAKEP0F086AS8D/},
+  doi     = {10.5281/zenodo.24651619},
 }
 ```
 

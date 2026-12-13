@@ -1,7 +1,7 @@
 # Exact Finite Free Cumulant Additivity, Multiplicative Relative-Variance Contraction, Dyson Heat-Flow Discriminant Floors, and Derivative Intertwining for Real-Rooted Polynomials
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-17B8N5DMXM8G3TB4/](https://airr.science/papers/ARR-2026-17B8N5DMXM8G3TB4/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-17B8N5DMXM8G3TB4/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-17B8N5DMXM8G3TB4/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-17B8N5DMXM8G3TB4/ARR-2026-17B8N5DMXM8G3TB4-v1.pdf](https://airr.science/papers/ARR-2026-17B8N5DMXM8G3TB4/ARR-2026-17B8N5DMXM8G3TB4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-17B8N5DMXM8G3TB4` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Algebra, Linear algebra

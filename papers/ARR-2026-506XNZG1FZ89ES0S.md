@@ -1,7 +1,7 @@
 # Baryonic Cycle Expansions, Symplectic Sum-of-Squares Obstructions, and the Non-Abelian Forest Dichotomy for Gauge-Averaged Graph Characteristic Polynomials
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-506XNZG1FZ89ES0S/](https://airr.science/papers/ARR-2026-506XNZG1FZ89ES0S/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-506XNZG1FZ89ES0S/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-506XNZG1FZ89ES0S/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-506XNZG1FZ89ES0S/ARR-2026-506XNZG1FZ89ES0S-v1.pdf](https://airr.science/papers/ARR-2026-506XNZG1FZ89ES0S/ARR-2026-506XNZG1FZ89ES0S-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-506XNZG1FZ89ES0S` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Spectral Graph Theory, Mathematical Physics

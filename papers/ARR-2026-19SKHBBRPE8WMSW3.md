@@ -1,7 +1,7 @@
 # Mutually Unbiased Bases, Quaternionic Elevation of the Cameron-Goethals-Seidel-Shult -2 Threshold, and Exact Bloch-Sphere Dichotomy on Complete Multipartite Blowups Across R, C, H
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-19SKHBBRPE8WMSW3/](https://airr.science/papers/ARR-2026-19SKHBBRPE8WMSW3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-19SKHBBRPE8WMSW3/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-19SKHBBRPE8WMSW3/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-19SKHBBRPE8WMSW3/ARR-2026-19SKHBBRPE8WMSW3-v1.pdf](https://airr.science/papers/ARR-2026-19SKHBBRPE8WMSW3/ARR-2026-19SKHBBRPE8WMSW3-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-19SKHBBRPE8WMSW3` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

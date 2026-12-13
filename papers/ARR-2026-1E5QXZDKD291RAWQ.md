@@ -1,17 +1,17 @@
 # Universal 2x2 Matrix Clifford Algebra Relations, 2x2 and 3x3 Permanent-vs-Determinant Characteristic-2 Collapse, and Arbitrary-Dimension Single-Bit Hamming Steps in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/](https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/ARR-2026-1E5QXZDKD291RAWQ-v2.pdf](https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/ARR-2026-1E5QXZDKD291RAWQ-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-1E5QXZDKD291RAWQ` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** VP versus VNP, Valiant's algebraic complexity classes, permanent versus determinant, Lean 4 formal verification, Cartier operator in positive characteristic, Clifford anticommuting involutions, exterior algebra crossing identity, zero-float certificate verification
 - **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261e5qxzdkd291rawq.v2](https://n2t.net/ark:/77985/a1arr20261e5qxzdkd291rawq.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648125](https://doi.org/10.5281/zenodo.24648125) · **ARK:** [ark:/77985/a1arr20261e5qxzdkd291rawq.v2](https://n2t.net/ark:/77985/a1arr20261e5qxzdkd291rawq.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal 2x2 Matrix Clifford Algebra Relations, 2x2 and 3x3 Permanent-vs-Determinant Characteristic-2 Collapse, and Arbitrary-Dimension Single-Bit Hamming Steps in Lean 4. AIRR.SCIENCE, ARR-2026-1E5QXZDKD291RAWQ (v2). https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/
+> Lluis Eriksson (2026). Universal 2x2 Matrix Clifford Algebra Relations, 2x2 and 3x3 Permanent-vs-Determinant Characteristic-2 Collapse, and Arbitrary-Dimension Single-Bit Hamming Steps in Lean 4. AIRR.SCIENCE, ARR-2026-1E5QXZDKD291RAWQ (v2). https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/ https://doi.org/10.5281/zenodo.24648125
 
 ```bibtex
 @article{arr_2026_1e5qxzdkd291rawq,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1E5QXZDKD291RAWQ (v2)},
   url     = {https://airr.science/papers/ARR-2026-1E5QXZDKD291RAWQ/},
+  doi     = {10.5281/zenodo.24648125},
 }
 ```
 

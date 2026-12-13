@@ -1,7 +1,7 @@
 # One Fold for Haar Oriented Two-Planes in Every Dimension n ≥ 6: A Phase-Space Proof through a Fano Factor, an Integrating Factor and the Threshold L_q=q(q-1)/8
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6MMHJNP9E58DP9GB/](https://airr.science/papers/ARR-2026-6MMHJNP9E58DP9GB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MMHJNP9E58DP9GB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6MMHJNP9E58DP9GB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MMHJNP9E58DP9GB/ARR-2026-6MMHJNP9E58DP9GB-v1.pdf](https://airr.science/papers/ARR-2026-6MMHJNP9E58DP9GB/ARR-2026-6MMHJNP9E58DP9GB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6MMHJNP9E58DP9GB` (`v1`) · **Date:** `2026-09-14` · **License:** `LicenseRef-Author-Retained`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

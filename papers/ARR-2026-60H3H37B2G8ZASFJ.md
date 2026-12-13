@@ -1,7 +1,7 @@
 # Shattering the Two-Dimensional Douglas-Kazakov Barrier Across SU(4)--SU(10) Four-Dimensional D_4 Heat-Kernel Lattice Yang-Mills Theory via Vertex-Star W_{v16} Contraction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/](https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/ARR-2026-60H3H37B2G8ZASFJ-v1.pdf](https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/ARR-2026-60H3H37B2G8ZASFJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-60H3H37B2G8ZASFJ` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

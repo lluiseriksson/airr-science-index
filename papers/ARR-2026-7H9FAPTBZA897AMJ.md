@@ -1,17 +1,17 @@
 # Complete Rate–Distortion Phase Diagram of Haar Oriented Two-Planes: One-Change Hypergeometric Coefficients, Unique Coexistence, No Reentrance, and Sharp Thermodynamic Contact Asymptotics
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/](https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/ARR-2026-7H9FAPTBZA897AMJ-v2.pdf](https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/ARR-2026-7H9FAPTBZA897AMJ-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7H9FAPTBZA897AMJ` (`v2`) · **Date:** `2026-08-14` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Information theory, Convex geometry
 - **Keywords:** oriented Grassmannian, Pluecker embedding, rate-distortion theory, hypergeometric coefficient inequalities, phase coexistence, no reentrance, worst-source channel capacity
 - **AIRR-RATING-1.4 Screening:** 4.68/10 (5★, n=5 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267h9faptbza897amj.v2](https://n2t.net/ark:/77985/a1arr20267h9faptbza897amj.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648210](https://doi.org/10.5281/zenodo.24648210) · **ARK:** [ark:/77985/a1arr20267h9faptbza897amj.v2](https://n2t.net/ark:/77985/a1arr20267h9faptbza897amj.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Complete Rate–Distortion Phase Diagram of Haar Oriented Two-Planes: One-Change Hypergeometric Coefficients, Unique Coexistence, No Reentrance, and Sharp Thermodynamic Contact Asymptotics. AIRR.SCIENCE, ARR-2026-7H9FAPTBZA897AMJ (v2). https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/
+> Lluis Eriksson (2026). Complete Rate–Distortion Phase Diagram of Haar Oriented Two-Planes: One-Change Hypergeometric Coefficients, Unique Coexistence, No Reentrance, and Sharp Thermodynamic Contact Asymptotics. AIRR.SCIENCE, ARR-2026-7H9FAPTBZA897AMJ (v2). https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/ https://doi.org/10.5281/zenodo.24648210
 
 ```bibtex
 @article{arr_2026_7h9faptbza897amj,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7H9FAPTBZA897AMJ (v2)},
   url     = {https://airr.science/papers/ARR-2026-7H9FAPTBZA897AMJ/},
+  doi     = {10.5281/zenodo.24648210},
 }
 ```
 

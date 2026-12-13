@@ -1,7 +1,7 @@
 # Exact Quantum Measurement Incompatibility Geometry: Multi-Phase Clifford Soft-Thresholding, Jordan-Lemma Universal Ratios, Second-Order Weight Transitions, Planar Polygons, and MUB Submultiplicativity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1BPQVSPEG19QF9D4/](https://airr.science/papers/ARR-2026-1BPQVSPEG19QF9D4/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1BPQVSPEG19QF9D4/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1BPQVSPEG19QF9D4/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1BPQVSPEG19QF9D4/ARR-2026-1BPQVSPEG19QF9D4-v1.pdf](https://airr.science/papers/ARR-2026-1BPQVSPEG19QF9D4/ARR-2026-1BPQVSPEG19QF9D4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1BPQVSPEG19QF9D4` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Convex Optimization, Operator Theory

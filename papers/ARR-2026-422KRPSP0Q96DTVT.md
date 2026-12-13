@@ -1,17 +1,17 @@
 # Universal Strict-Potential Acyclicity of Chamber Digraphs, Flag Mask Counting Recurrence and Sign-Flip Injectivity, Half-Space Convexity, and Positive Orthant Sign-Flip Ascent in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/](https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/ARR-2026-422KRPSP0Q96DTVT-v2.pdf](https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/ARR-2026-422KRPSP0Q96DTVT-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-422KRPSP0Q96DTVT` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Computer and information sciences
 - **AIRR-RATING-1.4 Screening:** 4.03/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026422krpsp0q96dtvt.v2](https://n2t.net/ark:/77985/a1arr2026422krpsp0q96dtvt.v2)
+- **DataCite DOI:** [10.5281/zenodo.24646515](https://doi.org/10.5281/zenodo.24646515) · **ARK:** [ark:/77985/a1arr2026422krpsp0q96dtvt.v2](https://n2t.net/ark:/77985/a1arr2026422krpsp0q96dtvt.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Strict-Potential Acyclicity of Chamber Digraphs, Flag Mask Counting Recurrence and Sign-Flip Injectivity, Half-Space Convexity, and Positive Orthant Sign-Flip Ascent in Lean 4. AIRR.SCIENCE, ARR-2026-422KRPSP0Q96DTVT (v2). https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/
+> Lluis Eriksson (2026). Universal Strict-Potential Acyclicity of Chamber Digraphs, Flag Mask Counting Recurrence and Sign-Flip Injectivity, Half-Space Convexity, and Positive Orthant Sign-Flip Ascent in Lean 4. AIRR.SCIENCE, ARR-2026-422KRPSP0Q96DTVT (v2). https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/ https://doi.org/10.5281/zenodo.24646515
 
 ```bibtex
 @article{arr_2026_422krpsp0q96dtvt,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-422KRPSP0Q96DTVT (v2)},
   url     = {https://airr.science/papers/ARR-2026-422KRPSP0Q96DTVT/},
+  doi     = {10.5281/zenodo.24646515},
 }
 ```
 

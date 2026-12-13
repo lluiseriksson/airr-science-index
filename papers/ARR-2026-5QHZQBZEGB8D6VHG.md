@@ -1,17 +1,17 @@
 # Universal Strict Subset Utility Monotonicity, Capped-Score Bounds, Exact Delegated-Choice Rational-Order Constants, and Arbitrary-Degree Homogeneous Bernstein Lower Bounds in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/](https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/ARR-2026-5QHZQBZEGB8D6VHG-v2.pdf](https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/ARR-2026-5QHZQBZEGB8D6VHG-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5QHZQBZEGB8D6VHG` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Mathematics
 - **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265qhzqbzegb8d6vhg.v2](https://n2t.net/ark:/77985/a1arr20265qhzqbzegb8d6vhg.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648083](https://doi.org/10.5281/zenodo.24648083) · **ARK:** [ark:/77985/a1arr20265qhzqbzegb8d6vhg.v2](https://n2t.net/ark:/77985/a1arr20265qhzqbzegb8d6vhg.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Strict Subset Utility Monotonicity, Capped-Score Bounds, Exact Delegated-Choice Rational-Order Constants, and Arbitrary-Degree Homogeneous Bernstein Lower Bounds in Lean 4. AIRR.SCIENCE, ARR-2026-5QHZQBZEGB8D6VHG (v2). https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/
+> Lluis Eriksson (2026). Universal Strict Subset Utility Monotonicity, Capped-Score Bounds, Exact Delegated-Choice Rational-Order Constants, and Arbitrary-Degree Homogeneous Bernstein Lower Bounds in Lean 4. AIRR.SCIENCE, ARR-2026-5QHZQBZEGB8D6VHG (v2). https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/ https://doi.org/10.5281/zenodo.24648083
 
 ```bibtex
 @article{arr_2026_5qhzqbzegb8d6vhg,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5QHZQBZEGB8D6VHG (v2)},
   url     = {https://airr.science/papers/ARR-2026-5QHZQBZEGB8D6VHG/},
+  doi     = {10.5281/zenodo.24648083},
 }
 ```
 

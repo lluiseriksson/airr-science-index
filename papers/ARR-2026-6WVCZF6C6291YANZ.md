@@ -1,7 +1,7 @@
 # Exponentially Sharper Rational LP Gaps, Effective Payoff-Rank Support Compression, and Sharp b-ary Matching-Tree PPAD-Hardness for Extensive-Form NFCE
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6WVCZF6C6291YANZ/](https://airr.science/papers/ARR-2026-6WVCZF6C6291YANZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WVCZF6C6291YANZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6WVCZF6C6291YANZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WVCZF6C6291YANZ/ARR-2026-6WVCZF6C6291YANZ-v1.pdf](https://airr.science/papers/ARR-2026-6WVCZF6C6291YANZ/ARR-2026-6WVCZF6C6291YANZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6WVCZF6C6291YANZ` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics

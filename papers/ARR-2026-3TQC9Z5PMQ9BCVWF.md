@@ -1,7 +1,7 @@
 # Log-Tilted Row Conditioning, Unconditional State-Space Barriers, Formal-Language Complexity, and Structural Generating-Function Theory for Higher-Dimensional Partitions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3TQC9Z5PMQ9BCVWF/](https://airr.science/papers/ARR-2026-3TQC9Z5PMQ9BCVWF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3TQC9Z5PMQ9BCVWF/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3TQC9Z5PMQ9BCVWF/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3TQC9Z5PMQ9BCVWF/ARR-2026-3TQC9Z5PMQ9BCVWF-v1.pdf](https://airr.science/papers/ARR-2026-3TQC9Z5PMQ9BCVWF/ARR-2026-3TQC9Z5PMQ9BCVWF-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3TQC9Z5PMQ9BCVWF` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Algorithms and complexity, Formalized mathematics

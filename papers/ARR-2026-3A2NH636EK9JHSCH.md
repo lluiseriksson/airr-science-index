@@ -1,7 +1,7 @@
 # Exact All-Coupling Comparison of Wilson, Heat-Kernel, and Manton Actions in 2D SU(2) Lattice Yang-Mills Theory: Riccati Sub-Casimir Scaling, Weierstrass Super-Casimir Scaling, and Unique Crossing Couplings
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3A2NH636EK9JHSCH/](https://airr.science/papers/ARR-2026-3A2NH636EK9JHSCH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3A2NH636EK9JHSCH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3A2NH636EK9JHSCH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3A2NH636EK9JHSCH/ARR-2026-3A2NH636EK9JHSCH-v1.pdf](https://airr.science/papers/ARR-2026-3A2NH636EK9JHSCH/ARR-2026-3A2NH636EK9JHSCH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3A2NH636EK9JHSCH` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

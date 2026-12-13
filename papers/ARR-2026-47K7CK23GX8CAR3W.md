@@ -1,7 +1,7 @@
 # Universal Supermultiplicativity of r-Sunflower-Free Antichains, Exact (r-1)^k Block Lower Bounds, Abbott-Hanson-Sauer Edge Gains, and Fixed-Base Erdos-Rado Crossover Permanence in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-47K7CK23GX8CAR3W/](https://airr.science/papers/ARR-2026-47K7CK23GX8CAR3W/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-47K7CK23GX8CAR3W/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-47K7CK23GX8CAR3W/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-47K7CK23GX8CAR3W/ARR-2026-47K7CK23GX8CAR3W-v2.pdf](https://airr.science/papers/ARR-2026-47K7CK23GX8CAR3W/ARR-2026-47K7CK23GX8CAR3W-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-47K7CK23GX8CAR3W` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Quantum physics

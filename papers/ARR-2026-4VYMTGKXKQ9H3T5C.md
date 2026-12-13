@@ -1,7 +1,7 @@
 # Coplanar-Axis Dichotomy in SU(2), Non-Abelian Equivariant Transference, Complete ADE Finite Gauge-Subgroup Curvature Chasms, Exact Complete Curvature of K_{n,n}, and Minimal Regular K_3/Qutrit Separation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4VYMTGKXKQ9H3T5C/](https://airr.science/papers/ARR-2026-4VYMTGKXKQ9H3T5C/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4VYMTGKXKQ9H3T5C/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4VYMTGKXKQ9H3T5C/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4VYMTGKXKQ9H3T5C/ARR-2026-4VYMTGKXKQ9H3T5C-v1.pdf](https://airr.science/papers/ARR-2026-4VYMTGKXKQ9H3T5C/ARR-2026-4VYMTGKXKQ9H3T5C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4VYMTGKXKQ9H3T5C` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics, Functional Analysis

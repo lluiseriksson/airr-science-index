@@ -1,7 +1,7 @@
 # Exact Frame-Potential MSE Geometry, Polar-Flow Tightening, Dual Perturbation Pythagoras, and Grassmannian Equi-Isoclinic Erasure Minimax Bounds for Finite and Fusion Frames
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-42N6AAZPF18FF9EB/](https://airr.science/papers/ARR-2026-42N6AAZPF18FF9EB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-42N6AAZPF18FF9EB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-42N6AAZPF18FF9EB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-42N6AAZPF18FF9EB/ARR-2026-42N6AAZPF18FF9EB-v1.pdf](https://airr.science/papers/ARR-2026-42N6AAZPF18FF9EB/ARR-2026-42N6AAZPF18FF9EB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-42N6AAZPF18FF9EB` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

@@ -1,17 +1,17 @@
 # Rectangular observations for finite matrix gradients: observation classes and critical endpoints
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/](https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/versions/v15/paper.pdf](https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/versions/v15/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/ARR-2026-7EPM3V3DP796BBRR-v15.pdf](https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/ARR-2026-7EPM3V3DP796BBRR-v15.pdf)
 - **AIRR Identifier:** `ARR-2026-7EPM3V3DP796BBRR` (`v15`) · **Date:** `2026-11-11` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical analysis, Mathematical Physics
 - **Keywords:** Finite matrix gradients, Observation classes, Coexact common-partition rank, Component-adapted rectangles, Coupled channel-separable observations, Critical weak endpoints
 - **AIRR-RATING-1.4 Screening:** 3.95/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267epm3v3dp796bbrr.v15](https://n2t.net/ark:/77985/a1arr20267epm3v3dp796bbrr.v15)
+- **DataCite DOI:** [10.5281/zenodo.24657043](https://doi.org/10.5281/zenodo.24657043) · **ARK:** [ark:/77985/a1arr20267epm3v3dp796bbrr.v15](https://n2t.net/ark:/77985/a1arr20267epm3v3dp796bbrr.v15)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Rectangular observations for finite matrix gradients: observation classes and critical endpoints. AIRR.SCIENCE, ARR-2026-7EPM3V3DP796BBRR (v15). https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/
+> Lluis Eriksson (2026). Rectangular observations for finite matrix gradients: observation classes and critical endpoints. AIRR.SCIENCE, ARR-2026-7EPM3V3DP796BBRR (v15). https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/ https://doi.org/10.5281/zenodo.24657043
 
 ```bibtex
 @article{arr_2026_7epm3v3dp796bbrr,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7EPM3V3DP796BBRR (v15)},
   url     = {https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/},
+  doi     = {10.5281/zenodo.24657043},
 }
 ```
 

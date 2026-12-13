@@ -1,7 +1,7 @@
 # Minimax Constant Collapse, Centered Diagonal Sandwiches, and Sharp Binary Lind-Singmaster Counting for Repeated Entries in Pascal's Triangle
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6TXZVQ2PC69GKRNW/](https://airr.science/papers/ARR-2026-6TXZVQ2PC69GKRNW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6TXZVQ2PC69GKRNW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6TXZVQ2PC69GKRNW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6TXZVQ2PC69GKRNW/ARR-2026-6TXZVQ2PC69GKRNW-v1.pdf](https://airr.science/papers/ARR-2026-6TXZVQ2PC69GKRNW/ARR-2026-6TXZVQ2PC69GKRNW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6TXZVQ2PC69GKRNW` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

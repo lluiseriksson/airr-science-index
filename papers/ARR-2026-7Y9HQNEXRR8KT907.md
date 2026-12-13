@@ -1,7 +1,7 @@
 # Certified Full-Q5 Flag-Algebra Bound for the Final Open Ellis-Ivan-Leader Dimension (d = 5): pi_v(Q_5) < 23/25 and gamma_5 > 2/25 via Hamming-Ball, Vertex-Count Coupled, and Zero-Covering Reductions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7Y9HQNEXRR8KT907/](https://airr.science/papers/ARR-2026-7Y9HQNEXRR8KT907/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Y9HQNEXRR8KT907/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7Y9HQNEXRR8KT907/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Y9HQNEXRR8KT907/ARR-2026-7Y9HQNEXRR8KT907-v1.pdf](https://airr.science/papers/ARR-2026-7Y9HQNEXRR8KT907/ARR-2026-7Y9HQNEXRR8KT907-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7Y9HQNEXRR8KT907` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory, Mathematics

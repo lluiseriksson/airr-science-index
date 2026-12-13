@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Static-Quark and Heavy-Light SU(N) Lattice QCD: Heavy-Quark Spin Symmetry, Murnaghan-Nakayama Finite-Temperature B-Meson Correlators, and 4D Bakry-Emery Controls
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/](https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/ARR-2026-5DY916N9X09TJANK-v1.pdf](https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/ARR-2026-5DY916N9X09TJANK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5DY916N9X09TJANK` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** heavy quark effective theory, Eichten-Hill static action, heavy-quark spin symmetry, B meson, Murnaghan-Nakayama rule, Combes-Thomas decay, Bakry-Emery curvature, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265dy916n9x09tjank.v1](https://n2t.net/ark:/77985/a1arr20265dy916n9x09tjank.v1)
+- **DataCite DOI:** [10.5281/zenodo.24667073](https://doi.org/10.5281/zenodo.24667073) · **ARK:** [ark:/77985/a1arr20265dy916n9x09tjank.v1](https://n2t.net/ark:/77985/a1arr20265dy916n9x09tjank.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Static-Quark and Heavy-Light SU(N) Lattice QCD: Heavy-Quark Spin Symmetry, Murnaghan-Nakayama Finite-Temperature B-Meson Correlators, and 4D Bakry-Emery Controls. AIRR.SCIENCE, ARR-2026-5DY916N9X09TJANK (v1). https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Static-Quark and Heavy-Light SU(N) Lattice QCD: Heavy-Quark Spin Symmetry, Murnaghan-Nakayama Finite-Temperature B-Meson Correlators, and 4D Bakry-Emery Controls. AIRR.SCIENCE, ARR-2026-5DY916N9X09TJANK (v1). https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/ https://doi.org/10.5281/zenodo.24667073
 
 ```bibtex
 @article{arr_2026_5dy916n9x09tjank,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5DY916N9X09TJANK (v1)},
   url     = {https://airr.science/papers/ARR-2026-5DY916N9X09TJANK/},
+  doi     = {10.5281/zenodo.24667073},
 }
 ```
 

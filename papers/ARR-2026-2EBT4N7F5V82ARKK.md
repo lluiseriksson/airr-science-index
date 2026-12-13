@@ -1,7 +1,7 @@
 # Universal Grassmannian Dimension-Count Thresholds for Maximal-Hilbert Artinian Quotients: Reflection Discriminant Collapse, Planar SOS Obstruction, and the All-d >= 6 Threshold n_hom(d) = d + 4 in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/](https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/ARR-2026-2EBT4N7F5V82ARKK-v2.pdf](https://airr.science/papers/ARR-2026-2EBT4N7F5V82ARKK/ARR-2026-2EBT4N7F5V82ARKK-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2EBT4N7F5V82ARKK` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

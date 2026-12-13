@@ -1,7 +1,7 @@
 # Finite-Dimensional Quantum Sub-Riemannian Curvature Collapse to -infinity, the Sharp Dimensional Phase Transition (d = 2, 3, 4, >= 5) of Non-Commutative Entropic Ricci Curvature, and Non-Commutative Berger-Sphere Sum-of-Squares Recovery
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-38JKF29N1Z8SYSCW/](https://airr.science/papers/ARR-2026-38JKF29N1Z8SYSCW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-38JKF29N1Z8SYSCW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-38JKF29N1Z8SYSCW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-38JKF29N1Z8SYSCW/ARR-2026-38JKF29N1Z8SYSCW-v1.pdf](https://airr.science/papers/ARR-2026-38JKF29N1Z8SYSCW/ARR-2026-38JKF29N1Z8SYSCW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-38JKF29N1Z8SYSCW` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics, Quantum Physics, Mathematics

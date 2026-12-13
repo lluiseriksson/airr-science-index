@@ -1,7 +1,7 @@
 # Breaking Offner's 17-Year Barrier for the Hypercube Edge Turan Density pi_e(Q_3) < 21/25 and 3-Cube Edge-Hitting Sets c(Q_3) > 4/25 via an Exact Q_4 Dichotomy
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3GKGF2C5WP9DVBHM/](https://airr.science/papers/ARR-2026-3GKGF2C5WP9DVBHM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3GKGF2C5WP9DVBHM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3GKGF2C5WP9DVBHM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3GKGF2C5WP9DVBHM/ARR-2026-3GKGF2C5WP9DVBHM-v1.pdf](https://airr.science/papers/ARR-2026-3GKGF2C5WP9DVBHM/ARR-2026-3GKGF2C5WP9DVBHM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3GKGF2C5WP9DVBHM` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

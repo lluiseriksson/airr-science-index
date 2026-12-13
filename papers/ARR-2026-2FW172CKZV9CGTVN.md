@@ -1,7 +1,7 @@
 # Four-Operator Integral Smith Normal Forms of Generalized Petersen Graphs GP(n,2) and GP(n,3): Mod-30 Phi_3 Phi_10 Resonance, Critical-Group Polynomials, and Bipartite Parity Collapse
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2FW172CKZV9CGTVN/](https://airr.science/papers/ARR-2026-2FW172CKZV9CGTVN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2FW172CKZV9CGTVN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2FW172CKZV9CGTVN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2FW172CKZV9CGTVN/ARR-2026-2FW172CKZV9CGTVN-v1.pdf](https://airr.science/papers/ARR-2026-2FW172CKZV9CGTVN/ARR-2026-2FW172CKZV9CGTVN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2FW172CKZV9CGTVN` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

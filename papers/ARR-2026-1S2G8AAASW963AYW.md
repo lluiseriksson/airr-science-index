@@ -1,12 +1,12 @@
 # Exact Shannon Capacity, Schrijver-Lovasz Collapse, and Characteristic-p Haemers Separations on Polar, Kneser, and Sporadic Strongly Regular Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1S2G8AAASW963AYW/](https://airr.science/papers/ARR-2026-1S2G8AAASW963AYW/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1S2G8AAASW963AYW/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1S2G8AAASW963AYW/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1S2G8AAASW963AYW/ARR-2026-1S2G8AAASW963AYW-v1.pdf](https://airr.science/papers/ARR-2026-1S2G8AAASW963AYW/ARR-2026-1S2G8AAASW963AYW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1S2G8AAASW963AYW` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Shannon capacity, Lovasz theta function, Schrijver theta prime, Haemers minrank bound, strongly regular graphs, polar graphs, Kneser graphs, Higman-Sims graph
-- **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.52/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24642846](https://doi.org/10.5281/zenodo.24642846) · **ARK:** [ark:/77985/a1arr20261s2g8aaasw963ayw.v1](https://n2t.net/ark:/77985/a1arr20261s2g8aaasw963ayw.v1)
 
 ## How to Cite

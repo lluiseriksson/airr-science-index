@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice QCD I = 2 Two-Pion Four-Point Correlators: All-Coupling Direct-Crossed Wick Positivity, Exact 1D SU(N) Repulsive Scattering Solutions, and 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/](https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/ARR-2026-6PJB7KCG9N82D9MP-v1.pdf](https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/ARR-2026-6PJB7KCG9N82D9MP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6PJB7KCG9N82D9MP` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** two-pion scattering, I=2 four-point correlator, Direct-Crossed Wick positivity, Combes-Thomas bound, 1D SU(3) lattice QCD, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.13/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266pjb7kcg9n82d9mp.v1](https://n2t.net/ark:/77985/a1arr20266pjb7kcg9n82d9mp.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731250](https://doi.org/10.5281/zenodo.24731250) · **ARK:** [ark:/77985/a1arr20266pjb7kcg9n82d9mp.v1](https://n2t.net/ark:/77985/a1arr20266pjb7kcg9n82d9mp.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD I = 2 Two-Pion Four-Point Correlators: All-Coupling Direct-Crossed Wick Positivity, Exact 1D SU(N) Repulsive Scattering Solutions, and 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-6PJB7KCG9N82D9MP (v1). https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD I = 2 Two-Pion Four-Point Correlators: All-Coupling Direct-Crossed Wick Positivity, Exact 1D SU(N) Repulsive Scattering Solutions, and 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-6PJB7KCG9N82D9MP (v1). https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/ https://doi.org/10.5281/zenodo.24731250
 
 ```bibtex
 @article{arr_2026_6pjb7kcg9n82d9mp,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6PJB7KCG9N82D9MP (v1)},
   url     = {https://airr.science/papers/ARR-2026-6PJB7KCG9N82D9MP/},
+  doi     = {10.5281/zenodo.24731250},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Permanent vs. Determinant in Modern Tensor Ranks: Discrete Laplace Slice-Rank Rigidity, Characteristic-2 Collapse, Immanant Dichotomies, and Universal Borel-Laplace Disjointness
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3BEVVH0J1V9PH884/](https://airr.science/papers/ARR-2026-3BEVVH0J1V9PH884/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3BEVVH0J1V9PH884/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3BEVVH0J1V9PH884/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3BEVVH0J1V9PH884/ARR-2026-3BEVVH0J1V9PH884-v1.pdf](https://airr.science/papers/ARR-2026-3BEVVH0J1V9PH884/ARR-2026-3BEVVH0J1V9PH884-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3BEVVH0J1V9PH884` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Algebraic Geometry, Algebra

@@ -1,12 +1,12 @@
 # Sharpened Discrete Min-Cut Recurrences, Conflict-Chromatic Omega(1/d^2) Flexibility, and Universal Mutual-Exclusion Gadgets for d-Degenerate List Coloring
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2D22NKE9TE90NT7R/](https://airr.science/papers/ARR-2026-2D22NKE9TE90NT7R/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2D22NKE9TE90NT7R/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2D22NKE9TE90NT7R/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2D22NKE9TE90NT7R/ARR-2026-2D22NKE9TE90NT7R-v1.pdf](https://airr.science/papers/ARR-2026-2D22NKE9TE90NT7R/ARR-2026-2D22NKE9TE90NT7R-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2D22NKE9TE90NT7R` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences
 - **Keywords:** flexible list coloring, d-degenerate graphs, max-flow min-cut, weighted flexibility, Pade approximation, conflict chromatic number, Lean 4, zero-float certificates
-- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24641984](https://doi.org/10.5281/zenodo.24641984) · **ARK:** [ark:/77985/a1arr20262d22nke9te90nt7r.v1](https://n2t.net/ark:/77985/a1arr20262d22nke9te90nt7r.v1)
 
 ## How to Cite

@@ -1,7 +1,7 @@
 # The (-1)-Twist Level-100 Collapse and 5-Adic Frobenius-Inertia Separation for Generalized Fermat-Beal Equations of Signature (5, 5, p): Unconditional All-Prime 12 | xy, 84 | xy, and 1932 | xy, Complete Elimination of 400d1 and 200d1, 24-Prime Coprimality gcd(z, M_24) = 1, and a 5.1736-Trillion-Pair Frontier
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1ENGPE2Q0X94SV37/](https://airr.science/papers/ARR-2026-1ENGPE2Q0X94SV37/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1ENGPE2Q0X94SV37/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1ENGPE2Q0X94SV37/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1ENGPE2Q0X94SV37/ARR-2026-1ENGPE2Q0X94SV37-v1.pdf](https://airr.science/papers/ARR-2026-1ENGPE2Q0X94SV37/ARR-2026-1ENGPE2Q0X94SV37-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1ENGPE2Q0X94SV37` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry

@@ -1,17 +1,17 @@
 # The Exact k^(4/3) Signed Brouwer Excess: Universal Projection Bounds and Sharp Taylor Unitary Two-Graph Constructions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/](https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/ARR-2026-3HT44ESVZY95ABR7-v1.pdf](https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/ARR-2026-3HT44ESVZY95ABR7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3HT44ESVZY95ABR7` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Brouwer Laplacian conjecture, signed graphs, signed Laplacian, Ky Fan eigenvalue sum, regular two-graphs, Taylor unitary two-graph, orthogonal projections, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 5.07/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263ht44esvzy95abr7.v1](https://n2t.net/ark:/77985/a1arr20263ht44esvzy95abr7.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731498](https://doi.org/10.5281/zenodo.24731498) · **ARK:** [ark:/77985/a1arr20263ht44esvzy95abr7.v1](https://n2t.net/ark:/77985/a1arr20263ht44esvzy95abr7.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). The Exact k^(4/3) Signed Brouwer Excess: Universal Projection Bounds and Sharp Taylor Unitary Two-Graph Constructions. AIRR.SCIENCE, ARR-2026-3HT44ESVZY95ABR7 (v1). https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/
+> Lluis Eriksson (2026). The Exact k^(4/3) Signed Brouwer Excess: Universal Projection Bounds and Sharp Taylor Unitary Two-Graph Constructions. AIRR.SCIENCE, ARR-2026-3HT44ESVZY95ABR7 (v1). https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/ https://doi.org/10.5281/zenodo.24731498
 
 ```bibtex
 @article{arr_2026_3ht44esvzy95abr7,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3HT44ESVZY95ABR7 (v1)},
   url     = {https://airr.science/papers/ARR-2026-3HT44ESVZY95ABR7/},
+  doi     = {10.5281/zenodo.24731498},
 }
 ```
 

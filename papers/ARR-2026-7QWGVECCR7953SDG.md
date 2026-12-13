@@ -1,7 +1,7 @@
 # Sharp Breakdown of Brouwer's Laplacian Conjecture over Signed, Complex Magnetic, and Quaternionic Graphs: The Exact (3/2^(7/3)) k^(4/3) Asymptotic Law and Fixed-Order Quantum Separation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7QWGVECCR7953SDG/](https://airr.science/papers/ARR-2026-7QWGVECCR7953SDG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7QWGVECCR7953SDG/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7QWGVECCR7953SDG/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7QWGVECCR7953SDG/ARR-2026-7QWGVECCR7953SDG-v1.pdf](https://airr.science/papers/ARR-2026-7QWGVECCR7953SDG/ARR-2026-7QWGVECCR7953SDG-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7QWGVECCR7953SDG` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

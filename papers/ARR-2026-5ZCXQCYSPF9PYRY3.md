@@ -1,7 +1,7 @@
 # Sub-Haxell Topological Cooperative Chromatic Bounds for Cycle-Power Factors, Small-Order C_4-Factor Thresholds, and Modular Formalization of Cycle-Factor Obstructions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5ZCXQCYSPF9PYRY3/](https://airr.science/papers/ARR-2026-5ZCXQCYSPF9PYRY3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5ZCXQCYSPF9PYRY3/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5ZCXQCYSPF9PYRY3/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5ZCXQCYSPF9PYRY3/ARR-2026-5ZCXQCYSPF9PYRY3-v1.pdf](https://airr.science/papers/ARR-2026-5ZCXQCYSPF9PYRY3/ARR-2026-5ZCXQCYSPF9PYRY3-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5ZCXQCYSPF9PYRY3` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

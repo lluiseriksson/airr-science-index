@@ -1,7 +1,7 @@
 # Incidence-Weight Perturbation Bounds, Squarefree-Modulus CRT Zero-Band Pascal Grid Complexity, Mixed Rotation Phase Transitions, and Low-Order Zarankiewicz Audits
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-59VXCW9R859V9BZS/](https://airr.science/papers/ARR-2026-59VXCW9R859V9BZS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-59VXCW9R859V9BZS/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-59VXCW9R859V9BZS/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-59VXCW9R859V9BZS/ARR-2026-59VXCW9R859V9BZS-v2.pdf](https://airr.science/papers/ARR-2026-59VXCW9R859V9BZS/ARR-2026-59VXCW9R859V9BZS-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-59VXCW9R859V9BZS` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

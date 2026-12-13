@@ -1,17 +1,17 @@
 # Formally Normalized Exact Values F(5)=10, F(6)=14, F(7)=17, Complete Pure-RUP LRAT Certificates, and Certified F(8) >= 21 for the Gowers-Long Function
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/](https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/ARR-2026-2HHHW35HE98QVA5B-v2.pdf](https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/ARR-2026-2HHHW35HE98QVA5B-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2HHHW35HE98QVA5B` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** Gowers-Long function, 2-increasing sequences, extremal combinatorics, LRAT proof certificates, SAT verification, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 5.00/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262hhhw35he98qva5b.v2](https://n2t.net/ark:/77985/a1arr20262hhhw35he98qva5b.v2)
+- **DataCite DOI:** [10.5281/zenodo.24659631](https://doi.org/10.5281/zenodo.24659631) · **ARK:** [ark:/77985/a1arr20262hhhw35he98qva5b.v2](https://n2t.net/ark:/77985/a1arr20262hhhw35he98qva5b.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Formally Normalized Exact Values F(5)=10, F(6)=14, F(7)=17, Complete Pure-RUP LRAT Certificates, and Certified F(8) >= 21 for the Gowers-Long Function. AIRR.SCIENCE, ARR-2026-2HHHW35HE98QVA5B (v2). https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/
+> Lluis Eriksson (2026). Formally Normalized Exact Values F(5)=10, F(6)=14, F(7)=17, Complete Pure-RUP LRAT Certificates, and Certified F(8) >= 21 for the Gowers-Long Function. AIRR.SCIENCE, ARR-2026-2HHHW35HE98QVA5B (v2). https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/ https://doi.org/10.5281/zenodo.24659631
 
 ```bibtex
 @article{arr_2026_2hhhw35he98qva5b,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2HHHW35HE98QVA5B (v2)},
   url     = {https://airr.science/papers/ARR-2026-2HHHW35HE98QVA5B/},
+  doi     = {10.5281/zenodo.24659631},
 }
 ```
 

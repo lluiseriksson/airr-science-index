@@ -1,17 +1,17 @@
 # Complete All-Field Arithmetic Classification, Symbolic Z[psi]-Saito Basis and p_1-adic Rank Collapse, Exact Hilbert-Burch Plus-One Generated Resolution, and Deletion-Minimality of Tsujie's F_121 Counterexample to Terao's Conjecture
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/](https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/ARR-2026-5W2RTK39VR9DD9VS-v1.pdf](https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/ARR-2026-5W2RTK39VR9DD9VS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5W2RTK39VR9DD9VS` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Algebra
 - **Keywords:** Terao's conjecture, free hyperplane arrangements, Saito's criterion, Plus-One Generated arrangements, Hilbert-Burch theorem, finite fields, realization space, deletion-minimality, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265w2rtk39vr9dd9vs.v1](https://n2t.net/ark:/77985/a1arr20265w2rtk39vr9dd9vs.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731745](https://doi.org/10.5281/zenodo.24731745) · **ARK:** [ark:/77985/a1arr20265w2rtk39vr9dd9vs.v1](https://n2t.net/ark:/77985/a1arr20265w2rtk39vr9dd9vs.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Complete All-Field Arithmetic Classification, Symbolic Z[psi]-Saito Basis and p_1-adic Rank Collapse, Exact Hilbert-Burch Plus-One Generated Resolution, and Deletion-Minimality of Tsujie's F_121 Counterexample to Terao's Conjecture. AIRR.SCIENCE, ARR-2026-5W2RTK39VR9DD9VS (v1). https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/
+> Lluis Eriksson (2026). Complete All-Field Arithmetic Classification, Symbolic Z[psi]-Saito Basis and p_1-adic Rank Collapse, Exact Hilbert-Burch Plus-One Generated Resolution, and Deletion-Minimality of Tsujie's F_121 Counterexample to Terao's Conjecture. AIRR.SCIENCE, ARR-2026-5W2RTK39VR9DD9VS (v1). https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/ https://doi.org/10.5281/zenodo.24731745
 
 ```bibtex
 @article{arr_2026_5w2rtk39vr9dd9vs,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5W2RTK39VR9DD9VS (v1)},
   url     = {https://airr.science/papers/ARR-2026-5W2RTK39VR9DD9VS/},
+  doi     = {10.5281/zenodo.24731745},
 }
 ```
 

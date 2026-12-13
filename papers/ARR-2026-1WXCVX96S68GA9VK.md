@@ -1,7 +1,7 @@
 # Orthogonal Spectral Fan-Out Costs k(L-1) States: A Global Memory Law Beyond Pairwise Routing
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1WXCVX96S68GA9VK/](https://airr.science/papers/ARR-2026-1WXCVX96S68GA9VK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1WXCVX96S68GA9VK/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-1WXCVX96S68GA9VK/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1WXCVX96S68GA9VK/ARR-2026-1WXCVX96S68GA9VK-v2.pdf](https://airr.science/papers/ARR-2026-1WXCVX96S68GA9VK/ARR-2026-1WXCVX96S68GA9VK-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-1WXCVX96S68GA9VK` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics

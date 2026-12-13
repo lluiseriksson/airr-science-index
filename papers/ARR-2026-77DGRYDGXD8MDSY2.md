@@ -1,7 +1,7 @@
 # Complete contraction of unital qubit channels and order-constrained depolarization
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-77DGRYDGXD8MDSY2/](https://airr.science/papers/ARR-2026-77DGRYDGXD8MDSY2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-77DGRYDGXD8MDSY2/versions/v4/paper.pdf](https://airr.science/papers/ARR-2026-77DGRYDGXD8MDSY2/versions/v4/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-77DGRYDGXD8MDSY2/ARR-2026-77DGRYDGXD8MDSY2-v4.pdf](https://airr.science/papers/ARR-2026-77DGRYDGXD8MDSY2/ARR-2026-77DGRYDGXD8MDSY2-v4.pdf)
 - **AIRR Identifier:** `ARR-2026-77DGRYDGXD8MDSY2` (`v4`) · **Date:** `2026-10-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information

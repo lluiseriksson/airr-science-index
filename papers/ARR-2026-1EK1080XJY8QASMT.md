@@ -1,7 +1,7 @@
 # Integral Smith Normal Forms of Paley and Cyclotomic Graphs: Unconditional 3 nmid q Distance Laws, Characteristic-3 Fracturing, and Generalized Paley Spectra
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1EK1080XJY8QASMT/](https://airr.science/papers/ARR-2026-1EK1080XJY8QASMT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1EK1080XJY8QASMT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1EK1080XJY8QASMT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1EK1080XJY8QASMT/ARR-2026-1EK1080XJY8QASMT-v1.pdf](https://airr.science/papers/ARR-2026-1EK1080XJY8QASMT/ARR-2026-1EK1080XJY8QASMT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1EK1080XJY8QASMT` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

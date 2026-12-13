@@ -1,7 +1,7 @@
 # Exact All-SU(N) Non-Abelian Background-Field Magnetic Plaquette Zeeman Factorization, Exact Rational Wilson Cosine-Softening, Savvidy Tachyon Dispersion, and One-Loop Asymptotic-Freedom Flow on 4D tilde-D4 vs. Z^4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/](https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/ARR-2026-6XXQY9PF5F8CA8N6-v1.pdf](https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/ARR-2026-6XXQY9PF5F8CA8N6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6XXQY9PF5F8CA8N6` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

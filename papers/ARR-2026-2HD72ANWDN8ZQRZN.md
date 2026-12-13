@@ -1,7 +1,7 @@
 # Certified Full-Q5 Upper Bounds and Hamming-Code Lower Bounds for All Six Remaining Open Hypercube Statistics Constants in Dimensions 3 and 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2HD72ANWDN8ZQRZN/](https://airr.science/papers/ARR-2026-2HD72ANWDN8ZQRZN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2HD72ANWDN8ZQRZN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2HD72ANWDN8ZQRZN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2HD72ANWDN8ZQRZN/ARR-2026-2HD72ANWDN8ZQRZN-v1.pdf](https://airr.science/papers/ARR-2026-2HD72ANWDN8ZQRZN/ARR-2026-2HD72ANWDN8ZQRZN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2HD72ANWDN8ZQRZN` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory, Mathematics

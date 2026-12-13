@@ -1,7 +1,7 @@
 # Exact All-SU(N) One-Loop Continuum-Matching Constants via 1D Modified-Bessel Reduction on Z^4, 12x12 Magnetic Weyl-Symbol Moyal Expansion on 4D tilde-D4, and Lambda_{tilde-D4}(N)/Lambda_{Z^4}(N) Scaling
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/](https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/ARR-2026-4T0VQ1KQ4H8SP9QR-v1.pdf](https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/ARR-2026-4T0VQ1KQ4H8SP9QR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4T0VQ1KQ4H8SP9QR` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,17 +1,17 @@
 # A sharp polynomial Lyapunov threshold for a stable cubic family
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/](https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/ARR-2026-7W8BK4FK779W5ADJ-v2.pdf](https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/ARR-2026-7W8BK4FK779W5ADJ-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7W8BK4FK779W5ADJ` (`v2`) · **Date:** `2026-10-22` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Dynamical systems, Systems and control theory, Optimization and moment problems
 - **Keywords:** polynomial Lyapunov function, homogeneous vector fields, stable cubic family, sharp threshold, Liu-Fitzsimmons family
 - **AIRR-RATING-1.4 Screening:** 3.87/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267w8bk4fk779w5adj.v2](https://n2t.net/ark:/77985/a1arr20267w8bk4fk779w5adj.v2)
+- **DataCite DOI:** [10.5281/zenodo.24659569](https://doi.org/10.5281/zenodo.24659569) · **ARK:** [ark:/77985/a1arr20267w8bk4fk779w5adj.v2](https://n2t.net/ark:/77985/a1arr20267w8bk4fk779w5adj.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). A sharp polynomial Lyapunov threshold for a stable cubic family. AIRR.SCIENCE, ARR-2026-7W8BK4FK779W5ADJ (v2). https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/
+> Lluis Eriksson (2026). A sharp polynomial Lyapunov threshold for a stable cubic family. AIRR.SCIENCE, ARR-2026-7W8BK4FK779W5ADJ (v2). https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/ https://doi.org/10.5281/zenodo.24659569
 
 ```bibtex
 @article{arr_2026_7w8bk4fk779w5adj,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7W8BK4FK779W5ADJ (v2)},
   url     = {https://airr.science/papers/ARR-2026-7W8BK4FK779W5ADJ/},
+  doi     = {10.5281/zenodo.24659569},
 }
 ```
 

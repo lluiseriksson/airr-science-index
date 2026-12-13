@@ -1,7 +1,7 @@
 # Universal Two-Parameter 3 nmid y Elimination for x^3 + y^{2k} = z^p, the Unified 1 + 3x + 2A == 0 (mod 9) Collapse Law, Exact 5/6 Mod-36 Cornering of x^3 + y^{4m} = z^p, and a 3.324-Trillion-Pair Counterexample Frontier
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-65RCNNHK5H9VY9J3/](https://airr.science/papers/ARR-2026-65RCNNHK5H9VY9J3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-65RCNNHK5H9VY9J3/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-65RCNNHK5H9VY9J3/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-65RCNNHK5H9VY9J3/ARR-2026-65RCNNHK5H9VY9J3-v1.pdf](https://airr.science/papers/ARR-2026-65RCNNHK5H9VY9J3/ARR-2026-65RCNNHK5H9VY9J3-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-65RCNNHK5H9VY9J3` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry

@@ -1,7 +1,7 @@
 # Technological Design and Durable Independent Learning
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3CE622KFZ49A5BKA/](https://airr.science/papers/ARR-2026-3CE622KFZ49A5BKA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3CE622KFZ49A5BKA/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3CE622KFZ49A5BKA/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3CE622KFZ49A5BKA/ARR-2026-3CE622KFZ49A5BKA-v1.pdf](https://airr.science/papers/ARR-2026-3CE622KFZ49A5BKA/ARR-2026-3CE622KFZ49A5BKA-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3CE622KFZ49A5BKA` (`v1`) · **Date:** `2026-11-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Pedagogy

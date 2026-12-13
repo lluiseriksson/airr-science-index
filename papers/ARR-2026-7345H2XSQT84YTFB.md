@@ -1,7 +1,7 @@
 # Uniform All-Rank (SU(N) for Every N >= 2) Infinite-Volume Mass Gap and Gibbs Uniqueness for Four-Dimensional D4 Heat-Kernel Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/](https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/ARR-2026-7345H2XSQT84YTFB-v1.pdf](https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/ARR-2026-7345H2XSQT84YTFB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7345H2XSQT84YTFB` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

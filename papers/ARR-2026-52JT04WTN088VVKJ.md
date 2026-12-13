@@ -1,17 +1,17 @@
 # Parseval-Cauchy Bernstein-Ellipse Bounds, Equioscillating Heron Rational Minimax Enclosures, Wallis Gauss-Legendre Remainders, and O(1/n^2) Chebyshev Lebesgue Sandwiches
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/](https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/ARR-2026-52JT04WTN088VVKJ-v1.pdf](https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/ARR-2026-52JT04WTN088VVKJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-52JT04WTN088VVKJ` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Numerical analysis, Mathematical analysis
 - **Keywords:** Bernstein ellipse, Chebyshev projection, rational minimax approximation, Zolotarev-Heron iteration, Gauss-Legendre quadrature, Wallis product, Lebesgue constant
 - **AIRR-RATING-1.4 Screening:** 3.27/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202652jt04wtn088vvkj.v1](https://n2t.net/ark:/77985/a1arr202652jt04wtn088vvkj.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731679](https://doi.org/10.5281/zenodo.24731679) · **ARK:** [ark:/77985/a1arr202652jt04wtn088vvkj.v1](https://n2t.net/ark:/77985/a1arr202652jt04wtn088vvkj.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Parseval-Cauchy Bernstein-Ellipse Bounds, Equioscillating Heron Rational Minimax Enclosures, Wallis Gauss-Legendre Remainders, and O(1/n^2) Chebyshev Lebesgue Sandwiches. AIRR.SCIENCE, ARR-2026-52JT04WTN088VVKJ (v1). https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/
+> Lluis Eriksson (2026). Parseval-Cauchy Bernstein-Ellipse Bounds, Equioscillating Heron Rational Minimax Enclosures, Wallis Gauss-Legendre Remainders, and O(1/n^2) Chebyshev Lebesgue Sandwiches. AIRR.SCIENCE, ARR-2026-52JT04WTN088VVKJ (v1). https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/ https://doi.org/10.5281/zenodo.24731679
 
 ```bibtex
 @article{arr_2026_52jt04wtn088vvkj,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-52JT04WTN088VVKJ (v1)},
   url     = {https://airr.science/papers/ARR-2026-52JT04WTN088VVKJ/},
+  doi     = {10.5281/zenodo.24731679},
 }
 ```
 

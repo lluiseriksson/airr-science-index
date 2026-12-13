@@ -1,7 +1,7 @@
 # Exact Adjoint String Breaking, Chromomagnetic Gluelump Mass Enclosures, and Zero-N-ality Perimeter-Law Screening in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/](https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/ARR-2026-5Y6VS2AD8T924BYJ-v1.pdf](https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/ARR-2026-5Y6VS2AD8T924BYJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5Y6VS2AD8T924BYJ` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

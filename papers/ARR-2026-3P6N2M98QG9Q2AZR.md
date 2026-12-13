@@ -1,17 +1,17 @@
 # Rank-Stratified Toroidal-Core Radii of the Complex Elliptope, Exact 2D SIC-POVM Toroidal-Core Radius, and Sharpened PPT^2 Certificates for Diagonal Orthogonal Covariant Quantum Channels
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/](https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/versions/v1/paper.pdf)
-- **AIRR Identifier:** `ARR-2026-3P6N2M98QG9Q2AZR` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/ARR-2026-3P6N2M98QG9Q2AZR-v2.pdf](https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/ARR-2026-3P6N2M98QG9Q2AZR-v2.pdf)
+- **AIRR Identifier:** `ARR-2026-3P6N2M98QG9Q2AZR` (`v2`) · **Date:** `2026-12-08` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
-- **Subjects:** Mathematics, Quantum Physics, Mathematical Physics, Functional Analysis
-- **Keywords:** complex elliptope, toroidal correlation polytope, complex Grothendieck constant, 2D SIC-POVM, Bloch sphere minimax, PPT^2 conjecture, diagonal orthogonal covariant channels, triplewise completely positive, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.42/10 (3★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263p6n2m98qg9q2azr.v1](https://n2t.net/ark:/77985/a1arr20263p6n2m98qg9q2azr.v1)
+- **Subjects:** Mathematics
+- **Keywords:** complex elliptope, toroidal correlation polytope, complex Grothendieck constant, 2D SIC-POVM, Bloch sphere minimax, PPT^2 conjecture, diagonal orthogonal covariant channels, triplewise completely positive
+- **AIRR-RATING-1.4 Screening:** 6.50/10 (6★, n=2 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263p6n2m98qg9q2azr.v2](https://n2t.net/ark:/77985/a1arr20263p6n2m98qg9q2azr.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Rank-Stratified Toroidal-Core Radii of the Complex Elliptope, Exact 2D SIC-POVM Toroidal-Core Radius, and Sharpened PPT^2 Certificates for Diagonal Orthogonal Covariant Quantum Channels. AIRR.SCIENCE, ARR-2026-3P6N2M98QG9Q2AZR (v1). https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/
+> Lluis Eriksson (2026). Rank-Stratified Toroidal-Core Radii of the Complex Elliptope, Exact 2D SIC-POVM Toroidal-Core Radius, and Sharpened PPT^2 Certificates for Diagonal Orthogonal Covariant Quantum Channels. AIRR.SCIENCE, ARR-2026-3P6N2M98QG9Q2AZR (v2). https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/
 
 ```bibtex
 @article{arr_2026_3p6n2m98qg9q2azr,
@@ -19,1482 +19,2560 @@
   title   = {{Rank-Stratified Toroidal-Core Radii of the Complex Elliptope, Exact 2D SIC-POVM Toroidal-Core Radius, and Sharpened PPT^2 Certificates for Diagonal Orthogonal Covariant Quantum Channels}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
-  note    = {Identifier: ARR-2026-3P6N2M98QG9Q2AZR (v1)},
+  note    = {Identifier: ARR-2026-3P6N2M98QG9Q2AZR (v2)},
   url     = {https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/},
 }
 ```
 
 ## Abstract
 
-We establish sharp geometric bounds on the toroidal-core radius of the d x d complex elliptope E_d^C and apply them, together with an exact pair-peeling decomposition, to Christandl's PPT^2 conjecture for Diagonal Orthogonal Covariant (DOC) quantum channels, whose first unresolved deterministic dimension is d = 4. Let T_d = conv{u u^*: u in T^d} be the toroidal correlation polytope and K_G^{C,Herm}(d) = 1/tau_C(d) be the complex Hermitian Grothendieck constant. First, via a four-line two-point symmetric circle-splitting construction, we prove that every rank-r correlation matrix M = V^* V in E_d^C and every unitary U in U(r) satisfy (1 - 1/(r mu(V,U))) I_d + (1/(r mu(V,U))) M in T_d where mu(V,U) = max_{s,j} |(U v_j)_s|^2. Combined with a self-contained proof of the Li-Tam extreme-point rank bound (r^2 <= d), this yields the rank-stratified bound K_G^{C,Herm}(d) <= floor(sqrt(d)) for all d >= 2 (exact 1 for d <= 3, <= 2 for 4 <= d <= 8), while every unbiased frame lies directly in T_d. Second, optimizing U in U(2) for rank-2 extreme points reduces 2 mu(V,U) to 1 + max_j |n. p_j| on S^2. Spherical cap area gives K_G^{C,Herm}(d) <= 2 - 1/d for 4 <= d <= 8, and at d = 4 an exact weighted two-circle average certified by the calculus-free square identity 1/(2(1-t^2)) + (1-t)/(1+t) - 1 = (2t-1)^2/(2(1-t^2)) >= 0 proves c_*(4) <= 1/sqrt(2) and K_G^{C,Herm}(4) <= 1 + 1/sqrt(2) approx 1.7071, while the hexagonal bipyramid yields c_*(4) >= sqrt(3/7). Third, for the 2D SIC-POVM Gram matrix M_SIC in E_4^C, we prove the exact toroidal-core radius tau_C(M_SIC) = sqrt(3)/2 via an explicit 4-atom {+-1, +-i}^4 decomposition and a five-line calculus-free 3-point DFT dual witness proof of min_{u in T^4} u^* M_SIC u = 4 - 2 sqrt(3), establishing K_G^{C,Herm}(d) >= 2/sqrt(3) for all d >= 4. Fourth, combining our toroidal-core theorem with an exact pair-peeling decomposition of DOC compositions strictly lowers Marquez Gonzalez's (arXiv:2609.32979) universal mixing coefficient across the entire rank-2 regime 4 <= d <= 8—from 4 to 2 + sqrt(2) approx 3.4142 at d = 4 and to 4 - 2/d < 4 for 5 <= d <= 8 (recovering 2 floor(sqrt(d)) for d >= 9)—establishes the exact closed-form d = 4 bistochastic threshold a_*(2+sqrt(2)) = (1+3 sqrt(5+2 sqrt(2)))/(22+9 sqrt(2)) approx 0.270497, and proves PPT^2 across the entire continuous bistochastic family a in [0, 1] in every dimension d >= 2 with zero gap for T_d-coherence (including rank-1 or unbiased frames). Verified in standalone Lean 4.36.0 (21 declarations, 0 sorry, standard core axioms) and AST-audited zero-float SymPy (5/5 pytest). Repository: https://github.com/lluiseriksson/toroidal-complex-elliptope-doc-ppt2 (v1.0.1).
+Upgrades ARR-2026-3P6N2M98QG9Q2AZR v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/AuditAxioms.lean, 47/47 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an exact-Z/Q stdlib-only Python verifier (src/verify_toroidal_doc_ppt2.py, pytest -W error).
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3P6N2M98QG9Q2AZR v2 · arr:version:22be8d25-aed5-4849-b6ee-42ce0c317c01
+
 Rank-Stratified Toroidal-Core Radii of the Complex
-Elliptope, Exact 2D SIC-POVM Toroidal-Core
-Radius, and SharpenedPPT2 Certificates for Diagonal
+Elliptope, Exact 2D SIC-POVM Toroidal-Core Radius,
+and Sharpened PPT2 Certificates for Diagonal
 Orthogonal Covariant Quantum Channels
 Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 editor@airr.science
-December 2026
+
+December 8, 2026
+
 Abstract
 We establish sharp finite-dimensional geometric bounds on the toroidal-core radius of the
-d×dcomplex elliptopeE C
-d and combine them with an exact pair-peeling decomposition to
-sharpen toroidal-corePPT 2 certificates for Diagonal Orthogonal Covariant (DOC) quantum
-channels—whose first unresolved deterministic dimension isd= 4.
-LetTd := conv{uu∗ :u∈T d}be the toroidal correlation polytope generated by unit-
-modulusphasevectors, andletK C,Herm
-G (d) := 1/τC(d)bethecomplexHermitianGrothendieck
-constant, whereτC(d)is the largestλ∈(0,1]such that(1−λ)I d +λM∈T d for everyM∈E C
-d
-(asymptoticallyK C,Herm
-G (d) =O(logd)by So–Zhang–Ye, while Márquez González recently
-established the finite-dimensional toroidal-core DOC coefficient2⌊
+d × d complex elliptope EdC and combine them with an optimal pair-peeling decomposition to
+sharpen toroidal-core PPT2 certificates for Diagonal Orthogonal Covariant (DOC) quantum
+channels—whose first unresolved deterministic dimension is d = 4.
+Let Td := conv{uu∗ : u ∈ Td } be the toroidal correlation polytope generated by unitC,Herm
+modulus phase vectors, and let KG
+(d) := 1/τC (d) be the complex Hermitian Grothendieck
+constant, where τC (d) is the largest λ ∈ (0, 1] such that (1 − λ)Id + λM ∈ Td for every M ∈ EdC
+C,Herm
+(asymptotically KG
+(d) = O(log d) by So–Zhang–Ye, while Márquez
+González recently
 √
-d⌋, evaluating to4for
-4≤d≤8). First, via a four-line two-point symmetric circle-splitting construction, we prove
+established the finite-dimensional toroidal-core DOC coefficient 2⌊ d⌋, evaluating to 4 for
+4 ≤ d ≤ 8). First, via a four-line two-point symmetric circle-splitting construction, we prove
 the frame-coherence refinement
-(
-1− 1
-rµ(V,U)
-)
-Id + 1
-rµ(V,U) M∈ Td, µ(V,U) := max
-1≤s≤r,1≤j≤d
-|(Uvj)s|2 ∈
-[1
-r ,1
-]
-for every rank-rcorrelation matrixM=V ∗V∈ EC
-d and every unitaryU∈U(r). This
-immediately places every unbiased frame (µ= 1/r, such as MUBs and complex Hadamard
-frames) directly insideTd and yields a self-contained four-line recovery ofKC,Herm
-G (d)≤⌊
-√
-d⌋
-via the Li–Tam extreme-point rank bound (r2 ≤d).
-Second, for the entire rank-2regime4≤d≤8, optimizingU∈U(2)reduces2µ(V,U)
-identically to1+max j |n·pj|on the Bloch sphereS2, establishingKC,Herm
-G (d)≤1+c ∗(d)<2
-and strictly breaking the universal mixing coefficient4across all4≤d≤8. Self-contained
-spherical cap area yieldsKC,Herm
-G (d)≤2− 1
-d, and atd= 4an exact weighted two-circle
-average certified without calculus by the square identity 1
-2(1−t2) + 1−t
-1+t −1 = (2t−1)2
-2(1−t2) ≥0
-provesc∗(4)≤ 1√
-2 and henceKC,Herm
-G (4)≤1 + 1√
-2 ≈1.7071(while classical sphere-covering
-bounds of Fejes Tóth and Schütte tightenc∗(4)further toward the hexagonal-bipyramid lower
-bound
-√
-3/7≈0.6547).
-Third, for the 2D SIC-POVM (regular tetrahedron inC2) Gram matrixMSIC ∈EC
-4 , we
-prove theexacttoroidal-core radiusτ C(MSIC) =
-√
-3
-2 , via an explicit4-atom{±1,±i}4 decom-
-position and a five-line calculus-free3-point DFT dual witness proof ofminu∈T4 u∗MSICu=
-4−2
-√
-3. Hence 2√
-3 ≤K C,Herm
-G (d)for everyd≥4, pinningK C,Herm
-G (4)∈[ 2√
-3 ,1 + 1√
-2 ].
-Fourth, combining our Bloch-sphere toroidal-core theorem with an exact pair-peeling de-
-composition of theC1-interference block in DOC channel compositionsΦ1 ◦Φ 2, we strictly
-reduce the universald= 4toroidal-corePPT 2 mixing coefficient of Márquez González
-(arXiv:2609.32979) from4to2 +
-√
-2≈3.4142(and to4− 2
-d <4for5≤d≤8), expanding
-the exact closed-formd= 4bistochasticPPT 2 threshold from 1
-4 to 1+3
-√
-5+2
-√
-2
-22+9
-√
-2 ≈0.270497.
+
+
 1
-AIRR.SCIENCE  ·  ARR-2026-3P6N2M98QG9Q2AZR v1  [Mathematics]  4 Dec 2026
+1
+Id +
+M ∈ Td ,
+µ(V, U ) :=
+max
+|(U vj )s |2 ∈ 1r , 1
+1−
+1≤s≤r, 1≤j≤d
+r µ(V, U )
+r µ(V, U )
+for every rank-r correlation matrix M = V ∗ V ∈ EdC and every unitary U ∈ U (r) (Theorem 3.2).
+This immediately places every simultaneously flat frame (µ = 1/r)—including complex
+Hadamard frames, any single basis mutually unbiased to a reference basis, and any proper
+subset of at most r mutually unbiased bases (MUBs) admitting a complementary√MUB U —
+C,Herm
+directly inside Td , and yields a self-contained four-line recovery of KG
+(d) ≤ ⌊ d⌋ via the
+2
+Li–Tam extreme-point rank bound (r ≤ d). Conversely, we prove a universal complete-MUB
+flatness obstruction (Proposition 3.3): no complete set of r + 1 MUBs in Cr (r ≥ 2) can be
+2
+flattened in any common basis, satisfying inf U ∈U (r) µ(V, U ) ≥ r+1
+> 1r universally and exactly
+√
+1+1/ 3
+> 12 for the r = 2 Bloch octahedron.
+2
 
-Moreover, for every pair of PPT DOC channels in the canonical continuous bistochastic family
-A=aI d + 1−a
-d−1 (Jd −Id)whose normalized coherences lie inTd (including all rank-1and unbi-
-ased frames), full pair-peeling provesPPT2 unconditionally across theentireintervala∈[0,1]
-ineverydimensiond≥2with zero gap. Core algebraic identities, dual witness bounds, and
-DOC pair-peeling inequalities are mechanically checked in standalone Lean 4.36.0 and an
-AST-audited zero-float SymPy suite.
-Keywords:Complex elliptope, toroidal correlation polytope, complex Grothendieck constant,
-2DSIC-POVM,Blochsphereminimax,PPT 2 conjecture, diagonalorthogonalcovariantchannels,
-triplewise completely positive matrices, Lean 4 formal verification.
-MSC 2020:81P40, 15B48, 52A20, 47L07, 46B28, 68V20.
-1 Introduction
-Christandl’sPPT 2 conjecture[1]askswhetherthecompositionΦ 1◦Φ2 ofanytwopositive-partial-
-transpose (PPT) quantum channels is always entanglement-breaking (EB). While the conjecture
-has beenestablished in dimensionsd≤3[1], for alldiagonal unitary covariant (DUC/ Choi-type)
-maps in arbitrary dimension [9], and asymptotically via finite entanglement-breaking indices, the
-full deterministic problem remains open starting at dimensiond= 4.
-A pivotal structured testbed is the class ofDiagonal Orthogonal Covariant (DOC)quantum
-channels introduced by Singh and Nechita [8]. A DOC mapΦ (A,B,C) :M d(C)→M d(C)is
-completely parameterized by a triple ofd×dmatrices(A,B,C)withA∈R d×d
-≥0 and Hermitian
-B,Csharingdiag(B) = diag(C) = diag(A). Partial transposition simply swapsB↔C, while
-entanglement-breaking is equivalent to(A,B,C)beingtriplewise completely positive(TCP). Un-
-like the DUC subclass (C= 0), wherePPT 2 holds in all dimensions [9],d= 4is the first
+Second, for the entire rank-2 regime 4 ≤ d ≤ 8, optimizing U ∈ U (2) via the Hopf map
+reduces 2 inf U ∈U (2) µ(V, U ) identically to 1 + c∗ (d), where c∗ (d) := suppj ∈S 2 minn∈S 2 maxj |n ·
+pj | equals the cosine of the minimal d-cap covering radius of RP2 (equivalently, centrally
+C,Herm
+symmetric 2d-cap coverings of S 2 ). This establishes KG
+(d) ≤ 1 + c∗ (d) < 2 and strictly
+lowers the universal DOC mixing coefficient 4 across all 4 ≤ d ≤ 8 on two complementary
+C,Herm
+tracks (Theorem 4.1): a completely self-contained track giving KG
+(d) ≤ 2 − 1/d and,
+at d = 4, an exact two-circle average certified without calculus by the square
+√ identity
+C,Herm
+1/(2−2t2 )+(1−t)/(1+t)−1 = (2t−1)2 /(2−2t2 ) ≥ 0 yielding KG
+(4) ≤ 1+1/ 2 ≈ 1.7071;
+and a classical sphere-covering track via Fejes Tóth (1953) and Schütte (1955) tightening
+C,Herm
+C,Herm
+KG
+(4) ≤ 1 + cos R8 ≈ 1.667319 < 1.6674 (2KG
+(4) < 3.3348) and evaluating
+q
+√
+c∗ (6) = (5 + 2 5)/15 ≈ 0.794654 exactly via the centrally symmetric regular icosahedron,
+while
+a trigonometry-free algebraic proof shows the hexagonal bipyramid enforces c∗ (4) ≥
+p
+3/7 ≈ 0.654654.
+
+1
+
+
+Third, for the 2D SIC-POVM
+Gram matrix MSIC ∈ E4C , we prove the exact toroidal√
+3
+core radius τC (MSIC ) = 2 , via an explicit 4-atom {±1, ±i}4 decomposition and a five-line
+√
+calculus-free 3-point DFT dual witness proof of minu∈T4 u∗ MSIC u = 4 − 2 3 (Theorem 5.1),
+C,Herm
+C,Herm
+pinning KG
+(4) ∈ [ √23 , 1 + cos R8 ] and KG
+(d) ≥ √23 for all d ≥ 4.
+Fourth, after proving the general-d DOC composition law and showing via an explicit
+2 × 2 CP non-PPT counterexample that the PPT/PSD hypothesis Bk , Ck ⪰ 0 is strictly
+necessary for PSD composed coherence blocks (Lemma 6.1), we handle arbitrary diagonal
+support (including the a = 0 boundary) and combine our Bloch-sphere toroidal-core theorem
+(4a−1)2
+with an explicit optimal pair-peeling curve θ∗ (a) = 3(1−a)(1−2a)
+(Theorem 6.2). This strictly
+√
+reduces the universal d = 4 DOC PPT2 mixing coefficient from 4 to 2 + 2 ≈ 3.4142 (selfcontained) and 2(1 + cos R8 ) ≈ 3.3346 < 3.3348 (via Schütte), expanding the certified d = 4
+bistochastic interval from [0, 14 ] to [0, 0.270714] (self-contained, 17.85% gap reduction) and
+[0, 0.273969] (via Schütte, 20.66% gap reduction), while closing [0, 1] completely with zero
+gap for Td -coherence in every dimension d ≥ 2. Forty-seven substantive theorems on finite
+matrices, DOC channels, Bloch-Hopf spinors, and quadratic number rings are mechanically
+verified in standalone zero-import Lean 4.36.0 (-DwarningAsError=true, 0 sorry) alongside
+an AST-audited pure-int/Fraction Python verifier (AST_AUDIT=(0,0,0), 8/8 pytest -W
+error).
+
+Keywords: Complex elliptope, toroidal correlation polytope, complex Grothendieck constant,
+2D SIC-POVM, mutually unbiased bases, Bloch sphere minimax, antipodal sphere covering,
+PPT2 conjecture, diagonal orthogonal covariant channels, triplewise completely positive matrices,
+Lean 4 formal verification.
+MSC 2020: 81P40, 15B48, 52A20, 47L07, 46B28, 68V20.
+
+1
+
+Introduction
+
+Christandl’s PPT2 conjecture [2] asks whether the composition Φ1 ◦ Φ2 of any two positive-partialtranspose (PPT) quantum channels is always entanglement-breaking (EB). While the conjecture
+has been established in dimensions d ≤ 3 [2], for all diagonal unitary covariant (DUC / Choi-type)
+maps in arbitrary dimension [12], and asymptotically via finite entanglement-breaking indices,
+the full deterministic problem remains open starting at dimension d = 4.
+A pivotal structured testbed is the class of Diagonal Orthogonal Covariant (DOC) quantum
+channels introduced by Singh and Nechita [11]. A DOC map Φ(A,B,C) : Md (C) → Md (C) is
+d×d
+completely parameterized by a triple of d × d matrices (A, B, C) with A ∈ R≥0
+and Hermitian
+B, C sharing diag(B) = diag(C) = diag(A). Partial transposition simply swaps B ↔ C, while
+entanglement-breaking is equivalent to (A, B, C) being triplewise completely positive (TCP).
+Unlike the DUC subclass (C = 0), where PPT2 holds in all dimensions [12], d = 4 is the first
 unresolved deterministic dimension for PPT DOC channels. Very recently, Márquez González
-[5] introduced a toroidal-core strategy: isolating the coherence data ofΦ1 ◦Φ 2 into two complex
-correlation matrices, mixing them with the identityId to place them inside the toroidal corre-
-lation polytopeTd := conv{uu∗ :u∈T d}, and mapping the result into an explicit TCP core,
-establishing a universal entrywise mixing inequality with coefficient2⌊
+[8] introduced a toroidal-core strategy: isolating the coherence data of Φ1 ◦ Φ2 into two complex
+correlation matrices, mixing them with the identity Id to place them inside the toroidal correlation
+polytope Td := conv{uu∗ : u ∈ Td }, and mapping the result√into an explicit TCP core, establishing
+a universal entrywise mixing inequality with coefficient 2⌊ d⌋ (evaluating to 4 across 4 ≤ d ≤ 8)
+alongside a rank-sensitive refinement. In parallel, complex quadratic optimization theory [5, 13]
+C,Herm
+established that the asymptotic complex Hermitian Grothendieck constant scales as KG
+(d) =
+O(log d) for large d, while classical discrete geometry [3, 10, 14, 4, 1] governs optimal spherical
+and antipodal (RP2 ) cap coverings on S 2 .
+In this paper we bridge the convex geometry of the complex elliptope [7], mutually unbiased
+bases [15, 6], 2D SIC-POVM / Bloch-sphere geometry [9], classical sphere-covering theory, and
+optimal DOC pair-peeling to sharpen finite-dimensional toroidal-core radii and PPT2 certificates,
+establishing four main theorems and a sharp MUB flatness obstruction:
 √
-d⌋(evaluating to4across
-4≤d≤8) alongside a rank-sensitive refinement. In parallel, complex quadratic optimization
-theory [3, 10] established that the asymptotic complex Hermitian Grothendieck constant scales
-asK C,Herm
-G (d) =O(logd)for larged, while classical discrete geometry [2, 7] governs optimal
-spherical cap coverings onS2.
-In this paper we bridge the convex geometry of the complex elliptope [4], 2D SIC-POVM
-/ Bloch-sphere geometry [6], and DOC pair-peeling to sharpen finite-dimensional toroidal-core
-radii andPPT 2 certificates, establishing four self-contained theorems:
-1.Frame-coherence toroidal phase-splitting and four-line recovery of⌊
+1. Frame-coherence toroidal phase-splitting, four-line recovery of ⌊ d⌋, and complete2
+
+
+MUB obstruction (Theorem 3.2 & Proposition 3.3). A four-line two-point symmetric
+circle-splitting proof shows that every rank-r correlation matrix M = V ∗ V ∈ EdC satisfies
+1
+1
+(1 − rµ(V,U
+) )Id + rµ(V,U ) M ∈ Td for every U ∈ U (r), refining pure rank bounds via frame
 √
-d⌋(The-
-orem 3.2).A four-line randomized two-point symmetric circle-splitting proof shows that
-every rank-rcorrelation matrixM=V ∗V∈E C
-d satisfies(1− 1
-rµ(V,U) )Id + 1
-rµ(V,U) M∈T d
-for everyU∈U(r), refining pure rank bounds via frame coherenceµ(V,U)∈[1/r,1]
-(placing every unbiased frame directly inTd) and recoveringK C,Herm
-G (d)≤ ⌊
+C,Herm
+coherence µ(V, U ) ∈ [1/r, 1] and recovering KG
+(d) ≤ ⌊ d⌋ via a self-contained proof
+of Li–Tam’s r2 ≤ d bound. While complex Hadamard frames and any proper subset of at
+most r MUBs from a complete MUB family achieve µ = 1/r (hence M ∈ Td ), Proposition 3.3
+proves that no complete set of r + 1 MUBs in Cr (r ≥ 2)
+can be flattened in a single basis,
 √
-d⌋(exact
-KC,Herm
-G (2) =K C,Herm
-G (3) = 1;K C,Herm
-G (d)≤2for4≤d≤8) via a self-contained proof of
-Li–Tam’sr2 ≤dbound.
-2.Bloch-sphere Hopf reduction breaking thed= 4...8barrier and two-circle bound
-KC,Herm
-G (4)≤1 + 1√
-2 (Theorem 4.1).For rank-2extreme points (4≤d≤8), optimizing
-U∈U(2)yieldsK C,Herm
-G (d)≤1 +c ∗(d)wherec ∗(d) := supp1,...,pd∈S2 minn∈S2 maxj |n·p j|,
-strictly breaking the universal mixing coefficient4across all4≤d≤8. Self-contained
-spherical cap area yieldsKC,Herm
-G (d)≤2− 1
-d <2. Atd= 4, an exact 1
-3 -equator /2
-3 -latitude
-two-circle average, certified without calculus by the square identity 1
-2(1−t2) + 1−t
-1+t −1 =
+3
+2
+satisfying inf U µ ≥ r+1
+> 1r universally and exactly 1+1/
+at r = 2.
 2
 
-(2t−1)2
-2(1−t2) ≥0, provesc∗(4)≤ 1√
-2 and henceKC,Herm
-G (4)≤1+ 1√
-2 ≈1.7071, while the hexagonal
-bipyramid provesc∗(4)≥
+2. Bloch-sphere Hopf reduction breaking the d = 4 . . . 8 barrier on elementary and classical covering tracks (Theorem 4.1). For rank-2 extreme points (4 ≤ d ≤ 8), optimizing
+C,Herm
+U ∈ U (2) yields KG
+(d) ≤ 1 + c∗ (d) where c∗ (d) := supp1 ,...,pd ∈S 2 minn∈S 2 maxj |n · pj | =
+cos ρRP2 (d), strictly breaking the universal mixing coefficient 4 across all 4 ≤ d ≤ 8. On
+C,Herm
+the self-contained track, cap area gives KG
+(d) ≤ 2 − d1 and an exact 13 – 23 two-circle
+C,Herm
+average gives c∗ (4) ≤ √12 and KG
+(4) ≤ 1 + √12 ≈ 1.7071. On the classical sphereC,Herm
+covering track, Fejes Tóth [3] and Schütte [10] sharpen these bounds to KG
+(4) ≤
+C,Herm
+1
+dπ
+1 + cos R8 ≈ 1.667319 < 1.6674, KG
+(d) ≤ 1 + √3 cot 6(d−1) (4 ≤ d ≤ 8), and the
+
+q
+
 √
-3/7≈0.6547(with classical covering bounds [2, 7] sharpening
-c∗(d)even further, Remark 4.2).
-3.Exact 2D SIC-POVM toroidal-core radiusτ C(MSIC) =
+
+5
+≈ 0.794654 via the centrally symmetric regular icosaheexact evaluation c∗ (6) = 5+2
+15
+dron, while
+p a trigonometry-free algebraic proof shows the hexagonal bipyramid enforces
+c∗ (4) ≥ 3/7 ≈ 0.654654.
 √
-3
-2 (Theorem 5.1).We
-prove that the 2D SIC-POVM Gram matrixM SIC ∈ EC
-4 has exact toroidal-core radius
-τC(MSIC) =
+
+3. Exact 2D SIC-POVM toroidal-core radius τC (MSIC ) = 23 (Theorem 5.1). We
+prove that the
+2D SIC-POVM Gram matrix MSIC ∈ E4C has exact toroidal-core radius
 √
-3
-2 via an explicit4-atom{±1,±i} 4 identity and a five-line calculus-free3-
-point DFT + square-completion dual witness proof ofminu∈T4 u∗MSICu= 4−2
-√
-3. By
-principal-submatrix embedding,KC,Herm
-G (d)≥ 2√
-3 ≈1.1547for everyd≥4.
-4.Pair-peeled toroidal-corePPT 2 certificates for DOC channels (Theorem 6.2).
-Combining our Bloch-sphere toroidal-core theorem with an exact pair-peeling decomposi-
-tion of theC 1-interference block strictly lowers the universald= 4DOCPPT 2 mixing
-coefficient from4[5] to2 +
-√
-2≈3.4142(and to4− 2
-d <4for5≤d≤8), expanding the
-exact closed-form bistochastic threshold from1
-4 to 1+3
-√
-5+2
-√
+τC (MSIC ) = 23 via an explicit 4-atom {±1, ±i}4 identity and a five-line calculus-free 3√
+point DFT + square-completion dual witness proof of minu∈T4 u∗ MSIC u = 4 − 2 3, giving
+C,Herm
+KG
+(d) ≥ √23 ≈ 1.1547 for every d ≥ 4.
+4. DOC composition necessity counterexample and optimal pair-peeled PPT2 certificates (Lemma 6.1 & Theorem 6.2). We clarify that PSD coherence blocks in DOC
+composition require the PPT/PSD hypothesis Bk , Ck ⪰ 0 (exhibiting an explicit 2 × 2 CP
+coh ), generalize our toroidal-core theorem
+non-PPT DOC counterexample with indefinite B12
+cleanly to arbitrary diagonal support (covering a = 0 without hypothesis restriction), and
+(4a−1)2
+introduce the exact balancing pair-peeling curve θ∗ (a) = 3(1−a)(1−2a)
+on [1/4, 2/5]. On the
+canonical d = 4 continuous √
+bistochastic DOC family, this strictly lowers the universal mixing
+coefficient from 4 [8] to 2 + 2 ≈ 3.4142 (self-contained) and 2(1 + cos R8 ) ≈ 3.3346 < 3.3348
+(Schütte), expanding the certified interval from [0, 14 ] to [0, 0.270714] (17.85% gap reduction)
+and [0, 0.273969] (20.66% gap reduction), while closing [0, 1] unconditionally with zero gap
+for Td -coherence in every dimension d ≥ 2.
+
 2
-22+9
-√
-2 ≈0.270497. For every pair of
-PPT DOC channels on the canonical continuous bistochastic familyA=aId+ 1−a
-d−1 (Jd−Id)
-whose normalized coherences lie inTd (including all rank-1and unbiased frames), full pair-
-peeling (θ= 1) closes the gap completely, provingPPT 2 unconditionally foralla∈[0,1]
-andeverydimensiond≥2.
-2 Preliminaries
-LetT:={z∈C:|z|= 1}be the complex unit circle andD:={z∈C:|z|≤1}the closed
-unit disk. Ford≥2, thecomplex elliptopeE C
-d and thetoroidal correlation polytopeTd are the
-compact convex sets
-EC
-d :=
-{
-M∈Herm d(C) :M⪰0, M ii = 1∀i
-}
-,T d := conv
-{
-uu∗:u∈T d}
-⊆EC
-d .(1)
-For anyM∈E C
-d , itstoroidal-core radiusis
-τC(M) := max
-{
-λ∈[0,1] : (1−λ)I d +λM∈T d
-}
-, τ C(d) := inf
-M∈EC
+
+Preliminaries
+
+Let T := {z ∈ C : |z| = 1} be the complex unit circle and D := {z ∈ C : |z| ≤ 1} the closed unit
+disk. For d ≥ 2, the complex elliptope EdC and the toroidal correlation polytope Td are the compact
+convex sets
+EdC := M ∈ Hermd (C) : M ⪰ 0, Mii = 1 ∀i ,
+
+
+Td := conv uu∗ : u ∈ Td ⊆ EdC .
+
+
+(1)
+
+For any M ∈ EdC , its toroidal-core radius is
+τC (M ) := max λ ∈ [0, 1] : (1 − λ)Id + λM ∈ Td ,
+
+
+3
+
+τC (d) := inf τC (M ).
+M ∈EdC
+
+(2)
+
+
+By convex duality (Hahn–Banach separation over the zero-diagonal Hermitian subspace
+C,Herm
+Herm0d (C) := {W ∈ Hermd (C) : diag(W ) = 0}), the reciprocal KG
+(d) := 1/τC (d) equals the
+C
+complex Hermitian Grothendieck constant on Ed :
+C,Herm
+KG
+(d) =
+
+maxM ∈E C Tr(W M )
+1
 d
-τC(M).(2)
-Byconvexduality(Hahn–Banachseparationoverthezero-diagonalHermitiansubspaceHerm 0
-d(C) :=
-{W∈Herm d(C) : diag(W) = 0}), the reciprocalKC,Herm
-G (d) := 1/τC(d)equals thecomplex Her-
-mitian Grothendieck constantonEC
-d :
-KC,Herm
-G (d) = 1
-τC(d) = sup
-W∈Herm 0
-d(C)\{0}
-maxM∈EC
+=
+sup
+.
+τC (d) W ∈Herm0 (C)\{0} maxu∈Td u∗ W u
+
+(3)
+
 d
-Tr(WM)
-maxu∈Td u∗Wu .(3)
-Indeed, for fixedW∈Herm 0
-d(C)\{0},max u∈Td u∗Wu>0(sinceTr(W) = 0andW̸= 0implies
-Whasapositiveeigenvalue, andtheuniformaverageoveru∈T d givesE[u∗Wu] = 0withnonzero
-variance). If(1−λ)I d+λM∈T d, thenλTr(WM) = Tr(W((1−λ)I d+λM))≤max u∈Td u∗Wu,
-giving1/τ C(M)≥Tr(WM)/max u∈Td u∗Wu; conversely, ifλM+ (1−λ)I d /∈Td, a separating
-hyperplaneW∈Herm 0
-d(C)witnessesλTr(WM)>max u∈Td u∗Wu.
-For DOC quantum channels, following Singh and Nechita [8], a linear mapΦ :Md(C)→
-Md(C)isDiagonal Orthogonal Covariant (DOC)ifΦ(OXO) =OΦ(X)Ofor every diagonal
-orthogonal matrixO= diag(±1,...,±1). Equivalently, there existA∈R d×d andB,C∈
-Hermd(C)withdiag(B) = diag(C) = diag(A)such that, writing ˜M:=M−diag(M)for the
+
+Indeed, for fixed W ∈ Herm0d (C) \ {0}, maxu∈Td u∗ W u > 0 (since Tr(W ) = 0 and W ̸= 0 implies
+W has a positive eigenvalue, and the uniform average over u ∈ Td gives E[u∗ W u] = 0 with nonzero
+variance). If (1 − λ)Id + λM ∈ Td , then λ Tr(W M ) = Tr(W ((1 − λ)Id + λM )) ≤ maxu∈Td u∗ W u,
+giving 1/τC (M ) ≥ Tr(W M )/ maxu∈Td u∗ W u; conversely, if λM + (1 − λ)Id ∈
+/ Td , a separating
+C,Herm
+0
+∗
+hyperplane W ∈ Hermd (C) witnesses λ Tr(W M ) > maxu∈Td u W u. Note also that KG
+(d)
+is nondecreasing in d (by principal-submatrix embedding M 7→ M ⊕ I1 and W 7→ W ⊕ 01 ), with
+C,Herm
+KG
+(1) = 1 trivially.
+For DOC quantum channels, following Singh and Nechita [11], a linear map Φ : Md (C) →
+Md (C) is Diagonal Orthogonal Covariant (DOC) if Φ(OXO) = OΦ(X)O for every diagonal
+orthogonal matrix O = diag(±1, . . . , ±1). Equivalently, there exist A ∈ Rd×d and B, C ∈
+f := M − diag(M ) for the
+Hermd (C) with diag(B) = diag(C) = diag(A) such that, writing M
 off-diagonal part,
 Φ(A,B,C) (|i⟩⟨i|) =
-d∑
+
+d
+X
+
+Aki |k⟩⟨k|,
+
+Φ(A,B,C) (|i⟩⟨j|) = Bij |i⟩⟨j| + Cij |j⟩⟨i| (i ̸= j).
+
+(4)
+
 k=1
-Aki|k⟩⟨k|,Φ (A,B,C) (|i⟩⟨j|) =B ij |i⟩⟨j|+C ij |j⟩⟨i|(i̸=j).(4)
+
+Its Choi matrix JΦ :=
+
+orthogonally into the d × d block B
+i,j=1 |i⟩⟨j| ⊗ Φ(|i⟩⟨j|) decomposes
+A C 
+ji
+ij
+d
+on span{|i, j⟩, |j, i⟩} (i < j). Partial
+2 disjoint 2 × 2 blocks
+Cij Aij
+
+Pd
+
+on span{|i, i⟩}di=1 and
+transposition TB fixes A and swaps B ↔ C. Hence:
+
+• Φ(A,B,C) is CP iff Aij ≥ 0 (∀i, j), B ⪰ 0, and |Cij |2 ≤ Aij Aji (∀i ̸= j);
+• Φ(A,B,C) is trace-preserving (TP) iff
+
+k=1 Aki = 1 for all i;
+
+Pd
+
+• Φ(A,B,C) is PPT iff Aij ≥ 0, B ⪰ 0, C ⪰ 0, and max(|Bij |2 , |Cij |2 ) ≤ Aij Aji (∀i ̸= j);
+• Φ(A,B,C) is entanglement-breaking (EB) iff JΦ is separable, i.e., (A, B, C) is triplewise completely
+positive (TCP) [11]: a finite conic combination of rank-1 diagonal-orthogonal-twirled product
+states |v⟩⟨v| ⊗ |w⟩⟨w|.
+
 3
 
-Its Choi matrixJΦ := ∑d
-i,j=1 |i⟩⟨j|⊗Φ(|i⟩⟨j|)decomposes orthogonally into thed×dblockB
-onspan{|i,i⟩} d
-i=1 and
-(d
-2
-)
-disjoint2×2blocks
-(Aji Cij
-Cij Aij
-)
-onspan{|i,j⟩,|j,i⟩}(i < j). Partial
-transpositionT B fixesAand swapsB↔C. Hence:
-•Φ (A,B,C) isCPiffA ij ≥0(∀i,j),B⪰0, and|C ij|2 ≤AijAji (∀i̸=j);
-•Φ (A,B,C) istrace-preserving (TP)iff ∑d
-k=1 Aki = 1for alli;
-•Φ (A,B,C) isPPTiffA ij ≥0,B⪰0,C⪰0, andmax(|B ij|2,|Cij|2)≤A ijAji (∀i̸=j);
-•Φ (A,B,C) isentanglement-breaking (EB)iffJ Φ is separable, i.e.,(A,B,C)istriplewise com-
-pletely positive (TCP)[8]: a finite conic combination of rank-1diagonal-orthogonal-twirled
-product states|v⟩⟨v|⊗|w⟩⟨w|.
-3 Rank-Stratified Toroidal Phase-Splitting and Universal⌊
 √
-d⌋
-Bound
-Lemma 3.1(Two-point symmetric circle splitting and diagonal-contraction stability).
-(a) For everyc∈D, there exist two unit-modulus numbersu+(c),u−(c)∈Tsuch that 1
-2 (u+(c)+
-u−(c)) =c.
-(b)(Diagonal-contraction stability ofTd.)IfR∈T d andµ= (µ 1,...,µ d)∈[0,1] d, then
-(
-Id −diag(µ) 2)
-+ diag(µ)Rdiag(µ)∈ T d.
-Proof.(a)Writec=re iϕ withr=|c| ∈[0,1],ϕ∈R, and setθ:= arccos(r)∈[0,π/2].
-Thenu ±(c) :=e i(ϕ±θ) ∈Tsatisfy 1
-2 (u+(c) +u−(c)) =e iϕcosθ=c. (Equivalentlyu ±(c) =
-c±i
-√
-1−|c|2 eiϕ.)
-(b)By convexity ofTd, it suffices to verify the claim for an extreme atomR=uu∗ (u∈T d).
-Independently for eachj∈{1,...,d}, draw a random˜u j ∈{u +(µjuj),u−(µjuj)}⊂Twith
-probability 1
-2 each, soE[˜uj] =µ juj. ThenE[˜u˜u∗]∈T d has diagonal entriesE[|˜uj|2] = 1and
-off-diagonal entriesE[˜uj˜uk] =E[˜uj]E[˜uk] =µ jµkujuk (j̸=k), matching(I d −diag(µ) 2) +
-diag(µ)uu∗diag(µ)identically.
-Theorem 3.2(Universal rank-rtoroidal-core theorem and sublinear⌊
-√
-d⌋bound).Letd≥2.
-(a) LetM=V ∗V∈E C
-d haverank(M) =rwith unit columnsv 1,...,v d ∈C r (∥vj∥2 = 1). For
-every unitaryU∈U(r), define the frame coherenceµ(V,U) := max 1≤s≤r,1≤j≤d |(Uvj)s|2 ∈
-[1
-r,1]. Then
-(
-1− 1
-rµ(V,U)
-)
-Id + 1
-rµ(V,U) M∈ Td,so 1
-τC(M) ≤rinf
-U∈U(r)
-µ(V,U)≤r.(5)
-In particular, every unbiased frame (∃U∈U(r)with|(Uv j)s|2 = 1/rfor alls,j, such as
-MUBs or complex Hadamard frames) satisfiesM∈Td directly.
-(b) Every extreme point ofEC
-d has rankr≤⌊
-√
-d⌋[4]. Consequently, for everyd≥2and every
-M∈E C
-d ,
-(
-1− 1
-⌊
-√
-d⌋
-)
-Id + 1
-⌊
-√
-d⌋
-M∈ Td,i.e.,K C,Herm
-G (d)≤ ⌊
-√
-d⌋.(6)
-In particular,EC
-2 =T2 andEC
-3 =T3 (KC,Herm
-G (2) =K C,Herm
-G (3) = 1), whileK C,Herm
-G (d)≤2
-for all4≤d≤8.
+Rank-Stratified Phase-Splitting, ⌊ d⌋ Bound, and CompleteMUB Obstruction
+
+Lemma 3.1 (Two-point symmetric circle splitting and diagonal-contraction stability).
+(a) For every c ∈ D, there exist two unit-modulus numbers u+ (c), u− (c) ∈ T such that 12 (u+ (c) +
+u− (c)) = c.
+(b) (Diagonal-contraction stability of Td .) If R ∈ Td and µ = (µ1 , . . . , µd ) ∈ [0, 1]d , then
+Id − diag(µ)2 + diag(µ) R diag(µ) ∈ Td .
+
+
+Proof. (a) Write c = reiϕ with r = |c| ∈ [0, 1], ϕ ∈ R, and set θ := arccos(r) ∈ [0, π/2].
+Thenpu± (c) := ei(ϕ±θ) ∈ T satisfy 12 (u+ (c) + u− (c)) = eiϕ cos θ = c. (Equivalently u± (c) =
+c ± i 1 − |c|2 eiϕ .)
+(b) By convexity of Td , it suffices to verify the claim for an extreme atom R = uu∗ (u ∈ Td ).
+Independently for each j ∈ {1, . . . , d}, draw a random ũj ∈ {u+ (µj uj ), u− (µj uj )} ⊂ T with
 4
 
-Proof.(a)FixU∈U(r)and abbreviateµ:=µ(V,U)≥1/r. For eachs∈ {1,...,r}and
-j∈{1,...,d}, setc s,j :=µ−1/2(Uvj)s; by definition ofµ,|cs,j|≤1, soc s,j ∈D. Define a random
-vectoru∈T d as follows: first draws∈{1,...,r}uniformly at random (probability1/reach);
-conditioned ons, drawu 1,...,u d ∈Tindependently withu j ∈{u+(cs,j),u−(cs,j)}(probability
-1/2each) via Lemma 3.1(a), soE[uj |s] =c s,j. Sinceutakes finitely many values (r·2 d) inTd,
-E[uu∗]∈T d. Its diagonal entries satisfyE[|uj|2] = 1, and its off-diagonal entries (j̸=k) satisfy
-E[ujuk] = 1
+
+probability 12 each, so E[ũj ] = µj uj . Then E[ũũ∗ ] ∈ Td has diagonal entries E[|ũj |2 ] = 1 and
+off-diagonal entries E[ũj ũk ] = E[ũj ]E[ũk ] = µj µk uj uk (j ̸= k), matching (Id − diag(µ)2 ) +
+diag(µ)uu∗ diag(µ) identically.
+√
+Theorem 3.2 (Universal rank-r toroidal-core theorem and sublinear ⌊ d⌋ bound). Let d ≥ 2.
+(a) Let M = V ∗ V ∈ EdC have rank(M ) = r with unit columns v1 , . . . , vd ∈ Cr (∥vj ∥2 = 1). For
+every unitary U ∈ U (r), define the frame coherence µ(V, U ) := max1≤s≤r, 1≤j≤d |(U vj )s |2 ∈
+[ 1r , 1]. Then
+
+
+1−
+
+1
+1
+Id +
+M ∈ Td ,
+r µ(V, U )
+r µ(V, U )
+
+1
+≤ r inf µ(V, U ) ≤ r. (5)
+τC (M )
+U ∈U (r)
+
+
+so
+
+In particular, every simultaneously flat frame (∃U ∈ U (r) with |(U vj )s |2 = 1/r for all s, j)—
+such as complex Hadamard frames, a single basis mutually unbiased to a reference basis,
+or any proper subset of mutually unbiased bases (MUBs) admitting an additional mutually
+unbiased basis U ∈ U (r)—satisfies M ∈ Td directly.
+√
+(b) Every extreme point of EdC has rank r ≤ ⌊ d⌋ [7]. Consequently, for every d ≥ 2 and every
+M ∈ EdC ,
+1
+1
+1− √
+Id + √ M ∈ Td ,
+⌊ d⌋
+⌊ d⌋
+!
+
+i.e.,
+
+√
+C,Herm
+KG
+(d) ≤ ⌊ d⌋.
+
+(6)
+
+C,Herm
+C,Herm
+C,Herm
+In particular, E2C = T2 and E3C = T3 (KG
+(2) = KG
+(3) = 1), while KG
+(d) ≤ 2
+for all 4 ≤ d ≤ 8.
+
+Proof. (a) Fix U ∈ U (r) and abbreviate µ := µ(V, U ) ≥ 1/r. For each s ∈ {1, . . . , r} and
+j ∈ {1, . . . , d}, set cs,j := µ−1/2 (U vj )s ; by definition of µ, |cs,j | ≤ 1, so cs,j ∈ D. Define a random
+vector u ∈ Td as follows: first draw s ∈ {1, . . . , r} uniformly at random (probability 1/r each);
+conditioned on s, draw u1 , . . . , ud ∈ T independently with uj ∈ {u+ (cs,j ), u− (cs,j )} (probability
+1/2 each) via Lemma 3.1(a), so E[uj | s] = cs,j . Since u takes finitely many values (r · 2d ) in Td ,
+E[uu∗ ] ∈ Td . Its diagonal entries satisfy E[|uj |2 ] = 1, and its off-diagonal entries (j ̸= k) satisfy
+E[uj uk ] =
+=
+
 r
-r∑
-s=1
-E[uj |s] E[uk |s] = 1
 r
-r∑
-s=1
-cs,jcs,k
-= 1
+1X
+1X
+E[uj | s]E[uk | s] =
+cs,j cs,k
+r s=1
+r s=1
+r
+1 X
+1
+1
+⟨U vj , U vk ⟩ =
+Mjk .
+(U vj )s (U vk )s =
+rµ s=1
 rµ
-r∑
-s=1
-(Uvj)s(Uvk)s = 1
-rµ⟨Uvj,Uvk⟩= 1
-rµMjk.
-ThusE[uu∗] = (1− 1
-rµ)Id + 1
-rµM∈T d, proving (5).
-(b)For completeness, we include the short proof of the Li–Tam rank bound [4]: letM=
-V∗V∈E C
-d be an extreme point of rankr(V∈C r×d surjective). Consider theR-linear map
-Ψ : Herm r(C)→R d defined byΨ(H) j :=v ∗
-jHvj. Sincedim R Hermr(C) =r 2, ifr 2 > dthen
-ker Ψcontains a nonzeroH∈Herm r(C). Choosingε >0small enough thatI r ±εH≻0, the
-matricesM±:=V ∗(Ir±εH)Vlie inE C
-d , satisfyM= 1
-2 (M+ +M−), and are distinct fromM(as
-Vhas full row rankr,V ∗HV= 0 =⇒H= 0), contradicting extremality ofM. Thusr 2 ≤d,
-i.e.,r≤⌊
-√
-d⌋.
-By Minkowski–Carathéodory, anyM∈E C
-d is a finite convex combinationM= ∑
-αpαMα of
-extreme pointsMα ∈EC
-d , each of rankrα ≤⌊
-√
-d⌋. By part (a),(1− 1
-rα)Id + 1
-rαMα ∈Td; taking
-a further convex combination withId ∈Td yields(1− 1
-⌊
-√
-d⌋)Id + 1
-⌊
-√
-d⌋Mα ∈Td for everyα, and
-averaging with weightspα proves (6).
-4 Bloch-Sphere Cap Covering and Exact Two-Circle Bound in
-d= 4
-For4≤d≤8, Theorem 3.2(b) restricts every extreme point ofE C
-d to rankr≤2. Every unit
-vectorvj ∈C 2 corresponds via the Hopf map to a Bloch vectorpj := (v∗
-jσxvj, v∗
-jσyvj, v∗
-jσzvj)T ∈
-S2 ⊂R 3, while every unitary basisU∈U(2)specifies an orthonormal axis{|n +⟩,|n−⟩}with
-Bloch directionn∈S 2 such that|(Uvj)1|2 = 1+n·pj
-2 and|(Uv j)2|2 = 1−n·pj
-2 . Hence
-2 inf
-U∈U(2)
-µ(V,U) = 1 + min
-n∈S2
-max
-1≤j≤d
-|n·p j|.
-Define thespherical minimax constant
-c∗(d) := sup
-p1,...,pd∈S2
-min
-n∈S2
-max
-1≤j≤d
-|n·p j| ∈(0,1).(7)
-Theorem 4.1(Bloch-sphere cap covering, two-circle bound atd= 4, and hexagonal bipyramid).
-(a)(Universal spherical cap area bound.)For everyd≥2,c ∗(d)≤1− 1
-d. Consequently, for
-every4≤d≤8,
-KC,Herm
-G (d)≤1 +c ∗(d)≤2− 1
-d <2(in particular,K C,Herm
-G (4)≤ 7
-4 = 1.75).(8)
-(b)(Calculus-free two-circle bound atd= 4.)For every four unit vectorsp 1,p2,p3,p4 ∈S 2,
-there existsn∈S 2 withmax 1≤j≤4 |n·p j|≤ 1√
-2 . Thusc∗(4)≤ 1√
-2 and
-KC,Herm
-G (4)≤1 + 1√
-2 ≈1.707107.(9)
+rµ
+
+1
+1
+Thus E[uu∗ ] = (1 − rµ
+)Id + rµ
+M ∈ Td , proving (5).
+
+(b) For completeness, we include the short proof of the Li–Tam rank bound [7]: let M =
+V ∗ V ∈ EdC be an extreme point of rank r (V ∈ Cr×d surjective). Consider the R-linear map
+Ψ : Hermr (C) → Rd defined by Ψ(H)j := vj∗ Hvj . Since dimR Hermr (C) = r2 , if r2 > d then
+ker Ψ contains a nonzero H ∈ Hermr (C). Choosing ε > 0 small enough that Ir ± εH ≻ 0, the
+matrices M± := V ∗ (Ir ± εH)V lie in EdC , satisfy M = 12 (M+ + M− ), and are distinct from M (as
+V has full√row rank r, V ∗ HV = 0 =⇒ H = 0), contradicting extremality of M . Thus r2 ≤ d,
+i.e., r ≤ ⌊ d⌋.
+P
+By Minkowski–Carathéodory, any M ∈ EdC√is a finite convex combination M = α pα Mα of
+extreme points Mα ∈ EdC , each of rank rα ≤ ⌊ d⌋. By part (a), (1 − r1α )Id + r1α Mα ∈ Td ; taking
+a further convex combination with Id ∈ Td yields (1 − ⌊√1d⌋ )Id + ⌊√1d⌋ Mα ∈ Td for every α, and
+averaging with weights pα proves (6).
+
 5
 
-(c)(Hexagonal-bipyramid lower bound onc∗(4).)For the four unit vectorsp1 = (0,0,1) T,p2 =
-(1,0,0) T,p 3 = (−1
-2 ,
-√
-3
-2 ,0) T,p 4 = (−1
-2 ,−
-√
-3
-2 ,0) T, we haveminn∈S2 max1≤j≤4 |n·p j|=
-√
-3
-7 ,
-establishing √
-3
-7 ≈0.654654≤c ∗(4)≤ 1√
-2 ≈0.707107.(10)
-Proof.(a)Fixp 1,...,p d ∈S 2 and anyc∈(1− 1
-d,1). For eachj∈{1,...,d}, the open antipodal
-cap pairUj(c) :={n∈S 2 :|n·p j|> c}consists of two spherical caps of height1−c, each of
-area2π(1−c), soArea(U j(c))≤4π(1−c). Summing overj= 1,...,dgives
-Area
-
-
-d⋃
-j=1
-Uj(c)
-
- ≤4πd(1−c)<4π= Area(S 2).
-HenceS 2 \⋃d
-j=1 Uj(c)̸=∅, so there existsn c ∈S 2 withmax j |nc ·pj|≤c. Lettingc↓1− 1
-d and
-using compactness ofS2 provesc∗(d)≤1− 1
-d. Applying Theorem 3.2(a)–(b) to every rank-≤2
-extreme point ofEC
-d (4≤d≤8) yields (8).
-(b)Fixp 1,p2,p3,p4 ∈S 2 and setc:= 1√
-2 . Rotate coordinates sop1 = (0,0,1) T; replacingpk by
-−pk ifnecessary(whichleaves|n·p k|unchanged), writepk = (
-√
-1−t 2
-kcosϕk,
-√
-1−t 2
-ksinϕk, tk)T
-witht k ∈[0,1](k= 2,3,4). Consider the two latitude circles aroundp 1 parameterized by
-ψ∈[0,2π):
-C0 :={(cosψ,sinψ,0) T}, C c :=
-{(1√
-2 cosψ, 1√
-2 sinψ, 1√
+
+Notice that the hypothesis in Theorem 3.2(a) requires a single common basis U ∈ U (r)
+flattening all columns of V simultaneously. While any proper subset of at most r mutually
+unbiased bases from a complete set of r + 1 MUBs in Cr [15] admits the remaining (r + 1)-st
+MUB as such a common basis U (giving µ(V, U ) = 1/r and M ∈ Td ), a complete set of r + 1
+MUBs can never be simultaneously flattened:
+Proposition 3.3 (Complete-MUB flatness obstruction). Let r ≥ 2, and suppose {va,b : 0 ≤ a ≤
+r, 1 ≤ b ≤ r} ⊂ Cr is a complete set of r + 1 mutually unbiased orthonormal bases in Cr (so
+|⟨va,b , va′ ,b′ ⟩|2 = 1r for all a ̸= a′ ), arranged as the d = r(r + 1) columns of VMUB ∈ Cr×d .
+(a) (Universal obstruction for all r ≥ 2.) For every unit vector u ∈ Cr ,
+[6]. Consequently,
+inf µ(VMUB , U ) ≥
+
+U ∈U (r)
+
 2
-)T}
-.
-Everyn∈C 0 ∪Cc automatically satisfies|n·p 1|≤c. Fork∈{2,3,4}and anyc ′∈(c,1):
-•OnC 0,|n(ψ)·p k|=
+1
+> ,
+r+1
+r
+
+Pr
+
+a=0
+
+r inf µ(VMUB , U ) ≥
+
+so
+
+U ∈U (r)
+
+4
+b=1 |⟨u, va,b ⟩| = 2
+
+Pr
+
+2r
+> 1.
+r+1
+
+(7)
+
+(b) (Exact r = 2 Bloch-octahedron value.) For the complete set of 3 MUBs in C2 (d = 6 vectors
+with Bloch vectors ±ex , ±ey , ±ez ),
 √
-1−t 2
-k|cos(ψ−ϕ k)|>c ′ is empty whentk = 1(whereµ 0(c′; 1) := 0),
-and otherwise holds on an open subset of angular measure
-µ0(c′;tk) = 4 arccos
-
-min
-
-1, c′
-√
-1−t 2
-k
-
-
-
- ≤4 arccos
-
-min
-
-1, 1√
-2(1−t 2
-k)
-
-
-
-=:µ0(tk),
-with strict inequalityµ0(c′;tk)<µ 0(tk)whenevert k < 1√
-2 (in particular attk = 0).
-•OnC c,n(ψ)·p k = 1√
-2 tk+ 1√
+1 + 1/ 3
 2
-√
-1−t 2
-kcos(ψ−ϕ k). Observe that the lower branchn(ψ)·pk <
-−c′<− 1√
-2 isimpossiblefor allt k ∈[0,1], because
-tk√
-2 −
-√
-1−t 2
-k√
-2 ≥− 1√
-2 >−c′ (ast k + 1≥
-√
-1−t 2
-k).
-Fortk = 1,n(ψ)·p k = 1√
-2 < c′ everywhere, soµc(c′; 1) = 0< π=µ c(1). Fort k ∈[0,1),
-the upper branchn(ψ)·p k > c′ is equivalent tocos(ψ−ϕ k)>
-√
-2c′−tk√
-1−t2
-k
-> 1−tk√
-1−t2
-k
+1
+inf µ(VMUB3 , U ) =
+≈ 0.788675 >
+> ,
+(8)
+2
+3
+2
+U ∈U (2)
+attained uniquely by the eight cube-corner Bloch axes n = (± √13 , ± √13 , ± √13 )T .
+∗ − 1 I : 1 ≤ b ≤ r} ⊂ Herm0 (C) be
+Proof. (a) For each a ∈ {0, . . . , r}, let Va := spanR {va,b va,b
+r
+r r
+the (r − 1)-dimensional subspace of traceless matrices diagonal in basis a. For a ̸= a′ , mutual
+1
+1
+∗ − 1 I )(v ′ ′ v ∗
+2
+unbiasedness gives Tr (va,b va,b
+a ,b a′ ,b′ − r Ir ) = |⟨va,b , va′ ,b′ ⟩| − r = 0, so V0 , . . . , Vr
+r r
+Pr
+are pairwise Hilbert–Schmidt orthogonal. Since a=0 dimR Va = (r + 1)(r − 1) = r2 − 1 =
+L
+dimR Herm0r (C), we have the orthogonal direct sum Herm0r (C) = ra=0 Va . For any unit vector
+u ∈ Cr , set P0 := uu∗ − 1r Ir and pa,b := |⟨u, va,b ⟩|2 ≥ 0. The orthogonal projection of P0 onto Va
+P
+∗ , so Parseval’s identity gives
+is rb=1 (pa,b − 1r )va,b va,b
+r
+r X
+X
+1
+1
+1 − = Tr(P02 ) =
+pa,b −
+r
+r
+a=0 b=1
+
+
+2
+
 =
+
+r
+r X
+X
+
+p2a,b −
+
+a=0 b=1
+
+r+1
+,
+r
+
+P
+∗
+2
+a,b pa,b = 2. Since
+a,b pa,b = r + 1, for any U ∈ U (r) and any row us := U es we have
+P
+2
+
+yielding
+P
+2 = a,b pa,b ≤ µ(VMUB , U ) a,b pa,b = (r + 1)µ(VMUB , U ), proving (7) (Lean 4 mub_complete_
+fourth_power_obstruction).
+P
+
+(b) For r = 2, every unitary U ∈ U (2) specifies a Bloch axis n = (nx , ny , nz )T ∈ S 2 whose
+six overlaps with the x, y, z eigenbases equal (1 ± nx )/2, (1 ± ny )/2, and (1 ± nz )/2, whence
+µ(VMUB3 , U ) = 12 (1 + max(|nx |, |ny |, |nz |)). Since n2x + n2y + n2z = 1, we have 3 max(n2x , n2y , n2z ) ≥ 1,
 √
-1−tk
-1+tk
-.
-Thus its angular measure satisfiesµc(c′;tk)≤2 arccos
-(√
-1−tk
-1+tk
-)
-=:µ c(tk)for allt k ∈[0,1],
-with strict inequalityµc(c′;tk)<µ c(tk)for allt k ∈(0,1](while att k = 0both sides vanish,
-µc(c′; 0) =µc(0) = 0).
-Now form the1
-3 –2
-3 weighted averageF(t) := 1
-3 µ0(t) + 2
-3 µc(t) = 4
-3 (α(t) +β(t)), whereα(t) := 0
-fort≥ 1√
-2 ,α(t) := arccos
-( 1√
-2(1−t2)
-)
-∈[0, π
-4 ]fort∈[0, 1√
-2 ), andβ(t) := arccos
-(√
-1−t
-1+t
-)
-∈[0, π
-2 ].
-•Fort∈[ 1√
-2 ,1],α(t) = 0andβ(t)≤ π
-2 , soF(t) = 4
-3 β(t)≤ 2π
-3 .
+√
+i.e., max(|nx |, |ny |, |nz |) ≥ 1/ 3, with equality iff |nx | = |ny | = |nz | = 1/ 3 (Lean 4 mub3_
+bloch_octahedron_obstruction and mub3_bloch_octahedron_attainment).
+
+4
+
+Bloch-Sphere Cap Covering, Two-Circle Bound, and Classical
+Covering Tightening
+
+For 4 ≤ d ≤ 8, Theorem 3.2(b) restricts every extreme point of EdC to rank r ≤ 2. Every unit
+vector vj ∈ C2 corresponds via the Hopf map to a Bloch vector pj := (vj∗ σx vj , vj∗ σy vj , vj∗ σz vj )T ∈
+S 2 ⊂ R3 , while every unitary basis U ∈ U (2) specifies an orthonormal axis {|n+ ⟩, |n− ⟩} with
+1+n·p
+1−n·p
+Bloch direction n ∈ S 2 such that |(U vj )1 |2 = 2 j and |(U vj )2 |2 = 2 j (verified algebraically
+for all spinors in Lean 4 bloch_hopf_spinor_identity). Hence
+2 inf µ(V, U ) = 1 + min max |n · pj |.
+n∈S 2 1≤j≤d
+
+U ∈U (2)
+
 6
 
-•Fort∈[0, 1√
-2 ],cos 2 α(t) = 1
-2(1−t2) andcos 2 β(t) = 1−t
-1+t, satisfying the exact perfect-square
-identity
-cos2 α(t)+ cos2 β(t)−1 = 1
-2(1−t 2) + 1−t
-1 +t −1 = 1 + 2(1−t) 2 −2(1−t 2)
-2(1−t 2) = (2t−1) 2
-2(1−t 2) ≥0.
+
+Define the spherical minimax constant
+c∗ (d) :=
+
+sup
+
+min max |n · pj | ∈ (0, 1).
+
+2
+p1 ,...,pd ∈S 2 n∈S 1≤j≤d
+
+(9)
+
+Geometrically, for any p1 , . . . , pd ∈ S 2 , minn∈S 2 max1≤j≤d |n · pj | = cos Rcov ({±p1 , . . . , ±pd }),
+where Rcov (X) := maxn∈S 2 minq∈X dS 2 (n, q) is the spherical covering radius of the centrally
+symmetric 2d-point set X = {±p1 , . . . , ±pd } ⊂ S 2 . Thus c∗ (d) = cos ρRP2 (d) = cos ρsym (2d),
+where ρRP2 (d) is the minimal covering radius of the real projective plane RP2 = S 2 /{±1} by d
+congruent geodesic caps [14, 4, 1]. Since imposing antipodal symmetry can only increase the
+minimal covering radius relative to unrestricted 2d-cap coverings of S 2 (minimal radius R2d ), we
+have c∗ (d) = cos ρsym (2d) ≤ cos R2d for every d ≥ 2, with equality whenever an optimal 2d-cap
+covering of S 2 is centrally symmetric (as happens at d = 3 for the regular octahedron, c∗ (3) = √13 ,
+and at d = 6 for the regular icosahedron!).
+Theorem 4.1 (Bloch-sphere cap covering, two-circle bound at d = 4, hexagonal bipyramid, and
+classical covering sharpenings).
+(a) (Self-contained spherical cap area bound.) For every d ≥ 2, c∗ (d) ≤ 1 − d1 . Consequently, for
+every 4 ≤ d ≤ 8,
+C,Herm
+KG
+(d) ≤ 1 + c∗ (d) ≤ 2 −
+
+1
+< 2
+d
+
+C,Herm
+(in particular, KG
+(4) ≤ 47 = 1.75). (10)
+
+(b) (Self-contained calculus-free two-circle bound at d = 4.) For every four unit vectors
+p1 , p2 , p3 , p4 ∈ S 2 , there exists n ∈ S 2 with max1≤j≤4 |n · pj | ≤ √12 . Thus c∗ (4) ≤ √12
+and
+1
+C,Herm
+KG
+(4) ≤ 1 + √ ≈ 1.707107.
 (11)
-Sinceα(t),β(t)∈[0, π
-2 ],cos 2 α+cos 2 β≥1⇐⇒cosα≥sinβ= cos( π
-2 −β)⇐⇒α+β≤ π
-2 ,
-whenceF(t) = 4
-3 (α(t) +β(t))≤ 2π
-3 identically!
-Becauseµ 0(c′; 0)< µ0(0)att k = 0andµ c(c′;tk)< µc(tk)for everyt k ∈(0,1], summing over
-k= 2,3,4for anyc ′> 1√
-2 yields the strict inequality
+2
+lower bound on c∗ (4).)
+For the four unit vectors p1 = (0, 0, 1)T , pq
+(c) (Hexagonal-bipyramid
+2 =
+√
+√
+
+(1, 0, 0)T , p3 = (− 21 , 23 , 0)T , p4 = (− 12 , − 23 , 0)T , we have minn∈S 2 max1≤j≤4 |n · pj | = 37 ,
+establishing
+r
+3
 1
-3
-4∑
-k=2
-µ0(c′;tk) + 2
-3
-4∑
-k=2
-µc(c′;tk)<
-4∑
-k=2
-F(tk)≤3· 2π
-3 = 2π.
-Hence at least one of the two circlesC0 orC c has forbidden measure strictly less than2π,
-furnishingn c′ ∈C0 ∪Cc withmax 1≤j≤4 |nc′ ·pj|≤c ′. Lettingc′↓ 1√
-2 and using compactness of
-S2 yieldsn∈S 2 withmax 1≤j≤4 |n·p j|≤ 1√
-2 , proving (9).
-(c)Write anyn∈S 2 asn= (sinθcosψ,sinθsinψ,cosθ) T (θ∈[0,π]). Then|n·p 1|=
-|cosθ|, while among the three equatorial unit vectorsp2,p3,p4 spaced by2π/3, the three an-
-glesψ,ψ− 2π
-3 ,ψ+ 2π
-3 always contain an angle withinπ/6of0orπ, somax k=2,3,4 |n·p k|=
-sinθmax k=0,1,2 |cos(ψ− 2πk
-3 )|≥
-√
-3
-2 sinθ(with equality atψ= π
-6 ). Therefore
-max
-1≤j≤4
-|n·p j| ≥max
-(
-|cosθ|,
-√
-3
-2 sinθ
-)
-≥
-√
-3
-7,
-since|cosθ|=
-√
-3
-2 sinθ⇐⇒cos 2 θ= 3
-4 (1−cos 2 θ)⇐⇒cos 2 θ= 3
-7 , attained atn=
-(
-√
-3/7,
-√
-1/7,
-√
-3/7)T.
-Remark4.2 (Connection to classical sphere-covering and asymptotic Grothendieck bounds).
-Observe thatc ∗(d)is bounded above bycosR 2d, whereR 2d is the minimal covering radius
-ofS 2 by2dcongruent spherical caps. Classical discrete geometry bounds of Fejes Tóth [2]
-(cosR2d ≤ 1√
-3 cot dπ
-6(d−1) , givingc∗(4)≤0.6881) and Schütte [7] (c∗(4)≤cos 48.14 ◦≈0.6673for
-8caps) can be plugged directly into our Bloch-sphere Hopf reductionKC,Herm
-G (d)≤1 +c ∗(d)
-(4≤d≤8) to tighten the numerical constants further; Theorem 4.1(a)–(b) provides completely
-self-contained, elementary proofs free of spherical triangulation machinery. In the asymptotic
-large-dregime, So, Zhang, and Ye [10] establishedK C,Herm
-G (d) =O(logd), which outperforms
-⌊
-√
-d⌋for sufficiently larged.
-5 Exact 2D SIC-POVM Toroidal-Core RadiusτC(MSIC) =
-√
-3
+≈ 0.654654 ≤ c∗ (4) ≤ √ ≈ 0.707107.
+(12)
+7
 2
-Recall the 2D symmetric informationally complete POVM (SIC-POVM) [6] given by the four
-unit vectors inC2 forming a regular tetrahedron on the Bloch sphere (ω:=e2πi/3):
-v1 =
-(
+
+(d) (Classical sphere-covering sharpenings across 4 ≤ d ≤ 8 and exact c∗ (6).) Combining
+C,Herm
+KG
+(d) ≤ 1 + c∗ (d) ≤ 1 + cos R2d (4 ≤ d ≤ 8) with Fejes Tóth’s universal covering
+dπ
+bound [3] (cos R2d ≤ √13 cot 6(d−1)
+) and Schütte’s exact 8-cap covering theorem [10] (R8 ≈
+◦
+48.139529 , cos R8 ≈ 0.667319 < 0.6674) yields
+C,Herm
+KG
+(4) ≤ 1 + cos R8 ≈ 1.667319 < 1.6674,
+
+
 1
-0
-)
-, v 2 =
-
-
-1√
-3√
-2
+dπ
+C,Herm
+KG
+(d) ≤ 1 + √ cot
+(4 ≤ d ≤ 8).
+6(d − 1)
 3
-
-, v 3 =
-
-
-1√
-3√
-2
-3 ω
-
-, v 4 =
-
-
-1√
-3√
-2
-3 ω2
-
-,
-MSIC :=V ∗V=
-
-
-1 1√
+
+(13)
+
+Moreover, at d = 6, the centrally symmetric regular icosahedron attains Fejes Tóth’s bound
+identically, yielding the exact spherical minimax constant
+1
+π
+c∗ (6) = √ cot
+5
 3
-1√
-3
-1√
-31√
-3 1 i√
-3 −i√
-31√
-3 −i√
-3 1 i√
-31√
-3
-i√
-3 −i√
-3 1
-
-
-.
+
+ 
+
+s
+C,Herm
+KG
+(6) ≤ 1 +
+
+s
+
+=
+
+√
+5+2 5
+≈ 0.794654,
+15
+
+√
+5+2 5
+≈ 1.794654.
+15
+
 7
 
-Theorem 5.1(Exact toroidal-core radius of the 2D SIC-POVM and universal lower bound).
-(a) The 2D SIC-POVM Gram matrixMSIC ∈EC
-4 has exact toroidal-core radius
-τC(MSIC) =
-√
-3
-2 ⇐⇒ 1
-τC(MSIC) = 2√
-3 ≈1.154701.(12)
-Explicitly, the four{±1,±i}4 phase vectorsu(1) = (1,1,1,1) T,u (2) = (1,1,−i,i) T,u (3) =
-(1,i,1,−i) T,u (4) = (1,−i,i,1) T satisfy
-1
-4
-4∑
-k=1
-u(k)(u(k))∗ =
-(
-1−
-√
-3
-2
-)
-I4 +
-√
-3
-2 MSIC ∈ T4,(13)
-while the zero-diagonal Hermitian witnessWSIC :=I4 −MSIC satisfiesmax u∈T4 u∗WSICu=
-2
-√
-3(equivalentlymin u∈T4 u∗MSICu= 4−2
-√
-3, attained atu= (−1,1,1,1) T) andTr
-(
-WSIC(2I4−
-MSIC)
-)
-= 4.
-(b) Consequently, for everyd≥4,
-KC,Herm
-G (d)≥ 2√
-3,and in particular 2√
-3 ≤K C,Herm
-G (4)≤1 + 1√
-2.(14)
-Proof.(a)Direct multiplication (verified in Lean 4sic_four_atom_toroidal_identityand
-SymPy)showsthat ∑4
-k=1 u(k)(u(k))∗hasdiagonal4, entries(1,j)and(j,1)equalto2(j≥2), and
-entries(2,3),(3,4),(4,2)equal to+2i(with conjugates−2i). Dividing by4gives diagonal1and
-off-diagonal entries equal to
-√
-3
-2 (MSIC)jk for everyj̸=k, proving (13) and henceτC(MSIC)≥
-√
-3
-2 .
-For the matching upper boundτC(MSIC)≤
-√
-3
-2 (and equallyτC(2I4 −MSIC)≤
-√
-3
-2 ), note that
-MSIC has eigenvalues2(mult.2) and0(mult.2), so the antipodal Gram matrixM⊥:= 2I4−MSIC
-lies inEC
-4 and satisfiesTr((I4 −MSIC)M⊥) = 4. Moreover,M ⊥ is diagonally phase-equivalent
-to MSIC viaD= diag(−1,1,1,1)(D MSICD= 2I4 −MSIC), soτC(M⊥) =τC(MSIC)! By duality
-(3), it suffices to prove that for everyu= (u1,u2,u3,u4)T ∈T 4,
-u∗MSICu≥4−2
-√
-3,
-with equality atu= (−1,1,1,1) T (whereu ∗MSICu= 4 + 2√
-3 (−3) = 4−2
-√
-3).
-Write(w1,w2,w3) := (u2,u3,u4)∈T 3. Expandingu∗MSICudirectly gives
-u∗MSICu= 4 + 2√
-3
-(
-Re
-(
-¯u1(w1 +w2 +w3)
-)
-−Im( ¯w1w2 + ¯w2w3 + ¯w3w1)
-)
+(14)
+
+
+Proof. (a) Fix p1 , . . . , pd ∈ S 2 and any c ∈ (1 − d1 , 1). For each j ∈ {1, . . . , d}, the open antipodal
+cap pair Uj (c) := {n ∈ S 2 : |n · pj | > c} consists of two spherical caps of height 1 − c, each of area
+2π(1 − c), so Area(Uj (c)) ≤ 4π(1 − c). Summing over j = 1, . . . , d gives
+
+
+Area
+
+d
+[
+
+
+
+Uj (c) ≤ 4πd(1 − c) < 4π = Area(S 2 ).
+
+j=1
+
+Hence S 2 \ j=1 Uj (c) ̸= ∅, so there exists nc ∈ S 2 with maxj |nc · pj | ≤ c. Letting c ↓ 1 − d1 and
+using compactness of S 2 proves c∗ (d) ≤ 1 − d1 . Applying Theorem 3.2(a)–(b) to every rank-≤ 2
+extreme point of EdC (4 ≤ d ≤ 8) yields (10).
+Sd
+
+(b) Fix p1 , p2 , p3 , p4 ∈ S 2 and set c := √12 . Rotate coordinates so p1 = (0, 0, 1)T ; replacing pk by
+q
+
+q
+
+−pk if necessary (which leaves |n·pk | unchanged), write pk = ( 1 − t2k cos ϕk , 1 − t2k sin ϕk , tk )T
+with tk ∈ [0, 1] (k = 2, 3, 4). Consider the two latitude circles around p1 parameterized by
+ψ ∈ [0, 2π):
+C0 := {(cos ψ, sin ψ, 0)T },
+
+Cc :=
+
+ 1
+T
+√ cos ψ, √1 sin ψ, √1
 .
-Minimizing overu1 ∈TgivesRe(¯u 1(w1 +w2 +w3))≥−|w 1 +w2 +w3|, sou∗MSICu≥4−2
-√
-3
-is equivalent to proving
-|w1 +w2 +w3|+ Im( ¯w1w2 + ¯w2w3 + ¯w3w1)≤3 (∀w 1,w2,w3 ∈T).(15)
-Introduce the exact3-point discrete Fourier transform of(w1,w2,w3):
-a:=w 1 +w2 +w3, b:=w 1 +ωw2 +ω2w3, c:=w 1 +ω2w2 +ωw3,
-and setx:=|a|,y:=|b|,z:=|c|≥0, andt:= 3−x∈[0,3]. Three exact identities hold for
-every(w1,w2,w3)∈T 3:
-(i)Parseval:x 2 +y2 +z2 = 3(|w1|2 +|w2|2 +|w3|2) = 9;
-(ii)Imaginary-part identity:|c| 2 −|b|2 = 2
-√
-3 Im( ¯w1w2 + ¯w2w3 + ¯w3w1), so (15) readsz2 −y2 ≤
 2
+
+2
+
+2
+
+Every n ∈ C0 ∪ Cc automatically satisfies |n · p1 | ≤ c. For k ∈ {2, 3, 4} and any c′ ∈ (c, 1):
+q
+
+• On C0 , |n(ψ) · pk | = 1 − t2k | cos(ψ − ϕk )| > c′ is empty when tk = 1 (where µ0 (c′ ; 1) := 0),
+and otherwise holds on an open subset of angular measure
+
+
+
+
+µ0 (c′ ; tk ) = 4 arccosmin1, q
+
+c′
+1 − t2k
+
+
+
+
+
+
+
+1
+
+ ≤ 4 arccosmin1, q
+
+2(1 − t2k )
+
+
+ =: µ0 (tk ),
+
+with strict inequality µ0 (c′ ; tk ) < µ0 (tk ) whenever tk < √12 (in particular at tk = 0).
+q
+
+• On Cc , n(ψ) · pk = √12 tk + √12 1 − t2k cos(ψ − ϕk ). The lower branch n(ψ) · pk < −c′ < − √12
+is impossible for all tk ∈ [0, 1], because
+q
+
+t
+√k −
+2
+
+1 − t2k
+1
 √
-3t;
+≥ − √ > −c′
+2
+2
+
+(as tk + 1 ≥
+
+q
+
+1 − t2k ).
+
+For tk = 1, n(ψ) · pk = √12 < c′ everywhere, so µc (c′ ; 1) = 0 < π = µc (1). For tk ∈ [0, 1),
+√
+
+′
+
+the upper branch n(ψ) · pk > c′ is equivalent to cos(ψ − ϕk ) > √2c −t2k > √1−tk 2 =
+1−tk
+
+q
+
+1−tk
+
+q
+
+1−tk
+1+tk .
+
+k
+Thus its angular measure satisfies µc (c′ ; tk ) ≤ 2 arccos 1−t
+1+tk =: µc (tk ) for all tk ∈ [0, 1],
+′
+with strict inequality µc (c ; tk ) < µc (tk ) for all tk ∈ (0, 1] (while at tk = 0 both sides vanish,
+µc (c′ ; 0) = µc (0) = 0).
+
+
+Now form the 13 – 23 weighted average F (t) := 13 µ0 (t) + 23 µc (t) = 43 (α(t) + β(t)), where α(t) := 0
+q
+
+
+π
+for t ≥ √1 , α(t) := arccos √ 1 2 ∈ [0, π4 ] for t ∈ [0, √1 ), and β(t) := arccos 1−t
+1+t ∈ [0, 2 ].
+2
+
+2
+
+2(1−t )
+
+• For t ∈ [ √12 , 1], α(t) = 0 and β(t) ≤ π2 , so F (t) = 43 β(t) ≤ 2π
+3 .
+1
+1−t
+2
+• For t ∈ [0, √12 ], cos2 α(t) = 2(1−t
+2 ) and cos β(t) = 1+t , satisfying the exact perfect-square
+identity (verified in Lean 4 two_circle_perfect_square_identity)
+
+1
+1−t
+1 + 2(1 − t)2 − 2(1 − t2 )
+(2t − 1)2
++
+−
+1
+=
+=
+≥ 0.
+2(1 − t2 ) 1 + t
+2(1 − t2 )
+2(1 − t2 )
+(15)
+Since α(t), β(t) ∈ [0, π2 ], cos2 α + cos2 β ≥ 1 ⇐⇒ cos α ≥ sin β = cos( π2 − β) ⇐⇒ α + β ≤ π2 ,
+whence F (t) = 43 (α(t) + β(t)) ≤ 2π
+3 identically.
+cos2 α(t) + cos2 β(t) − 1 =
+
 8
 
-(iii)Unit-modulus orthogonality:Since|w 1|2 =|w2|2 =|w3|2 = 1and1 +ω+ω 2 = 0, expanding
-a¯b+b¯c+c¯a= 3(|w1|2 +ω2|w2|2 +ω|w3|2) = 0yields
-a¯b+b¯c+c¯a= 0 =⇒xz=|c¯a|=|a ¯b+b¯c|≤y(x+z).
-From (i) and (iii), we obtain the single-line triangle bound
-(x+z−y) 2 = (x2 +y2 +z2)−2
-(
-y(x+z)−xz
-)
-≤9 =⇒x+z−y≤3⇐⇒y≥z−t.
-We now verifyz2 −y2 ≤2
+
+Because µ0 (c′ ; 0) < µ0 (0) at tk = 0 and µc (c′ ; tk ) < µc (tk ) for every tk ∈ (0, 1], summing over
+k = 2, 3, 4 for any c′ > √12 yields the strict inequality
+4
+4
+4
+X
+1X
+2X
+2π
+µ0 (c′ ; tk ) +
+µc (c′ ; tk ) <
+F (tk ) ≤ 3 ·
+= 2π.
+3 k=2
+3 k=2
+3
+k=2
+
+Hence at least one of the two circles C0 or Cc has forbidden measure strictly less than 2π,
+furnishing nc′ ∈ C0 ∪ Cc with max1≤j≤4 |nc′ · pj | ≤ c′ . Letting c′ ↓ √12 and using compactness of
+S 2 proves (11).
+(c) Let n = (nx , ny , nz )T ∈ S 2 be arbitrary, and set M := max1≤j≤4 (n · pj )2 . Then M ≥ n2z ,
+M ≥ n2x , and
+4M ≥ max (nx −
+
 √
-3tin two elementary cases:
-•Case 1 (z≤t):Thenz 2 −y2 ≤z2 ≤t2 ≤3t≤2
+
+3 ny )2 , (nx +
+
 √
-3t.
-•Case 2 (z > t):Ify > zthenz 2 −y 2 <0≤2
+
+3 ny )2
+
+
+= |nx | +
+
 √
-3t. Otherwise0< z−t≤y≤z, so
-z2 −y2 ≤z2 −(z−t) 2 =t(2z−t)and(3−t) 2 + (z−t) 2 +z2 ≤x2 +y2 +z2 = 9. By the exact
-square-completion identity (verified in Lean 4sic_dual_witness_completion_identity),
-3(2z−t) 2 + (3t−6) 2 = 36 + 6
-(
-(3−t) 2 + (z−t) 2 +z2 −9
-)
-≤36,(16)
-whence3(2z−t) 2 ≤36 =⇒2z−t≤2
+
+2
+
+3 |ny | .
+
+We claim 4M ≥ 3(n2x + n2y ) without trigonometry (Lean 4 hexagonal_bipyramid_minimax_
+lower_bound): if n2x ≥ 3n2y , then 4M ≥ 4n2x = 3n2x + n2x ≥ 3(n2x + n2y ); otherwise n2x < 3n2y , so
 √
-3, and thereforez2 −y2 ≤t(2z−t)≤2
+3|ny | > |nx | and hence
 √
-3t.
-This proves (15) and completes part (a).
-(b)For anyd≥4, embedM d :=MSIC ⊕Id−4 ∈EC
-d andW d :=WSIC ⊕0 d−4 ∈Herm 0
-d(C). Then
-maxu∈Td u∗Wdu= max u∈T4 u∗WSICu= 2
 √
-3, whileTr(Wd(M⊥⊕Id−4)) = 4, givingKC,Herm
-G (d)≥
-2√
-3 by (3). Combining with Theorem 4.1(b) proves (14).
-6 Pair-Peeled Toroidal-CorePPT 2 Certificates for DOC Chan-
-nels
-We now apply Theorems 3.2–5.1 directly to Christandl’sPPT2 conjecture for DOC quantum
-channels. We first record the exact Hermitian composition law and rank-1TCP atom parame-
-terization.
-Lemma 6.1(DOC composition law and rank-1complex TCP atoms).
-(a) For any two DOC mapsΦ1 = Φ(A1,B1,C1) andΦ 2 = Φ(A2,B2,C2) onMd(C), their composition
-Φ1 ◦Φ 2 = Φ(A12,B12,C12) is DOC with
-A12 =A1A2,
-˜B12 = ˜B1 ◦˜B2 + ˜C1 ◦˜C2, ˜C12 = ˜C1 ◦˜B2 + ˜B1 ◦˜C2,
-(17)
-anddiag(B12) = diag(C12) = diag(A12), where◦denotes the Hadamard (entrywise) product.
-Moreover,B12 andC 12 are Hermitian, and the two coherence blocks
-Bcoh
-12 :=B1 ◦B2 + C1 ◦C2 ⪰0, C coh
-12 :=C1 ◦B2 + B1 ◦C2 ⪰0
-are positive semidefinite with exact diagonal(Bcoh
-12 )ii = (Ccoh
-12 )ii = 2(A1)ii(A2)ii.
-(b)(Toroidal-to-TCP embedding.)LetD= diag(d 1,...,d d)≻0,r= (r 1,...,r d)∈R d
->0, and
-letR B,RC ∈Td be any two toroidal correlation matrices. Then any DOC triple
-(
-A,diag(A−D) +D 1/2RBD1/2,diag(A−D) +D 1/2RCD1/2)
-satisfyingA ij ≥ ri
-rj
+
+(|nx | + 3|ny |)2 − 3(n2x + n2y ) = 2|nx | 3|ny | − |nx | ≥ 0.
+Combining 4M ≥ 3(n2x + n2y ) with 3M ≥ 3n2z yields 7M ≥ 3(n2x + n2y + n2z ) = 3, i.e., maxj |n · pj | ≥
+p
+p
+p
+p
+p
+3/7. Equality is attained at n = ( 3/7, 1/7, 3/7)T , where |n · p1 | = |n · p2 | = |n · p4 | = 3/7
+and n · p3 = 0 (Lean 4 hexagonal_bipyramid_attainment_in_qsqrt3).
+C,Herm
+(d) For every 4 ≤ d ≤ 8, KG
+(d) ≤ 1 + c∗ (d) ≤ 1 + cos R2d . By Fejes Tóth’s sphericaltriangulation covering theorem [3] (see also [1]), any N -cap covering of S 2 has angular radius
+Nπ
+√1 cot dπ . At d = 4
+satisfying cos RN ≤ √13 cot 6(N
+−2) ; setting N = 2d yields cos R2d ≤
+6(d−1)
+3
+(N = 8), Schütte [10] proved that the minimal 8-cap covering of S 2 has radius R8 ≈ 48.139529◦
+(attained by a D2d -symmetric configuration that is not centrally symmetric), giving c∗ (4) ≤
+cos R8 ≈ 0.667319 < 0.6674 and (13). Finally, at d = 6 (N = 12), √
+the twelve vertices of the
+1+ 5
+1
 √
-didj for alli,j∈{1,...,d}is triplewise completely positive (hence
-EB).
+regular icosahedron
+(0, ±1, ±ϕ) and cyclic permutations (ϕ = 2 ) form 6 antipodal pairs;
+2
+1+ϕ
+
+every spherical face is an equilateral triangle whose circumcenter n = √13 (1, 1, 1)T (for the face
+(0, 1, ϕ), (1, ϕ, 0), (ϕ, 0, 1)) satisfies
+√
+ 
+(1 + ϕ)2
+5+2 5
+1
+2
+2 π
+(n · p1 ) =
+=
+=
+cot
+3(1 + ϕ2 )
+15
+3
+5
+√
+(verified in Z[ 5] in Lean 4 d6_icosahedron_exact_qsqrt5), matching Fejes Tóth’s upper bound
+at N = 12 and hence establishing (14) identically.
+Remark 4.2 (Asymptotic Grothendieck scaling). In the large-d regime, So, Zhang, and Ye
+C,Herm
+[13] established KG
+(d) = O(log d) (building on Haagerup’s
+complex Grothendieck constant
+√
+analysis [5]), which outperforms the rank-stratified bound ⌊ d⌋ for sufficiently large d. Theorem 4.1
+targets the sharp finite-dimensional rank-2 regime 4 ≤ d ≤ 8, where d = 4 is the first open
+deterministic dimension of the DOC PPT2 conjecture.
+
 9
 
-Proof.(a)ApplyingΦ 1 to (4) forΦ2 gives
-Φ1
-(
-Φ2(|i⟩⟨i|)
-)
-=
-∑
-k,ℓ
-(A1)ℓk(A2)ki|ℓ⟩⟨ℓ|=
-∑
-ℓ
-(A1A2)ℓi|ℓ⟩⟨ℓ|,
-while fori̸=j,
-Φ1(Φ2(|i⟩⟨j|)) = (B2)ij
-(
-(B1)ij|i⟩⟨j|+ (C1)ij|j⟩⟨i|
-)
-+ (C2)ij
-(
-(B1)ji|j⟩⟨i|+ (C1)ji|i⟩⟨j|
-)
-=
-(
-(B1)ij(B2)ij + (C1)ij(C2)ij
-)
-|i⟩⟨j|+
-(
-(C1)ij(B2)ij + (B1)ij(C2)ij
-)
-|j⟩⟨i|,
-using Hermiticity(B1)ji = (B1)ij,(C1)ji = (C1)ij. SinceBk,Ck ⪰0imply Bk,Ck ⪰0, the Schur
-product theorem givesBcoh
-12 ⪰0andC coh
-12 ⪰0with diagonal2(A 1)ii(A2)ii.
-(b)By convexity, assumeR B =xx ∗ andR C =yy ∗ withx j =e iαj,yj =e iβj ∈T. Define
-v,w∈C d byv j :=d 1/4
-j r−1/2
-j e−i(αj+βj)/2 andw j :=d 1/4
-j r1/2
-j ei(αj−βj)/2. Then the rank-1EB
-channelX↦→⟨v|X|v⟩|w⟩⟨w|twirled over diagonal orthogonal matricesO⊗Ohas exact DOC
-triple:
-(Aatom)ij =|wi|2|vj|2 = ri
-rj
-√
-didj,
-(Batom)ij = ¯viwi¯vjwj =
-√
-didj ei(αi−αj) = (D1/2RBD1/2)ij,
-(Catom)ij = ¯vi¯wi¯vj ¯wj =
-√
-didj ei(βi−βj) = (D1/2RCD1/2)ij.
-Taking the product convex combination over the decompositions ofRB,RC ∈Td yields a TCP
-triple(A atom,D1/2RBD1/2,D1/2RCD1/2). SinceA−A atom ≥0entrywise, the remainder(A−
-Aatom,diag(A−Aatom),diag(A−Aatom))is classical (purely diagonal Choi matrix), hence trivially
-TCP.
-Theorem6.2(Pair-peeledtoroidal-corePPT 2 certificatesforDOCchannels).LetΦ 1 = Φ(A1,B1,C1)
-andΦ 2 = Φ(A2,B2,C2) be two PPT DOC maps onMd(C)(d≥2) with(A 1)ii,(A2)ii >0for alli.
-SetK d :=K C,Herm
-G (d), bounded unconditionally by
-Kd ≤ Kd :=
-
-
-
-1, d∈{2,3},
-1 + 1√
-2 ≈1.7071, d= 4,
-2− 1
-d, d∈{5,6,7,8},
-⌊
-√
-d⌋, d≥9.
-(18)
-(a)(Pair-peeled toroidal-corePPT 2 certificate.)For any peeling parameterθ∈[0,1], define the
-residual population matrixA(θ) by
-A(θ)
-ii := (A1)ii(A2)ii + (1−θ)
-∑
-k̸=i
-(A1)ik(A2)ki,
-A(θ)
-ij := (A1)ii(A2)ij + (1−θ)(A 1)ij(A2)jj +
-∑
-k̸=i,j
-(A1)ik(A2)kj (i̸=j).
-(19)
-If there exists a positive scaling vectorr∈Rd
->0 such that
-A(θ)
-ij ≥(2−θ)K d
-ri
-rj
-√
-(A1)ii(A2)ii(A1)jj(A2)jj (∀1≤i,j≤d),(20)
-thenΦ 1◦Φ2 is entanglement-breaking (TCP). In particular, atθ= 0, the universal entrywise
-mixing coefficient2Kd ≤2 Kd recovers2⌊
-√
-d⌋[5] ford≥9and strictly improves Márquez
-González’s universal coefficient4across the entire rank-2regime4≤d≤8, giving2 K4 =
-2+
-√
-2≈3.4142<4atd= 4and2 Kd = 4−2
-d <4for5≤d≤8. (Notice that Lemma 3.1(b)
-further allows heterogeneous diagonal mixing whenever(A1A2)ii/si varies across coordinates
-i.)
-10
 
-(b)(Rank-1/ unbiased coherence halving.)If the normalized correlation matrices ˆBk, ˆCk ∈EC
+C,Herm
+Table 1: Comparison of finite-dimensional complex Hermitian Grothendieck bounds KG
+(d)
+C,Herm
+and universal DOC mixing coefficients 2KG
+(d) across 2 ≤ d ≤ 9. For 4 ≤ d ≤ 8, our Bloch√
+C,Herm
+sphere Hopf reduction KG
+(d) ≤ 1 + c∗ (d) strictly improves Márquez González’s 2⌊ d⌋ = 4
+elem
+cov
+on both the self-contained track (K d ) and the classical sphere-covering track (K d ); c∗ (3) and
+c∗ (6) are exact.
+
 d
-(k= 1,2) lie inT d (e.g., ifBk,Ck have rank1or arise from unbiased frames), thenKd in
-(20)may be replaced byKeff = 1, collapsing the mixing coefficient to2−θ(and down to1
-atθ= 1) in arbitrary dimensiond≥2.
-(c)(Continuous bistochastic DOC family: exactd= 4threshold and all-dimension zero-gap
-theorem.)On the canonical continuous bistochastic familyA1 =A 2 =aI d + 1−a
-d−1 (Jd −Id)
-(a∈[0,1]):
-•Pure2×2pair decomposition certifiesΦ 1 ◦Φ 2 as EB for alla≥a +
-pair(d) := 1
-1+
-√
-d−1 (at
-d= 4,a +
-pair(4) =
-√
-3−1
-2 ≈0.366025).
-•Atd= 4withθ= 0, any mixing boundκ= 2 K4 certifiesΦ 1 ◦Φ 2 as EB on the exact
-closed-form interval[0,a ∗(κ)]witha ∗(κ) = 1+√18κ+9
-9κ+4 ; our two-circle boundκ= 2 +
-√
-2
-strictly expands the certified interval from[0,a∗(4)] = [0,1
-4 ][5] to[0,a ∗(2 +
-√
-2)]where
-a∗(2 +
-√
-2) = 1 + 3
-√
-5 + 2
-√
-2
-22 + 9
-√
-2 ≈0.270497
-(shrinking the uncertified interval(1
-4 ,
-√
-3−1
-2 )by17.7%).
-•Foreverydimensiond≥2andeverypair of PPT DOC channels in this bistochastic
-family whose normalized coherence matrices lie inTd (including all rank-1and unbiased
-frames), full pair-peeling (θ= 1) on[0,a +
-pair(d)]plus pair decomposition on[a+
-pair(d),1]
-provesΦ 1 ◦Φ 2 is EB across theentireintervala∈[0,1]withzero gap.
-Proof.(a)Fixθ∈[0,1]. For each unordered pair1≤i < j≤d, define a2×2pair-supported
-DOC tripleΠ (ij) = (A(ij),B(ij),C(ij))supported on{i,j}with entries
-A(ij)
-ii :=θ(A1)ij(A2)ji, A (ij)
-jj :=θ(A1)ji(A2)ij,
-A(ij)
-ij :=θ(A1)ij(A2)jj, A (ij)
-ji :=θ(A1)ji(A2)ii,
-B(ij)
-ij :=θ (C1)ij(C2)ij, C (ij)
-ij :=θ(C 1)ij(B2)ij,
-andB (ij)
-ji = B(ij)
-ij ,C (ij)
-ji = C(ij)
-ij ,B (ij)
-ii =C (ij)
-ii =A (ij)
-ii ,B (ij)
-jj =C (ij)
-jj =A (ij)
-jj . Using the single-
-channel PPT inequalities|(C1)ij|2 ≤(A 1)ij(A1)ji,|(B 2)ij|2 ≤min((A 2)ij(A2)ji,(A2)ii(A2)jj),
-and|(C 2)ij|2 ≤min((A 2)ij(A2)ji,(A2)ii(A2)jj), all four2×2PPT inequalities hold identically
-(verified in Lean 4doc_pair_peeling_four_ppt_ineqs):
-|B(ij)
-ij |2 ≤A(ij)
-ii A(ij)
-jj ,|B (ij)
-ij |2 ≤A(ij)
-ij A(ij)
-ji ,|C (ij)
-ij |2 ≤A(ij)
-ii A(ij)
-jj ,|C (ij)
-ij |2 ≤A(ij)
-ij A(ij)
-ji .
-Hence everyΠ (ij) is a PPT DOC state supported onC2 ⊗C 2; by the2×2Horodecki criterion
-(or equivalentlyEC
-2 =T2 in Theorem 3.2), everyΠ(ij) is separable (TCP).
-Subtracting ∑
-1≤i<j≤d Π(ij) from(A 12,B12,C12)leaves the residual triple(A (θ),B(θ),C(θ)),
-whereA(θ) is given by (19) and the off-diagonal parts ofB(θ) andC (θ) coincide with those of the
-positive semidefinite matrices
-B(θ)
-coh :=B1 ◦B2 + (1−θ) C1 ◦C2 ⪰0, C (θ)
-coh := B1 ◦C2 + (1−θ)C 1 ◦B2 ⪰0,
-both of which have exact diagonalsi := (2−θ)(A 1)ii(A2)ii >0. SetS:= diag(s 1,...,s d)and
-D:=K dS. ThenR B :=S −1/2B(θ)
-cohS−1/2 ∈EC
-d andR C :=S −1/2C(θ)
-cohS−1/2 ∈EC
-d . By definition
-ofK d =K C,Herm
-G (d), both
-ˆRB :=
-(
-1− 1
-Kd
-)
-Id + 1
-Kd
-RB ∈ Td, ˆRC :=
-(
-1− 1
-Kd
-)
-Id + 1
-Kd
-RC ∈ Td.
-11
 
-Notice thatD1/2 ˆRBD1/2 has diagonaldi =Kdsi = (2−θ)K d(A1)ii(A2)ii and exact off-diagonal
-part ˜B(θ), andsimilarlyD1/2 ˆRCD1/2 hasdiagonald i andoff-diagonalpart ˜C(θ). Underhypothesis
-(20),A (θ)
-ij ≥ri
-rj
-√
-didj for alli,j, so Lemma 6.1(b) proves that(A(θ),B(θ),C(θ))is TCP. Adding
-back the TCP sum∑
-i<j Π(ij) showsΦ 1 ◦Φ 2 is EB. The bounds (18) follow from Theorems 3.2
-and 4.1.
-(b)BecauseT d is closed under entrywise (Hadamard) products (uu∗◦vv∗= (u◦v)(u◦v) ∗) and
-complex conjugation (uu∗= ¯u¯u∗), ˆBk, ˆCk ∈Td implies that the normalized matricesRB andRC
-in the proof of part (a) already lie inTd, allowingKd to be replaced byKeff = 1.
-(c)ForA 1 =A 2 =aI d + 1−a
-d−1 (Jd −Id), the endpointa= 0forcesB k =C k = 0(classical
-diagonal channel, trivially EB); fora∈(0,1], the PPT condition forces|(Bk)ij|,|(Ck)ij|≤m:=
-min(a,1−a
-d−1 ), while(A2
-1)ii =D(a) :=a 2 + (1−a)2
-d−1 and(A 2
-1)ij =O(a) := 2a(1−a)
-d−1 + d−2
-(d−1)2 (1−a) 2
-(i̸=j).
-•Fora≥a +
-pair(d) = 1
-1+
-√
-d−1 ≥1
-d, we havem= 1−a
-d−1 and(1−a)≤
-√
-d−1a, so the total off-
-diagonal magnitude2m2 satisfies both the diagonal pair-sum bound2(d−1)m2 = 2(1−a)2
-d−1 ≤
-a2 + (1−a)2
-d−1 =D(a)and the off-diagonal bound2m2 = 2(1−a)2
-(d−1)2 ≤2a(1−a)
-d−1 ≤O(a). ThusΦ 1 ◦Φ2
-decomposes into
-(d
-2
-)
-separable2×2pair states (plus a classical diagonal remainder).
-•Atd= 4, directexpansiongivestheexactsquareidentityD(a)−O(a) = (4a−1)2
-9 ≥0foralla∈
-[0,1], somin(D(a),O(a)) =O(a) = 2+2a−4a2
-9 identically. Takingθ= 0andr=1in part (a),
-condition (20) withκ= 2K4 reduces toO(a)≥κa 2 ⇐⇒(9κ+4)a 2 −2a−2≤0, which holds
-for alla∈[0,a ∗(κ)]wherea ∗(κ) = 1+√18κ+9
-9κ+4 is the unique positive root. Substitutingκ= 4
-recoversa∗(4) = 10
-40 = 1
-4 , while substitutingκ= 2 +
-√
-2yieldsa ∗(2 +
-√
-2) = 1+3
-√
-5+2
-√
-2
-22+9
-√
-2 ≈
-0.270497> 1
-4 (verified symbolically inverify_toroidal_doc_ppt2.py).
-•When ˆBk, ˆCk ∈Td (Keff = 1) anda∈[0,a +
-pair(d)], setθ= 1in part (b) (using onlym 2 per
-pair on the diagonal andamoff-diagonally inΠ(ij), valid since|(C1)ij|,|(B2)ij|,|(C2)ij|≤m).
-Ifa≤ 1
-d (m=a), then1−a≥(d−1)ayieldsD rem =a 2 + (1−a)2
-d−1 −(d−1)a 2 ≥a 2
-andO rem =O(a)−a 2 ≥(d−1)a 2 ≥a 2. Ifa∈[ 1
-d,a+
-pair(d)](m= 1−a
-d−1 ), thenD rem =
-a2 + (1−a)2
-d−1 −(d−1) (1−a)2
-(d−1)2 =a2 identically, while1−a
-a ≥
-√
-d−1gives
-Orem = a(1−a)
-d−1 + d−2
-(d−1) 2 (1−a) 2 ≥a 2
-( 1√
-d−1 + d−2
-d−1
-)
-≥a 2
-for everyd≥2(strict ford≥3). Takingr=1in part (b) certifiesΦ 1 ◦Φ 2 as EB on
-[0,a+
-pair(d)], closing the entire interval[0,1]with zero gap.
-7 Layered Formal Verification and Numerical Diagnostics
-Allresultsarebackedbyafour-layerverificationpipelineinlluiseriksson/toroidal-complex-
-elliptope-doc-ppt2(packaged underpython/on AIRR):
-Honest disclosure of AI-assisted research tooling.Parts of the symbolic exploration,
-Lean 4 proof scripting, and manuscript typesetting were assisted by Google Antigravity au-
-tonomous research tooling under the author’s direction. All theorem statements, analytic proofs,
-Lean 4 axiom audits, and zero-float symbolic verifications have been checked end to end.
-12
+5
 
-Table 1: Layered verification architecture and exact scope of mechanical guarantees.
-Layer Artifacts Mechanically verified scope
-Layer 1:
-Lean 4.36.0
-lean/Toroidal-
-ElliptopeDOC.lean,
-lean/AuditAxioms.lean
-Standalone zero-Mathlib (reproduced vialean
--DwarningAsError=true -o
-lean/ToroidalElliptopeDOC.olean
-lean/ToroidalElliptopeDOC.leanfollowed by
-LEAN_PATH=lean lean -DwarningAsError=true
-lean/AuditAxioms.lean, where#print axiomsis Lean 4’s
-executable kernel audit command; 0sorry,
-0Lean.ofReduceBool, 0Lean.trustCompiler, standard core
-axioms only). Proves 21 declarations overZ[i]andZ: exact
-4-atom{±1,±i}4 SIC-POVM toroidal Gram identity (13),
-cleared-denominator two-circle square identity (11), DFT
-triangle bound and square-completion identity (16) in both
-z≤tandz≥tregimes, two-point circle splitting, Li–Tam
-rank strata (d≤3⇒r≤1,d≤8⇒r≤2), hexagonal
-bipyramid ratio3/7, strict improvement2 +
-√
-2<7/2<4,
-DOC composition Hermiticity, all four pair-peeling2×2
-PPT inequalities, and the bistochasticd= 4quadratic
-threshold.
-Layer 2:
-Zero-Float
-SymPy
-scripts/verify_toroidal_-
-doc_ppt2.py,
-tests/test_toroidal_-
-doc_ppt2.py
-AST-audited zero-float (ZERO_FLOAT_AST_CLEAN, exact
-Q[i,
-√
-2,
-√
-3,
-√
-7]and symbolic rings; 5/5pytestpassing in
-bothscripts/and AIRRpython/layouts). Verifies
-two-point circle splitting, exact Bloch-sphere Hopf identity,
-two-circle perfect-square identity (11), hexagonal bipyramid
-dots, exact 2D SIC-POVM Gram matrix, spectrum
-x2(x−2) 2, 4-atom decomposition, 3-point DFT
-Parseval/orthogonality/imaginary identities, symbolicd= 3
-DOC composition law (17), rank-1TCP atoms,d= 4
-bistochastic thresholds, and the all-dimension zero-gap
-identity.
-Layer 3:
-Analytic Proofs
-Sections 2–6 Self-contained analytic proofs for arbitraryd≥2, arbitrary
-complex correlation matricesEC
-d, spherical cap covering on
-S2, compactness limits, and arbitrary DOC channel
-compositions.
-Layer 4:
-Exploratory
-Probes
-scripts/exploratory_-
-toroidal_probes.py
-Strictly separated numerical diagnostics (NumPy)
-reproducing Figure 1 and computing exactd= 4bistochastic
-crossing points. Never cited as proof.
-13
+elem
 
-2 4 6 8 10 12
+Márquez González
+Self-contained
+2K d
+√
+elem
+2⌊ d⌋ [8]
+Kd
+(Thm. 4.1)
+
+2, 3
+4
+5
+
 2
 4
+4
+
+1 (exact)
+1 + √12 ≈ 1.7071
+9
+= 1.8000
+5
+
+2
+3.4142
+3.6000
+
 6
+7
 8
-Dimensiond
-DOC mixing coeff.2Kd
-(a) Rank-2 improvement (4≤d≤8)
-Márquez González2⌊
+9
+
+4
+4
+4
+6
+
+11
+≈ 1.8333
+6
+13
+≈ 1.8571
+7
+15
+= 1.8750
+8
+
+3.6667
+3.7143
+3.7500
+6
+
+3
+
+cov
+
+Classical covering
+cov
+K d (Thm. 4.1(d))
+
+2K d
+
+1 (exact)
+1 + cos R8 ≈ 1.6673 [10]
+1 + √13 cot 5π
+≈ 1.7524 [3]
+24
+
+2
+3.3346
+3.5048
+
+q
+
 √
-d⌋
-Our bound2Kd (d=4:2 +
+
+5
+1 + 5+2
+≈ 1.7947 (exact c∗ ) 3.5893
+15
+1
+1 + √3 cot 7π
+≈ 1.8245 [3]
+3.6491
+36
+1 + √13 cot 4π
+≈
+1.8468
+[3]
+3.6936
+21
+3
+6
+
 √
-2)
-2D SIC lower bound4/
+
+Exact 2D SIC-POVM Toroidal-Core Radius τC (MSIC ) = 23
+
+Recall the 2D symmetric informationally complete POVM (SIC-POVM) [9] given by the four
+unit vectors in C2 forming a regular tetrahedron on the Bloch sphere (ω := e2πi/3 ):
+!
+
+v1 =
+
+1
+,
+0
+
+
+
+
+
+√1
+3
+q
+
+,
+v2 =
+2
+3
+
+
+
+√1
+3 
+q
+
+v3 =
+,
+2
+3ω
+
+
+
+√1
+3 
+q
+
+v4 =
+,
+2 2
+3ω
+
+1
+
+√1
+3
+√i
+3
+
+
+√1
+3
+
+− √i3 
+.
+√i 
+3 
+
+ √1
+ 3
+MSIC := V V = 
+ √1
+ 3
+∗
+
+√1
+3
+
+
+
+√1
+3
+
+1
+− √i3
+√i
+3
+
+1
+− √i3
+
+
+
+
+
+1
+
+Theorem 5.1 (Exact toroidal-core radius of the 2D SIC-POVM and universal lower bound).
+(a) The 2D SIC-POVM Gram matrix MSIC ∈ E4C has exact toroidal-core radius
 √
 3
-0.15 0.2 0.25 0.3 0.35 0.4
-0.2
-0.4
-0.6
-Diagonal weighta(d= 4bistochastic)
-(b) Certifiedd= 4bistochasticPPT 2
-min(D(a),O(a))
-4a2 (a∗ =0.2500)
-(2 +
+1
+2
+τC (MSIC ) =
+⇐⇒
+= √ ≈ 1.154701.
+2
+τC (MSIC )
+3
+
+(16)
+
+Explicitly, the four {±1, ±i}4 phase vectors u(1) = (1, 1, 1, 1)T , u(2) = (1, 1, −i, i)T , u(3) =
+(1, i, 1, −i)T , u(4) = (1, −i, i, 1)T satisfy
+4
+1X
+u(k) (u(k) )∗ =
+4 k=1
+
+√ !
 √
-2)a2 (a∗ =0.2705)
-Rank-12a 2 (θ=1: zero gap!)
-Pair threshold6m(a)2
-Figure 1: Finite-dimensional toroidal-core improvements and sharpenedd= 4DOCPPT 2 cer-
-tificates (reproduced byexploratory_toroidal_probes.py). (a) Theorems 3.2–5.1: across the
-entire rank-2regime4≤d≤8, our Bloch-sphere Hopf reduction2 Kd strictly lowers Márquez
-González’s [5] universal2⌊
+3
+3
+1−
+I4 +
+MSIC ∈ T4 ,
+2
+2
+
+(17)
+
+while
+witness WSIC √
+:= I4 − MSIC satisfies maxu∈T4 u∗ WSIC u =
+√ the zero-diagonal Hermitian
+∗
+2 3 (equivalently min
+3, attained at u = (−1, 1, 1, 1)T ) and
+4 u MSIC u = 4 − 2
+ u∈T
+Tr WSIC (2I4 − MSIC ) = 4.
+(b) Consequently, for every d ≥ 4,
+2
+C,Herm
+KG
+(d) ≥ √ ,
+3
+
+2
+1
+C,Herm
+√ ≤ KG
+(4) ≤ 1+cos R8 < 1+ √ .
+3
+2
+(18)
+
+and in particular
+
+10
+
+
+Proof. (a) Direct multiplication (verified in Lean 4 sic_four_atom_toroidal_identity) shows
+P
+that 4k=1 u(k) (u(k) )∗ has diagonal 4, entries (1, j) and (j, 1) equal to 2 (j ≥ 2), and entries
+(2, 3), (3, 4), (4, 2) equal to +2i
+(with conjugates −2i). Dividing by 4 gives diagonal 1 and
 √
-d⌋= 4bound (down to2 +
 √
-2≈3.4142atd= 4), bracketed be-
-low by the 2D SIC-POVM bound4/
+3
+off-diagonal entries equal to 2 (MSIC )jk for every j ̸= k, proving (17) and hence τC (MSIC ) ≥ 23 .
 √
-3≈2.3094(asymptoticallyK C,Herm
-G (d) =O(logd)[10]).
-(b) Theorem 6.2(c): on thed= 4continuous bistochastic DOC family,Φ 1 ◦Φ 2 is certified EB
-whenevermin(D,O) =O(a)lies above the toroidal threshold curve (left:a ∗(2 +
+
 √
-2)≈0.2705
-vs.a ∗(4) = 0.25) orD(a)≥6m(a) 2 (right:a≥
+
+For the matching upper bound τC (MSIC ) ≤ 23 (and equally τC (2I4 − MSIC ) ≤ 23 ), note that
+2
+(MSIC − I4 )2 = I4 (verified in Lean 4 sic_projector_and_attainment), so MSIC
+= 2MSIC has
+eigenvalues 2 (mult. 2) and 0 (mult. 2). Hence the antipodal Gram matrix M⊥ := 2I4 − MSIC lies
+in E4C and satisfies Tr((I4 − MSIC )M⊥ ) = Tr((MSIC − I4 )2 ) = 4. Moreover, M⊥ is diagonally phaseequivalent to MSIC via D = diag(−1, 1, 1, 1) (DMSIC D = 2I4 − MSIC ), so τC (M⊥ ) = τC (MSIC ).
+By duality (3), it suffices to prove that for every u = (u1 , u2 , u3 , u4 )T ∈ T4 ,
 √
+u∗ MSIC u ≥ 4 − 2 3,
+√
+with equality at u = (−1, 1, 1, 1)T (where u∗ MSIC u = 4 + √23 (−3) = 4 − 2 3).
+Write (w1 , w2 , w3 ) := (u2 , u3 , u4 ) ∈ T3 . Expanding u∗ MSIC u directly gives
+
+
+2 
+u∗ MSIC u = 4 + √ Re ū1 (w1 + w2 + w3 ) − Im(w̄1 w2 + w̄2 w3 + w̄3 w1 ) .
+3
+√
+Minimizing over u1 ∈ T gives Re(ū1 (w1 + w2 + w3 )) ≥ −|w1 + w2 + w3 |, so u∗ MSIC u ≥ 4 − 2 3
+is equivalent to proving
+|w1 + w2 + w3 | + Im(w̄1 w2 + w̄2 w3 + w̄3 w1 ) ≤ 3
+
+(∀ w1 , w2 , w3 ∈ T).
+
+(19)
+
+Introduce the exact 3-point discrete Fourier transform of (w1 , w2 , w3 ):
+a := w1 + w2 + w3 ,
+
+b := w1 + ωw2 + ω 2 w3 ,
+
+c := w1 + ω 2 w2 + ωw3 ,
+
+and set x := |a|, y := |b|, z := |c| ≥ 0, and t := 3 −
+√x ∈ [0, 3]. Three exact identities hold
+for every (w1 , w2 , w3 ) ∈ T3 (all three verified over Z[i, 3] in Lean 4 sic_dft_parseval_exact,
+sic_dft_imaginary_part_exact, and sic_dft_orthogonality_exact):
+(i) Parseval: x2 + y 2 + z 2 = 3(|w1 |2 + |w2 |2 + |w3 |2 ) = 9;
+√
+(ii) Imaginary-part
+identity: |c|2 − |b|2 = 2 3 Im(w̄1 w2 + w̄2 w3 + w̄3 w1 ), so (19) reads z 2 − y 2 ≤
+√
+2 3 t;
+(iii) Unit-modulus orthogonality: Since |w1 |2 = |w2 |2 = |w3 |2 = 1 and 1 + ω + ω 2 = 0, expanding
+ab̄ + bc̄ + cā = 3(|w1 |2 + ω 2 |w2 |2 + ω|w3 |2 ) = 0 yields
+ab̄ + bc̄ + cā = 0
+
+=⇒
+
+xz = |cā| = |ab̄ + bc̄| ≤ y(x + z).
+
+From (i) and (iii), we obtain the single-line triangle bound (Lean 4 sic_dft_triangle_bound)
+(x + z − y)2 = (x2 + y 2 + z 2 ) − 2 y(x + z) − xz ≤ 9 =⇒ x + z − y ≤ 3 ⇐⇒ y ≥ z − t.
+√
+We now verify z 2 −y 2 ≤ 2 3 t in two elementary cases (Lean 4 sic_dual_witness_case_small_z
+and sic_dual_witness_case_large_z):
+√
+• Case 1 (z ≤ t): Then z 2 − y 2 ≤ z 2 ≤ t2 ≤ 3t ≤ 2 3 t.
+√
+• Case 2 (z > t): If y > z then z 2 − y 2 < 0 ≤ 2 3 t. Otherwise 0 < z − t ≤ y ≤ z, so
+z 2 − y 2 ≤ z 2 − (z − t)2 = t(2z − t) and (3 − t)2 + (z − t)2 + z 2 ≤ x2 + y 2 + z 2 = 9. By the
+exact square-completion identity (Lean 4 sic_dual_witness_completion_identity),
+
+
+3(2z − t)2 + (3t − 6)2 = 36 + 6 (3 − t)2 + (z − t)2 + z 2 − 9 ≤ 36,
+√
+√
+whence 3(2z − t)2 ≤ 36 =⇒ 2z − t ≤ 2 3, and therefore z 2 − y 2 ≤ t(2z − t) ≤ 2 3 t.
+
+(20)
+
+This proves (19) and completes part (a).
+(b) For any d ≥ 4, embed Md := MSIC ⊕ Id−4 ∈ EdC and Wd := WSIC ⊕ 0d−4 ∈ Herm0d (C). Then
+√
+C,Herm
+maxu∈Td u∗ Wd u = maxu∈T4 u∗ WSIC u = 2 3, while Tr(Wd (M⊥ ⊕ Id−4 )) = 4, giving KG
+(d) ≥
+2
+√ by (3). Combining with Theorem 4.1(b),(d) proves (18).
+3
+11
+
+
+6
+
+DOC Composition Counterexample and Optimal Pair-Peeled
+PPT2 Certificates
+
+We now apply Theorems 3.2–5.1 directly to Christandl’s PPT2 conjecture for DOC quantum
+channels. We first record the exact Hermitian composition law, the strict necessity of the
+PPT/PSD hypothesis for PSD coherence blocks, and the general-support rank-1 TCP atom
+parameterization.
+Lemma 6.1 (DOC composition law, PPT coherence positivity with necessity counterexample,
+and toroidal-to-TCP embedding).
+(a) For any two DOC maps Φ1 = Φ(A1 ,B1 ,C1 ) and Φ2 = Φ(A2 ,B2 ,C2 ) on Md (C), their composition
+Φ1 ◦ Φ2 = Φ(A12 ,B12 ,C12 ) is DOC with
+A12 = A1 A2 ,
+
+(21)
+
+e2 + B
+e1 ◦ C
+e2 ,
+Ce12 = Ce1 ◦ B
+
+e12 = B
+e1 ◦ C
+e2 ,
+e1 ◦ B
+e2 + C
+B
+
+and diag(B12 ) = diag(C12 ) = diag(A12 ), where ◦ denotes the Hadamard (entrywise) product,
+and B12 , C12 are Hermitian. If in addition B1 , C1 , B2 , C2 ⪰ 0 (in particular, whenever Φ1
+and Φ2 are PPT DOC maps), then both coherence blocks
+coh
+B12
+:= B1 ◦ B2 + C1 ◦ C2 ⪰ 0,
+
+coh
+C12
+:= C1 ◦ B2 + B1 ◦ C2 ⪰ 0
+
+coh ) = (C coh ) = 2(A ) (A ) . Moreover,
+are positive semidefinite with exact diagonal (B12
+ii
+1 ii
+2 ii
+12 ii
+the PPT/PSD hypothesis Ck ⪰ 0 is strictly necessary: the 2 × 2 completely positive, tracepreserving, non-PPT DOC channel Φ1 = Φ2 given by
+1
+10
+9
+10
+
+A1 =
+
+9
+10
+1
+10
+
+!
+
+,
+
+1
+I2 ⪰ 0,
+B1 = 10
+
+C 1 = A1
+
+(22)
+
+81
+satisfies |(C1 )12|2 = 100
+= (A
+) (A ) (hence is CPTP), yet yields the indefinite coherence
+1 12 1 21
+
+coh =
+block B12
+
+1/50 81/100
+81/100 1/50
+
+6557
+83
+with determinant − 10000
+< 0 and eigenvalues 100
+> 0 and
+
+79
+< 0.
+− 100
+
+(b) (Toroidal-to-TCP embedding for arbitrary diagonal support.) Let D = diag(d1 , . . . , dd ) ⪰ 0
+(allowing di = 0), r = (r1 , . . . , rd ) ∈ Rd>0 , and let RB , RC ∈ Td be any two toroidal correlation
+matrices. Then any DOC triple
+A, diag(A − D) + D1/2 RB D1/2 , diag(A − D) + D1/2 RC D1/2
+satisfying Aij ≥ rrji
+
+p
+
+
+di dj for all i, j ∈ {1, . . . , d} is triplewise completely positive (hence EB).
+
+Proof. (a) Applying Φ1 to (4) for Φ2 gives
+Φ1 Φ2 (|i⟩⟨i|) =
+
+
+X
+
+(A1 )ℓk (A2 )ki |ℓ⟩⟨ℓ| =
+
+k,ℓ
+
+X
+
+(A1 A2 )ℓi |ℓ⟩⟨ℓ|,
+
+ℓ
+
+while for i ̸= j,
+Φ1 (Φ2 (|i⟩⟨j|)) = (B2 )ij (B1 )ij |i⟩⟨j| + (C1 )ij |j⟩⟨i| + (C2 )ij (B1 )ji |j⟩⟨i| + (C1 )ji |i⟩⟨j|
+
+
+= (B1 )ij (B2 )ij + (C1 )ij (C2 )ij |i⟩⟨j| + (C1 )ij (B2 )ij + (B1 )ij (C2 )ij |j⟩⟨i|,
+
+
+using Hermiticity (B1 )ji = (B1 )ij , (C1 )ji = (C1 )ij (general-d machine-checked in Lean 4
+doc_channel_composition_law and composeDOC_hermitian). When Bk , Ck ⪰ 0 (k = 1, 2),
+coh ⪰ 0 and C coh ⪰ 0
+we also have Bk , Ck ⪰ 0, so the Schur product theorem gives B12
+12
+12
+
+
+with diagonal 2(A1 )ii (A2 )ii (general-d machine-checked on Gram decompositions in Lean 4
+doc_coherence_blocks_psd). For the counterexample (22), column sums of A1 equal 1, B1 =
+1
+81
+2
+− 45 < 0
+10 I2 ⪰ 0, and |(C1 )12 | = (A1 )12 (A1 )21 = 100 , so Φ1 is CPTP; however C1 has eigenvalue
+
+
+coh = B ◦ B + C ◦ C =
+(non-PPT), and direct entrywise multiplication gives B12
+1
+1
+1
+1
+
+1/50 81/100
+81/100 1/50
+
+,
+
+79
+T
+T
+whose quadratic form equals + 83
+50 > 0 on (1, 1) and − 50 < 0 on (1, −1) (verified in Lean 4
+lemma_6_1a_non_ppt_counterexample).
+
+(b) By convexity, assume RB = xx∗ and RC = yy ∗ with xj = eiαj , yj = eiβj ∈ T. Define v, w ∈ Cd
+1/4 −1/2 −i(αj +βj )/2
+1/4 1/2
+by vj := dj rj
+e
+and wj := dj rj ei(αj −βj )/2 (so vj = wj = 0 whenever dj = 0).
+Then the rank-1 EB channel X 7→ ⟨v|X|v⟩|w⟩⟨w| twirled over diagonal orthogonal matrices O ⊗ O
+has exact DOC triple:
+(Aatom )ij = |wi |2 |vj |2 =
+
+ri q
+di dj ,
+rj
+
+(Batom )ij = v̄i wi v̄j wj =
+
+q
+
+di dj ei(αi −αj ) = (D1/2 RB D1/2 )ij ,
+
+(Catom )ij = v̄i w̄i v̄j w̄j =
+
+q
+
+di dj ei(βi −βj ) = (D1/2 RC D1/2 )ij ,
+
+valid for all di , dj ≥ 0. Taking the product convex combination over the decompositions of
+RB , RC ∈ Td yields a TCP triple (Aatom , D1/2 RB D1/2 , D1/2 RC D1/2 ). Since A − Aatom ≥ 0
+entrywise, the remainder (A − Aatom , diag(A − Aatom ), diag(A − Aatom )) is classical (purely
+diagonal Choi matrix), hence trivially TCP.
+Theorem 6.2 (Pair-peeled toroidal-core PPT2 certificates for DOC channels). Let Φ1 =
+Φ(A1 ,B1 ,C1 ) and Φ2 = Φ(A2 ,B2 ,C2 ) be any two PPT DOC maps on Md (C) (d ≥ 2), with arbitrary nonnegative diagonals (A1 )ii , (A2 )ii ≥ 0 and active diagonal support I := {i ∈ {1, . . . , d} :
+C,Herm
+(A1 )ii (A2 )ii > 0}. Set Kd := KG
+(d), bounded unconditionally on both the self-contained and
+classical sphere-covering tracks by
+cov
+
+Kd ≤ K d
+
+elem
+
+≤ Kd
+
+,
+
+
+
+1,
+
+
+
+
+1 + √1 ≈ 1.7071,
+elem
+2
+K d :=
+2 − 1 ,
+
+
+d
+
+ √
+
+
+⌊ d⌋,
+
+
+
+1,
+
+
+
+
+1 + cos R ≈ 1.6673,
+8
+cov
+K d :=
+1
+1 + √ cot dπ ,
+
+6(d−1)
+
+3
+
+ √
+
+
+d ∈ {2, 3},
+d = 4,
+5 ≤ d ≤ 8,
+d ≥ 9,
+
+⌊ d⌋,
+
+d ∈ {2, 3},
+(23)
+d = 4,
+5 ≤ d ≤ 8,
+d ≥ 9.
+
+(a) (Pair-peeled toroidal-core PPT2 certificate.) For any peeling parameter θ ∈ [0, 1], define the
+residual population matrix A(θ) by
+(θ)
+
+Aii := (A1 )ii (A2 )ii + (1 − θ)
+
+(A1 )ik (A2 )ki ,
+
+X
+k̸=i
+
+(θ)
+
+Aij := (A1 )ii (A2 )ij + (1 − θ)(A1 )ij (A2 )jj +
+
+X
+
+(A1 )ik (A2 )kj
+
+(i ̸= j).
+
+(24)
+
+k̸=i,j
+
+If there exists a positive scaling vector r ∈ Rd>0 such that
+(θ)
+
+Aij
+
+≥ (2 − θ) Kd
+
+ri q
+(A1 )ii (A2 )ii (A1 )jj (A2 )jj
+rj
+
+(∀ 1 ≤ i, j ≤ d),
+
+(25)
+
+then Φ1 ◦ Φ2 is entanglement-breaking (TCP). (In particular, whenever I = ∅, the right-hand
+side of (25) vanishes identically and Φ1 ◦ Φ2 is purely diagonal, hence trivially EB.) At
+θ = 0, the universal entrywise mixing coefficient 2Kd strictly lowers Márquez González’s
+√
+elem
+universal bound 4 across 4 ≤ d ≤ 8, down to 2K 4 = 2 + 2 ≈ 3.4142 (self-contained) and
+cov
+2K 4 = 2(1 + cos R8 ) ≈ 3.334638 < 3.3348 (via Schütte [10]) at d = 4.
+13
+
+
+(b) (Rank-1 / unbiased / Td -coherence halving.) If the normalized correlation submatrices
+b k )I , (C
+bk )I ∈ E C (k = 1, 2) on the active diagonal support I lie in T (vacuously true when
+(B
+|I|
+|I|
+I = ∅, and holding whenever Bk , Ck have rank 1 or arise from simultaneously flat frames),
+then Kd in (25) may be replaced by Keff = 1, collapsing the mixing coefficient to 2 − θ (and
+down to 1 at θ = 1) in arbitrary dimension d ≥ 2.
+(c) (Continuous bistochastic DOC family: optimal θ∗ (a) tightening at d = 4 and all-dimension
+zero-gap theorem.) On the canonical continuous bistochastic family A1 = A2 = aId +
+1−a
+d−1 (Jd − Id ) for all a ∈ [0, 1] (including the degenerate endpoint a = 0 where I = ∅):
+√1
+• Pure 2 × 2 pair decomposition certifies Φ1 ◦ Φ2 as EB for all a ≥ a+
+pair (d) := 1+ d−1 (at
+
+d = 4, a+
+pair (4) =
+
+√
+
 3−1
-2 ≈0.3660); forT d-coherence (including
-rank-1and unbiased frames) withθ= 1pair-peeling, the certified region covers the entire interval
-a∈[0,1]with zero gap.
-8 Open Problems
-1.Exact value ofKC,Herm
-G (4)and unique 2D SIC-POVM extremality.Theorem 5.1 pins
-KC,Herm
-G (4)∈[ 2√
-3 ,1 + 1√
-2 ]and numerical global optimization overHerm0
-4(C)never exceeds
-2√
-3 . DoesK C,Herm
-G (4) = 2√
-3 hold identically, with the 2D SIC-POVMMSIC (up to diagonal
-phase conjugation and permutation) as its unique extremizer?
-2.Exact 4-point spherical minimax constantc ∗(4) =
+≈ 0.366025).
+2
+
+closed• At d = 4 with θ = 0, any mixing bound κ
+√ = 2K certifies Φ1 ◦ Φ2 as EB on the exact
 √
-3/7.Theorem 4.1 brackets
-c∗(4)∈[
+1+ 18κ+9
+form interval [0, a∗ (κ)] with a∗ (κ) = 9κ+4 ; our self-contained bound κ = 2+ 2 yields
+√ √
 √
-3/7,1/
+√ 2 ≈ 0.270497 and Schütte’s bound κ = 2(1 + cos R8 ) ≈ 3.334638
+a∗ (2 + 2) = 1+322+95+2
+2
+yields a∗ ≈ 0.273671 (vs. a∗ (4) = 14 in [8]).
+
+• (Optimal pair-peeling curve at d = 4.) On a ∈ [ 14 , 52 ] ⊃ [ 14 , a+
+pair (4)], choosing the exact
+balancing peeling parameter
+θ∗ (a) :=
+
+(4a − 1)2
+∈ [0, 1]
+3(1 − a)(1 − 2a)
+
+(26)
+3
+
+equalizes the residual budgets Drem (θ∗ (a)) = Orem (θ∗ (a)) = 2−3a−8a
+9(1−2a) and certifies Φ1 ◦ Φ2
+∗
+as EB for every a ∈ [0, apeel (K)], where for every K ∈ [1, 2], a∗peel (K) is the unique root
+in [ 14 , a+
+pair (4)] of the quartic
+Ppeel (a, K) := (1 − a)(2 − 3a − 8a3 ) − 3Ka2 (5 − 10a − 4a2 ) = 0
+
+(27)
+
+(and for K ∈ (1, 2] this is also the unique root in [ 14 , 25 ], whereas at the boundary K = 1,
 √
-2], and numerical optimization over4-point configurations onS2 attains
-its maximum at the hexagonal bipyramid (
-√
-3/7). Provingc∗(4) =
-√
-3/7would immediately
-sharpen ourd= 4toroidal-core bound toK C,Herm
-G (4)≤1 +
-√
-3/7≈1.6547and the DOC
-coefficient to2(1 +
-√
-3/7)≈3.3093.
-3.Closing the remainingd= 4bistochastic DOCPPT 2 interval.On the continuous
-bistochastic DOC family ind= 4, Theorem 6.2(c) closes[0,1]completely forT d-coherence
-(including rank-1and unbiased frames), while leaving the interval(a ∗(2 +
-√
-2),
-√
+
 3−1
-2 )≈
-(0.2705,0.3660)open for arbitrary rank-2coherence (and(0.3273,0.3660)atθ= 0even if
-KC,Herm
-G (4) = 2/
+Ppeel (a, 1) = (2a + 1)(2 − 5a)(1 − 2a − 2a2 ) vanishes at both a∗peel (1) = a+
+and
+pair (4) =
+2
++
+2
+2
+∗
+a = 5 , and is strictly negative on (apair (4), 5 )). For every K ∈ [1, 2), apeel (K) > a∗ (2K)
+2707
+strictly: our self-contained bound gives a∗peel (1+ √12 ) ≈ 0.270714 > 10000
+(17.85% reduction
 √
-3). Can Hadamard-product contraction of entrywise-bounded correlation
-matrices (|(Rk)ij|≤ 1−a
-3a ) close(0.2705,0.3660)completely ind= 4?
-References
-[1] M. Christandl, A. Müller-Hermes, and M. M. Wolf,When do composed maps become entanglement
-breaking?, Ann. Henri Poincaré20(2019), 2295–2322.
-[2] L. Fejes Tóth,Lagerungen in der Ebene, auf der Kugel und im Raum, Grundlehren der mathematis-
-chen Wissenschaften, Vol. 65, Springer, Berlin, 1953.
-[3] U. Haagerup,A new upper bound for the complex Grothendieck constant, Israel J. Math.60(1987),
-199–224.
+
+∗
+of ( 14 , 3−1
+2 )), Fejes Tóth’s bound gives apeel ≈ 0.272257 (19.18%), and Schütte’s bound
+2739
+gives a∗peel (1 + cos R8 ) ≈ 0.273969 > 10000
+(20.66% reduction, shrinking the uncertified
+interval from width 0.1160 to 0.0921).
+
+• For every dimension d ≥ 2 and every pair of PPT DOC channels in this bistochastic
+family whose active normalized coherence submatrices lie in T|I| (including all rank-1 and
+simultaneously flat frames), full pair-peeling (θ = 1) on [0, a+
+pair (d)] plus pair decomposition
++
+on [apair (d), 1] proves Φ1 ◦ Φ2 is EB across the entire interval a ∈ [0, 1] with zero gap.
+Proof. (a) Fix θ ∈ [0, 1]. For each unordered pair 1 ≤ i < j ≤ d, define a 2 × 2 pair-supported
+DOC triple Π(ij) = (A(ij) , B (ij) , C (ij) ) supported on {i, j} with entries
+(ij)
+
+(ij)
+
+:= θ(A1 )ij (A2 )ji ,
+
+Ajj := θ(A1 )ji (A2 )ij ,
+
+Aij := θ(A1 )ij (A2 )jj ,
+
+Aji := θ(A1 )ji (A2 )ii ,
+
+Aii
+
+(ij)
+
+(ij)
+
+Bij
+(ij)
+
+(ij)
+
+(ij)
+(ij)
+
+:= θ (C1 )ij (C2 )ij ,
+
+(ij)
+
+(ij)
+
+(ij)
+
+Cij
+(ij)
+
+(ij)
+
+(ij)
+
+:= θ (C1 )ij (B2 )ij ,
+(ij)
+
+(ij)
+
+and Bji = Bij , Cji = Cij , Bii = Cii = Aii , Bjj = Cjj = Ajj . Using the singlechannel PPT inequalities |(C1 )ij |2 ≤ (A1 )ij (A1 )ji , |(B2 )ij |2 ≤ min((A2 )ij (A2 )ji , (A2 )ii (A2 )jj ),
 14
 
-[4] C.-K. Li and B.-S. Tam,A note on extreme correlation matrices, SIAM J. Matrix Anal. Appl.15
-(1994), no. 3, 903–908.
-[5] S. A. Márquez González,Toroidal-core certificates for PPT-squared diagonal orthogonal covariant
-channels, arXiv:2609.32979 (2026).
-[6] J. M. Renes, R. Blume-Kohout, A. J. Scott, and C. M. Caves,Symmetric informationally complete
-quantum measurements, J. Math. Phys.45(2004), no. 6, 2171–2180.
-[7] K. Schütte,Überdeckungen der Kugel mit höchstens acht Kreisen, Math. Ann.129(1955), 181–186.
-[8] S. Singh and I. Nechita,Diagonal unitary and orthogonal symmetries in quantum theory, Quantum
-5(2021), 519.
-[9] S. Singh and I. Nechita,ThePPT2 conjecture holds for all Choi-type maps, Ann. Henri Poincaré23
-(2022), 3311–3329.
-[10] A. M.-C. So, J. Zhang, and Y. Ye,On approximating complex quadratic optimization problems via
-semidefinite programming relaxations, Math. Program.110(2007), no. 1, 93–110.
+
+and |(C2 )ij |2 ≤ min((A2 )ij (A2 )ji , (A2 )ii (A2 )jj ), all four 2 × 2 PPT inequalities hold identically
+(Lean 4 doc_pair_peeling_four_ppt_ineqs):
+(ij)
+
+(ij)
+
+(ij)
+
+(ij)
+
+|Bij |2 ≤ Aii Ajj ,
+
+(ij)
+
+(ij)
+
+(ij)
+
+|Bij |2 ≤ Aij Aji ,
+
+(ij)
+
+(ij)
+
+|Cij |2 ≤ Aii Ajj ,
+
+(ij)
+
+(ij)
+
+(ij)
+
+|Cij |2 ≤ Aij Aji .
+
+Hence every Π(ij) is a PPT DOC state supported on C2 ⊗ C2 ; by the 2 × 2 Horodecki criterion
+(or equivalently E2C = T2 in Theorem 3.2), every Π(ij) is separable (TCP).
+P
+Subtracting 1≤i<j≤d Π(ij) from (A12 , B12 , C12 ) leaves the residual triple (A(θ) , B (θ) , C (θ) ),
+where A(θ) is given by (24) and the off-diagonal parts of B (θ) and C (θ) coincide with those of the
+positive semidefinite matrices (by Lemma 6.1(a) under PPT)
+(θ)
+
+(θ)
+
+Bcoh := B1 ◦ B2 + (1 − θ) C1 ◦ C2 ⪰ 0,
+
+Ccoh := B1 ◦ C2 + (1 − θ) C1 ◦ B2 ⪰ 0,
+
+both of which have exact diagonal si := (2 − θ)(A1 )ii (A2 )ii ≥ 0. Whenever i ∈
+/ I (i.e., (A1 )ii = 0
+(θ)
+(θ)
+or (A2 )ii = 0), PPT positivity forces row and column i of Bcoh and Ccoh to vanish identically
+e (θ) = C
+e (θ) = 0, so
+(verified in Lean 4 doc_zero_diag_support_vanishing). If I = ∅, then B
+(A(θ) , B (θ) , C (θ) ) is purely classical (diagonal) and trivially TCP. Otherwise, let m := |I| ∈
+(θ)
+(θ)
+{1, . . . , d} and restrict to the m × m principal submatrices (Bcoh )I , (Ccoh )I with diagonal SI :=
+−1/2
+−1/2
+−1/2
+(θ)
+−1/2
+(θ)
+C and R
+C.
+∈ Em
+∈ Em
+diag(si )i∈I ≻ 0. Then RB,I := SI
+(Bcoh )I SI
+(Ccoh )I SI
+C,I := SI
+Since Km ≤ Kd , both
+b B,I :=
+R
+
+1
+1
+1−
+Im +
+RB,I ∈ Tm ,
+Kd
+Kd
+
+
+b C,I :=
+R
+
+
+1
+1
+1−
+Im +
+RC,I ∈ Tm .
+Kd
+Kd
+
+
+b B := R
+b B,I ⊕ Id−m ∈ Td and R
+b C := R
+b C,I ⊕ Id−m ∈ Td
+Padding with Id−m on I c produces R
+m
+c
+∗
+(if u ∈ T , then (u, 1d−m ) averaged over sign flips on I yields uu ⊕ Id−m ∈ Td ). Setting
+D := diag(d1 , . . . , dd ) ⪰ 0 with di := Kd si = (2 − θ)Kd (A1 )ii (A2 )ii (di = 0 for i ∈
+/ I), the matrices
+1/2
+1/2
+1/2
+1/2
+(θ)
+b
+b
+e
+D RB D
+and D RC D
+have diagonal di and exact off-diagonal parts B and Ce (θ) . Under
+(θ)
+ri p
+(25), Aij ≥ rj di dj for all i, j, so Lemma 6.1(b) proves (A(θ) , B (θ) , C (θ) ) is TCP, and adding
+
+back
+
+P
+
+(ij) shows Φ ◦ Φ is EB. The bounds (23) follow from Theorems 3.2 and 4.1.
+1
+2
+i<j Π
+
+(b) If I = ∅ the claim is vacuous. Otherwise, because T|I| is closed under entrywise Hadamard
+bk )I , (C
+bk )I ∈ T
+products (uu∗ ◦ vv ∗ = (u ◦ v)(u ◦ v)∗ ) and complex conjugation (uu∗ = ūū∗ ), (B
+|I|
+implies RB,I , RC,I ∈ T|I| , allowing Kd to be replaced by Keff = 1.
+(c) For A1 = A2 = aId + 1−a
+d−1 (Jd − Id ), the degenerate endpoint a = 0 has I = ∅ and is covered
+directly by part (a). For a ∈ (0, 1], PPT forces |(Bk )ij |, |(Ck )ij | ≤ m := min(a, 1−a
+d−1 ), while
+2
+
+2a(1−a)
+d−2
+2
+2
+(A21 )ii = D(a) := a2 + (1−a)
+d−1 and (A1 )ij = O(a) := d−1 + (d−1)2 (1 − a) (i ̸= j).
+
+• For a ≥ a+
+pair (d) =
+1)m2 =
+
+2(1−a)2
+d−1
+
+≤
+
+2
+√1
+≥ d1 , m = 1−a
+d−1 and (1 − a)
+1+ d−1
+2
+2
+= D(a) and 2m2 = 2(1−a)
+a2 + (1−a)
+d−1
+(d−1)2
+
+√
+
+≤ (d − 1)a2 , so 2(d −
+≤
+
+2a(1−a)
+d−1
+
+≤ O(a) (at
+
+d = 4, verified over Z[ 3] in Lean 4 bistochastic_d4_pair_threshold_exact
+and
+d
+bistochastic_d4_pair_decomp_sufficient). Thus Φ1 ◦ Φ2 splits into 2 separable 2 × 2
+pair states plus a classical diagonal remainder.
+2
+
+• At d = 4, direct expansion gives D(a) − O(a) = (4a−1)
+≥ 0 for all a ∈ [0, 1]
+9
+(Lean 4 bistochastic_d4_diag_minus_offdiag_nonneg), so min(D(a), O(a)) = O(a) =
+2+2a−4a2
+. Setting θ = 0 and r = 1 in part (a) with κ = 2K yields O(a) ≥ κa2 ⇐⇒
+9
+(9κ + 4)a2 − 2a − 2 ≤ 0
+⇐⇒
+a ∈ [0, a∗ (κ)] with a∗ (κ) =
+bistochastic_d4_two_circle_theta0_exact).
+
+√
+1+ 18κ+9
+9κ+4
+
+(Lean 4
+
+• For optimal pair-peeling at d = 4 on a ∈ [ 14 , 25 ] (where m = 1−a
+3 ), notice that in part (a)
+(ij)
+2
+each pair state Π
+requires diagonal budget θm and off-diagonal budget θam (valid since
 15
+
+
+|(C1 )ij |, |(B2 )ij |, |(C2 )ij | ≤ m), leaving Drem (θ) = D(a) − 3θm2 and Orem (θ) = O(a) − θam.
+(4a−1)2
+Setting Drem (θ) = Orem (θ) solves uniquely to θ∗ (a) = D(a)−O(a)
+m(3m−a) = 3(1−a)(1−2a) . Because
+3(1 − a)(1 − 2a) − (4a − 1)2 = (2 − 5a)(1 + 2a) ≥ 0 on [ 14 , 52 ], we have θ∗ (a) ∈ [0, 1]
+(Lean 4 bistochastic_d4_optimal_theta_bounds). Direct substitution yields Drem (θ∗ (a)) =
+3
+5−10a−4a2
+∗
+Orem (θ∗ (a)) = 2−3a−8a
+9(1−2a) and 2 − θ (a) = 3(1−a)(1−2a) (Lean 4 bistochastic_d4_optimal_
+theta_balance_identity). Multiplying Orem (θ∗ (a)) − (2 − θ∗ (a))Ka2 ≥ 0 by the positive
+denominator 9(1 − a)(1 − 2a) gives Ppeel (a, K) ≥ 0 in (27). On [ 14 , 25 ], the concave quadratic
+9
+5 − 10a − 4a2 is strictly positive (evaluating to 94 at 14 and 25
+at 25 ), so Ppeel (a, K) ≥ 0 ⇐⇒
+3
+
+)
+g(a) ≥ K, where g(a) := (1−a)(2−3a−8a
+. Direct differentiation yields
+3a2 (5−10a−4a2 )
+
+g ′ (a) = −
+
+Q(a)
+,
+3a3 (5 − 10a − 4a2 )2
+
+Q(a) := 112a5 − 104a4 + 70a3 + 68a2 − 85a + 20.
+
+37u+25v
+37
+Using the exact barycentric parameterization a = 100(u+v)
+(u, v ≥ 0, u + v > 0) on [ 14 , 100
+]⊃
++
+1 +
+37
+2
+2
+5
+[ 4 , apair (4)] (as 3 · 100 = 30000 < 30276 = 174 implies apair (4) < 100 ), we expand 100 (u +
+v)5 Q(a) into its degree-5 Bernstein form and verify that all six Bernstein coefficients are
+strictly positive (Lean 4 bistochastic_d4_peel_g_deriv_bernstein_pos), whence g ′ (a) < 0
+strictly throughout [ 14 , a+
+pair (4)]. Together with the exact factorization Ppeel (a, 1) = (2a +
+2
+1)(2 − 5a)(1 − 2a − 2a ) (Lean 4 bistochastic_d4_peel_k1_factorization), this shows
++
+2
+that g decreases strictly from g( 14 ) = 2 to g(a+
+pair (4)) = 1, while g(a) < 1 on (apair (4), 5 ) with
+g( 25 ) = 1. Thus, for every K ∈ [1, 2], Ppeel (a, K) = 0 has a unique root a∗peel (K) ∈ [ 14 , a+
+pair (4)]
+1 2
+(which is also the unique root in [ 4 , 5 ] for K ∈ (1, 2]), with Ppeel (a, K) ≥ 0 on the entire
+interval [ 14 , a∗peel (K)], certifying EB on [0, a∗peel (K)]. At a = a∗ (2K) ∈ ( 14 , 25 ) for K ∈ [1, 2), we
+d
+have O(a) = 2Ka2 < D(a) and θ∗ (a) > 0, while dθ
+[Orem (θ) − (2 − θ)Ka2 ] = a(Ka − m) > 0
+1
+(since a > 4 =⇒ Ka > a > m), so Ppeel (a∗ (2K), K) > 0, proving a∗peel (K) > a∗ (2K) strictly;
+2707
+2739
+exact rational lower-bound certificates a∗peel (1 + √12 ) > 10000
+and a∗peel (1.6674) > 10000
+are
+proved in Lean 4 bistochastic_d4_optimal_theta_certs.
+
+bk )I , (C
+bk )I ∈ T (Keff = 1) and a ∈ (0, a+ (d)], set θ = 1 in part (b)
+• Finally, when (B
+|I|
+pair
+(ij)
+
+with each pair state Π(ij) allocated diagonal budget Aii
+(ij)
+
+budget Aij
+
+(ij)
+
+= Aji
+
+(ij)
+
+= Ajj
+
+= m2 and off-diagonal
+
+= am (whenever a ≤ d1 , m = a < 1−a
+d−1 , so tightening the pair-state
+2
+
+2
+budgets from (A1 )ij (A2 )ji = (1−a)
+and (A1 )ij (A2 )jj = a 1−a
+d−1 down to m and am preserves
+(d−1)2
+
+all four 2 × 2 PPT inequalities of Π(ij) because |(C1 )ij |, |(B2 )ij |, |(C2 )ij | ≤ m, while keeping
+the nonnegative excess population in the residual matrix A(θ) ). If a ≤ d1 (m = a), then
+2
+
+2
+2
+2
+2
+1 − a ≥ (d − 1)a gives Drem = a2 + (1−a)
+d−1 − (d − 1)a ≥ a and Orem = O(a) − a ≥ (d − 1)a ≥
+1−a
+a2 (Lean 4 bistochastic_all_dim_zero_gap_low). If a ∈ [ d1 , a+
+pair (d)] (m = d−1 ), then
+2
+
+2
+
+(1−a)
+2
+2
+2
+Drem = a2 + (1−a)
+d−1 − (d − 1) (d−1)2 = a identically, while (1 − a) ≥ (d − 1)a yields
+
+Orem =
+
+a(1 − a)
+d−2
+1
+d−2
++
+(1 − a)2 ≥ a2 √
++
+2
+d−1
+(d − 1)
+d−1 d−1
+
+
+≥ a2
+
+for every d ≥ 2 (Lean 4 bistochastic_all_dim_zero_gap_mid). Taking r = 1 certifies
+Φ1 ◦ Φ2 as EB on [0, a+
+pair (d)], closing [0, 1] with zero gap.
+
+7
+
+Layered Machine Verification
+
+Every algebraic, matrix, spinor, DOC composition, and threshold claim in this paper is backed by
+a transparent three-layer verification pipeline archived directly inside this record bundle (Table 3).
+16
+
+
+Table 2: Certified d = 4 bistochastic
+DOC PPT2 lower thresholds [0, a∗ ] (below the pair√
+3−1
+decomposition threshold a+
+≈ 0.366025) and percentage shrinkage of Márquez
+pair (4) =
+2
+González’s uncertified interval ( 14 ,
+
+√
+
+3−1
+2 ) of width ≈ 0.116025.
+
+C,Herm
+Bound on K4 = KG
+(4)
+
+θ = 0: a∗ (2K) θ = 0 gain Optimal θ∗ (a): a∗peel (K)
+
+θ∗ gain
+
+0.00%
+14.82%
+17.67%
+18.96%
+20.40%
+
+0.250000 (θ∗ = 0)
+0.267340 (θ∗ ≈ 0.0047)
+0.270714 (θ∗ ≈ 0.0068)
+0.272257 (θ∗ ≈ 0.0080)
+0.273969 (θ∗ ≈ 0.0093)
+
+0.00%
+14.95%
+17.85%
+19.18%
+20.66%
+
+66.60%
+86.51%
+
+0.332802 (θ∗ ≈ 0.1639)
+All [0, 1] (θ = 1)
+
+71.37%
+100.00%
+
+Márquez González (K = 2) [8]
+0.250000 (1/4)
+Cap-area (K = 7/4, Thm. 4.1(a))
+0.267191
+Two-circle (K = 1 + √12 , Thm. 4.1(b))
+0.270497
+Fejes Tóth (K ≈ 1.6881, [3])
+0.272003
+Schütte (K ≈ 1.6673, [10])
+0.273671
+√
+Conditional SIC (K = 2/ 3, Open Prob. 1)
+0.327268
+T4 -coherence (Keff = 1, Thm. 6.2(b)–(c))
+0.350373
+
+(b) Certified d = 4 bistochastic PPT2
+
+DOC mixing coeff. 2Kd
+
+(a) Rank-2 improvement (4 ≤ d ≤ 8)
+√
+Márquez González 2⌊ d⌋
+
+6
+
+elem
+Self-contained 2K d
+cov
+Hopf + covering 2K d
+
+0.4
+
+√
+2D SIC lower bound 4/ 3
+
+4a2 (a∗ = 0.2500)
+√
+2)a2 (a∗ = 0.2705)
+
+(2 +
+
+Schütte 3.335a2 (a∗ = 0.2737)
+
+4
+2
+
+D(a) (crosses 6m2 at 0.3660)
+O(a) = min(D, O)
+
+Pair threshold 6m(a)2
+
+0.2
+2
+
+4
+
+6
+8
+Dimension d
+
+10
+
+0.15 0.2 0.25 0.3 0.35 0.4
+Diagonal weight a (d = 4 bistochastic)
+
+12
+
+Figure 1: Finite-dimensional toroidal-core improvements and sharpened d = 4 DOC PPT2
+certificates (exact rational coordinates archived in data/verification_report.json). (a) Theorems 3.2–5.1: across the entire rank-2 regime 4 ≤ d √
+≤ 8, our Bloch-sphere Hopf reduction
+strictly lowers Márquez González’s [8] universal bound 2⌊ d⌋ = 4 on both the self-contained track
+elem
+cov
+2K d
+and the classical
+√ covering track 2K d (exact c∗ (6) at d = 6), bracketed below by the 2D
+SIC-POVM bound 4/ 3 ≈ 2.3094. (b) Theorem 6.2(c): plotting both D(a) and O(a)
+alongside
+√
++
+3−1
+2
+2
+6m(a) shows the exact pair-decomposition crossing D(a) = 6m(a) at apair (4) = 2 ≈ 0.3660
+(whereas O(a) = 6m(a)2 occurs at a =√0.40, since pair decomposition only requires O(a) ≥ 2m(a)2 ,
+which holds on the entire range a ≥ 3−1
+2 ). On the left, O(a) exceeds the toroidal threshold up
+√
+to a∗ (2 + 2) ≈ 0.2705 (self-contained) and a∗ ≈ 0.2737 (Schütte), sharpened further to 0.2707
+and 0.2740 by optimal θ∗ (a) pair-peeling.
+
+17
+
+
+Table 3: Exact 1:1 alignment between manuscript theorems and machine-checked verification
+artifacts.
+Layer
+
+Artifacts
+
+Mechanically verified scope (1:1 with paper)
+
+Layer 1:
+Standalone
+Lean 4.36.0
+
+lean/ToroidalElliptopeDOC.lean,
+lean/AuditAxioms.lean,
+data/lean_axioms_
+audit.txt,
+lean-toolchain
+
+Zero-import Lean 4.36.0 kernel (1,914 lines, 83 total theorems,
+47 audited substantive declarations; -DwarningAsError=true,
+0 sorryAx, 0 Lean.ofReduceBool, 0 Lean.trustCompiler,
+46/47 zero Classical.choice). Proves on finite matrices
+GMat d,√DOCTriple
+d,
+√
+√ and exact rings
+Z[i], Z[ 2], Z[ 3], Z[ 5]: Lemma 3.1 (two_point_circle_
+splitting_exact); Thm. 3.2 (bloch_hopf_spinor_identity,
+li_tam_rank_stratum_d3/d8); Prop. 3.3 (mub_complete_
+fourth_power_obstruction, mub3_bloch_octahedron_
+obstruction/attainment); Thm. 4.1 (two_circle_perfect_
+square_identity, trig-free hexagonal_bipyramid_minimax_
+lower_bound, d6_icosahedron_exact_qsqrt5, d4_mixing_
+constants_strict_order); Thm. 5.1 (sic_four_atom_
+toroidal_identity, sic_projector_and_attainment, sic_
+dft_parseval/imaginary_part/orthogonality_exact, dual
+witness bounds in both regimes); Lemma 6.1 (general-d doc_
+channel_composition_law, Schur-product doc_coherence_
+blocks_psd, 2 × 2 lemma_6_1a_non_ppt_counterexample);
+Thm. 6.2 (doc_pair_peeling_four_ppt_ineqs,
+doc_zero_
+√
+diag_support_vanishing, Z[ 3] bistochastic_d4_pair_
+threshold_exact, bistochastic_d4_optimal_theta_bounds/
+balance_identity/certs, bistochastic_d4_peel_k1_
+factorization, bistochastic_d4_peel_g_deriv_
+bernstein_pos, and universal-d bistochastic_all_dim_
+zero_gap_low/mid).
+
+Layer 2:
+Pure
+int/Fraction
+Python
+
+src/verify_toroidal_doc_
+ppt2.py,
+tests/test_toroidal_doc_
+ppt2.py,
+data/verification_
+report.json
+
+AST-audited zero-float stdlib Python (AST_AUDIT_
+SRC=(0,0,0), AST_AUDIT_TESTS=(0,0,0), side-effect-free 8/8
+pytest -W error, report SHA-256 e686868a0e632407...).
+Independently checks Lemma 3.1, Thm. 3.2, Prop. 3.3
+(complete 3-MUB in C2 and complete 4-MUB in C3 ),
+Thm. 4.1, Thm. 5.1 (Pythagorean unit-circle DFT checks),
+Lemma 6.1 (d = 2, 3, 4 composition + 2 × 2 counterexample +
+degenerate TCP support), and Thm. 6.2 (exact rational
+brackets for θ = 0, optimal θ∗ (a), Bernstein monotonicity of g,
+all-d zero-gap, and Figure 1(b) table).
+
+Layer 3:
+Analytic
+Proofs
+
+Sections 2–6
+
+Self-contained analytic proofs for arbitrary d ≥ 2, arbitrary
+complex correlation matrices EdC , spherical cap covering on S 2 ,
+compactness limits, and arbitrary PPT DOC channel
+compositions (citing Fejes Tóth [3] and Schütte [10] on the
+classical covering track).
+
+18
+
+
+Honest disclosure of AI-assisted research tooling. Parts of the symbolic exploration, Lean 4
+proof scripting, and manuscript typesetting were assisted by Google Antigravity autonomous
+research tooling under the author’s direction. All theorem statements, analytic proofs, Lean 4
+axiom audits, and exact-int/Fraction verifications have been audited end to end.
+
+8
+
+Open Problems
+
+C,Herm
+(4) and unique 2D SIC-POVM extremality. Theorems 4.1
+1. Exact value of KG
+C,Herm
+and 5.1 pin KG
+(4) ∈ [ √23 , 1 + cos R8 ] ⊂ [1.1547, 1.6674] (and ≤ 1 + √12 ≈ 1.7071
+C,Herm
+completely self-contained). Does KG
+(4) = √23 hold identically, with the 2D SIC-POVM
+MSIC (up to diagonal phase conjugation and permutation) as its unique extremizer?
+
+2. Exact 4-cap p
+covering radius of RP2 (c∗ (4) = 3/7). Theorem
+4.1 brackets c∗ (4) =
+√
+cos ρRP2 (4) ∈ [ 3/7, cos R8 ] ≈ [0.654654, 0.667319] (and ≤ 1/ 2 self-contained). Determining c∗ (4) is equivalent to the classical antipodal 8-cap covering problem on S 2 (4-cap covering
+of RP2 ) studied by Tarnai–Gáspár [14], Fowler–Tarnai–Gáspár
+[4], and Böröczky [1], where
+p
+◦
+the hexagonal bipyramid achieves arccos 3/7 ≈ 49.1066p(strictly larger than Schütte’s
+non-centrosymmetric R8 ≈ 48.1395◦ [10]). Proving c∗ (4) = 3/7 would immediately tighten
+p
+C,Herm
+our Hopf-reductionpbound to KG
+(4) ≤ 1 + 3/7 ≈ 1.654654 and the DOC mixing
+coefficient to 2(1 + 3/7) ≈ 3.309307.
+p
+
+3. Closing the remaining d = 4 bistochastic DOC PPT2 interval. On the continuous
+bistochastic DOC family in d = 4, Theorem 6.2(c) closes [0, 1] completely for T4 -coherence
+(including rank-1 and simultaneously flat frames), while leaving (0.273969, 0.366025) open for
+arbitrary rank-2 coherence via Schütte + optimal θ∗ (a) pair-peeling (and
+√(0.270714, 0.366025)
+C,Herm
+self-contained, or (0.332802, 0.366025) conditional on KG
+(4) = 2/ 3). Can Hadamardproduct contraction of entrywise-bounded correlation matrices (|(Rk )ij | ≤ 1−a
+3a ) close this
+remaining interval completely in d = 4?
+
+References
+[1] Jr. Böröczky, Károly. Finite Packing and Covering, volume 154 of Cambridge Tracts in
+Mathematics. Cambridge University Press, Cambridge, 2004.
+[2] Matthias Christandl, Alexander Müller-Hermes, and Michael M. Wolf. When do composed
+maps become entanglement breaking? Annales Henri Poincaré, 20(7):2295–2322, 2019.
+[3] László Fejes Tóth. Lagerungen in der Ebene, auf der Kugel und im Raum, volume 65 of
+Grundlehren der mathematischen Wissenschaften. Springer, Berlin, 1953.
+[4] Patrick W. Fowler, Tibor Tarnai, and Zsolt Gáspár. From circle packing to covering on a
+sphere with antipodal constraints. Proceedings of the Royal Society of London. Series A:
+Mathematical, Physical and Engineering Sciences, 458(2025):2275–2287, 2002.
+[5] Uffe Haagerup. A new upper bound for the complex Grothendieck constant. Israel Journal
+of Mathematics, 60(2):199–224, 1987.
+[6] Ulf Larsen. Superspace geometry: the exact uncertainty relationship between complementary
+aspects. Journal of Physics A: Mathematical and General, 23(7):1041–1061, 1990.
+[7] Chi-Kwong Li and Bit-Shun Tam. A note on extreme correlation matrices. SIAM Journal
+on Matrix Analysis and Applications, 15(3):903–908, 1994.
+
+19
+
+
+[8] S. A. Márquez González. Toroidal-core certificates for PPT-squared diagonal orthogonal
+covariant channels. arXiv:2609.32979, 2026.
+[9] Joseph M. Renes, Robin Blume-Kohout, A. J. Scott, and Carlton M. Caves. Symmetric informationally complete quantum measurements. Journal of Mathematical Physics,
+45(6):2171–2180, 2004.
+[10] Kurt Schütte. Überdeckungen der kugel mit höchstens acht kreisen. Mathematische Annalen,
+129:181–186, 1955.
+[11] Satvik Singh and Ion Nechita. Diagonal unitary and orthogonal symmetries in quantum
+theory. Quantum, 5:519, 2021.
+[12] Satvik Singh and Ion Nechita. The PPT2 conjecture holds for all Choi-type maps. Annales
+Henri Poincaré, 23(9):3311–3329, 2022.
+[13] Anthony Man-Cho So, Jiawei Zhang, and Yinyu Ye. On approximating complex quadratic
+optimization problems via semidefinite programming relaxations. Mathematical Programming,
+110(1):93–110, 2007.
+[14] Tibor Tarnai and Zsolt Gáspár. Covering a sphere by equal circles, and the rigidity of its
+graph. Mathematical Proceedings of the Cambridge Philosophical Society, 110(1):71–89, 1991.
+[15] William K. Wootters and Brian D. Fields. Optimal state-determination by mutually unbiased
+measurements. Annals of Physics, 191(2):363–381, 1989.
+
+20

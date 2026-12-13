@@ -1,7 +1,7 @@
 # Exact Hierarchical Karp-Arrhenius Spectrum, Cut-Balanced Dual Selection, and the Degeneracy-Acceleration Dichotomy for Entropic Optimal Transport
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-15YWB6H0GB91CR4Z/](https://airr.science/papers/ARR-2026-15YWB6H0GB91CR4Z/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-15YWB6H0GB91CR4Z/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-15YWB6H0GB91CR4Z/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-15YWB6H0GB91CR4Z/ARR-2026-15YWB6H0GB91CR4Z-v1.pdf](https://airr.science/papers/ARR-2026-15YWB6H0GB91CR4Z/ARR-2026-15YWB6H0GB91CR4Z-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-15YWB6H0GB91CR4Z` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

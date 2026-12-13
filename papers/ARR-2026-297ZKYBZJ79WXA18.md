@@ -1,7 +1,7 @@
 # Matrix-Level Exact-Q Optimization Certification: LP Trichotomy, Complete Staircase Circuit-Imbalance Classification (kappa(H_n(M))=M^(n-1)), Pivoted LDL^T Convex QP and Monotone LCP, and General Multi-Value Mean-Payoff Games
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-297ZKYBZJ79WXA18/](https://airr.science/papers/ARR-2026-297ZKYBZJ79WXA18/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-297ZKYBZJ79WXA18/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-297ZKYBZJ79WXA18/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-297ZKYBZJ79WXA18/ARR-2026-297ZKYBZJ79WXA18-v2.pdf](https://airr.science/papers/ARR-2026-297ZKYBZJ79WXA18/ARR-2026-297ZKYBZJ79WXA18-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-297ZKYBZJ79WXA18` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

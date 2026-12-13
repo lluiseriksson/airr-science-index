@@ -1,7 +1,7 @@
 # Exact theta-Vacuum Free-Energy Enclosures, Topological Susceptibility, Dilute-Instanton-to-Witten-Veneziano Kurtosis Crossover, Lee-Yang Zero-Free Strips, and Constructive theta = pi Spontaneous CP-Breaking in 2D U(N) Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/](https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/ARR-2026-4A6QBNRQKM8SHBBM-v1.pdf](https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/ARR-2026-4A6QBNRQKM8SHBBM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4A6QBNRQKM8SHBBM` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

@@ -1,7 +1,7 @@
 # Walsh-Hadamard Diagonalization over F_p, Exact Modular Haemers Minrank, and Exponential Lovasz-Theta Separation for Mod-p Hamming Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2DSFKCFZKS9KYBYH/](https://airr.science/papers/ARR-2026-2DSFKCFZKS9KYBYH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2DSFKCFZKS9KYBYH/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2DSFKCFZKS9KYBYH/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2DSFKCFZKS9KYBYH/ARR-2026-2DSFKCFZKS9KYBYH-v2.pdf](https://airr.science/papers/ARR-2026-2DSFKCFZKS9KYBYH/ARR-2026-2DSFKCFZKS9KYBYH-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2DSFKCFZKS9KYBYH` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

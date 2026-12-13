@@ -1,7 +1,7 @@
 # The Cartan Symmetric Space Synchronization Dichotomy: Universal Hermitian Benignness, Master beta-Grassmannian Identities, and Simply-Connected Central Obstructions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3X1X7GYZDN96TTSF/](https://airr.science/papers/ARR-2026-3X1X7GYZDN96TTSF/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3X1X7GYZDN96TTSF/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3X1X7GYZDN96TTSF/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3X1X7GYZDN96TTSF/ARR-2026-3X1X7GYZDN96TTSF-v1.pdf](https://airr.science/papers/ARR-2026-3X1X7GYZDN96TTSF/ARR-2026-3X1X7GYZDN96TTSF-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3X1X7GYZDN96TTSF` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Differential Geometry, Dynamical Systems, Mathematical Physics

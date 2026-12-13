@@ -1,17 +1,17 @@
 # The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0)
 
 - **Canonical Archive Page:** [https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/](https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/)
-- **Free Canonical PDF:** [https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/versions/v3/paper.pdf](https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/ARR-2026-7DYZAEKGJP8FPTJ1-v3.pdf](https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/ARR-2026-7DYZAEKGJP8FPTJ1-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-7DYZAEKGJP8FPTJ1` (`v3`) · **Date:** `2026-11-23` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Lattice gauge theory, Formalized mathematics, Quantum field theory
 - **Keywords:** Yang-Mills, lattice gauge theory, Lean 4, formalized mathematics, cluster expansion, Kotecky-Preiss, Wilson loop area law, archival closure
 - **AIRR-RATING-1.4 Screening:** 3.01/10 (3★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267dyzaekgjp8fptj1.v3](https://n2t.net/ark:/77985/a1arr20267dyzaekgjp8fptj1.v3)
+- **DataCite DOI:** [10.5281/zenodo.24659608](https://doi.org/10.5281/zenodo.24659608) · **ARK:** [ark:/77985/a1arr20267dyzaekgjp8fptj1.v3](https://n2t.net/ark:/77985/a1arr20267dyzaekgjp8fptj1.v3)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0). AIRR.SCIENCE, ARR-2026-7DYZAEKGJP8FPTJ1 (v3). https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/
+> Lluis Eriksson (2026). The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0). AIRR.SCIENCE, ARR-2026-7DYZAEKGJP8FPTJ1 (v3). https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/ https://doi.org/10.5281/zenodo.24659608
 
 ```bibtex
 @article{arr_2026_7dyzaekgjp8fptj1,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7DYZAEKGJP8FPTJ1 (v3)},
   url     = {https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/},
+  doi     = {10.5281/zenodo.24659608},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Bidirectional Divergent (-infinity vs. +infinity) Representation Curvature Chasms on Finite Heisenberg Groups, Exact Divisor-Class and Pillai GCD-Sum Laws, Matrix-Pencil Stabilization of Complete Bakry-Emery Curvature, and Entanglement-Witness Chasms Across the Miller-Blichfeldt-Dickson SU(3) Subgroups
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6SJDZXK0NV96MVZ6/](https://airr.science/papers/ARR-2026-6SJDZXK0NV96MVZ6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6SJDZXK0NV96MVZ6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6SJDZXK0NV96MVZ6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6SJDZXK0NV96MVZ6/ARR-2026-6SJDZXK0NV96MVZ6-v1.pdf](https://airr.science/papers/ARR-2026-6SJDZXK0NV96MVZ6/ARR-2026-6SJDZXK0NV96MVZ6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6SJDZXK0NV96MVZ6` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics

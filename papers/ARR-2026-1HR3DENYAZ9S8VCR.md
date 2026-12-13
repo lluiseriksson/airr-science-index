@@ -1,0 +1,1887 @@
+# Geometric Markov Bounds, Quotient-Space Contraction, and Structural Obstructions to Rate Inheritance Modulo Fixed-Point Algebras
+
+- **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1HR3DENYAZ9S8VCR/](https://airr.science/papers/ARR-2026-1HR3DENYAZ9S8VCR/)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1HR3DENYAZ9S8VCR/ARR-2026-1HR3DENYAZ9S8VCR-v2.pdf](https://airr.science/papers/ARR-2026-1HR3DENYAZ9S8VCR/ARR-2026-1HR3DENYAZ9S8VCR-v2.pdf)
+- **AIRR Identifier:** `ARR-2026-1HR3DENYAZ9S8VCR` (`v2`) · **Date:** `2026-12-11` · **License:** `CC-BY-4.0`
+- **Authors:** Lluis Eriksson
+- **Subjects:** Quantum Physics
+- **Keywords:** Quantum Physics, Markov semigroups, Davies generators, decoherence-free subalgebras, fixed-point algebra, conditional expectation, modified logarithmic Sobolev inequality, conditional mutual information, Fawzi-Renner recovery, two-projection spectral gap, Ising heat-bath dynamics, Lean 4
+- **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=2 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261hr3denyaz9s8vcr.v2](https://n2t.net/ark:/77985/a1arr20261hr3denyaz9s8vcr.v2)
+
+## How to Cite
+
+> Lluis Eriksson (2026). Geometric Markov Bounds, Quotient-Space Contraction, and Structural Obstructions to Rate Inheritance Modulo Fixed-Point Algebras. AIRR.SCIENCE, ARR-2026-1HR3DENYAZ9S8VCR (v2). https://airr.science/papers/ARR-2026-1HR3DENYAZ9S8VCR/
+
+```bibtex
+@article{arr_2026_1hr3denyaz9s8vcr,
+  author  = {Lluis Eriksson},
+  title   = {{Geometric Markov Bounds, Quotient-Space Contraction, and Structural Obstructions to Rate Inheritance Modulo Fixed-Point Algebras}},
+  journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
+  year    = {2026},
+  note    = {Identifier: ARR-2026-1HR3DENYAZ9S8VCR (v2)},
+  url     = {https://airr.science/papers/ARR-2026-1HR3DENYAZ9S8VCR/},
+}
+```
+
+## Abstract
+
+We present a self-contained, formally verified Version 2 reconstruction of ARR-2026-1HR3DENYAZ9S8VCR analyzing when static approximate Markovness across a geometric collar B separating regions A and C constrains the dynamical decay rates of KMS-detailed-balanced Lindbladians L modulo their fixed-point (decoherence-free) subalgebras F = ker(L). First, we explicitly audit and retire six mathematical and structural defects of the archived Version 1 release, including its broken single-collar conditional rate-inheritance theorem, its false semigroup decay claim on the N = 9 Ising-Z chain, its unproved Type III AQFT split lift, and its 1D-only misdiagnosis of bulk-collar vacuity. Second, in finite-dimensional Type I von Neumann algebras, we establish exact sharpness of the squared-fidelity Fawzi-Renner constant (F_max = 1/d over all CPTP recovery maps on d-level maximally correlated states, refuting Version 1's -2 log F factor for every d >= 2), derive the exact Umegaki-Petz relative-entropy Pythagoras decomposition D(rho_t || rho_infty) = D(rho_t || E_F^*(rho_0)) + D(E_F^*(rho_0) || rho_infty) modulo F, and prove exact geometric separation between full-state decay (lambda_prim = alpha_prim = 0 whenever dim F >= 2) and quotient-space decay, including a universal dimension-independent Quotient Modified Log-Sobolev Inequality (qMLSI) alpha_F >= gamma_min/2 for central-sector conditional-expectation reset generators that strictly beats the matched Stroock-Varopoulos LSI bound 2*alpha_DSC(p) -> 0 in the asymmetric regime (certified with exact integers at p = 1/100 via 3^4 = 81 < 99). Third, cleanly decoupling update-block radius r_blk from Hamiltonian interaction range r_int, we prove the range-decoupled commuting-projection comparison on U = B^{+(r_blk+r_int)}, establish the exact phase-transition threshold t_c = tanh(beta_crit J) = 1/2 (beta_crit J = (1/2) ln 3) above which Version 1's B^{+r_blk} bound fails on N = 4 (X = sigma_0^z + sigma_1^z, exact rational excess 8/85 at t = 3/5), and prove a Universal All-Dimension Collar-Shadow Vacuity Theorem showing D_B(P_U X) = 0 identically on every finite graph whenever A is separated from the active collar W_B by its shadow S_B = U \ W_B (witnessed by an exact rational 2D 2x3 Ising ladder with Var_mu(P_U X) = 137113065/26020201 > 0 and D_B(P_U X) = 0). Fourth, we refute Version 1's single-collar rate-inheritance theorem via both a 7-site support-mismatch counterexample and a heterogeneous-rate product no-go theorem, and prove the Exact All-N Ising-Z Semigroup Decay Paradox: on every open chain (N >= 3, t in (0, 1)), the true spectral gap on the L-invariant linear spin sector satisfies lambda_infty(t) = (1-t)^2/(1+t^2) < lambda_1(N, t) <= R(M_N; t) < r_inst(t) = (1-t^2)/(1+t^2) with unbounded separation r_inst/lambda_infty = (1+t)/(1-t) = e^{2 beta J} (with all rational-t Table 2 eigenvalues lambda_1(9, t) certified to 10^-6 via exact Sturm root isolation). Fifth, replacing the broken single-collar ansatz with overlapping block conditional expectations E_1, E_2 (F = ran E_1 cap ran E_2) and Friedrichs cosine eta = ||E_1 E_2 - E_F||_{L^2(rho_infty)}, we prove an unconditional, eigenvector-free Sum-of-Squares Two-Projection Quotient Spectral Gap Theorem lambda_{F^perp}(L_1 + L_2) >= Lambda(lambda_1, lambda_2; eta) >= min(lambda_1, lambda_2)(1 - eta), attaining exact equality on both the 5-spin Ising overlapping-block model (eta = 9/25, lambda_gap = 16/25) and a 4-dimensional non-abelian decoherence-free tilted-dephasing quantum model (eta = 3/5, lambda_{F^perp} = 2/5) with Bloch-ball qMLSI, alongside a chi^2/Renyi-2 entropic-to-spectral bridge and commuting quotient-MLSI tensorization. All 48 algebraic, geometric, and rational theorem cores are formally machine-checked in standalone zero-Mathlib Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 native_decide, axioms strictly within [propext, Classical.choice, Quot.sound]) paired with an AST-audited zero-float exact Python/SymPy verification suite (5 suites, 6/6 pytest -W error) in public MIT repository lluiseriksson/geometric-markov-modulo-fixed-points-v2 (tag v1.0.1).
+
+## Full Text
+
+AIRR.SCIENCE · ARR-2026-1HR3DENYAZ9S8VCR v2 [Quantum Physics] 11 Dec 2026
+
+Geometric Markov Bounds, Quotient-Space
+Contraction, and Structural Obstructions to Rate
+Inheritance Modulo Fixed-Point Algebras
+Lluis Eriksson
+Independent Researcher, Östersund, Sweden
+editor@airr.science
+
+December 11, 2026
+
+(ARR-2026-1HR3DENYAZ9S8VCR, Version 2)
+Abstract
+
+We present a self-contained, formally verified Version 2 reconstruction of
+ARR-2026-1HR3DENYAZ9S8VCR analyzing when static approximate Markovness across
+a geometric collar B separating regions A and C constrains the dynamical decay rates
+of KMS-detailed-balanced Lindbladians L modulo their fixed-point (decoherence-free)
+subalgebras F = ker(L). First, we explicitly audit and retire six mathematical and
+structural defects of the archived Version 1 release—including its broken single-collar
+conditional rate-inheritance theorem, its false semigroup decay claim on the N = 9
+Ising-Z chain, its unproved Type III AQFT split lift, and its 1D-only misdiagnosis of
+bulk-collar vacuity. Second, in finite-dimensional Type I von Neumann algebras, we
+establish the exact sharpness of the squared-fidelity Fawzi–Renner constant (Fmax = 1/d
+over all CPTP recovery maps on d-level maximally correlated states, refuting Version 1’s
+−2 log F factor for every d ≥ 2), derive the exact relative-entropy Pythagoras decomposition
+∗
+∗
+D(ρt ∥ρ∞ ) = D(ρt ∥EF
+(ρ0 )) + D(EF
+(ρ0 )∥ρ∞ ) modulo F, and prove exact geometric separation between full-state decay (λprim = αprim = 0 whenever dim F ≥ 2) and quotient-space
+decay, including a universal dimension-independent Quotient Modified Log-Sobolev Inequality
+(qMLSI) αF ≥ 12 mink γk for central-sector conditional-expectation reset generators that
+2(1−2p)
+strictly beats the matched Stroock–Varopoulos LSI bound 2αDSC (p) = γ ln((1−p)/p)
+→ 0 in
+the asymmetric regime p < p∗ ≈ 0.0247. Third, cleanly decoupling update-block radius
+rblk from Hamiltonian interaction range rint , we prove the range-decoupled commutingprojection comparison on U = B +(rblk +rint ) , establish the exact phase-transition threshold
+tc = tanh(βcrit J) = 1/2 (βcrit J = 12 ln 3) above which Version 1’s B +rblk bound fails on N = 4
+(X = σ0z + σ1z , exact rational excess 8/85 at t = 3/5), and prove a Universal All-Dimension
+Collar-Shadow Vacuity Theorem showing DB (PU X) = 0 identically on every finite graph
+whenever A is separated from the active collar WB by its shadow SB = U \ WB (witnessed
+by an exact rational 2D 2 × 3 Ising ladder with Varµ (PU X) = 137113065/26020201 > 0
+and DB (PU X) = 0). Fourth, we refute Version 1’s single-collar rate-inheritance theorem
+via both a 7-site support-mismatch counterexample and a heterogeneous-rate product
+no-go theorem, and prove the Exact All-N Ising-Z Semigroup Decay Paradox: on every
+open chain (N ≥ 3, t ∈ (0, 1)), the true spectral gap on the L-invariant linear spin sector
+satisfies λ∞ (t) = (1 − t)2 /(1 + t2 ) < λ1 (N, t) ≤ R(MN ; t) < rinst (t) = (1 − t2 )/(1 + t2 )
+with unbounded separation rinst /λ∞ = (1 + t)/(1 − t) = e2βJ . Fifth, replacing the
+broken single-collar ansatz with overlapping block conditional expectations E1 , E2
+(F = ran E1 ∩ ran E2 ) and Friedrichs cosine η = ∥E1 E2 − EF ∥L2 (ρ∞ ) , we prove an
+unconditional, eigenvector-free Sum-of-Squares Two-Projection
+p Quotient Spectral Gap
+Theorem λF ⊥ (L1 + L2 ) ≥ Λ(λ1 , λ2 ; η) = 12 λ1 + λ2 − (λ1 − λ2 )2 + 4λ1 λ2 η 2 ≥
+min(λ1 , λ2 )(1 − η), attaining exact equality on both the 5-spin Ising overlapping-block
+model (η = 9/25, λgap = 16/25) and a 4-dimensional non-abelian decoherence-free
+tilted-dephasing quantum model (η = 3/5, λF ⊥ = 2/5), alongside a χ2 /Rényi-2 entropic-tospectral bridge and commuting quotient-MLSI tensorization. All 48 algebraic, geometric,
+and rational theorem cores are formally machine-checked in standalone zero-Mathlib
+
+1
+
+
+Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 native_decide, axioms strictly within
+[propext, Classical.choice, Quot.sound]) paired with an AST-audited zero-float exact
+Python/SymPy verification suite (5 suites, 6/6 pytest -W error) in public MIT repository
+https://github.com/lluiseriksson/geometric-markov-modulo-fixed-points-v2
+(tag v1.0.1).
+
+Contents
+1 Introduction and Version 2 Retraction Ledger
+
+2
+
+2 Finite-Dimensional Recoverability and Exact Quotient Contraction Modulo
+F
+3
+2.1 Sharp Fawzi–Renner Recoverability and All-CPTP Refutation of −2 log F . . . . 3
+2.2 Fixed-Point Subalgebra F = ker(L), s-Uniform Projections, and Pythagoras
+Modulo F . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+2.3 Exact Separation Between Full-State Decay and Quotient MLSI . . . . . . . . . . 6
+3 Range-Decoupled Bulk–Collar Comparison, Sharpness Threshold, and AllDimension Collar-Shadow Vacuity
+8
+4 Refutation of Version 1’s Rate-Inheritance Statements and the All-N Ising-Z
+Semigroup Paradox
+10
+5 Unconditional Rate Inheritance via Overlapping Block Conditional Expectations Modulo F
+13
+6 Formal Verification Ledger, Scope, and Limitations
+16
+6.1 Complete Theorem-to-Lean-4.36.0 and Zero-Float Python Cross-Reference . . . . 16
+6.2 Honest Scope, Limitations, and Open Problems . . . . . . . . . . . . . . . . . . . 16
+7 Reproducibility and Software Availability
+
+1
+
+16
+
+Introduction and Version 2 Retraction Ledger
+
+Understanding how static spatial locality of an equilibrium state ρ∞ constrains the relaxation
+dynamics of a local open quantum or classical Markov semigroup etL is a central problem in
+mathematical physics and quantum many-body theory [12, 1, 2, 13, 15]. Across a tripartition
+A–B–C where a geometric collar B of width w separates a bulk region A from its exterior C,
+static conditional independence is quantified by the scalar conditional mutual information (CMI)
+Iρ (A : C|B) = S(ρAB )+S(ρBC )−S(ρB )−S(ρABC ), which via the Fawzi–Renner theorem [7] and
+rotated Petz recovery [11] controls quantitative state recoverability from B. On the dynamical
+side, when L is a KMS-detailed-balanced Davies or heat-bath generator whose fixed-point
+(decoherence-free) subalgebra F = ker(L) is non-trivial (dim F ≥ 2), full-state convergence to
+ρ∞ is permanently blocked by an ω = 0 conservation floor, forcing any meaningful spectral
+or entropic decay theory to operate strictly on the quotient sector F ⊥ = ker(EF ) modulo the
+ρ∞ -preserving conditional expectation EF [8, 14, 9].
+Relationship to companion upgrades. This manuscript is a complete, self-contained
+Version 2 reconstruction of ARR-2026-1HR3DENYAZ9S8VCR, strictly distinct from its upgraded companions: ARR-2025-528FY1PGWT8QEVWQ [6] analyzes evanescent Feshbach–Schur
+spectral scaling across tight-binding cavity buffers and dynamical decoupling, while
+ARR-2026-34XCH3HCWK9ENB44 [5] formalizes battery-assisted thermal maintenance power
+pipelines. By contrast, the present work focuses exclusively on the exact quotient-space geometry
+2
+
+
+Table 1: Complete Version 1 → Version 2 Retraction, Refutation, and Resolution Ledger for
+ARR-2026-1HR3DENYAZ9S8VCR.
+v1 Item
+Lemma
+Cor.
+Sec. 7(4)
+
+3.1,
+3.4,
+
+Sec.
+3.4
+(Defs. 3.5–3.6)
+
+Thm. 5.4 & Assump. A.8
+
+Cor. 5.5
+Cor. A.6
+
+&
+
+Prop.
+A.4,
+Rem.
+A.2,
+Rem. A.7
+Apps. B–C
+
+Identified Defect
+
+Exact v2 Resolution
+
+Squared-fidelity FR constant
+−2 log F overclaimed; Cor. 3.4
+omitted full-rank/support hypothesis; Sec. 7(4) tested unrotated Petz without noting
+rotated-Petz necessity.
+Type III AQFT split lift lacked
+unitality and locality compatibility, mixed infinite-dimensional
+Type I split factors with finitedw regularization I/dw , and collapsed under inf ιw .
+Support mismatch (B in
+Hyp. (ii) vs. B +r in Assump. A.8), unused CMI
+hypothesis, unquantified C0 ,
+and tautology at ε(w) = 0.
+Omitted
+invariant-subspace
+verification
+and
+asserted
+∥etL (σ2z )∥2,µ ≤ e−0.266t , violated on N = 9 Ising-Z
+(λ1 ≈ 0.0589 < R(M9 ) ≈
+0.0643 < 0.266).
+Overloaded radius r (rblk vs.
+rint ); misdiagnosed λ′B = 0 as
+a 1D-only degeneracy.
+
+Restored full-rank/support hypotheses; proved constant 1 is
+sharp and refuted −2 log F over all CPTP maps for all
+d ≥ 2 (Thm. 2.1); clarified rotated vs. unrotated Petz scope.
+
+Empty stubs with orphaned
+figures and undefined symbols
+(γeff (Z0 ), D0A , Ropt , etc.).
+
+Formally retired as out of scope; v2 works strictly in
+rigorous finite-dimensional Type I von Neumann algebras
+A ⊆ B(H) (Sec. 6).
+
+Explicitly refuted by 7-site support-mismatch
+counterexample and heterogeneous-rate product no-go
+(Thm. 4.1); replaced by unconditional Two-Projection
+Quotient Gap Theorem (Thm. 5.1).
+Explicitly refuted for all N ≥ 3 and all βJ > 0 via exact
+closed-form single-spin invariant sector analysis and
+unbounded ratio rinst /λ∞ = e2βJ (Thm. 4.2).
+
+Decoupled rblk and rint (Thm. 3.2); proved exact N = 4
+phase transition tc = 1/2 (βcrit J = 12 ln 3, Thm. 3.3); proved
+Universal All-Dimension Collar-Shadow Vacuity Theorem +
+exact 2D 2 × 3 ladder witness (Thm. 3.4).
+Retired completely; all four v2 figures and all tables are
+deterministically generated with every symbol explicitly
+defined and machine-verified.
+
+modulo fixed-point algebras F = ker(L), the bulk–collar Dirichlet comparison and all-dimension
+collar-shadow obstructions, the exact 1D Ising-Z semigroup decay paradox, and an unconditional
+two-projection block-covering rate-inheritance theorem modulo F.
+Retraction and resolution of all Version 1 defects. Independent hostile audits of the
+archived Version 1 record identified six decisive mathematical, logical, and presentation defects.
+Table 1 records each defect alongside its exact resolution in this Version 2 reconstruction.
+
+2
+
+Finite-Dimensional Recoverability and Exact Quotient Contraction Modulo F
+
+Throughout this manuscript we work in finite-dimensional Type I von Neumann algebras
+A ⊆ B(H) (dim H < ∞), with natural logarithms (ln = log), von Neumann entropy S(σ) :=
+− Tr(σ ln σ), Umegaki relative entropy D(ρ∥σ) := Tr(ρ(ln ρ−ln σ)) whenever supp(ρ) ⊆ supp(σ),
+√ √
+and squared Uhlmann fidelity F (σ, τ ) := ∥ σ τ ∥21 .
+
+2.1
+
+Sharp Fawzi–Renner Recoverability and All-CPTP Refutation of −2 log F
+
+Theorem 2.1 (Sharp Squared-Fidelity Recovery and All-CPTP Refutation of −2 log F ). Let
+HABC = HA ⊗ HB ⊗ HC be finite-dimensional and let ρABC > 0 be a full-rank state (more
+generally, any state with supp(ρABC ) ⊆ supp(ρAB ⊗ IC ) and supp(ρBC ) ⊆ supp(ρB ⊗ IC )).
+3
+
+
+(a) Recoverability bound (Fawzi–Renner / rotated Petz [7, 11]). There exists a CPTP
+recovery map
+RB→BC : B(HB ) → B(HBC ) (explicitly realized by the universal twirled/rotated
+R
+Petz map R dt β0 (t) RPetz,t
+B→BC ) such that
+
+
+Iρ (A : C|B) ≥ − ln F ρABC , (idA ⊗ RB→BC )(ρAB ) .
+
+(1)
+
+In particular, if Iρ (A : C|B) ≤ δ for some δ ≥ 0, then F ≥ e−δ and
+1 − F ≤ 1 − e−δ ≤ δ.
+
+(2)
+
+(b) Sharpness of constant 1 and all-CPTP refutation of Version 1’s −2 log F . For
+every integer d ≥ 2, let HA = HC = Cd , HB = C (trivial collar), and consider the maximally
+P
+(d)
+correlated classical state ρAC := d1 d−1
+j=0 |jj⟩⟨jj|. Then Iρ(d) (A : C|B) = ln d, and for every
+CPTP map R : C → B(HC ),
+
+
+(d)
+
+(d)
+
+F ρAC , (idA ⊗ R)(ρA )
+
+
+≤
+
+1
+,
+d
+
+(3)
+
+(d)
+
+with equality attained at R(1) = ρC = Id /d. Consequently,
+inf
+
+(d)
+
+
+R CPTP
+
+(d)
+
+
+− ln F (ρAC , (idA ⊗ R)(ρA )) = ln d = Iρ(d) (A : C|B),
+
+(4)
+
+so constant 1 in (1) is exact, whereas Version 1’s squared-fidelity inequality Iρ (A : C|B) ≥
+−2 ln F fails by the strict excess ln d > 0 over all CPTP recovery maps simultaneously.
+Proof. Part (a) restates [7, 11] with the full-rank/support hypothesis restored; (2) follows from
+(d)
+(d)
+(d)
+e−δ ≥ 1 − δ (Lean: fr_linear_recovery_slack). For part (b), ρA = ρC = Id /d and S(ρAC ) =
+(d)
+(d)
+S(ρA ) = S(ρC ) = ln d, so Iρ(d) (A : C|B) = ln d. Any CPTP map R : C → B(Cd ) outputs a
+P
+fixed density matrix τ = R(1) with diagonal probabilities qj := ⟨j|τ |j⟩ ≥ 0, d−1
+j=0 qj = 1. Since
+(d)
+ρAC is diagonal in {|jj⟩} with entries 1/d, the positive semidefinite matrix
+is diagonal in {|jj⟩} with entries qj /d2 . Therefore
+d−1
+X√
+
+
+
+
+(d)
+
+(d)
+
+F ρAC , ρA ⊗ τ
+
+
+= 
+
+j=0
+
+q
+
+(d)
+(d)
+ρAC (ρA ⊗ τ )
+
+q
+
+(d)
+
+ρAC
+
+2
+
+d−1
+X
+qj
+1
+1
+ ≤
+qj = ,
+·
+d
+2
+d
+d
+d
+j=0
+
+by finite Cauchy–Schwarz (of_cauchy_schwarz_list, fr_classical_maximally_correlated_sharpness),
+with equality at qj = 1/d. Taking − ln yields − ln F ≥ ln d = I, hence −2 ln F ≥ 2 ln d > ln d = I
+for every d ≥ 2 (fr_v1_factor_two_refuted_all_cptp).
+Remark 2.2 (Rotated vs. unrotated Petz recovery). Version 1’s Section 7(4) tested (1) using only
+1/2 −1/2
+−1/2
+1/2
+the unrotated Petz map RPetz
+XB ρB ⊗ IC )ρBC . While the unrotated
+B→BC (XB ) = ρBC (ρB
+Petz map is exact on commuting/classical-quantum Markov states (I = 0 ⇐⇒ F = 1, verified
+exactly on our 5-spin Ising Markov chain in Suite 1), Fawzi–Renner [7] and [11] establish (1) only
+for a rotated/twirled recovery channel; for general non-commuting data-processing differences
+D(ρ∥σ) − D(N (ρ)∥N (σ)), the unrotated Petz map is known not to satisfy the bound universally.
+
+2.2
+
+Fixed-Point Subalgebra F = ker(L), s-Uniform Projections, and Pythagoras Modulo F
+
+Let L : A → A be a finite-dimensional Heisenberg-picture GKLS generator with faithful full-rank
+stationary state ρ∞ > 0 (L∗ (ρ∞ ) = 0). For each s ∈ [0, 1], define the weighted inner product
+† s
+⟨X, Y ⟩s,ρ∞ := Tr ρ1−s
+∞ X ρ∞ Y ,
+
+
+4
+
+∥X∥2s,ρ∞ := ⟨X, X⟩s,ρ∞ .
+
+
+We write ⟨X, Y ⟩ρ∞ := ⟨X, Y ⟩1/2,ρ∞ for the KMS inner product and E(X, Y ) :=
+−⟨X, L(Y )⟩ρ∞ for the KMS Dirichlet form. We assume L satisfies GNS detailed balance (⟨X, L(Y )⟩0,ρ∞ = ⟨L(X), Y ⟩0,ρ∞ , as holds for all Davies generators [3]), which implies
+KMS symmetry (⟨X, L(Y )⟩1/2,ρ∞ = ⟨L(X), Y ⟩1/2,ρ∞ ), commutation with the modular group
+−it
+σtρ∞ (X) := ρit
+∞ Xρ∞ , and E(X, X) ≥ 0.
+Theorem 2.3 (Fixed-Point Algebra Decomposition, Quotient L2 Contraction, and Pythagoras
+Modulo F). Under finite-dimensional GNS detailed balance with faithful stationary state ρ∞ > 0:
+(a) Multiplicative fixed-point algebra and s-uniform conditional expectation. The
+kernel F := ker(L) = {X ∈ A : L(X) = 0} is a unital ∗-subalgebra of A invariant
+under σtρ∞ . By Takesaki’s theorem [14] (elementary via Wedderburn decomposition F ∼
+=
+Lm
+M
+(C)
+⊗
+I
+),
+there
+exists
+a
+unique
+ρ
+-preserving
+faithful
+conditional
+expectation
+nk
+∞
+dk
+k=1
+EF : A → F which is the orthogonal projection onto F in ⟨·, ·⟩s,ρ∞ simultaneously for every
+s ∈ [0, 1], satisfies L ◦ EF = EF ◦ L = 0, etL ◦ EF = EF , and
+∥X∥22,ρ∞ = ∥EF (X)∥22,ρ∞ + ∥X − EF (X)∥22,ρ∞ ,
+
+
+E(X, X) = E X − EF (X), X − EF (X) .
+
+(5)
+
+(b) Quotient spectral gap and L2 contraction. Defining the quotient spectral gap
+λF ⊥ (L) := inf
+
+Y ∈F ⊥
+Y ̸=0
+
+E(Y, Y )
+>0
+∥Y ∥22,ρ∞
+
+F ⊥ := ker(EF ) ,
+
+
+(6)
+
+every observable X ∈ A obeys ∥etL (X) − EF (X)∥2,ρ∞ ≤ e−λF ⊥ (L)t ∥X − EF (X)∥2,ρ∞ for all
+t ≥ 0.
+(c) Umegaki–Petz Pythagoras modulo F. Let EF∗ : S(H) → S(H) be the trace-dual
+Schrödinger projection onto fixed states (Tr(EF∗ (ρ)X) = Tr(ρEF (X))). For every full-rank
+∗
+state ρ and every t ≥ 0, letting ρt := etL (ρ), we have EF∗ (ρt ) = EF∗ (ρ0 ) and the exact
+invariant splitting
+D(ρt ∥ρ∞ ) = D ρt ∥ EF∗ (ρ0 ) + D EF∗ (ρ0 ) ∥ ρ∞ ,
+
+
+(7)
+
+where the second term is strictly time-independent (the exact entropic ω = 0 conservation
+floor), hence D(ρt ∥ρ∞ ) ≥ D(EF∗ (ρ0 )∥ρ∞ ) for all t ≥ 0.
+Proof. (a) Under GNS detailed balance, L(X † X)−L(X † )X −X † L(X) = α [Lα , X]† [Lα , X] ≥ 0;
+for X ∈ ker(L), taking Tr(ρ∞ · ) forces [Lα , X] = 0 for all jump operators Lα ; applying the
+same argument to X † ∈ ker(L) (since L is ∗-preserving) yields [L†α , X] = 0 and [H, X] = 0,
+so F is a ∗-subalgebra [8]. Since L commutes with σtρ∞ , F is σtρ∞ -invariant, hence Takesaki’s
+conditional expectation EF exists uniquely and commutes with the modular operator ∆ρ∞ (X) =
+1−s † s
+−s
+†
+ρ∞ Xρ−1
+∞ . Consequently ⟨X, EF (Y )⟩s,ρ∞ = Tr(ρ∞ X ρ∞ EF (Y )) = Tr(ρ∞ EF (∆ρ∞ (X ))Y ) =
+⟨EF (X), Y ⟩s,ρ∞ for all s ∈ [0, 1], establishing s-uniform orthogonality. Equation (5) follows from
+E(EF (X), Y ) = 0 (of_projection_pythagoras, fixed_point_quotient_dirichlet_invariance).
+(b) In finite dimension F ⊥ is finite-dimensional and L|F ⊥ is strictly negative definite, so
+λF ⊥ (L) > 0. Writing Yt := etL (X) − EF (X) = etL (X − EF (X)) ∈ F ⊥ , KMS symmetry gives
+d
+2
+2
+dt ∥Yt ∥2,ρ∞ = −2E(Yt , Yt ) ≤ −2λF ⊥ ∥Yt ∥2,ρ∞ , and Grönwall’s lemma concludes.
+∗
+(c) Since EF∗ ◦ etL = (etL ◦ EF )∗ = EF∗ , we have EF∗ (ρt ) = EF∗ (ρ0 ) =: σ. Because σ
+and ρ∞ both belong to ran(EF∗ ) and ρ∞ is faithful, ln σ − ln ρ∞ ∈ F (directly visible in the
+L
+L
+Wedderburn decomposition ρ∞ = k wk τk ⊗ ωk and σ = k τ̃k ⊗ ωk , where ln σ − ln ρ∞ =
+L
+∗
+k (ln τ̃k − ln(wk τk )) ⊗ Ink ∈ F). Hence Tr(ρt (ln σ − ln ρ∞ )) = Tr(EF (ρt )(ln σ − ln ρ∞ )) =
+Tr(σ(ln σ − ln ρ∞ )), yielding (7). Non-negativity D(ρt ∥σ) ≥ 0 gives the floor bound (relative_e
+ntropy_pythagoras_modulo_F).
+P
+
+5
+
+
+2.3
+
+Exact Separation Between Full-State Decay and Quotient MLSI
+
+d
+D(ρt ∥EF∗ (ρ0 )) t=0 = − Tr L∗ (ρ)(ln ρ −
+Define the quotient entropy production EP(ρ) := − dt
+
+ln EF∗ (ρ)) and the Quotient Modified Log-Sobolev Inequality (qMLSI) constant [9, 1]:
+
+αF (L) :=
+
+EP(ρ)
+
+,
+inf
+ρ>0
+2 D(ρ∥EF∗ (ρ))
+∗ (ρ)
+ρ̸=EF
+
+(8)
+
+which integrates to D(ρt ∥EF∗ (ρ0 )) ≤ e−2αF (L)t D(ρ0 ∥EF∗ (ρ0 )). By contrast, the primitive spectral
+gap λprim and primitive MLSI constant αprim take the infimum over all X ⊥ I and all ρ ̸= ρ∞
+relative to ρ∞ .
+Theorem 2.4 (Primitive Vanishing, Universal Quotient MLSI, and Asymmetric LSI Separation).
+Let L be a finite-dimensional GNS-detailed-balanced generator with faithful ρ∞ > 0 and fixed-point
+algebra F = ker(L).
+(a) Primitive collapse when dim F ≥ 2. Whenever dim F ≥ 2, both naive full-state constants
+vanish identically: λprim (L) = 0 and αprim (L) = 0.
+(b) Quotient linearization inequality. For every finite-dimensional L, αF (L) ≤ λF ⊥ (L).
+(c) Universal dimension-independent qMLSI for central-sector conditionalexpectation resets. Let P1 , . . . , Pm ∈ Z(A) ⊆ Z(F) be mutually orthogonal central
+L
+projections of the algebra A summing to I (defining superselection sectors A = m
+k=1 Pk APk ;
+in the single-sector case m = 1, P1 = I, F ⊆ A is completely arbitrary and may be
+non-abelian). Let γ1 , . . . , γm > 0 with active minimum γmin := min{γk : Pk F ⊥ =
+̸ {0}}
+(assumed non-empty), and consider the GNS-detailed-balanced GKLS generator
+P
+Lreset := m
+k=1 γk Pk (EF − id). Then ker(Lreset ) = F, λF ⊥ (Lreset ) = γmin , and for every
+full-rank state ρ ∈ S(A),
+EP(ρ) =
+
+m
+X
+
+
+γk Dk ρ ∥ EF∗ (ρ) + Dk EF∗ (ρ) ∥ ρ
+
+
+k=1
+
+≥ γmin D ρ ∥ EF∗ (ρ) ,
+
+
+(9)
+
+where Dk (σ∥τ ) := Tr(Pk σ(ln σ − ln τ )) ≥ 0 is the block relative entropy. Consequently,
+αF (Lreset ) ≥
+
+γmin
+> 0,
+2
+
+(10)
+
+independently of Hilbert-space dimension and stationary-state asymmetry.
+(d) Strict asymptotic separation from matched Stroock–Varopoulos LSI. On any 2-state
+reset block with stationary probabilities (p, 1 − p) (0 < p < 1/2) and rate γ > 0, the Diaconis–
+1−2p
+Saloff-Coste logarithmic Sobolev constant is αDSC (p) = γ ln((1−p)/p)
+[4]. Under the matched
+MLSI normalization of (8) (via the Stroock–Varopoulos inequality EP(ρ) ≥ 4αDSC D(ρ∥π),
+2(1−2p)
+yielding implied decay rate 2αDSC (p) = γ ln((1−p)/p)
+, which equals γ at p = 1/2), the
+matched LSI rate vanishes as O(1/ ln(1/p)) → 0 as p → 0+ and falls strictly below the
+universal qMLSI floor γ/2 ≤ αF (Lreset ) whenever ln((1 − p)/p) > 4(1 − 2p), i.e., for all
+p < p∗ ≈ 0.024737 (certified with exact integers at p = 1/100 via e4 < 34 = 81 < 99 =⇒
+98
+ln 99 > 4 > 25
+= 4(1 − 2p)).
+Proof. (a) Since dim F ≥ 2, there exists nonzero Y ∈ F with Tr(ρ∞ Y ) = 0; then E(Y, Y ) = 0
+while ∥Y ∥22,ρ∞ > 0, forcing λprim = 0 (primitive_spectral_gap_vanishes_nontrivial_F). Likewise,
+picking a full-rank state ρ ̸= ρ∞ with EF∗ (ρ) = ρ (e.g. perturbing block weights in Z(F)) gives
+L∗ (ρ) = 0 =⇒ EP(ρ) = 0 while D(ρ∥ρ∞ ) > 0, forcing αprim = 0 (primitive_mlsi_vanishes_nont
+rivial_F).
+6
+
+
+1.0
+
+Global D(ρt‖ρ∞) (stalls at floor)
+ω = 0 floor D(E* ρ0‖ρ∞) = 14 ln 27
+16
+Quotient D(ρt‖E* ρ0) → 0
+qMLSI bound e−γmin tD(ρ0‖E* ρ0)
+
+0.175
+
+0.8
+0.6
+0.4
+Exact Quotient MLSI α(p)/γ
+Universal provedp *floor
+1/2 (Thm. 2.4(c))
+≈ 0.0247
+2(1 − 2p) → 0
+Matched LSI 2αDSC/γ = ln((1
+− p)/p)
+
+0.2
+0.0
+10−4
+
+(b) Relative-entropy Pythagoras modulo 
+
+0.200
+
+10−3
+
+10−2
+
+Relative entropy (nats)
+
+Normalized entropic rate constant (/γ)
+
+(a) Universal Quotient MLSI vs. matched LSI
+
+0.150
+0.125
+0.100
+0.075
+0.050
+0.025
+0.000
+
+10−1
+
+Minimal within-block probability p (log scale)
+
+0.0
+
+0.5
+
+1.0
+
+1.5
+
+Evolution time t
+
+2.0
+
+2.5
+
+3.0
+
+Figure 1: (a) Exact separation between the universal dimension-independent Quotient MLSI
+constant αF (p)/γ ≥ 1/2 (Theorem 2.4(c)) and the matched Stroock–Varopoulos LSI rate
+2αDSC (p)/γ = 2(1 − 2p)/ ln((1 − p)/p) → 0 (crossing below 1/2 at p∗ ≈ 0.0247) on a 2-state
+reset block. (b) Relative-entropy Pythagoras modulo F (Theorem 2.3(c)) on the 2-block reset
+model (γ1 = 2, γ2 = 3): global D(ρt ∥ρ∞ ) stalls at the strictly positive ω = 0 floor 14 ln(27/16),
+while quotient D(ρt ∥EF∗ (ρ0 )) decays exponentially under the proved bound e−γmin t .
+s
+(b) Fix any self-adjoint X ∈ F ⊥ \ {0} and define ρε := ρ∞ + ε 01 ρ1−s
+∞ Xρ∞ ds for sufficiently
+1 2
+⊥
+∗
+small ε > 0. Since X ∈ F , EF (ρε ) = ρ∞ . Expanding D(ρε ∥ρ∞ ) = 2 ε ⟨X, X⟩BKM + O(ε3 )
+R
+and EP(ρε ) = ε2 ⟨X, −L(X)⟩BKM + O(ε3 ) (where ⟨X, Y ⟩BKM = 01 ⟨X, Y ⟩s,ρ∞ ds, and −L has
+the exact same spectrum in every s-inner product under GNS detailed balance), dividing by ε2
+and letting ε → 0+ yields αF (L) ≤ λF ⊥ (L) (quotient_mlsi_spectral_linearization_bound).
+(c) Because each Pk ∈ Z(A) commutes with all elements of A, the map Lreset (X) =
+Pm
+k=1 γk Pk (EF (X) − X) is ∗-preserving, completely dissipative (a valid GNS-detailed-balanced
+GKLS generator whose sectors evolve independently via etLreset (Pk X) = Pk EF (X)+e−γk t Pk (X −
+P
+EF (X))), and has exact trace dual L∗reset (ρ) = m
+(EF∗ (ρ) − ρ) on S(A). Moreover, every
+k=1 γk PkL
+L
+Pk commutes with ρ, EF∗ (ρ), ln ρ, and ln EF∗ (ρ), so ρ = k mk ρk and EF∗ (ρ) = k mk σk with
+identical sector masses mk = Tr(Pk ρ) = Tr(Pk EF∗ (ρ)) > 0. Direct substitution gives
+
+R
+
+EP(ρ) =
+=
+
+m
+X
+k=1
+m
+X
+
+
+γk Tr Pk (ρ − EF∗ (ρ))(ln ρ − ln EF∗ (ρ))
+
+
+γk Dk (ρ∥EF∗ (ρ)) + Dk (EF∗ (ρ)∥ρ) .
+
+k=1
+
+On every inactive sector where Pk F ⊥ = {0}, ρk = σk and Dk = 0; on every active sector
+(γk ≥ γmin ), Klein’s inequality on normalized density matrices ρk , σk gives Dk (ρ∥EF∗ (ρ)) =
+mk D(ρk ∥σk ) ≥ 0 and Dk (EF∗ (ρ)∥ρ) = mk D(σk ∥ρk ) ≥ 0, whence EP(ρ) ≥ γmin D(ρ∥EF∗ (ρ))
+(universal_reset_quotient_mlsi_lower_bound).
+(d) Let a := 1 − 2p ∈ (0, 1) and L := ln((1 − p)/p) > 0. Whenever L > 4a (which holds for
+all p ∈ (0, p∗ ) with unique root p∗ ≈ 0.024737 of ln((1 − p)/p) = 4(1 − 2p)), dividing by 2L gives
+2a/L < 1/2, hence 2αDSC (p) = γ(2a/L) < γ/2 ≤ αF (lsi_vs_qmlsi_asymmetric_separation). At
+p = 1/100, e < 3 =⇒ e4 < 34 = 81 < 99 =⇒ ln 99 > 4 > 98/25 = 4a.
+Figure 1 illustrates both the uniform γ/2 qMLSI floor vs. vanishing asymmetric LSI (panel a)
+1 4 1 1
+and the exact Pythagoras dynamics on our 2-block benchmark from Suite 2 (π = ( 10
+, 10 , 4 , 4 ),
+1 1 1 1
+1
+27
+∗
+ρ0 = ( 4 , 2 , 6 , 12 ), γ1 = 2, γ2 = 3, exact floor D(EF (ρ0 )∥π) = 4 ln 16 , panel b).
+
+7
+
+
+3
+
+Range-Decoupled Bulk–Collar Comparison, Sharpness Threshold, and All-Dimension Collar-Shadow Vacuity
+
+We now formalize the classical commuting (diagonal) heat-bath setting on an arbitrary finite
+graph, cleanly separating the two distinct radii that Version 1 overloaded under a single symbol
+r.
+Definition 3.1 (Range-Decoupled Graph Geometry and Heat-Bath Dirichlet Form). Let
+G = (V, E) be a finite simple graph with graph distance dG , finite single-site alphabet Ω, and
+a strictly positive Gibbs measure µ on ΩV of interaction range rint ≥ 1: for every S ⊆ V ,
+the conditional law µ(·S | σ(S c )) depends only on the configuration in the rint -neighborhood
+S +rint := {v ∈ V : dG (v, S) ≤ rint } (global Markov property across rint -thick separators).
+Let Z be a finite family of update blocks Z ⊆ V with heat-bath conditional expectations
+P
+EZ f := Eµ [f | σ(Z c )] and generator L := Z∈Z (EZ − id) on L2 (µ), whose Dirichlet form is
+P
+−⟨X, LX⟩µ = Z∈Z Eµ [VarZ (X)]. Given a collar B ⊆ V and an update-block radius rblk ≥ 0,
+define the collar block family ZB := {Z ∈ Z : Z ⊆ B +rblk }, the active collar region WB :=
+S
++rblk , the collar Dirichlet form D (X) := P
+B
+Z∈ZB Z ⊆ B
+Z∈ZB Eµ [VarZ (X)], and for any
+conditioning set U ⊆ V , the orthogonal projection PU := Eµ [ · | σ(U )].
+Theorem 3.2 (Range-Decoupled Commuting-Projection Bulk–Collar Comparison). In the
+S
+setting of Definition 3.1, let U ⊆ V satisfy Z∈ZB Z +rint ⊆ U (in particular, U = B +(rblk +rint ) ).
+Then for every Z ∈ ZB , EZ and PU commute as orthogonal projections on L2 (µ) (EZ PU =
+PU EZ ), and consequently for every X ∈ L2 (µ),
+−⟨X, LX⟩µ ≥ DB (X) ≥ DB (PU X).
+
+(11)
+
+Proof. Fix Z ∈ ZB . Because Z +rint ⊆ U , the conditional distribution µ(·Z | σ(Z c )) depends
+only on coordinates in Z +rint \ Z ⊆ U ; hence EZ maps σ(U )-measurable functions into σ(U )measurable functions. For any σ(U )-measurable test function g and any f ∈ L2 (µ), selfadjointness of EZ and PU gives ⟨g, EZ PU f ⟩µ = ⟨EZ g, PU f ⟩µ = ⟨EZ g, f ⟩µ = ⟨g, EZ f ⟩µ =
+⟨g, PU EZ f ⟩µ ; since both EZ PU f and PU EZ f are σ(U )-measurable, EZ PU = PU EZ . Therefore
+(id − EZ )PU X = PU (id − EZ )X, and orthogonal projection contraction yields
+Eµ [VarZ (PU X)] = ∥(id − EZ )PU X∥22,µ = ∥PU (id − EZ )X∥22,µ
+≤ ∥(id − EZ )X∥22,µ = Eµ [VarZ (X)].
+Summing over Z ∈ ZB and bounding DB (X) ≤ −⟨X, LX⟩µ proves (11) (commuting_projection_v
+ariance_contraction, bulk_collar_dirichlet_comparison_sum).
+Theorem 3.3 (Sharp Phase-Transition Refutation of Version 1’s U = B +rblk Comparison).
+Consider the minimal N = 4 open Ising-Z chain on V = {0, 1, 2, 3} with nearest-neighbor
+P
+z
+Hamiltonian H = −J 2i=0 σiz σi+1
+(rint = 1, t := tanh(βJ) ∈ (0, 1)), single-site heat-bath
+updates Z = {{i} : i ∈ V }, A = {0, 1}, B = {2}, and rblk = 1 (so B +rblk = {1, 2, 3} whereas
+B +(rblk +rint ) = V ). For the σ(A)-measurable observable X := σ0z + σ1z :
+(a) Exact closed-form Dirichlet functionals:
+−⟨X, LX⟩µ =
+
+(1 − t2 )(2 + t2 )
+,
+1 + t2
+
+DB (PB +1 X) =
+
+(1 − t2 )(1 + t)2
+,
+1 + t2
+
+DB (PB +2 X) =
+
+1 − t2
+.
+1 + t2
+(12)
+
+(b) Exact violation excess and sharp threshold:
+
+
+∆v1 (t) := DB (PB +1 X) − −⟨X, LX⟩µ =
+⇐⇒ t >
+
+1
+1
+⇐⇒ βJ > ln 3.
+2
+2
+8
+
+(1 − t2 )(2t − 1)
+> 0
+1 + t2
+(13)
+
+
+(c) Exact rational witness (eβJ = 2, t = 3/5). At t = 3/5: −⟨X, LX⟩µ = 472
+425 ,
+512
+8
+DB (PB +1 X) = 425 , exact violation ∆v1 (3/5) = 85 > 0 (with [E{1} , PB +1 ]X ̸= 0 on all 16/16
+8
+472
+configurations), whereas the Theorem 3.2 extension gives DB (PB +2 X) = 17
+= 200
+425 ≤ 425 .
+4
+Below threshold at t = 1/3, ∆v1 (1/3) = − 15
+< 0.
+Proof. Since X = σ0z + σ1z depends only on sites {0, 1}, Var2 (X) = Var3 (X) = 0, while
+2t2
+1−t2
+Eµ [Var0 (σ0z )] = 1 − t2 (boundary site) and Eµ [Var1 (σ1z )] = 1 − 1+t
+2 = 1+t2 (interior site, since
+2
+
+2
+
+(1−t )(2+t )
+t
+z
+z
+z
+z 2
+2
+E{1} (σ1z ) = 1+t
+2 (σ0 +σ2 ) and Eµ [(σ0 +σ2 ) ] = 2+2t ). Summing yields −⟨X, LX⟩µ =
+1+t2
+(v1_n4_exact_full_dirichlet_formula). By the 1D Markov property, PB +1 (σ0z ) = Eµ [σ0z | σ1z ] = tσ1z ,
+so PB +1 X = (1 + t)σ1z . Because site 1 ∈ B +1 is an interior site while sites 2, 3 do not alter
+2 )(1+t)2
+σ1z , DB (PB +1 X) = (1 + t)2 Eµ [Var1 (σ1z )] = (1−t1+t
+. Subtracting yields (13) (v1_n4_exact_ex
+2
+cess_identity, v1_n4_sharp_phase_transition_threshold). Conversely, B +2 = V gives PB +2 X = X,
+2
+so DB (PB +2 X) = Eµ [Var1 (σ1z )] = 1−t
+. Substituting t = 3/5 and t = 1/3 gives part (c)
+1+t2
+(v1_n4_rational_counterexample_t_3_5, v1_n4_no_violation_below_threshold).
+
+Theorem 3.4 (Universal All-Dimension Collar-Shadow Vacuity Theorem). Let (G, µ, ZB , WB , U )
+be as in Definition 3.1 on an arbitrary finite graph G = (V, E) (any dimension d ≥ 1) with
+U = B +(rblk +rint ) and collar shadow SB := U \ WB .
+(a) Bulk-separated vacuity in every dimension. Suppose A ∩ WB = ∅ and every path
+of length ≤ rint between A and WB intersects SB (which holds automatically whenever
+dG (A, WB ) ≥ rint , and in particular whenever A ∩ B +(rblk +rint ) = ∅). Then for every
+σ(A)-measurable X ∈ L2 (µ),
+PU X = Eµ [X | σ(SB )] = PSB X
+
+and
+
+DB (PU X) = 0
+
+identically.
+
+(14)
+
+Hence the image-space Poincaré constant λ′B (VA ) := inf Y ∈VA \{0} DB (Y )/∥Y ∥22,µ (where
+VA = {PU X : X is σ(A)-measurable, Eµ [X] = 0}) vanishes identically (λ′B (VA ) = 0)
+whenever VA ̸= {0}.
+(b) Partial-overlap vacuity. More generally, even when A ∩ WB ̸= ∅, if there exists a zeromean σ(A \ WB )-measurable observable X with PSB X =
+̸ 0 (which holds for every connected
+ferromagnetic Ising graph whenever A ̸⊆ WB ), then PU X ∈ VA \ {0} has DB (PU X) = 0, so
+λ′B (VA ) = 0.
+(c) Exact rational 2D witness refuting Version 1 Remark A.7. On the 2D 2 × 3 Ising
+ladder (V = {0, 1}×{0, 1, 2}, rint = 1, eβJ = 2) with A = {(0, 0), (1, 0)}, SB = {(0, 1), (1, 1)},
+WB = B = {(0, 2), (1, 2)}, rblk = 0, and X = σ0,0 + 2σ1,0 + 3σ0,0 σ1,0 : PU X = PSB X holds
+on all 64/64 configurations, Varµ (PU X) = 137113065
+26020201 > 0, yet DB (PU X) = 0 identically.
+Proof. (a) Since U = SB ∪ WB and SB separates A from WB at interaction range rint , the
+global Gibbs Markov property implies that σ(A) and σ(WB ) are conditionally independent
+given σ(SB ). Thus PU X = Eµ [X | σ(SB ∪ WB )] = Eµ [X | σ(SB )] = PSB X. For every
+Z ∈ ZB , Z ⊆ WB is disjoint from SB , so SB ⊆ Z c and PSB X is σ(Z c )-measurable; hence
+EZ (PU X) = EZ (PSB X) = PSB X = PU X, giving VarZ (PU X) = 0 for every Z ∈ ZB and
+DB (PU X) = 0 (all_dim_collar_shadow_vacuity_single_block, all_dim_collar_shadow_vacuity_sum).
+Part (b) applies part (a) to A′ := A \ WB . Part (c) is verified by exact 64-configuration rational
+enumeration in Suite 3 (ladder_2x3_exact_rational_vacuity_witness).
+Figure 2 displays the exact N = 4 phase transition of Theorem 3.3 alongside the 2D 2 × 3
+collar-shadow geometry of Theorem 3.4.
+
+9
+
+
+(a) Sharp N = 4 threshold for X = σ0z + σ1z
+
+(b) 2D 2 × 3 ladder collar-shadow vacuity
+
+Dirichlet functional value
+
+2.00
+1.75
+
+Bulk A
+
+Shadow SB
+
+Collar WB = B
+
+(0,0)
+
+(0,1)
+
+(0,2)
+
+(1,0)
+
+(1,1)
+
+(1,2)
+
+Exact witness t = 3/5: excess +8/85
+
+1.50
+1.25
+1.00
+0.75
+
+Full Dirichlet −⟨X, X⟩μ
+Refuted v1 collar B(PB X)
+Proved v2 collar B(PB X)
+v1 violation (t > 1/2, βJ > 12 ln 3)
+
+0.50
+
++1
+
+0.25
+0.00
+
++2
+
+0.0
+
+0.2
+
+0.4
+
+tc = 12
+
+U = SB
+
+0.6
+
+Coupling parameter t = tanh(βJ)
+
+0.8
+
+∪ WB: PUX = PS X ⇒ B(PUX) = 0
+B
+
+1.0
+
+Figure 2: (a) Exact N = 4 bulk–collar Dirichlet functionals for X = σ0z + σ1z versus t = tanh(βJ)
+(Theorem 3.3): Version 1’s B +1 extension exceeds the full Dirichlet form strictly for all t > 1/2
+(βJ > 12 ln 3), with exact rational witness +8/85 at t = 3/5, while the Theorem 3.2 B +2
+extension stays strictly below. (b) Exact 2D 2 × 3 Ising ladder geometry illustrating Universal
+All-Dimension Collar-Shadow Vacuity (Theorem 3.4): PU X = PSB X is invisible to every block
+Z ⊆ WB , forcing DB (PU X) = 0 identically.
+
+4
+
+Refutation of Version 1’s Rate-Inheritance Statements and
+the All-N Ising-Z Semigroup Paradox
+
+We now resolve the two decisive dynamical failures of Version 1: its broken conditional Theorem 5.4 and its false semigroup decay claim in Corollary A.6.
+Theorem 4.1 (Two-Mechanism Refutation of Version 1 Theorem 5.4 and Product No-Go).
+(a) Support-mismatch counterexample to v1 Theorem 5.4. Consider a 7-site product
+system V = {0, 1, 2, 3, 4, 5, 6} with A = {0, 1}, B = {2, 3, 4}, C = {5, 6}, rblk = 1,
+N
+product stationary state ρ∞ = 6i=0 ρi (so Iρ∞ (A : C|B) = 0, ε(w) = 0), and decoupled
+P
+single-site depolarizing/Davies generator L = 6i=0 γi (Ei − id) with γ2 = γ3 = γ4 =
+1
+10 and γ0 = γ1 = γ5 = γ6 = 100
+. Then Version 1 Hypothesis (ii) holds on B with
+λB = 10, and Version 1 Assumption A.8 holds on B +1 = {1, 2, 3, 4, 5} at ε = 0 (for
+any zero-mean X ∈ F ⊥ \ {0} supported on site 1, X̃ = X is supported on B +1 with
+1
+1
+DB (X) = −⟨X, LX⟩ = 100
+∥X∥2 ), yet −⟨X, LX⟩ = 100
+∥X∥2 is strictly smaller than
+2
+2
+λB ∥X∥ = 10∥X∥ (v1 _t hm 54 _s up po rt _m is ma tc h_ re fu ta ti on ).
+(b) Heterogeneous-rate product no-go theorem. Even after patching Hypothesis (ii) to
+B +r , let ρ∞ = ρA ⊗ ρB ⊗ ρC be any finite-dimensional product state (Iρ∞ (A : C|B) = 0)
+with decoupled KMS-symmetric generator L = γA LA + γB LB + γC LC (γA , γB , γC > 0,
+each gap(LX ) = 1, F = CI). Then static Markovness is exact (ε(w) = 0) and the collar
+gap λB = γB can be made arbitrarily large, yet the bulk decay rate on A is γA , which
+can be arbitrarily small (γA < γB , he te ro ge ne ou s_ pr od uc t_ no go _t he or em ). Hence static
+Markovness plus a collar spectral gap cannot imply bulk decay rates without an explicit
+dynamical coupling or block-covering structure.
+Theorem 4.2 (Exact All-N 1D Ising-Z Single-Spin Invariant Sector and Semigroup Decay Paradox). Let N ≥ 3 and consider the open-boundary N -site 1D Ising-Z chain (H =
+P −2 z z
+PN −1
+−J N
+i=0 σi σi+1 , t := tanh(βJ) ∈ (0, 1)) under single-site heat-bath dynamics L =
+i=0 (Ei −
+id).
+(a) Exact L-invariance of the linear spin sector. The N -dimensional subspace V (1) :=
+z
+z
+z
+span{σ0z , . . . , σN
+−1 } is strictly L-invariant. In the basis {σ0 , . . . , σN −1 }, the matrix LN (t)
+10
+
+
+of −L|V (1) (acting on coordinate columns) is tridiagonal with entries
+z
+z
+z
+−L(σ0z ) = σ0z − tσ1z ,
+−L(σN
+−1 ) = σN −1 − tσN −2 ,
+t
+z
+(σ z + σi+1
+)
+(1 ≤ i ≤ N − 2),
+−L(σiz ) = σiz −
+1 + t2 i−1
+
+(15)
+
+and satisfies exact KMS symmetry GN (t)LN (t) = (GN (t)LN (t))⊤ with Gram matrix
+(GN (t))ij = ⟨σiz , σjz ⟩µ = t|i−j| .
+(b) Exact t = 0 single-spin instantaneous rates. Every interior spin (1 ≤ i ≤ N − 2) has
+exact instantaneous Dirichlet rate
+rinst (t) :=
+
+1 − t2
+−⟨σ0z , Lσ0z ⟩µ
+−⟨σiz , Lσiz ⟩µ
+=
+= sech(2βJ) < 1 − t2 =
+.
+z
+z
+2
+⟨σi , σi ⟩µ
+1+t
+⟨σ0z , σ0z ⟩µ
+
+(16)
+
+(At βJ = 1, rinst (tanh 1) = sech(2) = 0.265802 . . . , exactly reproducing Version 1’s benchmark λ′B ≈ 0.266.)
+(c) Exact closed-form magnetization Rayleigh quotient and universal N ≥ 3 failure.
+P −1 z
+(1) ,
+For the total magnetization MN := N
+i=0 σi ∈ V
+(1 − t2 )(N + 2t2 )
+,
+⟨MN , −LMN ⟩µ =
+1 + t2
+
+∥MN ∥22,µ = N + 2
+
+N
+−1
+X
+
+(N − k)tk .
+
+(17)
+
+k=1
+
+For every N ≥ 3 and every t ∈ (0, 1), ∥MN ∥22,µ ≥ N + 2(N − 1)t + 2(N − 2)t2 > N + 2t2 ,
+yielding the universal strict inequality
+R(MN ; t) :=
+
+⟨MN , −LMN ⟩µ
+< rinst (t).
+∥MN ∥22,µ
+
+(18)
+
+(d) Exact spectral sandwich, Perron–Frobenius overlap, and unbounded lowtemperature separation. The lowest eigenvalue λ1 (N, t) of −L|V (1) obeys the strict
+sandwich
+λ∞ (t) :=
+
+(1 − t)2
+= 1 − tanh(2βJ) < λ1 (N, t) ≤ R(MN ; t) < rinst (t),
+1 + t2
+
+(19)
+
+with exact separation ratio rinst (t)/λ∞ (t) = (1 + t)/(1 − t) = e2βJ → ∞ as βJ → ∞.
+Moreover, PN (t) := IN − LN (t) is an irreducible non-negative tridiagonal matrix, so its
+Perron–Frobenius eigenvector ψmin ∈ V (1) has strictly positive overlap ⟨ψmin , σiz ⟩µ > 0 with
+every single spin σiz . Therefore, for every N ≥ 3, every βJ > 0, and every interior site i,
+1
+lim − ln ∥eτ L (σiz )∥2,µ = λ1 (N, t) ≤ R(MN ; t) < rinst (t),
+τ
+
+τ →∞
+
+refuting Version 1 Corollary A.6’s claimed exponential decay bound ∥eτ L (σiz )∥2,µ ≤ e−rinst τ
+at large τ .
+Proof. (a)–(b) Because Ej (σiz ) = σiz for j ̸= i, −L(σiz ) = σiz − Ei (σiz ). For interior 1 ≤ i ≤
+z , σ z ) equals 1 tanh(2βJ)(σ z
+z
+N − 2, the conditional expectation of σiz given (σi−1
+i+1
+i−1 + σi+1 ) =
+2
+t
+z
+z ), while at i = 0, N − 1 it equals tσ z and tσ z
+(σi−1
++ σi+1
+1
+N −2 , establishing (15) and (16)
+1+t2
+(ising_interior_instantaneous_rate_lt_boundary).
+(c) Since σjz (j ̸= i) is σ({i}c )-measurable, Vari (MN ) = Vari (σiz ). Summing 2 boundary sites
+and N − 2 interior sites gives
+⟨MN , −LMN ⟩µ = 2(1 − t2 ) + (N − 2)
+11
+
+1 − t2
+(1 − t2 )(N + 2t2 )
+=
+1 + t2
+1 + t2
+
+
+Table 2: Exact N = 9 open 1D Ising-Z single-spin sector rate hierarchy (Theorem 4.2, Suite 4,
+ising_n9_rational_benchmark_t_3_4); all four rational-t gaps λ1 (9, t) are certified to 10−6 by exact
+zero-float Sturm root isolation on det(λI9 − L9 (t)).
+t = tanh(βJ)
+
+Bulk λ∞ (t)
+
+t = 1/4
+9/17 ≈ 0.529412
+t = 1/2
+1/5 = 0.200000
+t = 3/4
+1/25 = 0.040000
+t = tanh(1) ≈ 0.761594
+0.035972
+t = 9/10
+1/181 ≈ 0.005525
+
+Gap λ1 (9, t)
+0.551355
+0.231313
+0.063705
+0.058922
+0.016839
+
+Magnetization R(M9 ; t)
+
+Local rinst (t)
+
+1495040/2620227 ≈ 0.570577
+15/17 ≈ 0.882353
+192/775 ≈ 0.247742
+3/5 = 0.600000
+774144/11141675 ≈ 0.069482
+7/25 = 0.280000
+0.064280
+0.265802
+1121000000/61073108509 ≈ 0.018355 19/181 ≈ 0.104972
+
+(b) Semigroup decay failure on N = 9, βJ = 1, i = 2
+
+(a) Exact N = 9 Ising-Z rate hierarchy
+100
+
+100
+
+Normalized L 2(μ) norm
+
+Decay rate (log scale)
+
+βJ = 1 benchmark
+
+10−1
+
+10−2
+
+10−3
+
+Instantaneous rinst = sech(2βJ) (v1 Cor. A.6)
+Magnetization Rayleigh R(M9; t)
+Exact N = 9 gap λ1(9, t)
+Bulk limit λ∞ = 1 − tanh(2βJ)
+
+0.25
+
+0.50
+
+0.75
+
+1.00
+
+1.25
+
+1.50
+Inverse coupling βJ
+
+1.75
+
+10−1
+
+10−2
+
+10−3
+
+2.00
+
+Exact ‖et(σ2z )‖2, μ
+Refuted v1 bound e−0.2658 t
+True spectral bound e−0.0589 t
+v1 Cor. A.6 violation region
+
+0.0
+
+2.5
+
+5.0
+
+7.5
+
+10.0
+
+12.5
+
+Evolution time t
+
+15.0
+
+17.5
+
+20.0
+
+Figure 3: (a) Exact rate hierarchy on the N = 9 open 1D Ising-Z chain (Theorem 4.2): local
+instantaneous rate rinst = sech(2βJ) separates exponentially from R(M9 ; t), exact gap λ1 (9, t),
+and bulk limit λ∞ = 1−tanh(2βJ). (b) Exact semigroup evolution ∥etL (σ2z )∥2,µ at N = 9, βJ = 1
+overtaking Version 1 Corollary A.6’s refuted curve e−0.2658t and decaying asymptotically at the
+true gap λ1 = 0.0589.
+−1
+k
+(ising_magnetization_dirichlet_all_N). Expanding ∥MN ∥22,µ = i,j t|i−j| = N + 2 N
+k=1 (N − k)t
+P
+N
+−1
+gives ∥MN ∥22,µ − (N + 2t2 ) = 2(N − 1)t + 2(N − 3)t2 + 2 k=3 (N − k)tk ≥ 4t > 0 for every
+N ≥ 3 and t ∈ (0, 1), proving (18) (ising_magnetization_norm_lower_bound_all_N, ising_semigroup_
+paradox_all_N, ising_n3_exact_gap_difference).
+(d) The Rayleigh–Ritz variational principle yields λ1 (N, t) ≤ R(MN ; t). For the strict lower
+bound λ∞ (t) < λ1 (N, t), observe that PN (t)⊤ = IN − LN (t)⊤ is an irreducible non-negative
+2t
+tridiagonal matrix whose row sums equal 1+t
+2 for 1 ≤ i ≤ N − 2 and t for i ∈ {0, N − 1}.
+
+P
+
+P
+
+2
+
+2t
+Since 1 − t > (1−t)
+⇐⇒ t < 1+t
+2 for all t ∈ (0, 1) (ising_collatz_wielandt_boundary_
+1+t2
+dominance), the Collatz–Wielandt theorem for irreducible non-negative matrices guarantees
+2t
+that the spectral radius satisfies ρ(PN (t)⊤ ) < maxi (PN (t)⊤ 1)i = 1+t
+2 , hence λ1 (N, t) = 1 −
+2
+
+2
+
+(1−t)
+2t
+1−t
+1+t
+2βJ
+ρ(PN (t)⊤ ) > 1 − 1+t
+= λ∞ (t). Finally, rinst (t)/λ∞ (t) = (1−t)
+2 =
+2 = 1−t = e
+1+t2
+(ising_exact_gap_separation_ratio, ising_unbounded_rate_separation). By Perron–Frobenius, the
+P
+unique ground state ψmin = j cj σjz of LN (t) has strictly positive coordinates cj > 0; since
+P
+GN (t)ij = t|i−j| > 0, ⟨ψmin , σiz ⟩µ = j cj t|i−j| > 0 for every site i, proving asymptotic decay at
+rate λ1 (N, t) < rinst (t).
+
+Table 2 and Figure 3 document the exact rational benchmarks on N = 9 across t ∈
+{1/4, 1/2, 3/4, 9/10} and the βJ = 1 benchmark, including the exact time-evolution crossover
+where ∥eτ L (σ2z )∥2,µ overtakes Version 1’s refuted curve e−0.2658τ .
+
+12
+
+
+5
+
+Unconditional Rate Inheritance via Overlapping Block Conditional Expectations Modulo F
+
+The structural lesson of Theorems 3.4–4.2 is clear: a single local collar Dirichlet form DB
+cannot control bulk modes separated from B. Genuine, unconditional rate inheritance modulo
+F arises instead when the dynamics decomposes across overlapping blocks covering the system
+(e.g. R1 = A ∪ B and R2 = B ∪ C overlapping on the collar B), so that static Markovness across
+B controls the Friedrichs cosine between the block fixed-point subalgebras N1 , N2 modulo their
+joint fixed-point algebra F = N1 ∩ N2 [10, 12].
+Theorem 5.1 (Unconditional Two-Projection Quotient Spectral Gap Theorem Modulo F). Let
+A ⊆ B(H) be a finite-dimensional von Neumann algebra with faithful state ρ∞ > 0, and let
+L = L1 + L2 where each Lj (j ∈ {1, 2}) is KMS-symmetric with respect to ρ∞ , has fixed-point
+subalgebra Nj := ker(Lj ) with KMS-orthogonal conditional expectation Ej : A → Nj , and
+satisfies a local sub-block Poincaré inequality
+−⟨X, Lj X⟩ρ∞ ≥ λj ∥(id − Ej )X∥22,ρ∞
+
+(λj > 0, ∀X ∈ A).
+
+(20)
+
+Let F := N1 ∩ N2 = ker(L) with conditional expectation EF , and define the static collar-overlap
+contraction (Friedrichs cosine)
+η := ∥E1 E2 − EF ∥L2 (ρ∞ )→L2 (ρ∞ ) =
+
+sup
+u∈N1 ∩F ⊥ , v∈N2 ∩F ⊥
+∥u∥=∥v∥=1
+
+| Re⟨u, v⟩ρ∞ | ∈ [0, 1].
+
+(21)
+
+If η < 1, then L unconditionally satisfies the quotient spectral gap bound on F ⊥ :
+p
+
+(λ1 − λ2 )2 + 4λ1 λ2 η 2
+≥ min(λ1 , λ2 )(1 − η) > 0,
+2
+(22)
+with exact equality λF ⊥ (Lblk ) = Λ(λ1 , λ2 ; η) for the block conditional-expectation generator
+Lblk = λ1 (E1 − id) + λ2 (E2 − id) whenever η is attained.
+λF ⊥ (L) ≥ Λ(λ1 , λ2 ; η) :=
+
+(λ1 + λ2 ) −
+
+Proof. We give a self-contained, eigenvector-free Sum-of-Squares (SOS) proof valid in any innerproduct space (formalized verbatim in Lean 4: two_projection_sos_core_identity, two_projection
+_quotient_gap_theorem). Let X ∈ F ⊥ , set u := E1 X ∈ N1 ∩ F ⊥ and v := E2 X ∈ N2 ∩ F ⊥ , and
+note ∥(id − E1 )X∥2 = ∥X∥2 − ∥u∥2 and ∥(id − E2 )X∥2 = ∥X∥2 − ∥v∥2 . By (20),
+−⟨X, LX⟩ρ∞ ≥ λ1 (∥X∥2 − ∥u∥2 ) + λ2 (∥X∥2 − ∥v∥2 ).
+Set µ := λ1 + λ2 − Λ(λ1 , λ2 ; η) = 12 λ1 + λ2 + (λ1 − λ2 )2 + 4λ1 λ2 η 2 . If η = 0, then u ⊥ v and
+Bessel’s inequality gives ∥u∥2 + ∥v∥2 ≤ ∥X∥2 , so λ1 ∥u∥2 + λ2 ∥v∥2 ≤ max(λ1 , λ2 )∥X∥2 = µ∥X∥2 .
+Assume η ∈ (0, 1), so µ > max(λ1 , λ2 ) and (µ − λ1 )(µ − λ2 ) = λ1 λ2 η 2 . Using ⟨X, u⟩ = ∥u∥2 and
+⟨X, v⟩ = ∥v∥2 , direct expansion establishes the exact SOS identity
+p
+
+µ∥X∥2 − λ1 ∥u∥2 − λ2 ∥v∥2 = µ X −
+
+
+λ1
+λ2 2
+λ1 λ2
+u − v + A∥u∥2 − 2
+Re⟨u, v⟩ + B∥v∥2 , (23)
+µ
+µ
+µ
+
+1)
+2)
+where A := λ1 (µ−λ
+> 0, B := λ2 (µ−λ
+> 0, and C := λ1µλ2 η satisfy the exact discriminant
+µ
+µ
+identity
+
+λ1 λ2 
+2
+AB − C 2 =
+(µ
+−
+λ
+)(µ
+−
+λ
+)
+−
+λ
+λ
+η
+= 0.
+1
+2
+1
+2
+µ2
+
+By (21), Re⟨u, v⟩ ≤ η∥u∥∥v∥; hence (23) is bounded below by
+µ X−
+
+2
+λ1
+λ2 2
+1
+u− v +
+A∥u∥ − C∥v∥
+≥ 0
+µ
+µ
+A
+
+13
+
+
+(of_quadratic_discriminant_nonneg). Rearranging µ∥X∥2 ≥ λ1 ∥u∥2 + λ2 ∥v∥2 immediately gives
+λ1 (∥X∥2 − ∥u∥2 ) + λ2 (∥X∥2 − ∥v∥2 ) ≥ (λ1 + λ2 − µ)∥X∥2 = Λ(λ1 , λ2 ; η)∥X∥2 . Taking µmin =
+max(λ1 , λ2 ) + min(λ1 , λ2 )η gives (µmin − λ1 )(µmin − λ2 ) ≥ λ1 λ2 η 2 and λ1 + λ2 − µmin =
+min(λ1 , λ2 )(1 − η) > 0 (two_projection_asymmetric_min_bound, two_projection_strict_positivity).
+⊥
+⊥
+When
+η is attained
+q
+q by unit vectors u0 ∈ N1 ∩ F , v0 ∈ N2 ∩ F with ⟨u0 , v0 ⟩ = η, setting ũ0 :=
+µ−λ2
+µ−λ1
+λ1
+λ2
+λ1 u0 , ṽ0 :=
+λ2 v0 , and X0 := µ ũ0 + µ ṽ0 makes both squares vanish simultaneously,
+attaining exact equality for Lblk .
+Theorem 5.2 (Exact Classical and Non-Abelian Quantum Attainments of Theorem 5.1).
+(a) 1D Ising-Z overlapping-block inheritance (collar width w). On an N -site open
+1D Ising-Z chain partitioned as A–B–C with collar width w = |B| ≥ 1 and overlapping
+blocks R1 = A ∪ B (E1 = Eµ [· | σ(C)]), R2 = B ∪ C (E2 = Eµ [· | σ(A)]), the exact
+Friedrichs cosine is η(w) = tw+1 = (tanh(βJ))w+1 and Lblk = γ1 (E1 − id) + γ2 (E2 − id)
+has exact spectral gap Λ(γ1 , γ2 ; tw+1 ) (at γ1 = γ2 = γ, λgap (w) = γ(1 − tw+1 )). On the
+5-spin chain (A = {0, 1}, B = {2}, C = {3, 4}, w = 1, eβJ = 2 ⇒ t = 3/5, γ1 = γ2 = 1),
+exact 32 × 32 rational matrix verification (Suite 5) confirms η = 9/25 via (E1 E2 E1 − EF )
+81
+34
+(E1 E2 E1 − EF − 625
+I32 ) = 0 and exact spectrum spec(−Lblk ) = {0, 16
+25 , 1, 25 , 2} (certified
+Q
+by the exact annihilating minimal polynomial λ∈spec (−Lblk − λI32 ) = 0), attaining λgap =
+16/25 (is in g_ 5s pi n_ tw o_ bl oc k_ ex ac t_ ga p ).
+(b) Non-abelian 4-dimensional DFS tilted-dephasing quantum model. On the 2-qubit
+algebra A = M2 (C)D ⊗ M2 (C)S with stationary state ρ∞ = ρD ⊗ (I2 /2) (ρD > 0 arbitrary),
+let E1 (M ) = 12 (M + ZS M ZS ) and E2 (M ) = 12 (M + nθ M nθ ) where nθ := cos θ ZS + sin θ XS
+(sin θ ̸= 0), and L = γ1 (E1 − id) + γ2 (E2 − id). Then:
+(i) The joint fixed-point algebra is the non-abelian 4-dimensional decoherence-free subalgebra
+F = M2 (C)D ⊗ CIS (λprim = αprim = 0).
+(ii) The exact Friedrichs cosine is η = | cos θ|, and the exact quotient spectrum on F ⊥ (each
+4-fold degenerate) is {Λ(γ1 , γ2 ; | cos θ|), γ1 + γ2 − Λ(γ1 , γ2 ; | cos θ|), γ1 + γ2 }, attaining
+exact equality in Theorem 5.1. At the Pythagorean angle (cos θ, sin θ) = (3/5, 4/5) and
+γ1 = γ2 = 1, spec(−L) = {0(4) , (2/5)(4) , (8/5)(4) , 2(4) } (df s_ ti lt ed _d ep ha si ng _c ha
+rp ol y_ ex ac t , df s_ ti lt ed _d ep ha si ng _s ym me tr ic _s pe ct ru m ).
+states ρD ⊗ ρS ), the Bloch-radius
+(iii) On the system qubit M2 (C)S√(and on all product
+√
+√
+√
+P
+1+ u
+1− u
+uk+1
+entropy function ϕ(u) := 2 ln(1 + u) + 2 ln(1 − u) = 12 ∞
+k=0 (k+1)(2k+1)
+has strictly increasing ratio ϕ(u)/u on (0, 1), whence D(ρS ∥Ej ρS ) = ϕ(r2 ) − ϕ(rj2 ) ≥
+(1 − rj2 /r2 )D(ρS ∥I2 /2) (bl oc h_ su pe ra dd it iv it y_ qm ls i_ st ep ) and therefore
+EP(ρS ) ≥ γ1 D(ρS ∥E1 ρS ) + γ2 D(ρS ∥E2 ρS )
+≥ Λ(γ1 , γ2 ; | cos θ|) D(ρS ∥I2 /2),
+
+(24)
+
+yielding the exact non-commuting tilted-dephasing quotient MLSI bound αF (LS ) ≥
+1
+2 Λ(γ1 , γ2 ; | cos θ|).
+Proof. (a) In the 1D Ising chain, for zero-mean f ∈ L2 (σ(A)) and g ∈ L2 (σ(C)), conditioning
+z , σz
+on the boundary spins σa−1
+a+w reduces Covµ (f, g) to the 2-state transfer matrix across w + 1
+bonds, whose sole non-trivial eigenvalue is tw+1 , giving η = tw+1 . Suite 5 verifies the exact
+32-dimensional rational operator identities for N = 5, t = 3/5.
+(b) In the Pauli basis {I, X, Y, Z} of M2 (C)S , −LS leaves I fixed (eigenvalue 0), maps
+Y 7→ (γ1 + γ2 )Y , and acts on span{X, Z} as the 2 × 2 matrix
+!
+
+MXZ =
+
+γ1 + γ2 cos2 θ −γ2 cos θ sin θ
+,
+−γ2 cos θ sin θ
+γ2 sin2 θ
+14
+
+
+(b) Exponential collar-width inheritance (γ1
+
+(a) Unconditional Two-Projection Quotient Gap
+
+(1, 1; η) = 1 − η
+Exact Λ(1, 2; η)
+Exact Λ(1, 5; η)
+Universal bound min(λ1, λ2)(1 − η)
+
+0.8
+
+Exact two-block gap λgap w
+
+Quotient spectral gap Λ λ1 λ2 η
+
+( , ; )
+
+1.0
+
+( ) = 1 − tw + 1
+
+Exact Λ
+
+0.6
+
+5-spin Ising (w
+
+0.4
+
+0.2
+
+= 1): ( 259 , 16
+25 )
+
+(, )
+
+4D DFS tilted dephasing: 35 25
+
+0.0
+
+= γ2 = 1)
+
+1.0
+
+0.8
+
+0.6
+
+0.4
+
+= 1/2
+= 3/5 (eβJ = 2)
+t = 3/4
+t = 9/10
+t
+t
+
+0.2
+
+Local block rate γ
+
+=1
+
+0.0
+0.0
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+Static collar contraction (Friedrichs cosine) η
+
+1.0
+
+1
+
+2
+
+3
+
+Collar width w
+
+4
+
+= |B|
+
+5
+
+6
+
+Figure 4: (a) Unconditional Two-Projection Quotient Spectral Gap Λ(λ1 , λ2 ; η) (Theorem 5.1)
+versus static Friedrichs cosine η, highlighting both exact attainments: the 5-spin Ising overlapping9 16
+block model ( 25
+, 25 ) and the 4D non-abelian DFS tilted-dephasing quantum model ( 35 , 25 )
+(Theorem 5.2). (b) Exponential convergence of the exact two-block Ising gap λgap (w) = 1 − tw+1
+to the local block rate γ = 1 with increasing collar width w.
+with Tr(MXZp) = γ1 + γ2 and det(MXZ ) = γ1 γ2 sin2 θ = γ1 γ2 (1 − cos2 θ), whose eigenvalues are
+1
+(γ1 − γ2 )2 + 4γ1 γ2 cos2 θ). Tensoring with idM2 (C)D yields 4-fold degeneracy of
+2 (γ1 + γ2 ±
+k
+
+u
+every eigenvalue and F = M2 (C)D ⊗ CIS . For (iii), ϕ(u)/u = 12 ∞
+k=0 (k+1)(2k+1) is termwise
+strictly increasing on (0, 1), so for 0 ≤ rj2 ≤ r2 < 1, ϕ(r2 ) − ϕ(rj2 ) ≥ (1 − rj2 /r2 )ϕ(r2 ); summing
+over j = 1, 2 produces the exact Bloch-vector Rayleigh quotient of −LS , which is bounded below
+by Λ(γ1 , γ2 ; | cos θ|).
+
+P
+
+Corollary 5.3 (Entropic χ2 /Rényi-2 Bridge and Commuting Quotient-MLSI Tensorization).
+(a) Static entropic-to-spectral bridge. Let µAC > 0 be a strictly positive bipartite marginal
+on A × C with E1 = Eµ [· | σ(C)], E2 = Eµ [· | σ(A)] (so F = CI), χ2AC := χ2 (µAC ∥µA ⊗ µC ),
+and Rényi-2 mutual information
+I2 (A : C) := ln(1 + χ2AC ). Since the Hilbert–Schmidt norm
+q
+of E1 E2 − EF equals χ2AC , we have η 2 ≤ χ2AC = eI2 (A:C) − 1. Whenever eI2 (A:C) − 1 < 1
+and λ1 , λ2 ≥ λmin > 0, Theorem 5.1 yields the explicit entropic rate-inheritance bound
+
+
+λF ⊥ (L1 + L2 ) ≥ λmin 1 −
+
+q
+
+eI2 (A:C) − 1
+
+
+> 0
+
+(25)
+
+(ch i2 _e nt ro pi c_ sp ec tr al _b ri dg e ).
+(b) Commuting two-block qMLSI tensorization modulo F. Suppose E1 , E2 are commuting ρ∞ -preserving conditional expectations with E1 E2 = E2 E1 = EF (η = 0) and
+conditional relative-entropy subadditivity holds: D(ρ∥EF∗ (ρ)) ≤ D(ρ∥E1∗ (ρ)) + D(ρ∥E2∗ (ρ))
+(which holds unconditionally for classical product/conditional-product conditional expectations and commuting quantum block projections [9, 1]). If each block generator Lj
+satisfies qMLSI with constant αj > 0 relative to Ej∗ , then αF (L1 + L2 ) ≥ min(α1 , α2 )
+(co mm ut in g_ tw o_ bl oc k_ qm ls i_ te ns or iz at io n ).
+Figure 4 displays the unconditional Two-Projection Quotient Spectral Gap Λ(λ1 , λ2 ; η)
+alongside both exact attainments and the exponential collar-width inheritance λgap (w) = 1−tw+1 .
+
+15
+
+
+6
+
+Formal Verification Ledger, Scope, and Limitations
+
+6.1
+
+Complete Theorem-to-Lean-4.36.0 and Zero-Float Python CrossReference
+
+All 48 algebraic, geometric, and rational theorem cores of Sections 2–5 are formalized in standalone
+zero-Mathlib Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 warnings, 0 native_decide; 19/48
+theorems axiom-free and all 48 strictly within [propext, Classical.choice, Quot.sound]),
+paired with an AST-audited zero-float exact Python/SymPy suite (0 float literals, 0 float casts,
+0 floating-point imports in src/ and tests/). Table 3 maps every manuscript theorem to its
+machine-checked declarations.
+
+6.2
+
+Honest Scope, Limitations, and Open Problems
+
+1. Finite-dimensional Type I restriction (Type III AQFT retired). All results in
+this manuscript hold strictly in finite-dimensional Type I von Neumann algebras A ⊆ B(H)
+with faithful stationary states ρ∞ > 0. Constructing locality-compatible Type I split
+approximations with quantitative split-stability bounds for Type III AQFT local algebras
+remains open and is explicitly retired from this paper.
+2. Non-commuting quasi-local Davies blocks. Theorem 3.2 applies to classical commuting
+(diagonal) heat-bath dynamics with finite interaction range rint , while Theorem 5.1 applies
+to any finite-dimensional quantum Lindbladian decomposing as L = L1 + L2 with KMSorthogonal conditional expectations E1 , E2 . For genuinely non-commuting quantum manybody Hamiltonians, Davies jump operators are only quasi-local, and individual local terms
+need not be strictly supported on finite blocks or separately KMS-symmetric; extending
+Theorem 5.1 quantitatively to quasi-local perturbed conditional expectations (e.g. via [2, 13])
+remains an active frontier problem.
+3. Entangled-state qMLSI tensorization for non-commuting tilted dephasing. While
+Theorem 2.4(c) proves the universal dimension-independent qMLSI αF ≥ γmin /2 for all
+(including arbitrarily entangled) states under block conditional-expectation resets, our
+elementary Bloch-ball proof of (24) for the non-commuting tilted-dephasing generator applies
+to M2 (C)S and product states ρD ⊗ ρS . Establishing the sharp complete qMLSI constant
+(CLSI) on arbitrarily entangled states in M2 (C)D ⊗ M2 (C)S under non-commuting tilted
+dephasing requires non-commutative Bakry–Émery or complete-boundedness machinery [9]
+beyond the elementary methods used here.
+4. Scope of Lean 4 formalization. The standalone zero-Mathlib Lean 4.36.0 development
+machine-checks all 48 ordered-field, inner-product, SOS, rational-enumeration, and matrixcharacteristic theorem cores. Analytic transcendental steps relying on calculus or operatoralgebraic spectral theory (specifically the Fawzi–Renner existence theorem [7], Takesaki’s
+conditional expectation existence [14], Klein’s inequality, Grönwall’s lemma, and the Collatz–
+Wielandt Perron–Frobenius theorem) are proved in full detail in the text and cross-checked
+symbolically in Python/SymPy.
+
+7
+
+Reproducibility and Software Availability
+
+The complete Lean 4.36.0 formalization, AST-audited zero-float Python/SymPy verification
+suite, pytest test suite, deterministic vector figure generator, and LaTeX manuscript sources are
+archived under the MIT license at
+https://github.com/lluiseriksson/geometric-markov-modulo-fixed-points-v2
+v1.0.1).
+16
+
+(tag
+
+
+Every verification gate can be reproduced verbatim from a clean checkout:
+lake build
+lake env lean lean/AuditAxioms.lean
+python3 src/ast_zero_float_audit.py
+python3 src/exact_verify.py
+pytest -v -W error tests/
+python3 scripts/generate_figures.py
+
+References
+[1] Ivan Bardet, Ángela Capel, Li Gao, Angelo Lucia, David Pérez-García, and Cambyse Rouzé.
+Rapid thermalization of spin chain commuting Hamiltonians. Physical Review Letters,
+130(6):060401, 2023.
+[2] Chi-Fang Chen and Cambyse Rouzé. Quantum Gibbs states are locally Markovian, 2025.
+[3] E. Brian Davies. Markovian master equations. Communications in Mathematical Physics,
+39(2):91–110, 1974.
+[4] Persi Diaconis and Laurent Saloff-Coste. Logarithmic Sobolev inequalities for finite Markov
+chains. The Annals of Applied Probability, 6(3):695–750, 1996.
+[5] Lluis Eriksson. From static recoverability to maintenance power: A typed pipeline with
+ω = 0 obstructions. AIRR.SCIENCE, https://airr.science/papers/ARR-2026-34XCH
+3HCWK9ENB44/, 2026.
+[6] Lluis Eriksson. The Rate Inheritance Principle: Exact conditions, three-regime evanescent
+spectral laws, entropy-rate regularity, and sharp counterexamples to static-to-dynamical
+scaling. AIRR.SCIENCE, https://airr.science/papers/ARR-2025-528FY1PGWT8QEVW
+Q/, 2026.
+[7] Omar Fawzi and Renato Renner. Quantum conditional mutual information and approximate
+Markov chains. Communications in Mathematical Physics, 340(2):575–611, 2015.
+[8] Alberto Frigerio and Maurizio Verri. Long-time asymptotic properties of dynamical semigroups on W ∗ -algebras. Mathematische Zeitschrift, 180:275–286, 1982.
+[9] Li Gao, Marius Junge, and Nicholas LaRacuente. Relative entropy for von Neumann
+subalgebras. International Journal of Mathematics, 31(06):2050046, 2020.
+[10] Paul R. Halmos. Two subspaces. Transactions of the American Mathematical Society,
+144:381–389, 1969.
+[11] Marius Junge, Renato Renner, David Sutter, Mark M. Wilde, and Andreas Winter. Universal
+recovery maps and approximate sufficiency of quantum relative entropy. Annales Henri
+Poincaré, 19(10):2955–2978, 2018.
+[12] Michael J. Kastoryano and Fernando G. S. L. Brandão. Quantum Gibbs samplers: the
+commuting case. Communications in Mathematical Physics, 344(3):915–957, 2016.
+[13] Kohtaro Kato and Tomotaka Kuwahara. Clustering of conditional mutual information via
+quantum belief-propagation channels, 2025.
+[14] Masamichi Takesaki. Conditional expectations in von Neumann algebras. Journal of
+Functional Analysis, 9(3):306–321, 1972.
+[15] Yifan Zhang and Sarang Gopalakrishnan. Conditional mutual information and informationtheoretic phases of decohered Gibbs states, 2025.
+17
+
+
+Table 3: Complete cross-reference of manuscript theorems to all 48 audited Lean 4.36.0 declarations and 5 zero-float Python verification suites.
+Paper Result
+
+Lean 4 Module
+
+Python
+
+Audited Lean 4.36.0 Declarations (48 total)
+
+Field & Hilbert
+Core
+
+OrderedFieldCore
+
+All
+
+of_sq_nonneg, of_am_gm_sq, of_cauchy_schwarz_list,
+of_quadratic_discriminant_nonneg,
+of_projection_pythagoras, of_projection_contraction
+
+Thms. 2.1–2.4
+
+RecoverabilityAnd
+FixedPoints
+
+Suites 1–
+2
+
+Thms. 3.2–3.4
+
+BulkCollar
+Comparison
+
+Suite 3
+
+Thms. 4.1–4.2
+
+IsingSemigroup
+Paradox
+
+Suite 4
+
+Thms. 5.1–5.2,
+Cor. 5.3
+
+TwoProjection
+Inheritance
+
+Suite 5
+
+(6)
+
+fr_linear_recovery_slack,
+fr_classical_maximally_correlated_sharpness,
+fr_v1_factor_two_refuted_all_cptp,
+fixed_point_quotient_dirichlet_invariance,
+primitive_spectral_gap_vanishes_nontrivial_F,
+primitive_mlsi_vanishes_nontrivial_F,
+relative_entropy_pythagoras_modulo_F,
+universal_reset_quotient_mlsi_lower_bound,
+quotient_mlsi_spectral_linearization_bound,
+lsi_vs_qmlsi_asymmetric_separation (10)
+commuting_projection_variance_contraction,
+bulk_collar_dirichlet_comparison_sum,
+v1_n4_exact_full_dirichlet_formula,
+v1_n4_exact_excess_identity,
+v1_n4_sharp_phase_transition_threshold,
+v1_n4_rational_counterexample_t_3_5,
+v1_n4_no_violation_below_threshold,
+all_dim_collar_shadow_vacuity_single_block,
+all_dim_collar_shadow_vacuity_sum,
+ladder_2x3_exact_rational_vacuity_witness (10)
+v1_thm54_support_mismatch_refutation,
+heterogeneous_product_nogo_theorem,
+ising_interior_instantaneous_rate_lt_boundary,
+ising_magnetization_dirichlet_all_N,
+ising_magnetization_norm_lower_bound_all_N,
+ising_semigroup_paradox_all_N,
+ising_collatz_wielandt_boundary_dominance,
+ising_exact_gap_separation_ratio,
+ising_unbounded_rate_separation,
+ising_n9_rational_benchmark_t_3_4,
+ising_n3_exact_gap_difference (11)
+two_projection_sos_core_identity,
+two_projection_quotient_gap_theorem,
+two_projection_symmetric_exact_gap,
+two_projection_asymmetric_min_bound,
+two_projection_strict_positivity,
+ising_5spin_two_block_exact_gap,
+dfs_tilted_dephasing_charpoly_exact,
+dfs_tilted_dephasing_symmetric_spectrum,
+bloch_superadditivity_qmlsi_step,
+chi2_entropic_spectral_bridge,
+commuting_two_block_qmlsi_tensorization (11)
+
+18

@@ -1,7 +1,7 @@
 # Exact All-Coupling Anisotropic Lattice Yang-Mills Theory (beta_s != beta_t): Strict Two-Sided Spatial/Temporal String-Tension Hierarchy, Hamiltonian Kogut-Susskind Enclosures, and Directional Bakry-Emery Curvature
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1SPTCN1PYX9T9RWK/](https://airr.science/papers/ARR-2026-1SPTCN1PYX9T9RWK/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1SPTCN1PYX9T9RWK/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1SPTCN1PYX9T9RWK/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1SPTCN1PYX9T9RWK/ARR-2026-1SPTCN1PYX9T9RWK-v1.pdf](https://airr.science/papers/ARR-2026-1SPTCN1PYX9T9RWK/ARR-2026-1SPTCN1PYX9T9RWK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1SPTCN1PYX9T9RWK` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

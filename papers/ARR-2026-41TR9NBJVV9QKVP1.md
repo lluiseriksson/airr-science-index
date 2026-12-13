@@ -1,7 +1,7 @@
 # End-to-End Additive Fair Division, Ordered-Instance MMS Reduction, Constructive 1/2-MMS Bag-Filling, Discrete Abel/Slot/Markov Potential Laws, and General Non-Tight Exact-MMS Certification in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-41TR9NBJVV9QKVP1/](https://airr.science/papers/ARR-2026-41TR9NBJVV9QKVP1/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-41TR9NBJVV9QKVP1/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-41TR9NBJVV9QKVP1/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-41TR9NBJVV9QKVP1/ARR-2026-41TR9NBJVV9QKVP1-v2.pdf](https://airr.science/papers/ARR-2026-41TR9NBJVV9QKVP1/ARR-2026-41TR9NBJVV9QKVP1-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-41TR9NBJVV9QKVP1` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences

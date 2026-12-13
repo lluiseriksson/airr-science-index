@@ -1,7 +1,7 @@
 # Universal Tree Collapse, Complete 13-Element Green's Eggbox Structure, and Exact Cycle-Escape Laws for 1-Joined Graph Adjacency Determinants
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-37R6F4Q2RY8Z6TNR/](https://airr.science/papers/ARR-2026-37R6F4Q2RY8Z6TNR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-37R6F4Q2RY8Z6TNR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-37R6F4Q2RY8Z6TNR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-37R6F4Q2RY8Z6TNR/ARR-2026-37R6F4Q2RY8Z6TNR-v1.pdf](https://airr.science/papers/ARR-2026-37R6F4Q2RY8Z6TNR/ARR-2026-37R6F4Q2RY8Z6TNR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-37R6F4Q2RY8Z6TNR` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

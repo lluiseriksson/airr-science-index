@@ -1,17 +1,17 @@
 # Breaking Baber's 24/35 Barrier for lambda(2,1) and All Seven Open Hypercube Statistics Bounds in Dimensions <= 4 via Exact Q_5-Lifted Flag Algebras
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/](https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/ARR-2026-3Q7A5NDYMH9SFR8D-v1.pdf](https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/ARR-2026-3Q7A5NDYMH9SFR8D-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3Q7A5NDYMH9SFR8D` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** hypercube statistics, hypercube inducibility, lambda(2,1), Q5 three-way dichotomy, exact integer Cholesky certificate, flag algebras, Lean 4 formal verification
 - **AIRR-RATING-1.4 Screening:** 8.15/10 (6★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263q7a5ndymh9sfr8d.v1](https://n2t.net/ark:/77985/a1arr20263q7a5ndymh9sfr8d.v1)
+- **DataCite DOI:** [10.5281/zenodo.24928384](https://doi.org/10.5281/zenodo.24928384) · **ARK:** [ark:/77985/a1arr20263q7a5ndymh9sfr8d.v1](https://n2t.net/ark:/77985/a1arr20263q7a5ndymh9sfr8d.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Breaking Baber's 24/35 Barrier for lambda(2,1) and All Seven Open Hypercube Statistics Bounds in Dimensions <= 4 via Exact Q_5-Lifted Flag Algebras. AIRR.SCIENCE, ARR-2026-3Q7A5NDYMH9SFR8D (v1). https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/
+> Lluis Eriksson (2026). Breaking Baber's 24/35 Barrier for lambda(2,1) and All Seven Open Hypercube Statistics Bounds in Dimensions <= 4 via Exact Q_5-Lifted Flag Algebras. AIRR.SCIENCE, ARR-2026-3Q7A5NDYMH9SFR8D (v1). https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/ https://doi.org/10.5281/zenodo.24928384
 
 ```bibtex
 @article{arr_2026_3q7a5ndymh9sfr8d,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-3Q7A5NDYMH9SFR8D (v1)},
   url     = {https://airr.science/papers/ARR-2026-3Q7A5NDYMH9SFR8D/},
+  doi     = {10.5281/zenodo.24928384},
 }
 ```
 

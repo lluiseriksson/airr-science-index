@@ -1,7 +1,7 @@
 # Many-Body Filling Turns Soft Spectral Leakage into a Maintenance Floor: Exact Filled-SSH Sum Rules, Trajectory Block-Diagonality, and an Interaction-Stable Obstruction
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6YFENMGGBY9PPBF1/](https://airr.science/papers/ARR-2026-6YFENMGGBY9PPBF1/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6YFENMGGBY9PPBF1/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-6YFENMGGBY9PPBF1/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6YFENMGGBY9PPBF1/ARR-2026-6YFENMGGBY9PPBF1-v2.pdf](https://airr.science/papers/ARR-2026-6YFENMGGBY9PPBF1/ARR-2026-6YFENMGGBY9PPBF1-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-6YFENMGGBY9PPBF1` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics

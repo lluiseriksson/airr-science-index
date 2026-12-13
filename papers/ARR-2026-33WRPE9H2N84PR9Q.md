@@ -1,17 +1,17 @@
 # Universal Arbitrary-Degree Binomial-Bernstein Partition of Unity and Positivity Cones, Popoviciu Variance Bounds, and Downward-Closed Delegation Separations in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/](https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/ARR-2026-33WRPE9H2N84PR9Q-v2.pdf](https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/ARR-2026-33WRPE9H2N84PR9Q-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-33WRPE9H2N84PR9Q` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** delegated choice, downward-closed constraints, Lean 4, Bernstein polynomial positivity, exact rational certificates, algorithmic mechanism design
 - **AIRR-RATING-1.4 Screening:** 4.03/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202633wrpe9h2n84pr9q.v2](https://n2t.net/ark:/77985/a1arr202633wrpe9h2n84pr9q.v2)
+- **DataCite DOI:** [10.5281/zenodo.24645622](https://doi.org/10.5281/zenodo.24645622) · **ARK:** [ark:/77985/a1arr202633wrpe9h2n84pr9q.v2](https://n2t.net/ark:/77985/a1arr202633wrpe9h2n84pr9q.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Arbitrary-Degree Binomial-Bernstein Partition of Unity and Positivity Cones, Popoviciu Variance Bounds, and Downward-Closed Delegation Separations in Lean 4. AIRR.SCIENCE, ARR-2026-33WRPE9H2N84PR9Q (v2). https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/
+> Lluis Eriksson (2026). Universal Arbitrary-Degree Binomial-Bernstein Partition of Unity and Positivity Cones, Popoviciu Variance Bounds, and Downward-Closed Delegation Separations in Lean 4. AIRR.SCIENCE, ARR-2026-33WRPE9H2N84PR9Q (v2). https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/ https://doi.org/10.5281/zenodo.24645622
 
 ```bibtex
 @article{arr_2026_33wrpe9h2n84pr9q,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-33WRPE9H2N84PR9Q (v2)},
   url     = {https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/},
+  doi     = {10.5281/zenodo.24645622},
 }
 ```
 

@@ -1,7 +1,7 @@
 # The Four-Chebyshev Sum-of-Squares Collapse of Haar Gauge Matching Polynomials Across Classical Compact Lie Groups
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2S78A1DPSE8RKAWT/](https://airr.science/papers/ARR-2026-2S78A1DPSE8RKAWT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2S78A1DPSE8RKAWT/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2S78A1DPSE8RKAWT/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2S78A1DPSE8RKAWT/ARR-2026-2S78A1DPSE8RKAWT-v1.pdf](https://airr.science/papers/ARR-2026-2S78A1DPSE8RKAWT/ARR-2026-2S78A1DPSE8RKAWT-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2S78A1DPSE8RKAWT` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Graph Theory, Representation Theory

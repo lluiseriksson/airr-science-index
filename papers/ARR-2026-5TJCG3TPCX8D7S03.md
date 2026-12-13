@@ -1,7 +1,7 @@
 # Sharpened Uniform All-N (forall N >= 11) Infinite-Volume Mass Gaps on Four-Dimensional D4 SU(N) Heat-Kernel Yang-Mills via Exact Homogeneous-Degree Moments, Convex Binary-Entropy Tails, and Perron-Frobenius 3-Block Spectral Gaps
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/](https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/ARR-2026-5TJCG3TPCX8D7S03-v1.pdf](https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/ARR-2026-5TJCG3TPCX8D7S03-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5TJCG3TPCX8D7S03` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

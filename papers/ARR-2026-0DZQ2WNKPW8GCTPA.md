@@ -1,7 +1,7 @@
 # Orthogonal Measurements Maximize All-Degree Born Rigidity among Equal-Trace Rank-One POVM Orbits in Dimension Five and Above
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0DZQ2WNKPW8GCTPA/](https://airr.science/papers/ARR-2026-0DZQ2WNKPW8GCTPA/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0DZQ2WNKPW8GCTPA/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-0DZQ2WNKPW8GCTPA/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0DZQ2WNKPW8GCTPA/ARR-2026-0DZQ2WNKPW8GCTPA-v2.pdf](https://airr.science/papers/ARR-2026-0DZQ2WNKPW8GCTPA/ARR-2026-0DZQ2WNKPW8GCTPA-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-0DZQ2WNKPW8GCTPA` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics

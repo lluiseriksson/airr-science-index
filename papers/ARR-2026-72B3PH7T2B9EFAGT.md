@@ -1,7 +1,7 @@
 # Local Anisotropic Hessian Sharpness, Extended Asymmetric Obstruction Polytope, Quantitative Straight-Segment Criteria, and Higher-Dimensional Wedge Transfer for Abelian Sandpiles
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-72B3PH7T2B9EFAGT/](https://airr.science/papers/ARR-2026-72B3PH7T2B9EFAGT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-72B3PH7T2B9EFAGT/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-72B3PH7T2B9EFAGT/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-72B3PH7T2B9EFAGT/ARR-2026-72B3PH7T2B9EFAGT-v2.pdf](https://airr.science/papers/ARR-2026-72B3PH7T2B9EFAGT/ARR-2026-72B3PH7T2B9EFAGT-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-72B3PH7T2B9EFAGT` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

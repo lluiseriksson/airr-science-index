@@ -1,17 +1,17 @@
 # Universal Standard d-Simplex Slack Factorization Upper Bound, Additive Subadditivity, and Nonnegative Diagonal Scaling Closure over Z>=0 in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/](https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/ARR-2026-6F2FCZYGK691XS5S-v2.pdf](https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/ARR-2026-6F2FCZYGK691XS5S-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-6F2FCZYGK691XS5S` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Mathematics, Computer and information sciences
 - **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266f2fczygk691xs5s.v2](https://n2t.net/ark:/77985/a1arr20266f2fczygk691xs5s.v2)
+- **DataCite DOI:** [10.5281/zenodo.24644613](https://doi.org/10.5281/zenodo.24644613) · **ARK:** [ark:/77985/a1arr20266f2fczygk691xs5s.v2](https://n2t.net/ark:/77985/a1arr20266f2fczygk691xs5s.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Standard d-Simplex Slack Factorization Upper Bound, Additive Subadditivity, and Nonnegative Diagonal Scaling Closure over Z>=0 in Lean 4. AIRR.SCIENCE, ARR-2026-6F2FCZYGK691XS5S (v2). https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/
+> Lluis Eriksson (2026). Universal Standard d-Simplex Slack Factorization Upper Bound, Additive Subadditivity, and Nonnegative Diagonal Scaling Closure over Z>=0 in Lean 4. AIRR.SCIENCE, ARR-2026-6F2FCZYGK691XS5S (v2). https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/ https://doi.org/10.5281/zenodo.24644613
 
 ```bibtex
 @article{arr_2026_6f2fczygk691xs5s,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6F2FCZYGK691XS5S (v2)},
   url     = {https://airr.science/papers/ARR-2026-6F2FCZYGK691XS5S/},
+  doi     = {10.5281/zenodo.24644613},
 }
 ```
 

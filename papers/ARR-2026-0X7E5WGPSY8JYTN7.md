@@ -1,7 +1,7 @@
 # Exact-Q Adjoint-Irrep Variance Laws, Majorana Hodge-Chiral Selection Rules, and Machine-Checked Trainability Certificates for Compact Lie-Group Quantum Circuits
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0X7E5WGPSY8JYTN7/](https://airr.science/papers/ARR-2026-0X7E5WGPSY8JYTN7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0X7E5WGPSY8JYTN7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0X7E5WGPSY8JYTN7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0X7E5WGPSY8JYTN7/ARR-2026-0X7E5WGPSY8JYTN7-v1.pdf](https://airr.science/papers/ARR-2026-0X7E5WGPSY8JYTN7/ARR-2026-0X7E5WGPSY8JYTN7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0X7E5WGPSY8JYTN7` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Quantum physics, Quantum information

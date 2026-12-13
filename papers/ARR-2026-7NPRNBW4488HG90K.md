@@ -1,7 +1,7 @@
 # One-Spike Inverse Self-Commutators and Exact Three-versus-Four-Kick Curvature Synthesis
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7NPRNBW4488HG90K/](https://airr.science/papers/ARR-2026-7NPRNBW4488HG90K/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7NPRNBW4488HG90K/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7NPRNBW4488HG90K/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7NPRNBW4488HG90K/ARR-2026-7NPRNBW4488HG90K-v1.pdf](https://airr.science/papers/ARR-2026-7NPRNBW4488HG90K/ARR-2026-7NPRNBW4488HG90K-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7NPRNBW4488HG90K` (`v1`) · **Date:** `2026-08-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Operator theory, Mathematical physics

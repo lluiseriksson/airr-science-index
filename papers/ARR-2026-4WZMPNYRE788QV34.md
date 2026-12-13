@@ -1,7 +1,7 @@
 # Breaking the 4/5 Barrier for Punctured 4-Cubes: Exact Rational Flag-Algebra Bounds on pi_v(Q_4 \ v) and the 2-Hitting Constant gamma_4^(2)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4WZMPNYRE788QV34/](https://airr.science/papers/ARR-2026-4WZMPNYRE788QV34/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4WZMPNYRE788QV34/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4WZMPNYRE788QV34/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4WZMPNYRE788QV34/ARR-2026-4WZMPNYRE788QV34-v1.pdf](https://airr.science/papers/ARR-2026-4WZMPNYRE788QV34/ARR-2026-4WZMPNYRE788QV34-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4WZMPNYRE788QV34` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

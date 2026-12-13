@@ -1,7 +1,7 @@
 # Constructive Simultaneous Temporal Deconfinement and Spatial Confinement in (2+1)- and (3+1)-Dimensional Anisotropic SU(2) Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0T8P9VVFY69KYSKD/](https://airr.science/papers/ARR-2026-0T8P9VVFY69KYSKD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0T8P9VVFY69KYSKD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0T8P9VVFY69KYSKD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0T8P9VVFY69KYSKD/ARR-2026-0T8P9VVFY69KYSKD-v1.pdf](https://airr.science/papers/ARR-2026-0T8P9VVFY69KYSKD/ARR-2026-0T8P9VVFY69KYSKD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0T8P9VVFY69KYSKD` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

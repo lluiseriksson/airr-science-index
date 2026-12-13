@@ -1,7 +1,7 @@
 # Asymptotic Cohen-Macaulay Type Explosion, Sharp Four-Generator Bounds, and Base-d Hypercube Monomial Curves for Shifted Numerical Semigroups
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5G15HR2KWY9RP8T2/](https://airr.science/papers/ARR-2026-5G15HR2KWY9RP8T2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5G15HR2KWY9RP8T2/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5G15HR2KWY9RP8T2/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5G15HR2KWY9RP8T2/ARR-2026-5G15HR2KWY9RP8T2-v1.pdf](https://airr.science/papers/ARR-2026-5G15HR2KWY9RP8T2/ARR-2026-5G15HR2KWY9RP8T2-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5G15HR2KWY9RP8T2` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

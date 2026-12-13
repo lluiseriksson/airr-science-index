@@ -1,7 +1,7 @@
 # Treewidth-Packing Bounds, the Hereditary-Separator 1/(2-theta) Law, Universal O(n^{2/3}) Planar Scramble Bounds, and Exact Theta(n^{d/(d+1)}) Rigidity for Apex and Minor-Free Graphs
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7VSD5G2CSW93E8R4/](https://airr.science/papers/ARR-2026-7VSD5G2CSW93E8R4/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7VSD5G2CSW93E8R4/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7VSD5G2CSW93E8R4/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7VSD5G2CSW93E8R4/ARR-2026-7VSD5G2CSW93E8R4-v1.pdf](https://airr.science/papers/ARR-2026-7VSD5G2CSW93E8R4/ARR-2026-7VSD5G2CSW93E8R4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7VSD5G2CSW93E8R4` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics

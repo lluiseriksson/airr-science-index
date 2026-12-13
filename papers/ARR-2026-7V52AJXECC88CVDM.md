@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Clover-Improved Sheikholeslami-Wohlert SU(N) Lattice QCD: Non-Abelian Clover-Norm Dichotomy, Exact 2D Averaging Cancellation, and 4D Bakry-Emery Curvature
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/](https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/ARR-2026-7V52AJXECC88CVDM-v1.pdf](https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/ARR-2026-7V52AJXECC88CVDM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7V52AJXECC88CVDM` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** clover-improved lattice QCD, Sheikholeslami-Wohlert action, O(a) improvement, non-Abelian clover dichotomy, four-plaquette averaging, Hilbert-Schmidt orthogonality, Bakry-Emery curvature, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.13/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267v52ajxecc88cvdm.v1](https://n2t.net/ark:/77985/a1arr20267v52ajxecc88cvdm.v1)
+- **DataCite DOI:** [10.5281/zenodo.24665763](https://doi.org/10.5281/zenodo.24665763) · **ARK:** [ark:/77985/a1arr20267v52ajxecc88cvdm.v1](https://n2t.net/ark:/77985/a1arr20267v52ajxecc88cvdm.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Clover-Improved Sheikholeslami-Wohlert SU(N) Lattice QCD: Non-Abelian Clover-Norm Dichotomy, Exact 2D Averaging Cancellation, and 4D Bakry-Emery Curvature. AIRR.SCIENCE, ARR-2026-7V52AJXECC88CVDM (v1). https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Clover-Improved Sheikholeslami-Wohlert SU(N) Lattice QCD: Non-Abelian Clover-Norm Dichotomy, Exact 2D Averaging Cancellation, and 4D Bakry-Emery Curvature. AIRR.SCIENCE, ARR-2026-7V52AJXECC88CVDM (v1). https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/ https://doi.org/10.5281/zenodo.24665763
 
 ```bibtex
 @article{arr_2026_7v52ajxecc88cvdm,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7V52AJXECC88CVDM (v1)},
   url     = {https://airr.science/papers/ARR-2026-7V52AJXECC88CVDM/},
+  doi     = {10.5281/zenodo.24665763},
 }
 ```
 

@@ -1,17 +1,17 @@
 # Universal optimal tests of unknown unitary dynamics: determinant exponents and tensor stability
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/](https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/ARR-2026-2GTKNVK5QM9H8BFR-v1.pdf](https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/ARR-2026-2GTKNVK5QM9H8BFR-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2GTKNVK5QM9H8BFR` (`v1`) · **Date:** `2026-10-16` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Mathematical physics, Representation theory
 - **Keywords:** quantum channel testing, universal optimal test, Schur-Weyl duality, determinant error exponent, noncommutative rank, tensor stability
 - **AIRR-RATING-1.4 Screening:** 5.12/10 (5★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262gtknvk5qm9h8bfr.v1](https://n2t.net/ark:/77985/a1arr20262gtknvk5qm9h8bfr.v1)
+- **DataCite DOI:** [10.5281/zenodo.24655236](https://doi.org/10.5281/zenodo.24655236) · **ARK:** [ark:/77985/a1arr20262gtknvk5qm9h8bfr.v1](https://n2t.net/ark:/77985/a1arr20262gtknvk5qm9h8bfr.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal optimal tests of unknown unitary dynamics: determinant exponents and tensor stability. AIRR.SCIENCE, ARR-2026-2GTKNVK5QM9H8BFR (v1). https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/
+> Lluis Eriksson (2026). Universal optimal tests of unknown unitary dynamics: determinant exponents and tensor stability. AIRR.SCIENCE, ARR-2026-2GTKNVK5QM9H8BFR (v1). https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/ https://doi.org/10.5281/zenodo.24655236
 
 ```bibtex
 @article{arr_2026_2gtknvk5qm9h8bfr,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-2GTKNVK5QM9H8BFR (v1)},
   url     = {https://airr.science/papers/ARR-2026-2GTKNVK5QM9H8BFR/},
+  doi     = {10.5281/zenodo.24655236},
 }
 ```
 

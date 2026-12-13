@@ -1,7 +1,7 @@
 # Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for Four-Dimensional O(a^4)-Improved D_4 Lattice Yang-Mills Theory via Exact Universal All-SU(N) V_24 Vertex-Star Haar Cancellation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3TP4GZGBV39VB96E/](https://airr.science/papers/ARR-2026-3TP4GZGBV39VB96E/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3TP4GZGBV39VB96E/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3TP4GZGBV39VB96E/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3TP4GZGBV39VB96E/ARR-2026-3TP4GZGBV39VB96E-v1.pdf](https://airr.science/papers/ARR-2026-3TP4GZGBV39VB96E/ARR-2026-3TP4GZGBV39VB96E-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3TP4GZGBV39VB96E` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

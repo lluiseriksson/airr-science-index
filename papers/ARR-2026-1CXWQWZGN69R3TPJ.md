@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for SU(N) Lattice Yang-Mills Theory in the Kogut-Susskind Hamiltonian Formulation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/](https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/ARR-2026-1CXWQWZGN69R3TPJ-v1.pdf](https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/ARR-2026-1CXWQWZGN69R3TPJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1CXWQWZGN69R3TPJ` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Kogut-Susskind Hamiltonian, lattice Yang-Mills, Dirichlet Mathieu operator, Wilson-ansatz variational bound, Hellmann-Feynman concavity, Casimir gap, quasi-1D plaquette ladder, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261cxwqwzgn69r3tpj.v1](https://n2t.net/ark:/77985/a1arr20261cxwqwzgn69r3tpj.v1)
+- **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=4 models)
+- **DataCite DOI:** [10.5281/zenodo.24665775](https://doi.org/10.5281/zenodo.24665775) · **ARK:** [ark:/77985/a1arr20261cxwqwzgn69r3tpj.v1](https://n2t.net/ark:/77985/a1arr20261cxwqwzgn69r3tpj.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for SU(N) Lattice Yang-Mills Theory in the Kogut-Susskind Hamiltonian Formulation. AIRR.SCIENCE, ARR-2026-1CXWQWZGN69R3TPJ (v1). https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for SU(N) Lattice Yang-Mills Theory in the Kogut-Susskind Hamiltonian Formulation. AIRR.SCIENCE, ARR-2026-1CXWQWZGN69R3TPJ (v1). https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/ https://doi.org/10.5281/zenodo.24665775
 
 ```bibtex
 @article{arr_2026_1cxwqwzgn69r3tpj,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-1CXWQWZGN69R3TPJ (v1)},
   url     = {https://airr.science/papers/ARR-2026-1CXWQWZGN69R3TPJ/},
+  doi     = {10.5281/zenodo.24665775},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Complete Continuous Delay Regions, Quantized Passive Memory, and Pick Tomography for Quantum Networks
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5GGH8B5GDA89RRHX/](https://airr.science/papers/ARR-2026-5GGH8B5GDA89RRHX/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5GGH8B5GDA89RRHX/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5GGH8B5GDA89RRHX/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5GGH8B5GDA89RRHX/ARR-2026-5GGH8B5GDA89RRHX-v2.pdf](https://airr.science/papers/ARR-2026-5GGH8B5GDA89RRHX/ARR-2026-5GGH8B5GDA89RRHX-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5GGH8B5GDA89RRHX` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics

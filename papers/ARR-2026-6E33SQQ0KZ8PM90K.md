@@ -1,17 +1,17 @@
 # Iterated Buzano Numerical-Radius Hierarchies, Adjugate-Weyl Fredholm and Carleman Determinant Perturbation, and DAG-Truncated Schur Resolvent-Semigroup Geometry
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/](https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/ARR-2026-6E33SQQ0KZ8PM90K-v1.pdf](https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/ARR-2026-6E33SQQ0KZ8PM90K-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6E33SQQ0KZ8PM90K` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Functional analysis, Mathematical analysis
 - **Keywords:** numerical radius, Buzano inequality, Fredholm determinant, Carleman determinant, trace-class operators, Hilbert-Schmidt operators, Schur decomposition, non-normal matrix exponential
 - **AIRR-RATING-1.4 Screening:** 4.03/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266e33sqq0kz8pm90k.v1](https://n2t.net/ark:/77985/a1arr20266e33sqq0kz8pm90k.v1)
+- **DataCite DOI:** [10.5281/zenodo.24667079](https://doi.org/10.5281/zenodo.24667079) · **ARK:** [ark:/77985/a1arr20266e33sqq0kz8pm90k.v1](https://n2t.net/ark:/77985/a1arr20266e33sqq0kz8pm90k.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Iterated Buzano Numerical-Radius Hierarchies, Adjugate-Weyl Fredholm and Carleman Determinant Perturbation, and DAG-Truncated Schur Resolvent-Semigroup Geometry. AIRR.SCIENCE, ARR-2026-6E33SQQ0KZ8PM90K (v1). https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/
+> Lluis Eriksson (2026). Iterated Buzano Numerical-Radius Hierarchies, Adjugate-Weyl Fredholm and Carleman Determinant Perturbation, and DAG-Truncated Schur Resolvent-Semigroup Geometry. AIRR.SCIENCE, ARR-2026-6E33SQQ0KZ8PM90K (v1). https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/ https://doi.org/10.5281/zenodo.24667079
 
 ```bibtex
 @article{arr_2026_6e33sqq0kz8pm90k,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6E33SQQ0KZ8PM90K (v1)},
   url     = {https://airr.science/papers/ARR-2026-6E33SQQ0KZ8PM90K/},
+  doi     = {10.5281/zenodo.24667079},
 }
 ```
 

@@ -1,17 +1,17 @@
 # Error-space geometry and positivity orders of encoded reduction maps
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/](https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/ARR-2026-5K8R1DT82Q95JSHY-v1.pdf](https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/ARR-2026-5K8R1DT82Q95JSHY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5K8R1DT82Q95JSHY` (`v1`) · **Date:** `2026-10-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information, Matrix analysis
 - **Keywords:** perfect tensors, positive maps, AME encodings, Schmidt rank, quantum error spaces
 - **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265k8r1dt82q95jshy.v1](https://n2t.net/ark:/77985/a1arr20265k8r1dt82q95jshy.v1)
+- **DataCite DOI:** [10.5281/zenodo.24660100](https://doi.org/10.5281/zenodo.24660100) · **ARK:** [ark:/77985/a1arr20265k8r1dt82q95jshy.v1](https://n2t.net/ark:/77985/a1arr20265k8r1dt82q95jshy.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Error-space geometry and positivity orders of encoded reduction maps. AIRR.SCIENCE, ARR-2026-5K8R1DT82Q95JSHY (v1). https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/
+> Lluis Eriksson (2026). Error-space geometry and positivity orders of encoded reduction maps. AIRR.SCIENCE, ARR-2026-5K8R1DT82Q95JSHY (v1). https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/ https://doi.org/10.5281/zenodo.24660100
 
 ```bibtex
 @article{arr_2026_5k8r1dt82q95jshy,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5K8R1DT82Q95JSHY (v1)},
   url     = {https://airr.science/papers/ARR-2026-5K8R1DT82Q95JSHY/},
+  doi     = {10.5281/zenodo.24660100},
 }
 ```
 

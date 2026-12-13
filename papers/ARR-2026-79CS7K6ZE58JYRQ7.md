@@ -1,7 +1,7 @@
 # Type-Safe Monadic-Continuation Alpha-Beta Pruning: Exact CPS Equivalence, Knuth-Moore Fail-Soft Soundness, Ply-by-Ply Subgame Optimality, and Critical-Tree Complexity in Standalone Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-79CS7K6ZE58JYRQ7/](https://airr.science/papers/ARR-2026-79CS7K6ZE58JYRQ7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-79CS7K6ZE58JYRQ7/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-79CS7K6ZE58JYRQ7/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-79CS7K6ZE58JYRQ7/ARR-2026-79CS7K6ZE58JYRQ7-v2.pdf](https://airr.science/papers/ARR-2026-79CS7K6ZE58JYRQ7/ARR-2026-79CS7K6ZE58JYRQ7-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-79CS7K6ZE58JYRQ7` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Programming languages, Artificial intelligence

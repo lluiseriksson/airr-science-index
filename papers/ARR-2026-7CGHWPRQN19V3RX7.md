@@ -1,7 +1,7 @@
 # Sharp All-SU(N) Bochner-Zeeman-Toeplitz Covariant Hessian Bounds, Exact D4 vs. Z4 Curvature Suppression, and Conditional All-Scale Geometric Tower Envelopes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/](https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/ARR-2026-7CGHWPRQN19V3RX7-v1.pdf](https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/ARR-2026-7CGHWPRQN19V3RX7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7CGHWPRQN19V3RX7` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

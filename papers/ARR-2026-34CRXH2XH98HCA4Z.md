@@ -1,7 +1,7 @@
 # Bound Entanglement Drops Quantum Ricci Curvature: Non-Decomposable Curvature Entanglement Witnesses, Re-Entrant SO(3) Phases, and Curvature Sign-Flips
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-34CRXH2XH98HCA4Z/](https://airr.science/papers/ARR-2026-34CRXH2XH98HCA4Z/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-34CRXH2XH98HCA4Z/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-34CRXH2XH98HCA4Z/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-34CRXH2XH98HCA4Z/ARR-2026-34CRXH2XH98HCA4Z-v1.pdf](https://airr.science/papers/ARR-2026-34CRXH2XH98HCA4Z/ARR-2026-34CRXH2XH98HCA4Z-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-34CRXH2XH98HCA4Z` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics

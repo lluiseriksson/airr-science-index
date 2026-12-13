@@ -1,17 +1,17 @@
 # Exact Real, Complex, and Quaternionic Ky Fan Adjacency Laws: Delsarte-Bessel Proofs of (4/3)n - 2 and ((1+sqrt(3))/2)n - 2, SIC-POVM Rigidity, and Higher-k Quantum Separation
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/](https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/ARR-2026-7BEZVJMZVH9X9RAH-v1.pdf](https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/ARR-2026-7BEZVJMZVH9X9RAH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7BEZVJMZVH9X9RAH` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Ky Fan eigenvalue sum, Delsarte linear programming, SIC-POVM, equiangular tight frames, Hermitian adjacency matrix, quaternionic Hermitian matrix, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.47/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267bezvjmzvh9x9rah.v1](https://n2t.net/ark:/77985/a1arr20267bezvjmzvh9x9rah.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731517](https://doi.org/10.5281/zenodo.24731517) · **ARK:** [ark:/77985/a1arr20267bezvjmzvh9x9rah.v1](https://n2t.net/ark:/77985/a1arr20267bezvjmzvh9x9rah.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Real, Complex, and Quaternionic Ky Fan Adjacency Laws: Delsarte-Bessel Proofs of (4/3)n - 2 and ((1+sqrt(3))/2)n - 2, SIC-POVM Rigidity, and Higher-k Quantum Separation. AIRR.SCIENCE, ARR-2026-7BEZVJMZVH9X9RAH (v1). https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/
+> Lluis Eriksson (2026). Exact Real, Complex, and Quaternionic Ky Fan Adjacency Laws: Delsarte-Bessel Proofs of (4/3)n - 2 and ((1+sqrt(3))/2)n - 2, SIC-POVM Rigidity, and Higher-k Quantum Separation. AIRR.SCIENCE, ARR-2026-7BEZVJMZVH9X9RAH (v1). https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/ https://doi.org/10.5281/zenodo.24731517
 
 ```bibtex
 @article{arr_2026_7bezvjmzvh9x9rah,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7BEZVJMZVH9X9RAH (v1)},
   url     = {https://airr.science/papers/ARR-2026-7BEZVJMZVH9X9RAH/},
+  doi     = {10.5281/zenodo.24731517},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Exact Center-Vortex Theta(N) Cosine-Integral Asymptotics, Bernoulli Vanishing of Tr(X^4) with an All-N Specific-Heat Interpolation Dichotomy (N=4 vs. N >= 5), and Universal Strong-Coupling k-String Binding for the Exterior-Power Lattice Action V_ext
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3NJF7A9GF09JMVNY/](https://airr.science/papers/ARR-2026-3NJF7A9GF09JMVNY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3NJF7A9GF09JMVNY/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-3NJF7A9GF09JMVNY/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3NJF7A9GF09JMVNY/ARR-2026-3NJF7A9GF09JMVNY-v1.pdf](https://airr.science/papers/ARR-2026-3NJF7A9GF09JMVNY/ARR-2026-3NJF7A9GF09JMVNY-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3NJF7A9GF09JMVNY` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

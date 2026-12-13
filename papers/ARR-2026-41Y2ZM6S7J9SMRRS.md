@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Lattice QCD Pseudoscalar Decay Constants, Axial Ward-Takahashi Identities, 1D Polyakov-Loop Blindness, and 4D Bakry-Emery Concentration
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/](https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/ARR-2026-41Y2ZM6S7J9SMRRS-v1.pdf](https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/ARR-2026-41Y2ZM6S7J9SMRRS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-41Y2ZM6S7J9SMRRS` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** pion decay constant, staggered PCAC Ward-Takahashi identity, Gell-Mann-Oakes-Renner sum rule, 1D Polyakov-loop blindness, sea-quark chiral screening, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.23/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202641y2zm6s7j9smrrs.v1](https://n2t.net/ark:/77985/a1arr202641y2zm6s7j9smrrs.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731222](https://doi.org/10.5281/zenodo.24731222) · **ARK:** [ark:/77985/a1arr202641y2zm6s7j9smrrs.v1](https://n2t.net/ark:/77985/a1arr202641y2zm6s7j9smrrs.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD Pseudoscalar Decay Constants, Axial Ward-Takahashi Identities, 1D Polyakov-Loop Blindness, and 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-41Y2ZM6S7J9SMRRS (v1). https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Lattice QCD Pseudoscalar Decay Constants, Axial Ward-Takahashi Identities, 1D Polyakov-Loop Blindness, and 4D Bakry-Emery Concentration. AIRR.SCIENCE, ARR-2026-41Y2ZM6S7J9SMRRS (v1). https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/ https://doi.org/10.5281/zenodo.24731222
 
 ```bibtex
 @article{arr_2026_41y2zm6s7j9smrrs,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-41Y2ZM6S7J9SMRRS (v1)},
   url     = {https://airr.science/papers/ARR-2026-41Y2ZM6S7J9SMRRS/},
+  doi     = {10.5281/zenodo.24731222},
 }
 ```
 

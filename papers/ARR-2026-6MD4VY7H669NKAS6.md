@@ -1,7 +1,7 @@
 # Zero-Box Constructive Infinite-Volume Mass Gap and Gibbs Uniqueness Beyond the Douglas-Kazakov Coupling gamma_DK = 1/pi^2 Simultaneously for SU(2) through SU(10) on Four-Dimensional D4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/](https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/ARR-2026-6MD4VY7H669NKAS6-v1.pdf](https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/ARR-2026-6MD4VY7H669NKAS6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6MD4VY7H669NKAS6` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

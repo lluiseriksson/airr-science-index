@@ -1,7 +1,7 @@
 # Sharp T-Count Lower Bounds and Symplectic-Gram Decompositions for Unary-Tracked Unitary Synthesis and Wide Fredkin Gates
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-26N7SQDMWP9A2T6C/](https://airr.science/papers/ARR-2026-26N7SQDMWP9A2T6C/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-26N7SQDMWP9A2T6C/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-26N7SQDMWP9A2T6C/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-26N7SQDMWP9A2T6C/ARR-2026-26N7SQDMWP9A2T6C-v1.pdf](https://airr.science/papers/ARR-2026-26N7SQDMWP9A2T6C/ARR-2026-26N7SQDMWP9A2T6C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-26N7SQDMWP9A2T6C` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum physics, Computer and information sciences, Mathematics

@@ -1,7 +1,7 @@
 # Classical limits and learning gaps for compound bosonic fading channels
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2WNM69XY548JHVMC/](https://airr.science/papers/ARR-2026-2WNM69XY548JHVMC/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2WNM69XY548JHVMC/versions/v3/paper.pdf](https://airr.science/papers/ARR-2026-2WNM69XY548JHVMC/versions/v3/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2WNM69XY548JHVMC/ARR-2026-2WNM69XY548JHVMC-v3.pdf](https://airr.science/papers/ARR-2026-2WNM69XY548JHVMC/ARR-2026-2WNM69XY548JHVMC-v3.pdf)
 - **AIRR Identifier:** `ARR-2026-2WNM69XY548JHVMC` (`v3`) · **Date:** `2026-10-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum information

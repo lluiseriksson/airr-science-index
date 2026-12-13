@@ -1,7 +1,7 @@
 # Certified Full-Q_4 Flag-Algebra Bounds and Parity Constructions for Generalized Turan Densities in the Hypercube: delta(Q_n, C_6, C_4), delta(Q_n, C_4, Q_3), and delta(Q_n, C_6, Q_3)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0R6CSZ2QV88WT8SV/](https://airr.science/papers/ARR-2026-0R6CSZ2QV88WT8SV/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0R6CSZ2QV88WT8SV/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0R6CSZ2QV88WT8SV/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0R6CSZ2QV88WT8SV/ARR-2026-0R6CSZ2QV88WT8SV-v1.pdf](https://airr.science/papers/ARR-2026-0R6CSZ2QV88WT8SV/ARR-2026-0R6CSZ2QV88WT8SV-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0R6CSZ2QV88WT8SV` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory, Mathematics

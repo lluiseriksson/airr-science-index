@@ -1,7 +1,7 @@
 # Universal Integral Hodge 1-Laplacian Smith Normal Forms: Combined Boundary-Coboundary Factorization, Cone Block-Decoupling, Suspension Quadratic Factorization, and Exact Fibonacci-Lucas Wheel and O_{Q(sqrt(3))} Bipyramid Laws
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1VRRAEAPB395RVFB/](https://airr.science/papers/ARR-2026-1VRRAEAPB395RVFB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1VRRAEAPB395RVFB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1VRRAEAPB395RVFB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1VRRAEAPB395RVFB/ARR-2026-1VRRAEAPB395RVFB-v1.pdf](https://airr.science/papers/ARR-2026-1VRRAEAPB395RVFB/ARR-2026-1VRRAEAPB395RVFB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1VRRAEAPB395RVFB` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

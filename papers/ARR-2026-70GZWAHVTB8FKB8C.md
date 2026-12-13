@@ -1,7 +1,7 @@
 # Exact Analytic, Geometric, Partition, and Slice Rank Separations over Finite Fields
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-70GZWAHVTB8FKB8C/](https://airr.science/papers/ARR-2026-70GZWAHVTB8FKB8C/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-70GZWAHVTB8FKB8C/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-70GZWAHVTB8FKB8C/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-70GZWAHVTB8FKB8C/ARR-2026-70GZWAHVTB8FKB8C-v1.pdf](https://airr.science/papers/ARR-2026-70GZWAHVTB8FKB8C/ARR-2026-70GZWAHVTB8FKB8C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-70GZWAHVTB8FKB8C` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

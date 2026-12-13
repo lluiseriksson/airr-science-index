@@ -1,7 +1,7 @@
 # Projective Invariance, Cayley-Bacharach Moduli, and Two-Sided SOS Rigidity for Entropic Ricci Curvature of Schur Multiplier Semigroups
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0DH9B5MBAB8R5AY7/](https://airr.science/papers/ARR-2026-0DH9B5MBAB8R5AY7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0DH9B5MBAB8R5AY7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0DH9B5MBAB8R5AY7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0DH9B5MBAB8R5AY7/ARR-2026-0DH9B5MBAB8R5AY7-v1.pdf](https://airr.science/papers/ARR-2026-0DH9B5MBAB8R5AY7/ARR-2026-0DH9B5MBAB8R5AY7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0DH9B5MBAB8R5AY7` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics

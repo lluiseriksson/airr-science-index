@@ -1,7 +1,7 @@
 # Exact Integral Smith Normal Forms of Unitary Cayley Graphs Cay(Z_n, Z_n^x): Prime-Power Reduction, Crown Torsion, and Characteristic-3 Distance Collapse
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-38RQVSZAGR96JTY4/](https://airr.science/papers/ARR-2026-38RQVSZAGR96JTY4/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-38RQVSZAGR96JTY4/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-38RQVSZAGR96JTY4/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-38RQVSZAGR96JTY4/ARR-2026-38RQVSZAGR96JTY4-v1.pdf](https://airr.science/papers/ARR-2026-38RQVSZAGR96JTY4/ARR-2026-38RQVSZAGR96JTY4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-38RQVSZAGR96JTY4` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

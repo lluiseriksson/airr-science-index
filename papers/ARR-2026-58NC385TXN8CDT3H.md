@@ -1,7 +1,7 @@
 # Finite Free Otto-Villani Theory: Exact Transport-Entropy, Log-Sobolev, HWI, and Vieta-Sturm-Liouville Spectral Curvature Inequalities Across Classical Weyl Chambers
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-58NC385TXN8CDT3H/](https://airr.science/papers/ARR-2026-58NC385TXN8CDT3H/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58NC385TXN8CDT3H/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-58NC385TXN8CDT3H/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-58NC385TXN8CDT3H/ARR-2026-58NC385TXN8CDT3H-v1.pdf](https://airr.science/papers/ARR-2026-58NC385TXN8CDT3H/ARR-2026-58NC385TXN8CDT3H-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-58NC385TXN8CDT3H` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Probability Theory, Functional Analysis, Mathematical Physics

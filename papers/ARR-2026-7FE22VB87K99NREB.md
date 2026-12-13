@@ -1,17 +1,17 @@
 # Exterior-Power Center-Eradicating Lattice Gauge Actions, All-N Schwinger-Dyson Character Gaps, and Non-Abelian Covariant Frustration Floors on D_4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/](https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/ARR-2026-7FE22VB87K99NREB-v1.pdf](https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/ARR-2026-7FE22VB87K99NREB-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7FE22VB87K99NREB` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, exterior-power action, Schwinger-Dyson character gap, D4 lattice frustration, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.20/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267fe22vb87k99nreb.v1](https://n2t.net/ark:/77985/a1arr20267fe22vb87k99nreb.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731297](https://doi.org/10.5281/zenodo.24731297) · **ARK:** [ark:/77985/a1arr20267fe22vb87k99nreb.v1](https://n2t.net/ark:/77985/a1arr20267fe22vb87k99nreb.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exterior-Power Center-Eradicating Lattice Gauge Actions, All-N Schwinger-Dyson Character Gaps, and Non-Abelian Covariant Frustration Floors on D_4. AIRR.SCIENCE, ARR-2026-7FE22VB87K99NREB (v1). https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/
+> Lluis Eriksson (2026). Exterior-Power Center-Eradicating Lattice Gauge Actions, All-N Schwinger-Dyson Character Gaps, and Non-Abelian Covariant Frustration Floors on D_4. AIRR.SCIENCE, ARR-2026-7FE22VB87K99NREB (v1). https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/ https://doi.org/10.5281/zenodo.24731297
 
 ```bibtex
 @article{arr_2026_7fe22vb87k99nreb,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-7FE22VB87K99NREB (v1)},
   url     = {https://airr.science/papers/ARR-2026-7FE22VB87K99NREB/},
+  doi     = {10.5281/zenodo.24731297},
 }
 ```
 

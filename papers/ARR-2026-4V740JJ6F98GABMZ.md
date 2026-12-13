@@ -1,7 +1,7 @@
 # Multipartite Spectral Log-Sobolev Upper and Strict Lower Bounds for the All-Transvection Walk on SL_n(F_q) and q-Euler / Erdős–Borwein Asymptotic Expansions
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4V740JJ6F98GABMZ/](https://airr.science/papers/ARR-2026-4V740JJ6F98GABMZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4V740JJ6F98GABMZ/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4V740JJ6F98GABMZ/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4V740JJ6F98GABMZ/ARR-2026-4V740JJ6F98GABMZ-v2.pdf](https://airr.science/papers/ARR-2026-4V740JJ6F98GABMZ/ARR-2026-4V740JJ6F98GABMZ-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4V740JJ6F98GABMZ` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability and Stochastic Processes

@@ -1,7 +1,7 @@
 # Congruence Rigidity and the Fusion Bound: Exact Orbit Suprema, Attainment Classification, and Mixed-Regime Gaps for Positive Transfer Kernels
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7S1XA3PZEB9QM8FQ/](https://airr.science/papers/ARR-2026-7S1XA3PZEB9QM8FQ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7S1XA3PZEB9QM8FQ/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-7S1XA3PZEB9QM8FQ/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7S1XA3PZEB9QM8FQ/ARR-2026-7S1XA3PZEB9QM8FQ-v2.pdf](https://airr.science/papers/ARR-2026-7S1XA3PZEB9QM8FQ/ARR-2026-7S1XA3PZEB9QM8FQ-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-7S1XA3PZEB9QM8FQ` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics

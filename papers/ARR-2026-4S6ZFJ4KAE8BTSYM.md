@@ -1,7 +1,7 @@
 # Universal Metric Frobenius Ceiling, Breakdown of the Kumar-Patra Normalized Distance Laplacian Gap Bound, and Bloch-Sphere Equiangular Dichotomy Across R, C, and H
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4S6ZFJ4KAE8BTSYM/](https://airr.science/papers/ARR-2026-4S6ZFJ4KAE8BTSYM/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4S6ZFJ4KAE8BTSYM/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4S6ZFJ4KAE8BTSYM/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4S6ZFJ4KAE8BTSYM/ARR-2026-4S6ZFJ4KAE8BTSYM-v1.pdf](https://airr.science/papers/ARR-2026-4S6ZFJ4KAE8BTSYM/ARR-2026-4S6ZFJ4KAE8BTSYM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4S6ZFJ4KAE8BTSYM` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

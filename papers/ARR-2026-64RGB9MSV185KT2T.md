@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Static Quark-Antiquark Free Energy, Color-Singlet vs. Adjoint Channel Decomposition, and Polyakov-Correlator Concentration in SU(N) Lattice Gauge Theory and QCD
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/](https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/ARR-2026-64RGB9MSV185KT2T-v1.pdf](https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/ARR-2026-64RGB9MSV185KT2T-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-64RGB9MSV185KT2T` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** static quark-antiquark free energy, Polyakov loop correlator, color-singlet and adjoint channels, transfer matrix positivity, 2D SU(2) Yang-Mills, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.90/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202664rgb9msv185kt2t.v1](https://n2t.net/ark:/77985/a1arr202664rgb9msv185kt2t.v1)
+- **DataCite DOI:** [10.5281/zenodo.24670955](https://doi.org/10.5281/zenodo.24670955) · **ARK:** [ark:/77985/a1arr202664rgb9msv185kt2t.v1](https://n2t.net/ark:/77985/a1arr202664rgb9msv185kt2t.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Static Quark-Antiquark Free Energy, Color-Singlet vs. Adjoint Channel Decomposition, and Polyakov-Correlator Concentration in SU(N) Lattice Gauge Theory and QCD. AIRR.SCIENCE, ARR-2026-64RGB9MSV185KT2T (v1). https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Static Quark-Antiquark Free Energy, Color-Singlet vs. Adjoint Channel Decomposition, and Polyakov-Correlator Concentration in SU(N) Lattice Gauge Theory and QCD. AIRR.SCIENCE, ARR-2026-64RGB9MSV185KT2T (v1). https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/ https://doi.org/10.5281/zenodo.24670955
 
 ```bibtex
 @article{arr_2026_64rgb9msv185kt2t,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-64RGB9MSV185KT2T (v1)},
   url     = {https://airr.science/papers/ARR-2026-64RGB9MSV185KT2T/},
+  doi     = {10.5281/zenodo.24670955},
 }
 ```
 

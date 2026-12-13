@@ -1,7 +1,7 @@
 # Ratio Monotonicity for a Killed von Mises Bridge: Exact Bridge Structure, Sharp TP2 Threshold, Certified Negative Couplings, Single-Bessel Reduction, and a Two-Scale Closure Map
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/](https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/ARR-2026-1FPFA1TSMY9M3T9S-v2.pdf](https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/ARR-2026-1FPFA1TSMY9M3T9S-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-1FPFA1TSMY9M3T9S` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics

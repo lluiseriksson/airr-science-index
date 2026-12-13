@@ -1,17 +1,17 @@
 # Universal Arbitrary-Player Cauchy-Schwarz Path-Length Bridges, Self-Play Energy Margins, 2x2 Adjugate Perron Fixed Points, and Exact Mercator Sensitivity Bounds in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/](https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/ARR-2026-5G4EGTRH2N9FGTXD-v2.pdf](https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/ARR-2026-5G4EGTRH2N9FGTXD-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-5G4EGTRH2N9FGTXD` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Mathematics
 - **AIRR-RATING-1.4 Screening:** 4.00/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265g4egtrh2n9fgtxd.v2](https://n2t.net/ark:/77985/a1arr20265g4egtrh2n9fgtxd.v2)
+- **DataCite DOI:** [10.5281/zenodo.24646550](https://doi.org/10.5281/zenodo.24646550) · **ARK:** [ark:/77985/a1arr20265g4egtrh2n9fgtxd.v2](https://n2t.net/ark:/77985/a1arr20265g4egtrh2n9fgtxd.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Arbitrary-Player Cauchy-Schwarz Path-Length Bridges, Self-Play Energy Margins, 2x2 Adjugate Perron Fixed Points, and Exact Mercator Sensitivity Bounds in Lean 4. AIRR.SCIENCE, ARR-2026-5G4EGTRH2N9FGTXD (v2). https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/
+> Lluis Eriksson (2026). Universal Arbitrary-Player Cauchy-Schwarz Path-Length Bridges, Self-Play Energy Margins, 2x2 Adjugate Perron Fixed Points, and Exact Mercator Sensitivity Bounds in Lean 4. AIRR.SCIENCE, ARR-2026-5G4EGTRH2N9FGTXD (v2). https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/ https://doi.org/10.5281/zenodo.24646550
 
 ```bibtex
 @article{arr_2026_5g4egtrh2n9fgtxd,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5G4EGTRH2N9FGTXD (v2)},
   url     = {https://airr.science/papers/ARR-2026-5G4EGTRH2N9FGTXD/},
+  doi     = {10.5281/zenodo.24646550},
 }
 ```
 

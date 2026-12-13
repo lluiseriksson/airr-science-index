@@ -1,17 +1,17 @@
 # An exact two-mean law for singleton-avoidance probabilities
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/](https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/ARR-2026-737GSKN7CK9V1RVH-v1.pdf](https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/ARR-2026-737GSKN7CK9V1RVH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-737GSKN7CK9V1RVH` (`v1`) · **Date:** `2026-10-24` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability theory, Combinatorics, Optimization and moment problems
 - **Keywords:** real-stable polynomials, strongly Rayleigh measures, determinantal measures, singleton probabilities
 - **AIRR-RATING-1.4 Screening:** 4.17/10 (4★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026737gskn7ck9v1rvh.v1](https://n2t.net/ark:/77985/a1arr2026737gskn7ck9v1rvh.v1)
+- **DataCite DOI:** [10.5281/zenodo.24660079](https://doi.org/10.5281/zenodo.24660079) · **ARK:** [ark:/77985/a1arr2026737gskn7ck9v1rvh.v1](https://n2t.net/ark:/77985/a1arr2026737gskn7ck9v1rvh.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). An exact two-mean law for singleton-avoidance probabilities. AIRR.SCIENCE, ARR-2026-737GSKN7CK9V1RVH (v1). https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/
+> Lluis Eriksson (2026). An exact two-mean law for singleton-avoidance probabilities. AIRR.SCIENCE, ARR-2026-737GSKN7CK9V1RVH (v1). https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/ https://doi.org/10.5281/zenodo.24660079
 
 ```bibtex
 @article{arr_2026_737gskn7ck9v1rvh,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-737GSKN7CK9V1RVH (v1)},
   url     = {https://airr.science/papers/ARR-2026-737GSKN7CK9V1RVH/},
+  doi     = {10.5281/zenodo.24660079},
 }
 ```
 

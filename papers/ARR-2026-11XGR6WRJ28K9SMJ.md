@@ -1,7 +1,7 @@
 # Repulsion-Laplacian Variance Decomposition, Sharp Signed/Unsigned Sub-Gaussian Concentration, Canonical-Correlation Conditioning, and Trace-Finsler Stability of Determinantal Point Processes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-11XGR6WRJ28K9SMJ/](https://airr.science/papers/ARR-2026-11XGR6WRJ28K9SMJ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-11XGR6WRJ28K9SMJ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-11XGR6WRJ28K9SMJ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-11XGR6WRJ28K9SMJ/ARR-2026-11XGR6WRJ28K9SMJ-v1.pdf](https://airr.science/papers/ARR-2026-11XGR6WRJ28K9SMJ/ARR-2026-11XGR6WRJ28K9SMJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-11XGR6WRJ28K9SMJ` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

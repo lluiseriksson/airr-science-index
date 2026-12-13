@@ -1,7 +1,7 @@
 # Exact Affine Subspace Statistics lambda*_q(d, 1) = c_q(d, 0) over Large Finite Fields F_q^n, Local Subspace Stability, and Optimal Theta(q^{-2}) Breaking of the 1 - 1/q Coprime Barrier
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-12NAJK3WHW9HJVBS/](https://airr.science/papers/ARR-2026-12NAJK3WHW9HJVBS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-12NAJK3WHW9HJVBS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-12NAJK3WHW9HJVBS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-12NAJK3WHW9HJVBS/ARR-2026-12NAJK3WHW9HJVBS-v1.pdf](https://airr.science/papers/ARR-2026-12NAJK3WHW9HJVBS/ARR-2026-12NAJK3WHW9HJVBS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-12NAJK3WHW9HJVBS` (`v1`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics

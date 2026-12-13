@@ -1,7 +1,7 @@
 # Centered Falling-Factorial Bounds, the Quadratic Overshoot Barrier, Constructive Pell-Lucas Classification, Residue Monotonicity, and Pellian Uniqueness for Repeated Entries in Pascal's Triangle
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4FT4TT8KA780M9CP/](https://airr.science/papers/ARR-2026-4FT4TT8KA780M9CP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4FT4TT8KA780M9CP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4FT4TT8KA780M9CP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4FT4TT8KA780M9CP/ARR-2026-4FT4TT8KA780M9CP-v1.pdf](https://airr.science/papers/ARR-2026-4FT4TT8KA780M9CP/ARR-2026-4FT4TT8KA780M9CP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4FT4TT8KA780M9CP` (`v1`) · **Date:** `2026-11-27` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number theory, Combinatorics, Formalized mathematics

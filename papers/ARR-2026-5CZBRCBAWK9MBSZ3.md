@@ -1,7 +1,7 @@
 # Exact All-SU(N) W(F4) Osterwalder-Schrader Reflection-Positivity Dichotomy, Self-Adjoint Slab Transfer Matrix, and Certified Non-Perturbative k-String Binding, Casimir-Scaling, and Sine-Law Envelopes on Four-Dimensional D4 vs. Z4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/](https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/ARR-2026-5CZBRCBAWK9MBSZ3-v1.pdf](https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/ARR-2026-5CZBRCBAWK9MBSZ3-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5CZBRCBAWK9MBSZ3` (`v1`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

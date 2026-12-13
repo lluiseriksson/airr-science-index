@@ -1,7 +1,7 @@
 # Product Marginals and Density-Moment Thresholds for Ising Transfer Kernels
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7KV9Y9ASX48H7A7N/](https://airr.science/papers/ARR-2026-7KV9Y9ASX48H7A7N/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7KV9Y9ASX48H7A7N/versions/v9/paper.pdf](https://airr.science/papers/ARR-2026-7KV9Y9ASX48H7A7N/versions/v9/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7KV9Y9ASX48H7A7N/ARR-2026-7KV9Y9ASX48H7A7N-v9.pdf](https://airr.science/papers/ARR-2026-7KV9Y9ASX48H7A7N/ARR-2026-7KV9Y9ASX48H7A7N-v9.pdf)
 - **AIRR Identifier:** `ARR-2026-7KV9Y9ASX48H7A7N` (`v9`) · **Date:** `2026-11-14` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Matrix analysis, Probability theory, Information theory

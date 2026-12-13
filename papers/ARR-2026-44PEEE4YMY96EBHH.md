@@ -1,7 +1,7 @@
 # Bhattacharyya-Volatility Laplacian Decompositions, Harmonic-Risk Duality, Universal Factor-of-2 Le Cam Sandwiches, and Exact Chernoff Tensorization Exponents for chi^2 Strong Data-Processing Inequalities
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-44PEEE4YMY96EBHH/](https://airr.science/papers/ARR-2026-44PEEE4YMY96EBHH/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-44PEEE4YMY96EBHH/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-44PEEE4YMY96EBHH/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-44PEEE4YMY96EBHH/ARR-2026-44PEEE4YMY96EBHH-v1.pdf](https://airr.science/papers/ARR-2026-44PEEE4YMY96EBHH/ARR-2026-44PEEE4YMY96EBHH-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-44PEEE4YMY96EBHH` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Information Theory

@@ -1,17 +1,17 @@
 # Exact Distributional Envelopes, Continuum Quadratic Moment Duality, Scarf Curvature Bounds, and a 37-Site U.S. Census of Wind-Turbine Ranking Reversals
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/](https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/ARR-2026-76FTWW50T38K2RSY-v2.pdf](https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/ARR-2026-76FTWW50T38K2RSY-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-76FTWW50T38K2RSY` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Wind power, Exact computational mathematics
 - **Keywords:** wind resource, power curves, discretization, turbine selection, quadratic moment duality, Scarf bound, Richter-Rogosinski envelope, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 4.97/10 (5★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202676ftww50t38k2rsy.v2](https://n2t.net/ark:/77985/a1arr202676ftww50t38k2rsy.v2)
+- **DataCite DOI:** [10.5281/zenodo.24658543](https://doi.org/10.5281/zenodo.24658543) · **ARK:** [ark:/77985/a1arr202676ftww50t38k2rsy.v2](https://n2t.net/ark:/77985/a1arr202676ftww50t38k2rsy.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Distributional Envelopes, Continuum Quadratic Moment Duality, Scarf Curvature Bounds, and a 37-Site U.S. Census of Wind-Turbine Ranking Reversals. AIRR.SCIENCE, ARR-2026-76FTWW50T38K2RSY (v2). https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/
+> Lluis Eriksson (2026). Exact Distributional Envelopes, Continuum Quadratic Moment Duality, Scarf Curvature Bounds, and a 37-Site U.S. Census of Wind-Turbine Ranking Reversals. AIRR.SCIENCE, ARR-2026-76FTWW50T38K2RSY (v2). https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/ https://doi.org/10.5281/zenodo.24658543
 
 ```bibtex
 @article{arr_2026_76ftww50t38k2rsy,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-76FTWW50T38K2RSY (v2)},
   url     = {https://airr.science/papers/ARR-2026-76FTWW50T38K2RSY/},
+  doi     = {10.5281/zenodo.24658543},
 }
 ```
 

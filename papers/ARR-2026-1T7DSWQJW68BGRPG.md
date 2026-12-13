@@ -1,7 +1,7 @@
 # Universal Incidence-Schur Duality for Line-Graph and k-Subdivision Smith Normal Forms: Exact Prime-Local Critical Group Isomorphisms, Complete Line-Graph Signless Laplacian Laws for K_n and K_{d,d}, and Exact k-Subdivision Invariant-Factor Lifting
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1T7DSWQJW68BGRPG/](https://airr.science/papers/ARR-2026-1T7DSWQJW68BGRPG/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1T7DSWQJW68BGRPG/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1T7DSWQJW68BGRPG/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1T7DSWQJW68BGRPG/ARR-2026-1T7DSWQJW68BGRPG-v1.pdf](https://airr.science/papers/ARR-2026-1T7DSWQJW68BGRPG/ARR-2026-1T7DSWQJW68BGRPG-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1T7DSWQJW68BGRPG` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

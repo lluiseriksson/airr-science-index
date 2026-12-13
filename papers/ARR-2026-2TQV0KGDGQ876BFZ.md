@@ -1,7 +1,7 @@
 # Factorized Cartan-Inverse Infinite-Irrep Tails for SU(N) Heat Kernels, Exact S^3 Bessel-Ratio Glauber-Stein Conditioning with Watson-Product Monotonicity, and the Q_4 Krawtchouk Isomorphism of the Four-Dimensional D_4 Star Block
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/](https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/ARR-2026-2TQV0KGDGQ876BFZ-v1.pdf](https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/ARR-2026-2TQV0KGDGQ876BFZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-2TQV0KGDGQ876BFZ` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

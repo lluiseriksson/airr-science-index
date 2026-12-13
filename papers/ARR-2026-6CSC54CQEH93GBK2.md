@@ -1,17 +1,17 @@
 # Trace-Inverse Lyapunov Invariants, Coupled Riccati Enclosures, Schur-Spectral Stein Lower Bounds, and Optimal Liouville-Wazewski Floquet Envelopes
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/](https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/ARR-2026-6CSC54CQEH93GBK2-v1.pdf](https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/ARR-2026-6CSC54CQEH93GBK2-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6CSC54CQEH93GBK2` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Dynamical systems, Differential equations
 - **Keywords:** Lyapunov equation, algebraic Riccati equation, Stein equation, Hurwitz stability, Floquet exponents, Hill oscillator, Mathieu stability, Wazewski inequality
 - **AIRR-RATING-1.4 Screening:** 3.13/10 (3★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266csc54cqeh93gbk2.v1](https://n2t.net/ark:/77985/a1arr20266csc54cqeh93gbk2.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731644](https://doi.org/10.5281/zenodo.24731644) · **ARK:** [ark:/77985/a1arr20266csc54cqeh93gbk2.v1](https://n2t.net/ark:/77985/a1arr20266csc54cqeh93gbk2.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Trace-Inverse Lyapunov Invariants, Coupled Riccati Enclosures, Schur-Spectral Stein Lower Bounds, and Optimal Liouville-Wazewski Floquet Envelopes. AIRR.SCIENCE, ARR-2026-6CSC54CQEH93GBK2 (v1). https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/
+> Lluis Eriksson (2026). Trace-Inverse Lyapunov Invariants, Coupled Riccati Enclosures, Schur-Spectral Stein Lower Bounds, and Optimal Liouville-Wazewski Floquet Envelopes. AIRR.SCIENCE, ARR-2026-6CSC54CQEH93GBK2 (v1). https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/ https://doi.org/10.5281/zenodo.24731644
 
 ```bibtex
 @article{arr_2026_6csc54cqeh93gbk2,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-6CSC54CQEH93GBK2 (v1)},
   url     = {https://airr.science/papers/ARR-2026-6CSC54CQEH93GBK2/},
+  doi     = {10.5281/zenodo.24731644},
 }
 ```
 

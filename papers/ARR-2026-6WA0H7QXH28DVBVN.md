@@ -1,7 +1,7 @@
 # Exact Chebyshev-Pell Pseudodeterminant, Universal Column-Sum Smith Normal Form Reduction, and Gauss-Lemma Positive Inertia of Odd-Stride Even-Ring Twisted Tori T(2p+1, 2r)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6WA0H7QXH28DVBVN/](https://airr.science/papers/ARR-2026-6WA0H7QXH28DVBVN/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WA0H7QXH28DVBVN/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6WA0H7QXH28DVBVN/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6WA0H7QXH28DVBVN/ARR-2026-6WA0H7QXH28DVBVN-v1.pdf](https://airr.science/papers/ARR-2026-6WA0H7QXH28DVBVN/ARR-2026-6WA0H7QXH28DVBVN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6WA0H7QXH28DVBVN` (`v1`) · **Date:** `2026-12-02` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

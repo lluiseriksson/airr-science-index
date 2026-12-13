@@ -1,7 +1,7 @@
 # Exact-Q Finite-Setting Steering Gap Laws, Rational Polytope Certificates, and Machine-Checked Two-Copy Superactivation of PVM-Critical Two-Qubit States
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0R1SAGQT3H826T6C/](https://airr.science/papers/ARR-2026-0R1SAGQT3H826T6C/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0R1SAGQT3H826T6C/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0R1SAGQT3H826T6C/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0R1SAGQT3H826T6C/ARR-2026-0R1SAGQT3H826T6C-v1.pdf](https://airr.science/papers/ARR-2026-0R1SAGQT3H826T6C/ARR-2026-0R1SAGQT3H826T6C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0R1SAGQT3H826T6C` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Quantum physics, Quantum information

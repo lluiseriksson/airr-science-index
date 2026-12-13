@@ -1,17 +1,17 @@
 # Exact All-N One-Loop Background-Field Coupling Shift on K_4, Global L^infty Large-Field Coercivity for V_ext, and Exact 17 x 17 Axial-Gauge Propagator on the 4D Hypercube Q_4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/](https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/ARR-2026-5XSXN87DJY819BAS-v1.pdf](https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/ARR-2026-5XSXN87DJY819BAS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5XSXN87DJY819BAS` (`v1`) · **Date:** `2026-12-01` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** K_4 background field shift, exterior-power lattice action, large-field coercivity, 4D hypercube Q_4 propagator, Z_2 mean field, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.25/10 (3★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265xsxn87djy819bas.v1](https://n2t.net/ark:/77985/a1arr20265xsxn87djy819bas.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731280](https://doi.org/10.5281/zenodo.24731280) · **ARK:** [ark:/77985/a1arr20265xsxn87djy819bas.v1](https://n2t.net/ark:/77985/a1arr20265xsxn87djy819bas.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact All-N One-Loop Background-Field Coupling Shift on K_4, Global L^infty Large-Field Coercivity for V_ext, and Exact 17 x 17 Axial-Gauge Propagator on the 4D Hypercube Q_4. AIRR.SCIENCE, ARR-2026-5XSXN87DJY819BAS (v1). https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/
+> Lluis Eriksson (2026). Exact All-N One-Loop Background-Field Coupling Shift on K_4, Global L^infty Large-Field Coercivity for V_ext, and Exact 17 x 17 Axial-Gauge Propagator on the 4D Hypercube Q_4. AIRR.SCIENCE, ARR-2026-5XSXN87DJY819BAS (v1). https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/ https://doi.org/10.5281/zenodo.24731280
 
 ```bibtex
 @article{arr_2026_5xsxn87djy819bas,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-5XSXN87DJY819BAS (v1)},
   url     = {https://airr.science/papers/ARR-2026-5XSXN87DJY819BAS/},
+  doi     = {10.5281/zenodo.24731280},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Characteristic Dependence, Sharp 12-Vertex Icosahedral Rigidity, and Arbitrary-Graph Lean 4 Mechanization of the Nevo-Peeva Hall-Filtration Engine
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2JG3PCPJ9X8Y9A8P/](https://airr.science/papers/ARR-2026-2JG3PCPJ9X8Y9A8P/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2JG3PCPJ9X8Y9A8P/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-2JG3PCPJ9X8Y9A8P/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2JG3PCPJ9X8Y9A8P/ARR-2026-2JG3PCPJ9X8Y9A8P-v2.pdf](https://airr.science/papers/ARR-2026-2JG3PCPJ9X8Y9A8P/ARR-2026-2JG3PCPJ9X8Y9A8P-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-2JG3PCPJ9X8Y9A8P` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

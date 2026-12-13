@@ -1,7 +1,7 @@
 # Tetrahedral Echoes on the Fuzzy Sphere
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-32DEQJM8W59JXSQT/](https://airr.science/papers/ARR-2026-32DEQJM8W59JXSQT/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-32DEQJM8W59JXSQT/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-32DEQJM8W59JXSQT/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-32DEQJM8W59JXSQT/ARR-2026-32DEQJM8W59JXSQT-v2.pdf](https://airr.science/papers/ARR-2026-32DEQJM8W59JXSQT/ARR-2026-32DEQJM8W59JXSQT-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-32DEQJM8W59JXSQT` (`v2`) · **Date:** `2026-12-06` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics

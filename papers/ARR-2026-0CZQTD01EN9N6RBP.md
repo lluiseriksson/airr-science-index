@@ -1,7 +1,7 @@
 # Universal Integral Distance Laplacian and Distance Signless Laplacian Smith Normal Forms: Diameter-2 Complement Duality, Exact Complete Multipartite and Chebyshev Fan-Wheel Laws, and Complete Hypercube Q_d Classifications
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0CZQTD01EN9N6RBP/](https://airr.science/papers/ARR-2026-0CZQTD01EN9N6RBP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0CZQTD01EN9N6RBP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0CZQTD01EN9N6RBP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0CZQTD01EN9N6RBP/ARR-2026-0CZQTD01EN9N6RBP-v1.pdf](https://airr.science/papers/ARR-2026-0CZQTD01EN9N6RBP/ARR-2026-0CZQTD01EN9N6RBP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0CZQTD01EN9N6RBP` (`v1`) · **Date:** `2026-12-03` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

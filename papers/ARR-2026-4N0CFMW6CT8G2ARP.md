@@ -1,17 +1,17 @@
 # Universal Sp(2,Z) Covariance Determinant Invariance, Single-Mode Pythagorean Quadrature Defects, Positive-Domain PPT Floors, Arbitrary-Collar Gaussian Markov Schur Decoupling, and Strict Geometric Decay in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/](https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/ARR-2026-4N0CFMW6CT8G2ARP-v2.pdf](https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/ARR-2026-4N0CFMW6CT8G2ARP-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4N0CFMW6CT8G2ARP` (`v2`) · **Date:** `2026-12-05` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences
 - **Keywords:** Gaussian quantum information, symplectic invariants, entanglement maintenance power, entanglement sudden death, conditional mutual information, mitochondrial cristae, E-track closure, Lean 4
 - **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264n0cfmw6ct8g2arp.v2](https://n2t.net/ark:/77985/a1arr20264n0cfmw6ct8g2arp.v2)
+- **DataCite DOI:** [10.5281/zenodo.24648861](https://doi.org/10.5281/zenodo.24648861) · **ARK:** [ark:/77985/a1arr20264n0cfmw6ct8g2arp.v2](https://n2t.net/ark:/77985/a1arr20264n0cfmw6ct8g2arp.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Sp(2,Z) Covariance Determinant Invariance, Single-Mode Pythagorean Quadrature Defects, Positive-Domain PPT Floors, Arbitrary-Collar Gaussian Markov Schur Decoupling, and Strict Geometric Decay in Lean 4. AIRR.SCIENCE, ARR-2026-4N0CFMW6CT8G2ARP (v2). https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/
+> Lluis Eriksson (2026). Universal Sp(2,Z) Covariance Determinant Invariance, Single-Mode Pythagorean Quadrature Defects, Positive-Domain PPT Floors, Arbitrary-Collar Gaussian Markov Schur Decoupling, and Strict Geometric Decay in Lean 4. AIRR.SCIENCE, ARR-2026-4N0CFMW6CT8G2ARP (v2). https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/ https://doi.org/10.5281/zenodo.24648861
 
 ```bibtex
 @article{arr_2026_4n0cfmw6ct8g2arp,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4N0CFMW6CT8G2ARP (v2)},
   url     = {https://airr.science/papers/ARR-2026-4N0CFMW6CT8G2ARP/},
+  doi     = {10.5281/zenodo.24648861},
 }
 ```
 

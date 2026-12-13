@@ -1,17 +1,17 @@
 # Parity-Induced Packing Rigidity and Exact Second-Order Separation for Multi-Intersection Set-Coloring Ramsey Numbers R(2K_2; r, t+1, t)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/](https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/ARR-2026-0AYXQNJZVJ9F19NQ-v1.pdf](https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/ARR-2026-0AYXQNJZVJ9F19NQ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0AYXQNJZVJ9F19NQ` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** set-coloring Ramsey numbers, multiple intersections, packing rigidity, Schonheim bound, Steiner quadruple systems, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 4.33/10 (4★, n=4 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260ayxqnjzvj9f19nq.v1](https://n2t.net/ark:/77985/a1arr20260ayxqnjzvj9f19nq.v1)
+- **DataCite DOI:** [10.5281/zenodo.24731612](https://doi.org/10.5281/zenodo.24731612) · **ARK:** [ark:/77985/a1arr20260ayxqnjzvj9f19nq.v1](https://n2t.net/ark:/77985/a1arr20260ayxqnjzvj9f19nq.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Parity-Induced Packing Rigidity and Exact Second-Order Separation for Multi-Intersection Set-Coloring Ramsey Numbers R(2K_2; r, t+1, t). AIRR.SCIENCE, ARR-2026-0AYXQNJZVJ9F19NQ (v1). https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/
+> Lluis Eriksson (2026). Parity-Induced Packing Rigidity and Exact Second-Order Separation for Multi-Intersection Set-Coloring Ramsey Numbers R(2K_2; r, t+1, t). AIRR.SCIENCE, ARR-2026-0AYXQNJZVJ9F19NQ (v1). https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/ https://doi.org/10.5281/zenodo.24731612
 
 ```bibtex
 @article{arr_2026_0ayxqnjzvj9f19nq,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-0AYXQNJZVJ9F19NQ (v1)},
   url     = {https://airr.science/papers/ARR-2026-0AYXQNJZVJ9F19NQ/},
+  doi     = {10.5281/zenodo.24731612},
 }
 ```
 

@@ -1,7 +1,7 @@
 # Exact Four-Plaquette Tube Floor, Reflection-Positive Variational Upper Bounds, and Certified Two-Sided Enclosures for the Glueball Mass Gap, String Tension, and Mass-to-Tension Ratio m_G / sigma_fund in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/](https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/ARR-2026-7Q0QKC6WC58YMAN6-v1.pdf](https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/ARR-2026-7Q0QKC6WC58YMAN6-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7Q0QKC6WC58YMAN6` (`v1`) · **Date:** `2026-11-29` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics

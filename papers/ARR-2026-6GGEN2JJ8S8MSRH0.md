@@ -1,7 +1,7 @@
 # Exact Dipole Inner-Product Geometry, Sharp K = 16 Phase Transitions, Uniform-Sign Collapse, Odd-K Cyclotomic Dichotomies, and Global Minimax Radii for Huffman Sequences
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6GGEN2JJ8S8MSRH0/](https://airr.science/papers/ARR-2026-6GGEN2JJ8S8MSRH0/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6GGEN2JJ8S8MSRH0/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-6GGEN2JJ8S8MSRH0/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6GGEN2JJ8S8MSRH0/ARR-2026-6GGEN2JJ8S8MSRH0-v1.pdf](https://airr.science/papers/ARR-2026-6GGEN2JJ8S8MSRH0/ARR-2026-6GGEN2JJ8S8MSRH0-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6GGEN2JJ8S8MSRH0` (`v1`) · **Date:** `2026-11-28` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Information theory, Formalized mathematics

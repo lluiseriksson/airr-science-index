@@ -1,7 +1,7 @@
 # Linear-Window Collapse, Exact Phase Transitions, and Scale-Exponent Sharpening for the Formalized Generalized Riemann Hypothesis (lsernau/grh-lean)
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-1WPSHPZVX29N9SBD/](https://airr.science/papers/ARR-2026-1WPSHPZVX29N9SBD/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1WPSHPZVX29N9SBD/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-1WPSHPZVX29N9SBD/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-1WPSHPZVX29N9SBD/ARR-2026-1WPSHPZVX29N9SBD-v1.pdf](https://airr.science/papers/ARR-2026-1WPSHPZVX29N9SBD/ARR-2026-1WPSHPZVX29N9SBD-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-1WPSHPZVX29N9SBD` (`v1`) · **Date:** `2026-11-26` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences

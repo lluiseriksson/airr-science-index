@@ -1,7 +1,7 @@
 # Exact Dicke-State Moments, Certified Single-Round Amplification, and Subquadratic Reversible Routing for Asymptotic Quantum Many-Body Scars
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4P0GWBV5QV9BSBP7/](https://airr.science/papers/ARR-2026-4P0GWBV5QV9BSBP7/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4P0GWBV5QV9BSBP7/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-4P0GWBV5QV9BSBP7/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4P0GWBV5QV9BSBP7/ARR-2026-4P0GWBV5QV9BSBP7-v1.pdf](https://airr.science/papers/ARR-2026-4P0GWBV5QV9BSBP7/ARR-2026-4P0GWBV5QV9BSBP7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4P0GWBV5QV9BSBP7` (`v1`) · **Date:** `2026-11-25` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences, Mathematics, Computer and information sciences

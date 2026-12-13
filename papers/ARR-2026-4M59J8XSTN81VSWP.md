@@ -1,17 +1,17 @@
 # Universal Commutative-Ring Strassen Identity, Arbitrary-Dimension Freivalds Binary-Cube Pairing Soundness, Strict Border-Rank vs. Exact-Rank Separation, and Trilinear Matrix Verification in Lean 4
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/](https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/versions/v2/paper.pdf](https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/versions/v2/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/ARR-2026-4M59J8XSTN81VSWP-v2.pdf](https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/ARR-2026-4M59J8XSTN81VSWP-v2.pdf)
 - **AIRR Identifier:** `ARR-2026-4M59J8XSTN81VSWP` (`v2`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences
 - **Keywords:** Strassen matrix multiplication, Freivalds verification, border rank, tensor rank lower bound, trilinear trace identity, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 3.00/10 (3★, n=2 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264m59j8xstn81vswp.v2](https://n2t.net/ark:/77985/a1arr20264m59j8xstn81vswp.v2)
+- **AIRR-RATING-1.4 Screening:** 3.02/10 (3★, n=3 models)
+- **DataCite DOI:** [10.5281/zenodo.24652452](https://doi.org/10.5281/zenodo.24652452) · **ARK:** [ark:/77985/a1arr20264m59j8xstn81vswp.v2](https://n2t.net/ark:/77985/a1arr20264m59j8xstn81vswp.v2)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Universal Commutative-Ring Strassen Identity, Arbitrary-Dimension Freivalds Binary-Cube Pairing Soundness, Strict Border-Rank vs. Exact-Rank Separation, and Trilinear Matrix Verification in Lean 4. AIRR.SCIENCE, ARR-2026-4M59J8XSTN81VSWP (v2). https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/
+> Lluis Eriksson (2026). Universal Commutative-Ring Strassen Identity, Arbitrary-Dimension Freivalds Binary-Cube Pairing Soundness, Strict Border-Rank vs. Exact-Rank Separation, and Trilinear Matrix Verification in Lean 4. AIRR.SCIENCE, ARR-2026-4M59J8XSTN81VSWP (v2). https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/ https://doi.org/10.5281/zenodo.24652452
 
 ```bibtex
 @article{arr_2026_4m59j8xstn81vswp,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-4M59J8XSTN81VSWP (v2)},
   url     = {https://airr.science/papers/ARR-2026-4M59J8XSTN81VSWP/},
+  doi     = {10.5281/zenodo.24652452},
 }
 ```
 

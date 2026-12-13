@@ -1,7 +1,7 @@
 # Universal Integral Smith Normal Forms of Distance Laplacians and Distance Signless Laplacians: Twin-Module Compression, Diameter-2 Join Congruence, Multipartite/Split Laws, and Paley Conference Rigidity
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5AHVZ4F0J29WDREP/](https://airr.science/papers/ARR-2026-5AHVZ4F0J29WDREP/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5AHVZ4F0J29WDREP/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-5AHVZ4F0J29WDREP/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5AHVZ4F0J29WDREP/ARR-2026-5AHVZ4F0J29WDREP-v1.pdf](https://airr.science/papers/ARR-2026-5AHVZ4F0J29WDREP/ARR-2026-5AHVZ4F0J29WDREP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5AHVZ4F0J29WDREP` (`v1`) · **Date:** `2026-12-04` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics

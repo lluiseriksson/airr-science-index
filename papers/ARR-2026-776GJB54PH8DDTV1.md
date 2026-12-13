@@ -1,17 +1,17 @@
 # Exact Non-Perturbative Bounds for Axial U(1)_A Symmetry Breaking and Restoration in SU(N) Lattice QCD
 
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/](https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/)
-- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/versions/v1/paper.pdf](https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/versions/v1/paper.pdf)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/ARR-2026-776GJB54PH8DDTV1-v1.pdf](https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/ARR-2026-776GJB54PH8DDTV1-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-776GJB54PH8DDTV1` (`v1`) · **Date:** `2026-11-30` · **License:** `CC-BY-4.0`
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** axial U(1)_A anomaly, chiral susceptibility, pion-delta splitting, staggered fermions, Chebyshev recurrence, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
 - **AIRR-RATING-1.4 Screening:** 3.67/10 (4★, n=3 models)
-- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026776gjb54ph8ddtv1.v1](https://n2t.net/ark:/77985/a1arr2026776gjb54ph8ddtv1.v1)
+- **DataCite DOI:** [10.5281/zenodo.24670973](https://doi.org/10.5281/zenodo.24670973) · **ARK:** [ark:/77985/a1arr2026776gjb54ph8ddtv1.v1](https://n2t.net/ark:/77985/a1arr2026776gjb54ph8ddtv1.v1)
 
 ## How to Cite
 
-> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Axial U(1)_A Symmetry Breaking and Restoration in SU(N) Lattice QCD. AIRR.SCIENCE, ARR-2026-776GJB54PH8DDTV1 (v1). https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/
+> Lluis Eriksson (2026). Exact Non-Perturbative Bounds for Axial U(1)_A Symmetry Breaking and Restoration in SU(N) Lattice QCD. AIRR.SCIENCE, ARR-2026-776GJB54PH8DDTV1 (v1). https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/ https://doi.org/10.5281/zenodo.24670973
 
 ```bibtex
 @article{arr_2026_776gjb54ph8ddtv1,
@@ -21,6 +21,7 @@
   year    = {2026},
   note    = {Identifier: ARR-2026-776GJB54PH8DDTV1 (v1)},
   url     = {https://airr.science/papers/ARR-2026-776GJB54PH8DDTV1/},
+  doi     = {10.5281/zenodo.24670973},
 }
 ```
 
