@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, cyclic dilation chain, 2/9-closure rigidity, Jamison-Brouwer-Schrijver theorem, integer d-flat moment, exact extremal combinatorics, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.65/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.50/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202624qcx4ctbc8yfr2z.v1](https://n2t.net/ark:/77985/a1arr202624qcx4ctbc8yfr2z.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, quantum speed limit, Wigner-Smith time delay, canonical angles, weak majorization, Finsler metric, symmetric gauge, operator stability, passive quantum network, McMillan degree, robust spectral routing, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.17/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.88/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026127x6srkav9zsvfm.v2](https://n2t.net/ark:/77985/a1arr2026127x6srkav9zsvfm.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** heavy quark effective theory, Eichten-Hill static action, heavy-quark spin symmetry, B meson, Murnaghan-Nakayama rule, Combes-Thomas decay, Bakry-Emery curvature, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.65/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24667073](https://doi.org/10.5281/zenodo.24667073) · **ARK:** [ark:/77985/a1arr20265dy916n9x09tjank.v1](https://n2t.net/ark:/77985/a1arr20265dy916n9x09tjank.v1)
 
 ## How to Cite

@@ -30,6 +30,8 @@ Let A in H_n^+ be an n x n complex Hermitian positive semidefinite (PSD) matrix 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5X9XEA8TCV965RBT v1 [Mathematics] 13 Dec 2026
+
 Exact SU(r) Reynolds–Bargmann–Fock Theory of the
 Schatten-p Permanental Dominance Hierarchy:
 Exponential Failure of Soules’s Conjecture, Platonic

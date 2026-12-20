@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** transverse-field Ising model, Petz recovery map, conditional mutual information, finite-size scaling, Jordan-Wigner Majorana fermions, Z2 tunneling crossover, conformal field theory, Lean 4 verification, zero-float verification
-- **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.25/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260mhwpsffx696c8kw.v2](https://n2t.net/ark:/77985/a1arr20260mhwpsffx696c8kw.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** math.SP
 - **Keywords:** metric graphs, combinatorial Laplacian, spectral zeta function, Birman-Krein spectral shift, Catalan generating function, Kirchhoff index, Laurent asymptotics, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 7.18/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.25/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261efar77bxs8pk95f.v2](https://n2t.net/ark:/77985/a1arr20261efar77bxs8pk95f.v2)
 
 ## How to Cite

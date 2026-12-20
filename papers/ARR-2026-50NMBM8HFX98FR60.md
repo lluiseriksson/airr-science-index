@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Bondage number, Teschner conjecture, Vertex-critical domination, Projective spaces PG(d,q), Affine planes, Symmetric biplanes and triplanes, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.50/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.80/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202650nmbm8hfx98fr60.v2](https://n2t.net/ark:/77985/a1arr202650nmbm8hfx98fr60.v2)
 
 ## How to Cite

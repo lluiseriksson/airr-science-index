@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Smith Normal Form, line graphs, signless Laplacian, k-subdivision, critical group, incidence Schur duality, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.68/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.92/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261t7dswqjw68bgrpg.v1](https://n2t.net/ark:/77985/a1arr20261t7dswqjw68bgrpg.v1)
 
 ## How to Cite

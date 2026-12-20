@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Convex Optimization, Operator Theory
 - **Keywords:** quantum measurement incompatibility, joint measurability, incompatibility robustness, incompatibility weight, Clifford soft-thresholding, Jordan lemma, second-order phase transition, Sion minimax, mutually unbiased bases, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.33/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.99/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261bpqvspeg19qf9d4.v1](https://n2t.net/ark:/77985/a1arr20261bpqvspeg19qf9d4.v1)
 
 ## How to Cite

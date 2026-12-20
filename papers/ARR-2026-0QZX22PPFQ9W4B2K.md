@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Special Functions, Classical Analysis
 - **Keywords:** complete monotonicity, Gautschi-Kershaw inequality, Wendel inequality, polygamma functions, Turan inequality, Binet formula, Stirling approximation, Stieltjes continued fraction, Wallis ratio, complete elliptic integral, arithmetic-geometric mean, digamma function
-- **AIRR-RATING-1.4 Screening:** 5.24/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.86/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260qzx22ppfq9w4b2k.v1](https://n2t.net/ark:/77985/a1arr20260qzx22ppfq9w4b2k.v1)
 
 ## How to Cite

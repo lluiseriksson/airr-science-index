@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, modified Bessel functions, Amos bound, Turan inequality, Riccati equation, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 3.33/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.42/10 (3★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202617k7krr6nh9zvaej.v2](https://n2t.net/ark:/77985/a1arr202617k7krr6nh9zvaej.v2)
 
 ## How to Cite

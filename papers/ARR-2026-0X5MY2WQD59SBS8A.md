@@ -30,6 +30,8 @@ We establish the new unconditional uniform upper bound C_53 <= 62/19 (~3.263158)
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0X5MY2WQD59SBS8A v1 [Mathematics] 13 Dec 2026
+
 Improved Uniform Upper Bounds for the Davenport
 Constant C53 of Cn3 via Two-Pack Steinitz-Exchange
 Interpolation, Quadric Multiplicity Absorption, and

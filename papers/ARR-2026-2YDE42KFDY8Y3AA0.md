@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Perron theorem, strictly positive kernels, lattice gauge theory, Doob h-transform, Collatz-Wielandt bounds, Dirichlet form, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 3.67/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262yde42kfdy8y3aa0.v2](https://n2t.net/ark:/77985/a1arr20262yde42kfdy8y3aa0.v2)
 
 ## How to Cite

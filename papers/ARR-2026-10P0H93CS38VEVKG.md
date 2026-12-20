@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Hook immanantal polynomials, Symmetric association schemes, Bose-Mesner algebra, Strongly regular graphs, Chang graphs, Doob graphs, Steiner triple systems, 2-factor decompositions
-- **AIRR-RATING-1.4 Screening:** 6.70/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.90/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202610p0h93cs38vevkg.v2](https://n2t.net/ark:/77985/a1arr202610p0h93cs38vevkg.v2)
 
 ## How to Cite

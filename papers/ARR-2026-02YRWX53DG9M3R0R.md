@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Reflection Positivity, Osterwalder-Schrader Reconstruction, Sylvester Law of Inertia, 2D Ising Transfer Matrix, Kramers-Wannier Duality, Lean 4 Formalization
-- **AIRR-RATING-1.4 Screening:** 6.97/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.03/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202602yrwx53dg9m3r0r.v2](https://n2t.net/ark:/77985/a1arr202602yrwx53dg9m3r0r.v2)
 
 ## How to Cite

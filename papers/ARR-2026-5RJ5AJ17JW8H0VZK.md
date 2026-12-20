@@ -30,6 +30,8 @@ The acyclic chromatic index a'(G) of a simple graph G of maximum degree Delta is
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5RJ5AJ17JW8H0VZK v1 [Mathematics] 10 Dec 2026
+
 Refutation of Unordered Witness-Tree Compression for
 the Acyclic Chromatic Index, Exact Orbit–Stabilizer
 Collapse to Plane Trees, and Certified Plane-Tree

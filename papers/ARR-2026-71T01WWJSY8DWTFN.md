@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Quantum physics, Quantum information
 - **Keywords:** Lorentzian polynomials, matroid down-up walks, Vamos matroid, exact-Q congruence certificates, matrix subgaussian concentration, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.00/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.13/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24645612](https://doi.org/10.5281/zenodo.24645612) · **ARK:** [ark:/77985/a1arr202671t01wwjsy8dwtfn.v1](https://n2t.net/ark:/77985/a1arr202671t01wwjsy8dwtfn.v1)
 
 ## How to Cite

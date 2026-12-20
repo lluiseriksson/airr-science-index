@@ -30,11 +30,13 @@ Soules's 1966 Permanent-on-Top (POT) conjecture asks whether the permanent per(A
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-7GMYV3Z39S8FDBFR v1 [Mathematics] 13 Dec 2026
+
 Unconditional Resolution of the Real Rank-2
 Permanent-on-Top Conjecture via SU(2)
 Clebsch–Gordan Parity-Involution Matrix
 Sum-of-Squares
-Lluís Eriksson
+Lluis Eriksson
 Eriksson Research Lab
 
 December 10, 2026

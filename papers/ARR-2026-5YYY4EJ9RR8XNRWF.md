@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Algebra, Applied mathematics
 - **Keywords:** log-determinant bounds, Gauss-Radau quadrature, Kubo-Ando geometric mean, arithmetic-harmonic mean, Loewner order, Maclaurin inequality, Schur decomposition, resolvent bounds, Perron-Frobenius theorem, Collatz-Wielandt, Lean 4, zero-float verification
-- **AIRR-RATING-1.4 Screening:** 6.15/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.20/10 (5★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731759](https://doi.org/10.5281/zenodo.24731759) · **ARK:** [ark:/77985/a1arr20265yyy4ej9rr8xnrwf.v2](https://n2t.net/ark:/77985/a1arr20265yyy4ej9rr8xnrwf.v2)
 
 ## How to Cite

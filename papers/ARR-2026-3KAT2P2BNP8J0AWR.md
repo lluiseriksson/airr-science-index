@@ -30,6 +30,8 @@ Let A in C^{N x N} be a Hermitian shifted complex Seidel matrix with diagonal +1
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3KAT2P2BNP8J0AWR v1 [Mathematics] 13 Dec 2026
+
 Congruence Classes of Characteristic Polynomials of
 Complex Seidel Matrices and an Infinite Frobenius
 Law

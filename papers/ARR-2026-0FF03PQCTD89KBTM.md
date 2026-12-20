@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, quantum Zeno dynamics, Heisenberg cut, diamond norm, dissipative holonomy, GKLS semigroup, polygonal isoperimetry, discrete Wirtinger inequality, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.60/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.47/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260ff03pqctd89kbtm.v2](https://n2t.net/ark:/77985/a1arr20260ff03pqctd89kbtm.v2)
 
 ## How to Cite

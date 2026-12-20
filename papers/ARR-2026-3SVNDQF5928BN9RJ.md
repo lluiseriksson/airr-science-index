@@ -30,11 +30,13 @@ Let u_1,...,u_n be independent random vectors uniformly distributed on the Eucli
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3SVNDQF5928BN9RJ v1 [Mathematics] 13 Dec 2026
+
 The Spherical Tomaszewski Theorem Across All
 Dimensions d = 6 through d = 24:
 Quartic Moment Minorants, Hadamard Cumulant Absorption, and Exact Rational
 Certification
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher
 
 December 8, 2026
@@ -100,7 +102,7 @@ for all d ≥ 3.
 
 Introduction and Main Results
 
-In 1986, Bogusław Tomaszewski [5] conjectured that for any unit vector a = (a1 , . . . , an ) ∈ S n−1
+In 1986, Bogusław Tomaszewski [?] conjectured that for any unit vector a = (a1 , . . . , an ) ∈ S n−1
 and independent Rademacher signs ε1 , . . . , εn ∈ {−1, +1} = S 0 ,
 P
 
@@ -122,9 +124,9 @@ i=1
 (1)
 
 
-Following landmark partial bounds by Holzman and Kleitman [6] (3/8), Bentkus and Dzindzalieta
-[2], and Boppana and Holzman [3], Tomaszewski’s conjecture in dimension d = 1 was proved
-unconditionally by Keller and Klein [7].
+Following landmark partial bounds by Holzman and Kleitman [?] (3/8), Bentkus and Dzindzalieta
+[?], and Boppana and Holzman [?], Tomaszewski’s conjecture in dimension d = 1 was proved
+unconditionally by Keller and Klein [?].
 A natural isotropic generalization replaces Rademacher signs on S 0 by independent uniform
 random unit vectors u1 , . . . , un ∼ Unif(S d−1 ) in Rd :
 n
@@ -173,7 +175,7 @@ with equal weights ai = n−1/2 , the central limit theorem yields ∥ ai ui ∥
 → χ2d /d, whose cumulative
 distribution at the mean is strictly above 1/2 for every finite d ≥ 1 and approaches 1/2 from above
 as 12 + 3√1πd + O(d−3/2 ) when d → ∞.
-In the author’s companion preprint [4], the cases d ∈ {2, 3, 4, 5} were treated by splitting on
+In the author’s companion preprint [?], the cases d ∈ {2, 3, 4, 5} were treated by splitting on
 P
 a1 = maxi |ai |: conditioning on R =
 with a linear tangent minorant closes a1 ≥ alin
@@ -566,8 +568,8 @@ ai ui
 with equality if and only if | supp(a)| = 2.
 Remark 1.4 (Combined Range 1 ≤ d ≤ 24). Theorem 1.3 is unconditional and self-contained for all
 nineteen dimensions d ∈ {6, . . . , 24} (including d = 8, the octonionic sphere S 7 ). Combined with
-Keller and Klein [7] (d = 1) and the author’s unrefereed companion preprint [4] (d ∈ {2, 3, 4, 5}), the
-spherical Tomaszewski inequality (2) is covered across all dimensions 1 ≤ d ≤ 24.
+Keller and Klein [?] (d = 1) and the author’s unrefereed companion preprint [?] (d ∈ {2, 3, 4, 5}),
+the spherical Tomaszewski inequality (2) is covered across all dimensions 1 ≤ d ≤ 24.
 We also establish two all-dimension analytic laws governing the high-dimensional behavior of
 (2), and record an exact third-cumulant identity motivating future all-d work.
 Theorem 1.5 (All-Dimension Structural Laws). Let d ≥ 3.
@@ -670,7 +672,7 @@ e3 (a2 )
 ≥ 0. Making this expansion rigorous with an explicit finite-d, uniform-in-a
 e2 (a2 )3/2
 remainder remains an open problem.
-Separately, while [4] exhibited vectors where P2 (a) < P3 (a), Theorem 1.5(b) shows strict decay
+Separately, while [?] exhibited vectors where P2 (a) < P3 (a), Theorem 1.5(b) shows strict decay
 coeff(d + 1) < coeff(d) for all d ≥ 3, and numerical quadrature (‘1e-11‘ tolerance) across extreme and
 balanced vectors in dimensions d = 3, . . . , 30 uncovered zero violations of the following conjecture.
 Conjecture 1.8 (Dimensional Monotonicity for d ≥ 3). For every n ≥ 1, every unit weight vector
@@ -1045,7 +1047,7 @@ d/2
 2π
 in spherical coordinates (with surface area |S d−1 | = Γ(d/2)
 and ν = d/2 − 1) yields Kluyver’s radial
-inversion formula [8, 12]:
+inversion formula [?, ?]:
 
 1
 (2π)d
@@ -1077,7 +1079,7 @@ where absolute convergence holds whenever n ≥ 3 and a1 < 1 because |Jν+1 (t)|
 |jν (ak t)| = O(t−(d−1)/2 ) as t → ∞, giving an integrand decaying as O(td/2−3/2−3(d−1)/2 ) = O(t−d ).
 Q
 2 2
-Part (b). By Hadamard’s infinite product [12, §15.41], jν (x) = ∞
+Part (b). By Hadamard’s infinite product [?, §15.41], jν (x) = ∞
 m=1 (1 − x /jν,m ) where
 0 < r1 = jν,1 < jν,2 < . . . are the positive zeros of Jν . Taking − log for x ∈ [0, r1 ) and expanding
 P
@@ -1110,7 +1112,7 @@ m=1 ν,m
 
 (18)
 
-whose first three Rayleigh sums [12, §15.51] are
+whose first three Rayleigh sums [?, §15.51] are
 1
 1
 1
@@ -1230,7 +1232,7 @@ t2
 When µ > 1/2 and t > µ2 − 1/4, we have φ(t) > 0 and φ′ (t) = 2(µ t−1/4)
 > 0. Differentiating
 3
-Eµ (t) := y(t)2 + y ′ (t)2 /φ(t) [11, 10] and substituting y ′′ = −φy gives
+Eµ (t) := y(t)2 + y ′ (t)2 /φ(t) [?, ?] and substituting y ′′ = −φy gives
 p
 
 Eµ′ (t) = 2yy ′ +
@@ -2032,7 +2034,7 @@ d
 √
 t∗ := dν = 2 (1 + O(d )), where ψd (t∗ ) = −2/d. Split [0, ∞) at t1 := 54 (ν + 1) = 58 d and t2 := 2d:
 1. Transition and Airy region [0, t1 ]: Using the elementary universal bound |Jν+1 (t)| ≤ 1 (valid
-for all ν ≥ −1/2 and t ≥ 0, [12, §2.2]) and the fact that ψd is strictly increasing on (0, t∗ ) with
+for all ν ≥ −1/2 and t ≥ 0, [?, §2.2]) and the fact that ψd is strictly increasing on (0, t∗ ) with
 5
 < 1, we have for all t ∈ [0, t1 ]:
 t1 /t∗ → 4√
@@ -2080,7 +2082,7 @@ R∞
 t2
 
 3. Oscillatory saddle region [t1 , t2 ]: Because t/(ν + 1) ∈ [ 54 , 4] is bounded uniformly away from 1,
-Debye’s asymptotic expansion [12, §8.4] gives uniformly on [t1 , t2 ]:
+Debye’s asymptotic expansion [?, §8.4] gives uniformly on [t1 , t2 ]:
 −3/2
 
 Jν+1 (t) = Ad (t) cos ω(t) + O(d
@@ -2672,7 +2674,7 @@ and its formal zero-annihilation of even cumulants at z = 0 into an explicit fin
 oscillation.
 3. Dimensional Monotonicity (Conjecture 1.8): Proving Pd (a) ≥ Pd+1 (a) (or Pd (a) ≥ Pd+2 (a))
 for all d ≥ 3—perhaps via a direct spherical projection or bisubharmonic coupling in the spirit
-of Baernstein–Culverhouse [1] and König–Kwapień [9]—would resolve every dimension d ≥ 3
+of Baernstein–Culverhouse [?] and König–Kwapień [?]—would resolve every dimension d ≥ 3
 in a single stroke.
 16
 
@@ -2762,31 +2764,4 @@ certifies an exact upper bound on Λd (tk+1 ), which is then multiplied by t2k t
 2
 exp(Λd (tk+1 )tk ) in (29).
 
-References
-[1] Albert Baernstein and Robert C. Culverhouse. Majorization of sequences, sharp vector Khintchine inequalities, and bisubharmonic functions. Studia Mathematica, 152(3):231–248, 2002.
-[2] Vidmantas Bentkus and Dainius Dzindzalieta. A tight Gaussian bound for weighted sums of
-Rademacher random variables. Bernoulli, 21(2):1231–1237, 2015.
 17
-
-
-[3] Ravi B. Boppana and Ron Holzman. Tomaszewski’s problem on randomly signed sums: breaking
-the 3/8 barrier. Electronic Journal of Combinatorics, 24(3):Paper 3.40, 11 pp., 2017.
-[4] Lluís Eriksson. The spherical Tomaszewski theorem in dimensions 2, 3, 4, and 5. AIRR.SCIENCE
-Preprint Registry, Record ARR-2026-3G35ZE5R679T3SF7, 2026.
-[5] Richard K. Guy. Any answers anent these analytical enigmas? American Mathematical Monthly,
-93(4):279–281, 1986. Poses Bogusław Tomaszewski’s problem on randomly signed sums.
-[6] Ron Holzman and Daniel J. Kleitman. On the product of sign vectors and unit vectors.
-Combinatorica, 12(3):303–316, 1992.
-[7] Nathan Keller and Ohad Klein. Proof of Tomaszewski’s conjecture on randomly signed sums.
-Annals of Mathematics, 196(3):1077–1125, 2022.
-[8] Jan Cornelis Kluyver. A local probability problem. Nederlandse Akademie van Wetenschappen,
-Proceedings, 8:341–350, 1906.
-[9] Hermann König and Stanisław Kwapień. Best Khintchine type inequalities for sums of independent, rotationally invariant random vectors. Positivity, 5(2):115–152, 2001.
-[10] Endre Makai. On a monotonic property of certain Sturm–Liouville functions. Acta Mathematica
-Academiae Scientiarum Hungaricae, 3:165–172, 1952.
-[11] Gábor Szegő. Orthogonal Polynomials, volume 23 of American Mathematical Society Colloquium
-Publications. American Mathematical Society, Providence, RI, 4th edition, 1975.
-[12] George Neville Watson. A Treatise on the Theory of Bessel Functions. Cambridge University
-Press, Cambridge, 2nd edition, 1944.
-
-18

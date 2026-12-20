@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics
 - **Keywords:** quantum marginal problem, Higuchi-Sudbery polytope, three-tangle, Acin canonical form, entanglement monogamy, entanglement polygamy, Dicke states, Rains shadow inequalities, absolutely maximally entangled states, Scott entanglement measure, Tsallis-2 entropy, strong subadditivity
-- **AIRR-RATING-1.4 Screening:** 5.30/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.97/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264nkm0keqfd8nzr4h.v1](https://n2t.net/ark:/77985/a1arr20264nkm0keqfd8nzr4h.v1)
 
 ## How to Cite

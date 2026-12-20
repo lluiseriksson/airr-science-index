@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** envy-free cake cutting, fair division, five agents, Hall's marriage theorem, contiguous allocation, Lean 4 formal verification, exact rational certificates
-- **AIRR-RATING-1.4 Screening:** 6.53/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.67/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262w3gmm8zph94xtes.v2](https://n2t.net/ark:/77985/a1arr20262w3gmm8zph94xtes.v2)
 
 ## How to Cite

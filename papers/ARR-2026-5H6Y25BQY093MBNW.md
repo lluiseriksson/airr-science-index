@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Algebraic Graph Theory, Representation Theory
 - **Keywords:** Conway 99-graph problem, strongly regular graph, Terwilliger algebra, association scheme, automorphism group, Lean 4 formal verification, exact rational verification
-- **AIRR-RATING-1.4 Screening:** 6.62/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.05/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265h6y25bqy093mbnw.v1](https://n2t.net/ark:/77985/a1arr20265h6y25bqy093mbnw.v1)
 
 ## How to Cite
@@ -36,7 +36,7 @@ Terwilliger Subconstituent Splitting, Association
 Scheme Commutativity, Exact Walk Invariants, and
 Prime-Order Automorphism Obstructions for Conway’s
 99-Graph srg(99, 14, 1, 2)
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 editor@airr.science
 December 8, 2026

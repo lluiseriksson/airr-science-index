@@ -30,6 +30,8 @@ In classical equilibrium and nonequilibrium Markov allostery with M_c ligand-dep
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-03G9K9YB7G9F1APW v1 [Non-commutative qua...] 13 Dec 2026
+
 Non-Commutative Quantum Allostery and
 Ultrasensitive Biosensing:
 Breaking the Classical Matrix-Tree Hill Ceiling via

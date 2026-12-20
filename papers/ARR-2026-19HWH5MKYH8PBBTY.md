@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences
 - **Keywords:** irreducible trinomials, binary finite fields, elliptic-curve criterion, modular covering sieve, Lucas primality certificate, power substitution, Rabin irreducibility, Lean 4, zero-float certificates
-- **AIRR-RATING-1.4 Screening:** 2.90/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 2.98/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24642840](https://doi.org/10.5281/zenodo.24642840) · **ARK:** [ark:/77985/a1arr202619hwh5mkyh8pbbty.v1](https://n2t.net/ark:/77985/a1arr202619hwh5mkyh8pbbty.v1)
 
 ## How to Cite

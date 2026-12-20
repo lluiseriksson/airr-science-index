@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** mito-polariton, mitochondria, Hopfield A^2, ultrastrong coupling, resource boundary, quantum thermodynamics, Lean 4, zero-float certificates
-- **AIRR-RATING-1.4 Screening:** 6.65/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.57/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261e91axejyt890tqc.v2](https://n2t.net/ark:/77985/a1arr20261e91axejyt890tqc.v2)
 
 ## How to Cite

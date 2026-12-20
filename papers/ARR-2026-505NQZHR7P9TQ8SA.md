@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, cluster expansion, polymer expansion with holes, Catalan numbers, rooted plane trees, Penrose tree-graph inequality, Steiner metric, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 3.30/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.43/10 (3★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026505nqzhr7p9tq8sa.v2](https://n2t.net/ark:/77985/a1arr2026505nqzhr7p9tq8sa.v2)
 
 ## How to Cite

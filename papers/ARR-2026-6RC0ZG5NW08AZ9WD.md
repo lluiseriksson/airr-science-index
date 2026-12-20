@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, lattice gauge theory, Balaban renormalization group, Doob martingale, Dobrushin decoupling, ultraviolet stability, multiscale RG trapping, M-matrix stability, Duhamel UV decay, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.68/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266rc0zg5nw08az9wd.v2](https://n2t.net/ark:/77985/a1arr20266rc0zg5nw08az9wd.v2)
 
 ## How to Cite

@@ -30,11 +30,13 @@ Given n positive semidefinite Hermitian matrices A_1,...,A_n in C^{D x D} with s
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-361KBXV4HJ99VSD5 v1 [Mathematics] 13 Dec 2026
+
 Exact Phase Transitions n∗(6) = 8 and n∗(7) = 11, Exact
 Word-Wise 2 × 2 Transfer-Matrix Law, and
 Constructive Upper-Bound Refutations (m ≥ 20) for
 the Recht–Ré Noncommutative AM–GM Conjecture
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 Public Record ID: ARR-2026-361KBXV4HJ99VSD5
 

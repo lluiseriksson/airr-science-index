@@ -30,12 +30,14 @@ We establish four main results on the discrete entropic Ricci curvature kappa_EM
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0B3B8JXX3B8EZBY2 v1 [Mathematics] 13 Dec 2026
+
 Fractional Four-Cycle Bochner–Bregman
 Decomposition,
 All-Field Near-Dobrushin Entropic Ricci Curvature,
 and Critical Collapse of Ising and Curie–Weiss
 Glauber Dynamics
-Lluís Eriksson
+Lluis Eriksson
 lluis.eriksson@airr.science
 
 December 11, 2026
@@ -121,18 +123,18 @@ Contents
 
 5
 5
-7
+6
 
-3 Elementary Book Lemmas and Zero-Field Theorem (Proof of Theorem 1.2) 9
-3.1 Exact Convex-Combination Bregman Cancellation and Proof of Theorem 1.2 . . 12
+3 Elementary Book Lemmas and Zero-Field Theorem (Proof of Theorem 1.2) 8
+3.1 Exact Convex-Combination Bregman Cancellation and Proof of Theorem 1.2 . . 11
 4 Universal All-Field Curvature and Gap-Free 3D Curl Reduction (Proof of
 Theorem 1.3)
-14
-4.1 Exact 8-Line 3D Curl Absorption and Singularity-Free Compactification . . . . . 14
-4.2 Full-Range (βeff , τ ) Interval Certification and Proof of Theorem 1.3 and Corollary 1.4 16
+13
+4.1 Exact 8-Line 3D Curl Absorption and Singularity-Free Compactification . . . . . 13
+4.2 Full-Range (βeff , τ ) Interval Certification and Proof of Theorem 1.3 and Corollary 1.4 15
 5 Parameter-Free Uniform-Measure Upper Bound and Critical Collapse (Proof
 of Theorem 1.5)
-18
+17
 6 Exploratory Exact Four-Cycle Phase Boundary and Open Problems
 
 22

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Classical Analysis and ODEs, Functional Analysis
 - **Keywords:** Hilbert inequality, Hilbert matrix, unshifted power weights, weighted l^p spaces, zeta cosecant threshold, split Schur test, logarithmic convexity, Arb ball arithmetic, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.10/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 4.70/10 (5★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261krdc7xh8z83a9nc.v1](https://n2t.net/ark:/77985/a1arr20261krdc7xh8z83a9nc.v1)
 
 ## How to Cite

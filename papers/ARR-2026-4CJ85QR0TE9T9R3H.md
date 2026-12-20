@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Bessel-IMS localization, operator-square convexity, Polyakov-loop twists, Bianchi projection stiffness, Combes-Thomas decay, Brillouin-torus integration by parts, 4D lattice Yang-Mills, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 2.50/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 2.72/10 (3★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264cj85qr0te9t9r3h.v1](https://n2t.net/ark:/77985/a1arr20264cj85qr0te9t9r3h.v1)
 
 ## How to Cite

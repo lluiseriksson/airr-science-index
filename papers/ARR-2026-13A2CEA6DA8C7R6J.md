@@ -30,6 +30,8 @@ We establish an exact orthogonal-polynomial spectral theory for the linearized r
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-13A2CEA6DA8C7R6J v1 [math.PR] 13 Dec 2026
+
 Exact Gauss–Pearson Spectral Decomposition of Finite
 Free Convolutions: Resolution of Hashemi’s
 Conjecture, Sharp Stam–EPI Stability, and

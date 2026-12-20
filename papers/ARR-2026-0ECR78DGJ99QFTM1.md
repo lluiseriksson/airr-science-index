@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Algebraic Inequalities, Formal Verification
 - **Keywords:** Shapiro cyclic inequality, Nesbitt inequality, Karamata majorization, Muirhead partition lattice, doubly stochastic contraction, Aczel Lorentzian inequality, Bellman reverse triangle inequality, Popoviciu inequality, Rado incremental AM-GM, Vasc quartic inequality, Schur degree-4 inequality, Motzkin Hilbert-17 polynomial
-- **AIRR-RATING-1.4 Screening:** 6.45/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.37/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260ecr78dgj99qftm1.v1](https://n2t.net/ark:/77985/a1arr20260ecr78dgj99qftm1.v1)
 
 ## How to Cite

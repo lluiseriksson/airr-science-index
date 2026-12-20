@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, open quantum systems, Davies semigroups, quantum conditional mutual information, Petz recovery, conditional reattachment, quantum coherence maintenance, battery-assisted thermal operations, typed contract calculus, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.50/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202634xch3hcwk9enb44.v2](https://n2t.net/ark:/77985/a1arr202634xch3hcwk9enb44.v2)
 
 ## How to Cite

@@ -1,6 +1,6 @@
-# Computer and information sciences — AIRR.SCIENCE Full-Text Catalogue (39 Papers)
+# Computer and information sciences — AIRR.SCIENCE Full-Text Catalogue (35 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/computer-and-information-sciences/](https://airr.science/subjects/computer-and-information-sciences/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/computer-and-information-sciences/](https://airr.science/subjects/computer-and-information-sciences/) · Weekly Issue `2026-W51` (2026-12-20)
 
 ### [Relativizable Lean 4 Mechanization of Input-Oblivious Unambiguous Hierarchies: Witness-Length Collapses, Exact Loose-Tower Round Tightness, Guardedness Boundaries, and Oracle Separations](https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/)
 - `ARR-2026-55XADDGK3Q8TES2E v2` · 2026-12-04 · Lluis Eriksson · **AIRR 5.90/10 (6★)** · [DOI](https://doi.org/10.5281/zenodo.24651596) · [**Full Text (Markdown)**](../papers/ARR-2026-55XADDGK3Q8TES2E.md) · [PDF](https://airr.science/papers/ARR-2026-55XADDGK3Q8TES2E/ARR-2026-55XADDGK3Q8TES2E-v2.pdf)
@@ -66,6 +66,10 @@
 - `ARR-2026-33WRPE9H2N84PR9Q v2` · 2026-12-05 · Lluis Eriksson · **AIRR 4.03/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24645622) · [**Full Text (Markdown)**](../papers/ARR-2026-33WRPE9H2N84PR9Q.md) · [PDF](https://airr.science/papers/ARR-2026-33WRPE9H2N84PR9Q/ARR-2026-33WRPE9H2N84PR9Q-v2.pdf)
 - Upgrades ARR-2026-33WRPE9H2N84PR9Q v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/DownwardClosedDelegationCore.lean, 16/16 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paire…
 
+### [Exact Border-Rank and Rank Separations for Spin-Factor Jordan Algebras, Matrix Jordan Algebras, and Classical Lie Algebras via Koszul Flattenings and Diagonal-Slice Strassen Commutators](https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/)
+- `ARR-2026-0HEDT32KXD9S3S0N v1` · 2026-11-27 · Lluis Eriksson · **AIRR 4.00/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24642011) · [**Full Text (Markdown)**](../papers/ARR-2026-0HEDT32KXD9S3S0N.md) · [PDF](https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/ARR-2026-0HEDT32KXD9S3S0N-v1.pdf)
+- We determine exact multiplicative border-rank and tensor-rank separations across three canonical families of non-associative algebras: spin-factor Jordan algebras J_D, matrix Jordan algebras Sym_n, and classical Lie algebras so_n and sl_3. First, we completely…
+
 ### [Universal Shortest-Path Edge Relaxation Soundness, Nonnegative Walk Monotonicity, Optimal Substructure, and Exact p-Band Partition Conservation in Lean 4](https://airr.science/papers/ARR-2026-2HWVP4TQTZ8M7SSF/)
 - `ARR-2026-2HWVP4TQTZ8M7SSF v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.87/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24648857) · [**Full Text (Markdown)**](../papers/ARR-2026-2HWVP4TQTZ8M7SSF.md) · [PDF](https://airr.science/papers/ARR-2026-2HWVP4TQTZ8M7SSF/ARR-2026-2HWVP4TQTZ8M7SSF-v2.pdf)
 - Upgrades ARR-2026-2HWVP4TQTZ8M7SSF v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/AlmostLinearSSSPCore.lean, 4/4 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an …
@@ -73,10 +77,6 @@
 ### [Universal Integer Polynomial Factor Divisibility, Constant-Term Root Divisibility, Graeffe Root-Squaring Identity, and Pellet Dominant-Term Root Exclusion in Lean 4](https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/)
 - `ARR-2026-06KPNWVHZG9PVRQA v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.87/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24648111) · [**Full Text (Markdown)**](../papers/ARR-2026-06KPNWVHZG9PVRQA.md) · [PDF](https://airr.science/papers/ARR-2026-06KPNWVHZG9PVRQA/ARR-2026-06KPNWVHZG9PVRQA-v2.pdf)
 - Upgrades ARR-2026-06KPNWVHZG9PVRQA v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/IntRootFindingCore.lean, 7/7 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an AS…
-
-### [Exponentially Sharper Rational LP Gaps, Effective Payoff-Rank Support Compression, and Sharp b-ary Matching-Tree PPAD-Hardness for Extensive-Form NFCE](https://airr.science/papers/ARR-2026-6WVCZF6C6291YANZ/)
-- `ARR-2026-6WVCZF6C6291YANZ v1` · 2026-11-27 · Lluis Eriksson · **AIRR 3.80/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24642270) · [**Full Text (Markdown)**](../papers/ARR-2026-6WVCZF6C6291YANZ.md) · [PDF](https://airr.science/papers/ARR-2026-6WVCZF6C6291YANZ/ARR-2026-6WVCZF6C6291YANZ-v1.pdf)
-- Cheval, Horn, Paul, and Shirmohammadi (arXiv:2611.34897v1, 2026) recently placed exact normal-form correlated equilibrium (NFCE) computation in perfect-recall extensive-form games inside PPAD for arbitrary numbers of players, with output support at most K = 1 …
 
 ### [Universal Bimatrix Best-Response Domination, Exact 1/2-Approximate Nash Equilibrium Existence, and Cleared-Denominator 1/5-Approximate Kite Regret Closure in Lean 4](https://airr.science/papers/ARR-2026-5N6JS427YN8X7R1F/)
 - `ARR-2026-5N6JS427YN8X7R1F v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.67/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24645669) · [**Full Text (Markdown)**](../papers/ARR-2026-5N6JS427YN8X7R1F.md) · [PDF](https://airr.science/papers/ARR-2026-5N6JS427YN8X7R1F/ARR-2026-5N6JS427YN8X7R1F-v2.pdf)
@@ -94,13 +94,13 @@
 - `ARR-2026-16CA0GVRBP95WSCZ v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.53/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24645650) · [**Full Text (Markdown)**](../papers/ARR-2026-16CA0GVRBP95WSCZ.md) · [PDF](https://airr.science/papers/ARR-2026-16CA0GVRBP95WSCZ/ARR-2026-16CA0GVRBP95WSCZ-v2.pdf)
 - Upgrades ARR-2026-16CA0GVRBP95WSCZ v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/LogRankCore.lean, 5/5 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an AST-clean…
 
+### [Unconditional Characteristic-2 Two-Layer Recovery, Even-q Double-Projective-Simplex Batch Codes, and Deterministic Polynomial-Time Locality-2 Recovery](https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/)
+- `ARR-2026-1QB4NWGYYC82GB9P v1` · 2026-11-28 · Lluis Eriksson · **AIRR 3.53/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24644566) · [**Full Text (Markdown)**](../papers/ARR-2026-1QB4NWGYYC82GB9P.md) · [PDF](https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/ARR-2026-1QB4NWGYYC82GB9P-v1.pdf)
+- Advancing Essayag and Zabokritskiy (arXiv:2611.34382v1) and Kiliç-Ravagnani-Salizzoni (Open Problem 3.13), we prove four new constructive theorems on functional batch codes over even-characteristic finite fields F_q (q = 2^m >= 4): (1) an Unconditional Charact…
+
 ### [Exact Shannon Capacity, Schrijver-Lovasz Collapse, and Characteristic-p Haemers Separations on Polar, Kneser, and Sporadic Strongly Regular Graphs](https://airr.science/papers/ARR-2026-1S2G8AAASW963AYW/)
 - `ARR-2026-1S2G8AAASW963AYW v1` · 2026-11-27 · Lluis Eriksson · **AIRR 3.52/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24642846) · [**Full Text (Markdown)**](../papers/ARR-2026-1S2G8AAASW963AYW.md) · [PDF](https://airr.science/papers/ARR-2026-1S2G8AAASW963AYW/ARR-2026-1S2G8AAASW963AYW-v1.pdf)
 - We establish three exact algebraic-combinatorial theorems separating the Shannon capacity Theta(G), the characteristic-p Haemers minrank bound minrk_{F_p}(G), the real shifted-adjacency rank, and the semidefinite bounds of Lovasz (theta) and Schrijver (theta')…
-
-### [Unconditional Characteristic-2 Two-Layer Recovery, Even-q Double-Projective-Simplex Batch Codes, and Deterministic Polynomial-Time Locality-2 Recovery](https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/)
-- `ARR-2026-1QB4NWGYYC82GB9P v1` · 2026-11-28 · Lluis Eriksson · **AIRR 3.50/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24644566) · [**Full Text (Markdown)**](../papers/ARR-2026-1QB4NWGYYC82GB9P.md) · [PDF](https://airr.science/papers/ARR-2026-1QB4NWGYYC82GB9P/ARR-2026-1QB4NWGYYC82GB9P-v1.pdf)
-- Advancing Essayag and Zabokritskiy (arXiv:2611.34382v1) and Kiliç-Ravagnani-Salizzoni (Open Problem 3.13), we prove four new constructive theorems on functional batch codes over even-characteristic finite fields F_q (q = 2^m >= 4): (1) an Unconditional Charact…
 
 ### [Universal Abel Summation by Parts, Arbitrary-n Pigeonhole Maximin-Share Upper Bounds, Cleared-Denominator (1-eps)-MMS Preservation, and Checkpoint Rounding Guarantees in Lean 4](https://airr.science/papers/ARR-2026-5V4TDD4KME94RA75/)
 - `ARR-2026-5V4TDD4KME94RA75 v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.47/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24646455) · [**Full Text (Markdown)**](../papers/ARR-2026-5V4TDD4KME94RA75.md) · [PDF](https://airr.science/papers/ARR-2026-5V4TDD4KME94RA75/ARR-2026-5V4TDD4KME94RA75-v2.pdf)
@@ -126,34 +126,18 @@
 - `ARR-2026-2FNF76TQBF8W0SRK v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.40/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24645616) · [**Full Text (Markdown)**](../papers/ARR-2026-2FNF76TQBF8W0SRK.md) · [PDF](https://airr.science/papers/ARR-2026-2FNF76TQBF8W0SRK/ARR-2026-2FNF76TQBF8W0SRK-v2.pdf)
 - Upgrades ARR-2026-2FNF76TQBF8W0SRK v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/PolyReconfigCore.lean, 6/6 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an AST-…
 
-### [Exact Border-Rank and Rank Separations for Spin-Factor Jordan Algebras, Matrix Jordan Algebras, and Classical Lie Algebras via Koszul Flattenings and Diagonal-Slice Strassen Commutators](https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/)
-- `ARR-2026-0HEDT32KXD9S3S0N v1` · 2026-11-27 · Lluis Eriksson · **AIRR 3.40/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24642011) · [**Full Text (Markdown)**](../papers/ARR-2026-0HEDT32KXD9S3S0N.md) · [PDF](https://airr.science/papers/ARR-2026-0HEDT32KXD9S3S0N/ARR-2026-0HEDT32KXD9S3S0N-v1.pdf)
-- We determine exact multiplicative border-rank and tensor-rank separations across three canonical families of non-associative algebras: spin-factor Jordan algebras J_D, matrix Jordan algebras Sym_n, and classical Lie algebras so_n and sl_3. First, we completely…
-
 ### [Universal Arbitrary-Dimension Lazy-Walk Mass Conservation and PSD Squares, Return-Probability Collision Lower Bounds, Discrete Dirichlet Cut Exactness, and Bernoulli Bounds in Lean 4](https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/)
 - `ARR-2026-7XP2FNRAAB96S8MP v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.20/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24648912) · [**Full Text (Markdown)**](../papers/ARR-2026-7XP2FNRAAB96S8MP.md) · [PDF](https://airr.science/papers/ARR-2026-7XP2FNRAAB96S8MP/ARR-2026-7XP2FNRAAB96S8MP-v2.pdf)
 - Version 2 delivers a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/ExpansionLazyWalkCore.lean, 26/26 audited public theorems: 4 core theorems + 22 RatQ/sumFin infrastructure lemmas, 0 sorry, 0 warnings under -DwarningAsError=t…
 
 ### [Optimal Collision-Variance Potentials, Minimal-Degree Newton-Binomial Filtering, and Exact Modular Coset-Halving Certificates for Deterministic Subexponential Discrete Logarithms](https://airr.science/papers/ARR-2026-1VGQE23X9580FBXC/)
-- `ARR-2026-1VGQE23X9580FBXC v1` · 2026-11-27 · Lluis Eriksson · **AIRR 3.12/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24648922) · [**Full Text (Markdown)**](../papers/ARR-2026-1VGQE23X9580FBXC.md) · [PDF](https://airr.science/papers/ARR-2026-1VGQE23X9580FBXC/ARR-2026-1VGQE23X9580FBXC-v1.pdf)
+- `ARR-2026-1VGQE23X9580FBXC v1` · 2026-11-27 · Lluis Eriksson · **AIRR 3.15/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24648922) · [**Full Text (Markdown)**](../papers/ARR-2026-1VGQE23X9580FBXC.md) · [PDF](https://airr.science/papers/ARR-2026-1VGQE23X9580FBXC/ARR-2026-1VGQE23X9580FBXC-v1.pdf)
 - In a breakthrough of November 2026, Liu, Zhang, and Ren established the first deterministic subexponential-time algorithm for the discrete logarithm problem (DLP) in both prime-order elliptic curves E(F_p) and multiplicative prime fields F_p* (conditional on C…
-
-### [Sharp Geometric-Horizon Parameterization, Exact Pairwise Fredman Extremality, and Zero-O(.) Comparison Certificates for Deterministic Linear-Time Minimum Spanning Trees](https://airr.science/papers/ARR-2026-7WEDP8EYRW9CEBB0/)
-- `ARR-2026-7WEDP8EYRW9CEBB0 v1` · 2026-11-27 · Lluis Eriksson · **AIRR 3.08/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24648208) · [**Full Text (Markdown)**](../papers/ARR-2026-7WEDP8EYRW9CEBB0.md) · [PDF](https://airr.science/papers/ARR-2026-7WEDP8EYRW9CEBB0/ARR-2026-7WEDP8EYRW9CEBB0-v1.pdf)
-- In a landmark result of November 2026, Khanna, Putterman, and Song proved that the deterministic comparison complexity of the minimum spanning tree (MST) problem is linear, T*(m, n) = O(m), using a recursive portal-spoke certificate procedure with polynomial d…
 
 ### [Universal 2x2 Determinant Multiplicativity and Adjugate-Cofactor Identities, Arbitrary-Graph Cut-Edge Bounds, and Dyadic-Placement Subdivision in Lean 4](https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/)
 - `ARR-2026-0RD4KBMT418VAS9J v2` · 2026-12-05 · Lluis Eriksson · **AIRR 3.07/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24648121) · [**Full Text (Markdown)**](../papers/ARR-2026-0RD4KBMT418VAS9J.md) · [PDF](https://airr.science/papers/ARR-2026-0RD4KBMT418VAS9J/ARR-2026-0RD4KBMT418VAS9J-v2.pdf)
 - Upgrades ARR-2026-0RD4KBMT418VAS9J v1 to a standalone, zero-import, universally quantified Lean 4.36.0 mechanization (lean/ValiantHierarchyCore.lean, 5/5 audited public theorems, 0 sorry, 0 warnings under -DwarningAsError=true, 0 custom axioms) paired with an …
 
-### [Machine-Checked Exact-Rational Primal-Dual Cut-Covering and Better-Than-3 Approximation Certificates for 2-Edge-Connected Spanning Subgraphs](https://airr.science/papers/ARR-2026-1DYMX4K6TN9HQV9N/)
-- `ARR-2026-1DYMX4K6TN9HQV9N v1` · 2026-11-25 · Lluis Eriksson · **AIRR 2.58/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24644593) · [**Full Text (Markdown)**](../papers/ARR-2026-1DYMX4K6TN9HQV9N.md) · [PDF](https://airr.science/papers/ARR-2026-1DYMX4K6TN9HQV9N/ARR-2026-1DYMX4K6TN9HQV9N-v1.pdf)
-- Danciu and Ibrahimpur (arXiv:2611.32924, November 25, 2026) broke the longstanding primal-dual 3-approximation barrier for the minimum-cost 2-edge-connected spanning subgraph (2ECSS) problem, achieving ratio sqrt(3) + 1 ~ 2.73205 in a single phase relative to …
-
 ### [Constructive Lean 4 Formalization and Exact-Rational Certificates for Dynamic-Streaming Euclidean Diameter Bounds](https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/)
-- `ARR-2026-7CGNY373NA8DBBMT v1` · 2026-11-25 · Lluis Eriksson · **AIRR 2.50/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24645663) · [**Full Text (Markdown)**](../papers/ARR-2026-7CGNY373NA8DBBMT.md) · [PDF](https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/ARR-2026-7CGNY373NA8DBBMT-v1.pdf)
+- `ARR-2026-7CGNY373NA8DBBMT v1` · 2026-11-25 · Lluis Eriksson · **AIRR 2.68/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24645663) · [**Full Text (Markdown)**](../papers/ARR-2026-7CGNY373NA8DBBMT.md) · [PDF](https://airr.science/papers/ARR-2026-7CGNY373NA8DBBMT/ARR-2026-7CGNY373NA8DBBMT-v1.pdf)
 - Jeff Giliberti and MohammadTaghi Hajiaghayi (arXiv:2611.33139, Nov. 24, 2026) resolved the update-time versus space tradeoff for high-dimensional Euclidean diameter in fully dynamic streams: for every fixed c > sqrt(3), their one-pass algorithm maintains a cur…
-
-### [Constructive Lean 4 Formalization and Exact-Rational Certificates for Query-Sample Tradeoffs in Revenue Maximization](https://airr.science/papers/ARR-2026-78692NDYXK8B3R6S/)
-- `ARR-2026-78692NDYXK8B3R6S v1` · 2026-11-25 · Lluis Eriksson · **AIRR 2.50/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24646520) · [**Full Text (Markdown)**](../papers/ARR-2026-78692NDYXK8B3R6S.md) · [PDF](https://airr.science/papers/ARR-2026-78692NDYXK8B3R6S/ARR-2026-78692NDYXK8B3R6S-v1.pdf)
-- Yaonan Jin, Wei Tang, Yifan Wang, and Mengxiao Zhang (arXiv:2611.31982, Nov. 2026) established tight query-sample tradeoffs for (1-epsilon)-approximate monopoly revenue maximization across MHR, quasi-MHR, regular, and quasi-regular valuation families. We prese…

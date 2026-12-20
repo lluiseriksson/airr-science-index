@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Finite Fourier transform linear complexity, Morgenstern gate-bit conservation, post-quantum ML-KEM Kyber NTT, Pythagorean rectangular rank-support separation, straight-line circuit DAG certification, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.67/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.55/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264hws8zej0p9kjt7t.v2](https://n2t.net/ark:/77985/a1arr20264hws8zej0p9kjt7t.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Osterwalder-Schrader reflection positivity, almost reflection positivity, discrete heat kernel, gradient flow, Gaussian localization, Chernoff bound, lattice gauge theory, spectral gap distortion, negative-norm ghost modes, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.58/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.18/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266gvny9ydsy8v9b86.v2](https://n2t.net/ark:/77985/a1arr20266gvny9ydsy8v9b86.v2)
 
 ## How to Cite

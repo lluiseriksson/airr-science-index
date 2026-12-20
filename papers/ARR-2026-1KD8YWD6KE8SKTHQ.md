@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, lattice gauge theory, Wilson action, large-field suppression, reflection positivity, chessboard estimate, character positivity, modified Bessel Riccati barriers, Peierls cluster expansion, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.72/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.08/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261kd8ywd6ke8skthq.v2](https://n2t.net/ark:/77985/a1arr20261kd8ywd6ke8skthq.v2)
 
 ## How to Cite

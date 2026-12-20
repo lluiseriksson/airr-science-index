@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Functional analysis
 - **Keywords:** lattice Yang-Mills, strong-coupling mass gap, Wilson transfer operator, Osterwalder-Schrader reconstruction, cluster swap, Peter-Weyl, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.25/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263d3mxhmdwf9xv8g8.v1](https://n2t.net/ark:/77985/a1arr20263d3mxhmdwf9xv8g8.v1)
 
 ## How to Cite
@@ -34,7 +34,7 @@ AIRR.SCIENCE · ARR-2026-3D3MXHMDWF9XV8G8 v1 [Mathematical physics] 13 Dec 2026
 
 A volume-uniform strong-coupling mass gap
 for SU(k) lattice Yang-Mills theory in Lean 4
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden · editor@airr.science
 Verification package, Lean 4 oracle logs, and exact certificates (MIT, v1.0.1): https://github.com/
 lluiseriksson/sun-strong-coupling-mass-gap-lean4
@@ -86,7 +86,7 @@ criterion for nontrivial fluctuations. Quantitatively, our window β ∗ is orde
 1
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -153,7 +153,7 @@ the compact square, for example a, b = exp(∓ β(| E| + | F |)) in increasing o
 2
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -240,7 +240,7 @@ taken there. If the right side were zero, v would be orthogonal to D times the a
 3
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -312,7 +312,7 @@ Lemma 2.
 4
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -383,7 +383,7 @@ never need to bound the norm of division by ψ uniformly in G.
 5
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -456,7 +456,7 @@ intact when bounding the connected terms.
 6
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 Disconnected
@@ -537,7 +537,7 @@ and y ∈ R B\{a} . This first-use argument also handles a witness that reuses a
 7
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -618,7 +618,7 @@ Then ∥ T − PΩ ∥ ≤ r.
 8
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -678,7 +678,7 @@ faces contain the link. Since each has support of size at most four, (16) gives 
 9
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -779,7 +779,7 @@ continuously at zero for s > 0, giving the positive-time derivative by functiona
 10
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -828,7 +828,7 @@ reads the spatial slice at − j and the inverse temporal link based at − j �
 11
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -899,7 +899,7 @@ symmetry and (25) pass to the same limit.
 12
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -964,7 +964,7 @@ Ua,b f ( g) = f ( a−1 gb).
 13
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -1044,7 +1044,7 @@ weight product is Wβ+γ , giving the integral.
 14
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -1114,7 +1114,7 @@ theorem sun_3d_spatial_os {k : N} [NeZero k] {beta : R}
 15
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 
@@ -1169,7 +1169,7 @@ to 471. doi 10.1016/0003-4916(78)90039-8.
 16
 
 
-Lluís Eriksson
+Lluis Eriksson
 
 Strong coupling on spatial tori
 

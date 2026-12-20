@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum physics
 - **Keywords:** permanent, Hamiltonian cycle polynomial, Valiant coupling gadget, Boson Sampling, Ryser algorithm, Lean 4 formal verification, exact rational certificates
-- **AIRR-RATING-1.4 Screening:** 2.62/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 2.78/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24646511](https://doi.org/10.5281/zenodo.24646511) · **ARK:** [ark:/77985/a1arr202616btph7ep28mct91.v1](https://n2t.net/ark:/77985/a1arr202616btph7ep28mct91.v1)
 
 ## How to Cite

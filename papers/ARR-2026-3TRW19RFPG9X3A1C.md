@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Convex Geometry, Geometric Analysis
 - **Keywords:** John ellipsoid, Rankin spherical bound, Mahler volume, Blaschke-Santalo inequality, Rogers-Shephard inequality, iterated pyramids, Loomis-Whitney inequality, Bollobas-Thomason inequality, Szasz determinantal inequality, Kantorovich inequality, isotropic constant, cube slicing
-- **AIRR-RATING-1.4 Screening:** 5.25/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.73/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263trw19rfpg9x3a1c.v1](https://n2t.net/ark:/77985/a1arr20263trw19rfpg9x3a1c.v1)
 
 ## How to Cite

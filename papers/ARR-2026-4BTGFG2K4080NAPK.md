@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Smith Normal Form, strongly regular graph, cocktail party graph, Johnson graph, Kneser graph, Petersen graph, distance matrix, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.82/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.75/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264btgfg2k4080napk.v1](https://n2t.net/ark:/77985/a1arr20264btgfg2k4080napk.v1)
 
 ## How to Cite

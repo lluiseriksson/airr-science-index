@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** continuous-time quantum walks, average mixing matrix, strongly regular graphs, conference graphs, uniform average mixing, instantaneous uniform mixing, ternary Golay graph, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.15/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.63/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260w80en2qvq8hdsed.v2](https://n2t.net/ark:/77985/a1arr20260w80en2qvq8hdsed.v2)
 
 ## How to Cite

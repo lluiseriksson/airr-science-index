@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Osterwalder-Schrader reconstruction, GNS quotient, reflection positivity, Potts transfer matrix, Perron-Frobenius consistency, Hermitian sesquilinear forms, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.40/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.73/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262tbrdn2de598ksxd.v2](https://n2t.net/ark:/77985/a1arr20262tbrdn2de598ksxd.v2)
 
 ## How to Cite

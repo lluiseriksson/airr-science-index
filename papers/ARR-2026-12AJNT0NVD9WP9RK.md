@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Convex Analysis
 - **Keywords:** thermomajorization, quantum thermodynamics, athermality, thermal operations, elementary thermal operations, Gibbs-preserving maps, quantum catalysis, correlated catalysis, Renyi divergence, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.85/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.67/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202612ajnt0nvd9wp9rk.v1](https://n2t.net/ark:/77985/a1arr202612ajnt0nvd9wp9rk.v1)
 
 ## How to Cite

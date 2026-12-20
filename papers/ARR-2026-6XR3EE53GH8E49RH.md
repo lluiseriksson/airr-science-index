@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Z2 lattice gauge theory, conditional mutual information, Fawzi-Renner recovery, Closed-Loop Hadamard Duality, pure-state saturation, electric center, zero-float rational verification, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 4.20/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.93/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266xr3ee53gh8e49rh.v2](https://n2t.net/ark:/77985/a1arr20266xr3ee53gh8e49rh.v2)
 
 ## How to Cite

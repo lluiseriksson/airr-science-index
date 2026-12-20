@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Steinberg tensor product, q-Cartier minors, S4-equivariant subbundle, four-term Fermat equations, Skolem zero-exclusion, S-unit sum-product, Iwasawa towers, cyclotomic compositum resonance
-- **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.37/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264t9swecmrd8a3tnv.v2](https://n2t.net/ark:/77985/a1arr20264t9swecmrd8a3tnv.v2)
 
 ## How to Cite

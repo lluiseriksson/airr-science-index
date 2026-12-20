@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** hypercube inducibility, single-edge 3-cube W_4, Q_5-lifted flag algebras, Sylvester LDL^T certificate, free-coordinate transfer law, Hamming[3,1,3] blow-up, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.55/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.40/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262sy6vb6wkr8a58y4.v1](https://n2t.net/ark:/77985/a1arr20262sy6vb6wkr8a58y4.v1)
 
 ## How to Cite

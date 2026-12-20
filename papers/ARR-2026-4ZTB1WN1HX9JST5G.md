@@ -30,6 +30,8 @@ In Alan Turing's 1952 theory of chemical morphogenesis, a homogeneously stable t
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4ZTB1WN1HX9JST5G v1 [Non-commutative qua...] 13 Dec 2026
+
 Non-Commutative Quantum Morphogenesis:
 Equal-Diffusion Lindblad–Turing Instability, Exact
 Reactivity–Dispersion Equivalence, and Bloch-Ball

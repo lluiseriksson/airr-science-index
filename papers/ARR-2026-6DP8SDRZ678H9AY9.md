@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, modified Bessel functions, Amos bound, calibration slack, lattice gauge theory, string tension, weighted Turan monotonicity, four-corner log-concavity, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.10/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.88/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266dp8sdrz678h9ay9.v2](https://n2t.net/ark:/77985/a1arr20266dp8sdrz678h9ay9.v2)
 
 ## How to Cite

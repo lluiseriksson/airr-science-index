@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** projective duality, Gauss map, dual multiplicity, Milnor number, osculating spaces, point-span absorption, tangent cone
-- **AIRR-RATING-1.4 Screening:** 6.00/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.40/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260wapcgqhnc82s8vj.v2](https://n2t.net/ark:/77985/a1arr20260wapcgqhnc82s8vj.v2)
 
 ## How to Cite

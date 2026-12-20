@@ -30,6 +30,8 @@ Let h_{2k}(a_1,...,a_n) be the complete homogeneous symmetric polynomial of even
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-378GWFZM8589MAZB v1 [Mathematics] 13 Dec 2026
+
 Continuous-Measure Variational Framework for
 Hunter’s Conjecture, Exact Odd-Dimension Spherical
 Minima (n = 3 and Degree 4), and the Universal 20k(k−1)

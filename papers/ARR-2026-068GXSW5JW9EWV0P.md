@@ -30,6 +30,8 @@ Let P be a finite partially ordered set that is not a chain, and let delta(P) = 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-068GXSW5JW9EWV0P v1 [Combinatorics] 13 Dec 2026
+
 Proving Kislitsyn’s Exact 1/3–2/3 Conjecture Across
 Eight of Eleven Width-3 Regimes and Breaking the
 31/100 Barrier via the c1-Blocking Dichotomy and

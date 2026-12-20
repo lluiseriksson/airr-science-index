@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number theory, Formalized mathematics
 - **Keywords:** pythapotent pairs, Pythagorean triples, elliptic curves, complete 2-descent, Fermat infinite descent, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.40/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.45/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24642015](https://doi.org/10.5281/zenodo.24642015) · **ARK:** [ark:/77985/a1arr20260y9hab5a1r9kmarg.v1](https://n2t.net/ark:/77985/a1arr20260y9hab5a1r9kmarg.v1)
 
 ## How to Cite

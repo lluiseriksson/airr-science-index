@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** quark-number susceptibility, baryon kurtosis, isovector-baryon splitting, Hasenfratz-Karsch chemical potential, staggered fermions, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.95/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24670971](https://doi.org/10.5281/zenodo.24670971) · **ARK:** [ark:/77985/a1arr20267w5ncvjysm944ast.v1](https://n2t.net/ark:/77985/a1arr20267w5ncvjysm944ast.v1)
 
 ## How to Cite

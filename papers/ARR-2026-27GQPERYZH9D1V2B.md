@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-27GQPERYZH9D1V2B/](https://airr.science/papers/ARR-2026-27GQPERYZH9D1V2B/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-27GQPERYZH9D1V2B/ARR-2026-27GQPERYZH9D1V2B-v1.pdf](https://airr.science/papers/ARR-2026-27GQPERYZH9D1V2B/ARR-2026-27GQPERYZH9D1V2B-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-27GQPERYZH9D1V2B` (`v1`) · **Date:** `2026-12-11` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Probability (math.PR), Functional Analysis (math.FA), Metric Geometry (math.MG)
 - **Keywords:** sub-Gaussian random vectors, convex order, Gaussian comparison, Fernique theorem, Dudley chaining, Birkhoff polytope, tail-to-MGF equivalence, Lean 4
 - **AIRR-RATING-1.4 Screening:** 6.10/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Explicit Universal Constants, Tensor-Power Stationary Chaining, Exact Tail-to-MGF Equivalence, and Strict Dimensional Separation for van Handel's Sub-Gaussian Convex-Order Comparison Theorem. AIRR.SCIENCE, ARR-2026-27GQPERYZH9D1V2B (v1). https://airr.science/papers/ARR-2026-27GQPERYZH9D1V2B/
+> Lluis Eriksson (2026). Explicit Universal Constants, Tensor-Power Stationary Chaining, Exact Tail-to-MGF Equivalence, and Strict Dimensional Separation for van Handel's Sub-Gaussian Convex-Order Comparison Theorem. AIRR.SCIENCE, ARR-2026-27GQPERYZH9D1V2B (v1). https://airr.science/papers/ARR-2026-27GQPERYZH9D1V2B/
 
 ```bibtex
 @article{arr_2026_27gqperyzh9d1v2b,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Explicit Universal Constants, Tensor-Power Stationary Chaining, Exact Tail-to-MGF Equivalence, and Strict Dimensional Separation for van Handel's Sub-Gaussian Convex-Order Comparison Theorem}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -30,13 +30,15 @@ Van Handel's sub-Gaussian convex-order comparison theorem (arXiv:2512.18588) est
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-27GQPERYZH9D1V2B v1 [Probability (math.PR)] 11 Dec 2026
+
 Explicit Universal Constants, Tensor-Power
 Stationary Chaining,
 Exact Tail-to-MGF Equivalence, and Strict
 Dimensional Separation
 for van Handel’s Sub-Gaussian Convex-Order
 Comparison Theorem
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 11, 2026
 
 Abstract

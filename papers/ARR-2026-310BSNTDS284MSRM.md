@@ -30,6 +30,8 @@ We determine the exact radius of the largest Hilbert-Schmidt ball of positive-pa
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-310BSNTDS284MSRM v1 [Mathematics] 10 Dec 2026
+
 Sharp sld(C) Cartesian-Split Frobenius Inequalities,
 Exact Inscribed PPT Balls in Bosonic Quantum State
 Spaces Sym2(Cd) for All d ≥ 2, and the SU(2) Spectral

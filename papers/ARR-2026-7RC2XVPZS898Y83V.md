@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Permanents, Hook immanants, SIC-POVM, Mutually unbiased bases, Spherical designs, Majorana stellar representation, Bosonic Fock space, Tight frames
-- **AIRR-RATING-1.4 Screening:** 6.10/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.48/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267rc2xvpzs898y83v.v2](https://n2t.net/ark:/77985/a1arr20267rc2xvpzs898y83v.v2)
 
 ## How to Cite

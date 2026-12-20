@@ -1,6 +1,6 @@
 # Airr-non-commutative-quantum-biology — AIRR.SCIENCE Full-Text Catalogue (13 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/airr-non-commutative-quantum-biology/](https://airr.science/subjects/airr-non-commutative-quantum-biology/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/airr-non-commutative-quantum-biology/](https://airr.science/subjects/airr-non-commutative-quantum-biology/) · Weekly Issue `2026-W51` (2026-12-20)
 
 ### [Non-Commutative Quantum Bioenergetics and Chemiosmosis: Exact Jeffreys Coherence Friction, ENAQT Phase Transitions, Super-Classical Enzymatic State Doubling, Exact TUR Restoration at gamma_phi^TUR = (5/2)(k_+ + k_-), and Topological Dark-State Arrest in F_0 Rings](https://airr.science/papers/ARR-2026-0V0Y45FMAR8RJS0G/)
 - `ARR-2026-0V0Y45FMAR8RJS0G v1` · 2026-12-08 · Lluis Eriksson · **AIRR 6.45/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-0V0Y45FMAR8RJS0G.md) · [PDF](https://airr.science/papers/ARR-2026-0V0Y45FMAR8RJS0G/ARR-2026-0V0Y45FMAR8RJS0G-v1.pdf)

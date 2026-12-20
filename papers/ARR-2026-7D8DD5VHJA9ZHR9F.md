@@ -30,6 +30,8 @@ Let D_n:= sup_{A in [-1,1]^{n x n}} disc(A)/sqrt(n), where disc(A):= min_{x in {
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-7D8DD5VHJA9ZHR9F v1 [Mathematics] 13 Dec 2026
+
 Breaking the One-Sided Barrier on Spencer’s
 Discrepancy Constant:
 Rank-1 Coupled Symmetric Row Potentials and

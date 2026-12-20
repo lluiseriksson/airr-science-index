@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4KENW8PVT48HYA69/](https://airr.science/papers/ARR-2026-4KENW8PVT48HYA69/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4KENW8PVT48HYA69/ARR-2026-4KENW8PVT48HYA69-v1.pdf](https://airr.science/papers/ARR-2026-4KENW8PVT48HYA69/ARR-2026-4KENW8PVT48HYA69-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4KENW8PVT48HYA69` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** math.CV, Mathematical Analysis, Computational Complexity
 - **Keywords:** Markov inequality, Bernstein inequality, weighted logarithmic potential theory, Grotzsch ring, equilibrium measure, Blaschke products, Chebyshev-Faber truncation, Boolean functions, block sensitivity, Lean 4
 - **AIRR-RATING-1.4 Screening:** 6.30/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Exact Sharp Constants for the Disk-Constrained Markov and Bernstein Inequalities via Grotzsch-Ring Uniformization, Equilibrium Potentials, and Chebyshev-Faber Truncation. AIRR.SCIENCE, ARR-2026-4KENW8PVT48HYA69 (v1). https://airr.science/papers/ARR-2026-4KENW8PVT48HYA69/
+> Lluis Eriksson (2026). Exact Sharp Constants for the Disk-Constrained Markov and Bernstein Inequalities via Grotzsch-Ring Uniformization, Equilibrium Potentials, and Chebyshev-Faber Truncation. AIRR.SCIENCE, ARR-2026-4KENW8PVT48HYA69 (v1). https://airr.science/papers/ARR-2026-4KENW8PVT48HYA69/
 
 ```bibtex
 @article{arr_2026_4kenw8pvt48hya69,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Exact Sharp Constants for the Disk-Constrained Markov and Bernstein Inequalities via Grotzsch-Ring Uniformization, Equilibrium Potentials, and Chebyshev-Faber Truncation}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -29,6 +29,8 @@
 Let P_d(R, C) denote the class of real algebraic polynomials p of degree at most d satisfying ||p||_{[-1,1]} <= 1 and max_{|z|<=1} |p(z)| <= C R^d. Because |T_d(+-i)| = ((1+sqrt(2))^d + (1-sqrt(2))^d)/2, the classical Markov constant 1 and Bernstein constant 1 remain sharp for all R >= 1+sqrt(2), whereas every R in (1, 1+sqrt(2)) imposes a nontrivial complex-disk constraint. We determine the exact sharp asymptotic Markov and interior Bernstein constants for every R in (1, 1+sqrt(2)) and every x in (-1, 1) in closed form. Using an explicit Grotzsch-ring conformal map from C-hat \ ([0,1] U Gamma_r) onto D \ [0,r], we construct the exact weighted equilibrium potential V_R and equilibrium measure mu_R of [-1,1] U dD with external field Q_R = 0 on [-1,1] and Q_R = log R on dD. This yields a strictly decreasing analytic bijection r -> R(r) from (0,1) onto (1, 1+sqrt(2)) with inverse r = r_*(R), active arc half-angular-length alpha_R = 4 arctan r in (0, pi), sharp Markov constant mu_*(R) = (1-r^2)/(1+r^2) = cos(alpha_R/2), and closed-form interior Bernstein density beta_*(x; R) = sqrt(((1-r^2)/(1+r^2)) * ((1 - r zeta(x^2))/(1 + r zeta(x^2)))), satisfying mu_*(R) = beta_*(0; R) <= beta_*(x; R) <= beta_*(+-1; R) = sqrt(mu_*(R)) globally and mu_*(R) ~ (4/pi) log R as R -> 1+. Matching upper and lower bounds are proved purely analytically via two-step cosine/sine Blaschke-Rouche zero-counting and degree-d Chebyshev-Faber Laurent truncation. As a self-contained Boolean complexity corollary at R = 2, we obtain r_*(2) = 0.3017230662..., mu_*(2) = 0.8331187217..., and lim sup bs(f)/deg(f)^2 <= c_* mu_*(2) = 0.5094434657... < 5097/10000 (and lim sup bs(f)/s(f)^4 <= c_* mu_*(2) via Huang's theorem). All exact algebraic identities and rational enclosures at R in {3/2, 9/5, 2, 11/5} are certified in dual layers: AST-audited zero-float exact-Q Python (4/4 pytest) and 19 standalone pure-Init Lean 4.36.0 theorems with zero sorryAx and zero ofReduceBool.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-4KENW8PVT48HYA69 v1 [math.CV] 13 Dec 2026
 
 Exact Sharp Constants for the Disk-Constrained
 Markov and Bernstein Inequalities via Grötzsch-Ring

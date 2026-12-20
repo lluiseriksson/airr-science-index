@@ -30,6 +30,8 @@ We formulate Quantum Chemical Reaction Network Theory (Q-CRNT) for n-complex ope
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0F7TWRXXRA9NNBTB v1 [Non-commutative qua...] 13 Dec 2026
+
 Quantum Chemical Reaction Network Theory:
 Commutant-Deficiency Breakdown of Feinberg–Horn–Jackson Uniqueness,
 Chiral Quantum Chemical Clocks, All-L Quadratic Mixing Speedup on

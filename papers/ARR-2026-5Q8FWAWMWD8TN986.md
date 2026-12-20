@@ -30,11 +30,13 @@ Let C_24:= sup_{n,d>=1} sup_{||v_j||_2<=1} min_{eps in {-1,1}^n} ||sum_{j=1}^n e
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5Q8FWAWMWD8TN986 v2 [Mathematics] 10 Dec 2026
+
 Sharper All-Dimension Komlós Discrepancy Bounds
 via
 Log-Concave z-Shifted Fiber-Weighted Epigraph Lifts
 and Two-Sided Cosine-Transform Fourier Enclosures
-Lluís Eriksson
+Lluis Eriksson
 December 10, 2026
 
 Abstract

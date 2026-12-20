@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, transfer matrix, Osterwalder-Seiler reconstruction, reflection positivity, Walsh-Fourier analysis, Perron-Frobenius, Doob h-transform, spectral gap collapse, Z_2 lattice models, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.41/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.26/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264x084gvayf87pb3f.v2](https://n2t.net/ark:/77985/a1arr20264x084gvayf87pb3f.v2)
 
 ## How to Cite

@@ -30,6 +30,9 @@ We establish the exact linear-programming ceilings, integer parity obstructions,
 
 ## Full Text
 
+IRR.SCIENCE · ARR-2026-2RB6E9VZMG86RT9Z v1 [Computational Compl...] 10
+13 Dec 202
+
 Primal–Dual Moving-Frame Barriers, Parity Jumps, and
 Constructive Upper Bounds for the Tensor Rank of ⟨3, 2, m⟩
 Lluı́s Eriksson

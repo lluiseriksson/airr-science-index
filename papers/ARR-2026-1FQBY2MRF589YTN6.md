@@ -30,14 +30,14 @@ In four-dimensional SU(N) lattice Yang-Mills theory around a constant chromomagn
 
 ## Full Text
 
-AIRR.SCIENCE · ARR-2026-1FQBY2MRF589YTN6 v1 [Mathematical Physics] 6 Dec 2026
+AIRR.SCIENCE · ARR-2026-1FQBY2MRF589YTN6 v1 [Mathematical physics] 6 Dec 2026
 
 Exact 16-Cell Bochner–Weitzenböck Dominance,
 Infinite-Volume 1D Landau-Slab IMS Eradication of the
 Savvidy Tachyon under b = 2 Bałaban Blocking, and
 m2 = 0 IR-Finite All-SU(N ) One-Loop RG Flow on 4D D̃4
 vs. Z4
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 6, 2026
 
 Abstract
@@ -107,30 +107,27 @@ Independent Researcher, Östersund, Sweden. Record ARR-2026-1FQBY2MRF589YTN6 (ai
 Introduction
 
 In Bałaban’s constructive renormalization-group (RG) program for four-dimensional SU(N ) lattice
-Yang–Mills theory [1, 2, 3, 12], each b = 2 blocking step integrates out short-wavelength fluctuations
+Yang–Mills theory [?, ?, ?, ?], each b = 2 blocking step integrates out short-wavelength fluctuations
 a ∈ ker QΛ (B) around a covariant background field U (0) and extracts the one-loop effective-action
 11N
 coupling shift ∆(g0−2 ) = 2b0 (N ) ln 2 + O(1) (b0 (N ) = 48π
-2 ). In the companion papers [7, 8, 9, 10], we
+2 ). In the companion papers [?, ?, ?, ?], we
 established exact B = 0 single-step fluctuation-covariance spectra, Newton–Kantorovich saddle-point
 regularity, exact magnetic plaquette Zeeman factorization, rational Wilson cosine-softening, Savvidy
 tachyon dispersion, and one-loop MS-matching machinery on the 4D unit-volume D4 root lattice
-D̃4 = 2−1/4 D4 [4] versus Z4 [6].
+D̃4 = 2−1/4 D4 [?] versus Z4 [?].
 A fundamental structural tension remained between the unblocked magnetic background-field
 Λ
 gauge (BFG) Hessian HBFG,phys
 (B) and constructive Gaussian integration at m2 = 0:
-1. Without blocking, the Savvidy–Nielsen–Olesen instability [14, 13, 9] produces a negative
-Λ
+1. Without blocking, the Savvidy–Nielsen–Olesen instability [?, ?, ?] produces a negative eigenΛ
 2
-eigenvalue λmin (HBFG,phys
+value λmin (HBFG,phys
 (B)) = −|qα Bphys | + O(Bphys
-) < 0 for every nonzero constant
+) < 0 for every nonzero constant chromoΛ
+magnetic field Bphys , destroying positivity of HBFG,phys (B) at m2 = 0 and forcing an artificial
 Λ
-chromomagnetic field Bphys , destroying positivity of HBFG,phys
-(B) at m2 = 0 and forcing an
-Λ
-artificial IR mass regulator m2 > −λmin (HBFG,phys
+IR mass regulator m2 > −λmin (HBFG,phys
 (B)).
 2. Can b = 2 gauge-covariant Bałaban block averaging PΛ (B) = QΛ (B)∗ QΛ (B) be proved
 unconditionally in infinite volume (|V | = ∞) and for all continuous real Bphys in a macroscopic
@@ -175,11 +172,11 @@ FP,phys (k) =
 1
 f (k) = 3√
 G (k)∗ GD̃4 (k) = 3√
-r∈Φ+ 2(1 − cos(k · r)) [9, 10]), the 8 optical branches break
+r∈Φ+ 2(1 − cos(k · r)) [?, ?]), the 8 optical branches break scalar
 2 D̃4
 2
-scalar degeneracy. Remarkably, the 12 × 12 operator still dominates f (k)I12 globally with exact
-sharp constant.
+degeneracy. Remarkably, the 12 × 12 operator still dominates f (k)I12 globally with exact sharp
+constant.
 
 P
 
@@ -700,7 +697,7 @@ m∈Z ψm (X0 ) = 1
 Λ
 Because every hopping displacement of HBFG,phys
 (B) has |∆x0 | ≤ 2, coarse slabs couple only to
-nearest neighbors |∆X0 | ≤ 1. By the discrete IMS identity [5],
+nearest neighbors |∆X0 | ≤ 1. By the discrete IMS identity [?],
 
 H + κP =
 
@@ -918,7 +915,7 @@ Theorem 4.1 (All-SU(N ) Single-Step b = 2 Bałaban Sum Rule and m2 = 0 Coarse-Ce
 2
 Certification). Let χΛ
 tot (N ; m ) denote the total one-loop SU(N ) (N ≥ 2) magnetic susceptibility on
-Λ ∈ {Z4 , D̃4 } (including both charged roots and Wilson cosine-softening [9, 10]). Then:
+Λ ∈ {Z4 , D̃4 } (including both charged roots and Wilson cosine-softening [?, ?]). Then:
 
 7
 
@@ -1021,7 +1018,7 @@ on Z4 ,
 2
 2
 Λ
-− 64N on D̃4 ) from companion preprints [9, 10], subtracting χtot (N ; 4m ) = b0 (N ) ln(4m )+C0 (N )+
+− 64N on D̃4 ) from companion preprints [?, ?], subtracting χtot (N ; 4m ) = b0 (N ) ln(4m ) + C0 (N ) +
 O(m2 ln m2 ) cancels both b0 (N ) ln m2 and C0Λ (N ) (including the entire 1/N piece!) identically,
 leaving −b0 (N ) ln 4 = −2b0 (N ) ln 2. On Z4 , Theorem 3.1(2) guarantees a uniform positive spectral
 floor around B = 0; on D̃4 , combining Theorem 2.1(1) with the globally certified B = 0 1D-slab
@@ -1153,7 +1150,7 @@ u2 = u3 = 1, so the transverse gauge operators and b = 2 block projections coinc
 the blocked Faddeev–Popov ghost operator −∆ZFP (B) + κPsite (B), cancelling their determinants
 identically for every κ ≥ 0 and B ∈ R.
 Part 3. Since the coarse-vertex Weyl cocycle has magnetic parameter Bcoarse = 4B, the Moyal
-star product [11, 10] expands as A ⋆4B B = AB − 2iB{A, B}PB − 2B 2 M2 (A, B) + O(B 3 ). Solving
+star product [?, ?] expands as A ⋆4B B = AB − 2iB{A, B}PB − 2B 2 M2 (A, B) + O(B 3 ). Solving
 (H0,32 + BV1,32 + 12 B 2 V2,32 ) ⋆4B (G + BG1 + B 2 G2 ) = I32 at m2 = 0, integrating {H0,32 , G1 }PB by
 parts to cancel h01 , and dividing by 21 · 16 = 8 fine sites per coarse cell yields
 4
@@ -1320,41 +1317,7 @@ certificate to the 192 × 192-block 1D Landau slab on 4D D̃4 to certify its wid
 4
 Moyal formalism to the 192×192 D̃4 blocked Hessian to extract χD̃
 fluct (0) directly; and (iii) combining
-the uniform magnetic fluctuation spectral floor with Combes–Thomas exponential decay [7] to
-bound non-Gaussian polymer activities in curved small-field Bałaban RG regions [2, 3].
+the uniform magnetic fluctuation spectral floor with Combes–Thomas exponential decay [?] to
+bound non-Gaussian polymer activities in curved small-field Bałaban RG regions [?, ?].
 
-References
-[1] T. Bałaban. Averaging operations for lattice gauge theories. Commun. Math. Phys., 98:17–51,
-1985.
-[2] T. Bałaban. Renormalization group approach to lattice gauge field theories. I. Generation of
-effective actions in a small field approximation and a coupling constant renormalization in four
-dimensions. Commun. Math. Phys., 109:249–301, 1987.
-[3] T. Bałaban. Convergent renormalization expansions for lattice gauge theories. Commun. Math.
-Phys., 119:243–285, 1988.
-[4] W. Celmaster. Gauge theories on the body-centered hypercubic lattice. Phys. Rev. D, 26:2955–
-2960, 1982.
-[5] H. L. Cycon, R. G. Froese, W. Kirsch, and B. Simon. Schrödinger Operators with Application
-to Quantum Mechanics and Global Geometry. Springer, 1987.
-[6] R. Dashen and D. J. Gross. Relationship between lattice and continuum definitions of the
-gauge-theory coupling. Phys. Rev. D, 23:2340–2348, 1981.
-[7] L. Eriksson. Exact all-SU(N ) Balaban single-step (b = 2) fluctuation-covariance spectrum, 4D
-Hubbard–Stratonovich heat-kernel collapse, and block-commuting Combes–Thomas decay on
-4D D̃4 vs. Z4 . AIRR Preprint ARR-2026-49D4VSMGP3803T2B, 2026.
-[8] L. Eriksson. Exact all-SU(N ) constructive Newton–Kantorovich existence, uniqueness, and
-quantitative Fréchet regularity of the Balaban Landau-gauge classical saddle-point minimizer
-on 4D D̃4 /2D̃4 vs. Z4 /2Z4 . AIRR Preprint ARR-2026-2ZAG430E1A932R35, 2026.
-[9] L. Eriksson. Exact all-SU(N ) non-abelian background-field magnetic plaquette Zeeman factorization, exact rational Wilson cosine-softening, Savvidy tachyon dispersion, and one-loop
-asymptotic-freedom flow on 4D D̃4 vs. Z4 . AIRR Preprint ARR-2026-6XXQY9PF5F8CA8N6,
-2026.
-[10] L. Eriksson. Exact all-SU(N ) one-loop continuum-matching constants via 1D modified-Bessel
-reduction on Z4 , 12×12 magnetic Weyl-symbol Moyal expansion on 4D D̃4 , and ΛD̃4 (N )/ΛZ4 (N )
-scaling. AIRR Preprint ARR-2026-4T0VQ1KQ4H8SP9QR, 2026.
-[11] H. Fukuyama. Theory of orbital magnetism of Bloch electrons: Coulomb interactions. Prog.
-Theor. Phys., 45:704–729, 1971.
-[12] A. Jaffe and E. Witten. Quantum Yang–Mills theory. The Millennium Prize Problems, Clay
-Math. Inst., pages 129–152, 2006.
-[13] N. K. Nielsen and P. Olesen. An unstable Yang–Mills field mode. Nucl. Phys. B, 144:376–396,
-1978.
-[14] G. K. Savvidy. Infrared instability of the vacuum state of gauge theories and asymptotic
-freedom. Phys. Lett. B, 71:133–134, 1977.
 11

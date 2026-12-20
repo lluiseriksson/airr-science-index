@@ -1,6 +1,6 @@
 # Econometrics — AIRR.SCIENCE Full-Text Catalogue (3 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/econometrics/](https://airr.science/subjects/econometrics/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/econometrics/](https://airr.science/subjects/econometrics/) · Weekly Issue `2026-W51` (2026-12-20)
 
 ### [What can a platform-wide AI rollout establish about sales?](https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/)
 - `ARR-2026-474VYSW8PV9D0B1T v1` · 2026-11-20 · Lluis Eriksson · **AIRR 3.53/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24658551) · [**Full Text (Markdown)**](../papers/ARR-2026-474VYSW8PV9D0B1T.md) · [PDF](https://airr.science/papers/ARR-2026-474VYSW8PV9D0B1T/ARR-2026-474VYSW8PV9D0B1T-v1.pdf)

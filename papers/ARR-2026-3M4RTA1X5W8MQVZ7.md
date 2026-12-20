@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-3M4RTA1X5W8MQVZ7/](https://airr.science/papers/ARR-2026-3M4RTA1X5W8MQVZ7/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-3M4RTA1X5W8MQVZ7/ARR-2026-3M4RTA1X5W8MQVZ7-v1.pdf](https://airr.science/papers/ARR-2026-3M4RTA1X5W8MQVZ7/ARR-2026-3M4RTA1X5W8MQVZ7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-3M4RTA1X5W8MQVZ7` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Partial Differential Equations, Functional Analysis, Calculus of Variations, Mathematical Physics
 - **Keywords:** bianchi-egnell-inequality, sobolev-stability, gaussian-log-sobolev-inequality, aubin-talenti-bubbles, competing-symmetries, hypergeometric-functions, interval-arithmetic, lean4-formalization
 - **AIRR-RATING-1.4 Screening:** 6.40/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Explicit Two-Sided Constants, Exact Multi-Bubble Axis Reduction, and All-Dimension Stability Bounds for the Bianchi-Egnell Inequality and Its Gaussian Log-Sobolev Limit. AIRR.SCIENCE, ARR-2026-3M4RTA1X5W8MQVZ7 (v1). https://airr.science/papers/ARR-2026-3M4RTA1X5W8MQVZ7/
+> Lluis Eriksson (2026). Explicit Two-Sided Constants, Exact Multi-Bubble Axis Reduction, and All-Dimension Stability Bounds for the Bianchi-Egnell Inequality and Its Gaussian Log-Sobolev Limit. AIRR.SCIENCE, ARR-2026-3M4RTA1X5W8MQVZ7 (v1). https://airr.science/papers/ARR-2026-3M4RTA1X5W8MQVZ7/
 
 ```bibtex
 @article{arr_2026_3m4rta1x5w8mqvz7,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Explicit Two-Sided Constants, Exact Multi-Bubble Axis Reduction, and All-Dimension Stability Bounds for the Bianchi-Egnell Inequality and Its Gaussian Log-Sobolev Limit}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -30,11 +30,17 @@ We establish explicit two-sided bounds for the best constant c_BE(d) in the Bian
 
 ## Full Text
 
+Lluis Eriksson
+
+ff
+
+AIRR.SCIENCE · ARR-2026-3M4RTA1X5W8MQVZ7 v1 [Partial Di erentia...] 10 Dec 2026
+
 Explicit Two-Sided Constants, Exact Multi-Bubble
 Axis Reduction, and All-Dimension Stability Bounds
 for the Bianchi–Egnell Inequality and Its Gaussian
 Log-Sobolev Limit
-Lluís Eriksson
+
 December 2026
 
 Abstract
@@ -106,7 +112,7 @@ by an AST-audited zero-float Fraction/mpmath.iv suite.
 
 Introduction and Main Results
 
-For d ≥ 3 and critical exponent p := 2∗ = 2d/(d − 2) ∈ (2, 6], the sharp Sobolev inequality [1, 13]
+For d ≥ 3 and critical exponent p := 2∗ = 2d/(d − 2) ∈ (2, 6], the sharp Sobolev inequality [?, ?]
 asserts that for every f ∈ Ḣ 1 (Rd ),
 (1)
 
@@ -114,7 +120,7 @@ asserts that for every f ∈ Ḣ 1 (Rd ),
 
 with equality if and only if f belongs to the (d + 2)-dimensional manifold MRd of Aubin–Talenti
 extremals g(x) = c (a + |x − x0 |2 )−(d−2)/2 (c ∈ R, a > 0, x0 ∈ Rd ). Answering a question of Brezis
-and Lieb [4], Bianchi and Egnell [3] proved the existence of a strictly positive constant cBE (d) > 0
+and Lieb [?], Bianchi and Egnell [?] proved the existence of a strictly positive constant cBE (d) > 0
 such that
 ∥∇f ∥2L2 (Rd ) − Sd ∥f ∥2Lp (Rd ) ≥ cBE (d) inf ∥∇(f − g)∥2L2 (Rd ) .
 (2)
@@ -126,26 +132,27 @@ corresponding best constant restricted to nonnegative functions f ≥ 0.
 Two classical barriers bound cBE (d) from above: local second-variation spectral analysis around
 4
 an Aubin–Talenti bubble gives cBE (d) ≤ d+4
-[3], while two widely separated bubbles of equal mass
+[?], while two widely separated bubbles of equal mass
 4
 4
 1−2/d
 give cBE (d) ≤ κd := 2 − 2
-[11]. Notice that d+4
+[?]. Notice that d+4
 < κd for d ∈ {3, 4, 5, 6}, whereas κd < d+4
+for
 4
-for all d ≥ 7, with large-dimension asymptotics d · d+4 → 4 and d κd → 4 ln 2 ≈ 2.77259.
+all d ≥ 7, with large-dimension asymptotics d · d+4 → 4 and d κd → 4 ln 2 ≈ 2.77259.
 Recent breakthroughs transformed the qualitative theory of cBE (d) on both sides:
 • Constructive lower bounds: Because Bianchi and Egnell’s proof relied on concentrationcompactness by contradiction, it yielded neither an explicit value nor dimensional scaling.
-In a landmark paper, Dolbeault, Esteban, Figalli, Frank, and Loss [8] combined Brock’s
-continuous Steiner symmetrization [5] with Carlen–Loss competing symmetries [6] and a
+In a landmark paper, Dolbeault, Esteban, Figalli, Frank, and Loss [?] combined Brock’s
+continuous Steiner symmetrization [?] with Carlen–Loss competing symmetries [?] and a
 local truncation analysis to prove the first constructive lower bound with optimal dimensional
 scaling, cBE (d) ≥ β/d for all d ≥ 3, together with a dimension-free stability inequality for
-Gross’s Gaussian log-Sobolev inequality [9] as d → ∞. However, their proof tracks symbolic
+Gross’s Gaussian log-Sobolev inequality [?] as d → ∞. However, their proof tracks symbolic
 parameters across multiple stages without evaluating a numerical value for β or optimizing
 low-dimension constants.
 • Qualitative upper
-bounds and minimizers: König [10, 11] proved that cBE (d) <
+bounds and minimizers: König [?, ?] proved that cBE (d) <
 
 4
 min d+4
@@ -162,7 +169,7 @@ Conformal Sphere Formulation
 Via stereographic projection from
 Rd to the unit sphere Sd ⊂ Rd+1 equipped with normalized
 R
-surface probability measure dω ( Sd dω = 1), inequality (2) is identically equivalent [12, 2] to the
+surface probability measure dω ( Sd dω = 1), inequality (2) is identically equivalent [?, ?] to the
 conformal Sobolev stability inequality on Sd :
 Qd (u) − ∥u∥2Lp (Sd ) ≥ cBE (d) d(u),
 
@@ -334,7 +341,7 @@ cBE (d) + κd
 
 (10)
 
-Theorem 1.1 eliminates two classical sources of constant degradation in [8]: the exterior
+Theorem 1.1 eliminates two classical sources of constant degradation in [?]: the exterior
 stopping-time bound 1 − Fd (τ∗ )/(1 + τ∗ ) avoids squaring the local threshold (ε20 -loss), and (10)
 replaces the factor-of-2 or factor-of-4 sign-changing loss with a harmonic mean against the twobubble constant κd (only 1.84% loss at d = 3, 3.49% at d = 4, and O(1/d) relative loss as
 d → ∞).
@@ -760,9 +767,9 @@ Fd (τ∗ ) − 1
 τ∗
 τ∗
 
-Case 2: Φ(u) < Φ∗ . Invoke the continuous competing symmetries flow (ut )t≥0 ⊂ H 1 (Sd ) of [8,
-Theorem 3.1] (constructed by alternating Brock’s continuous Steiner symmetrization [5] with
-Carlen–Loss conformal rotations [6]): u0 = u, ut ≥ 0, ∥ut ∥p = 1, t 7→ Qd (ut ) is non-increasing,
+Case 2: Φ(u) < Φ∗ . Invoke the continuous competing symmetries flow (ut )t≥0 ⊂ H 1 (Sd ) of [?,
+Theorem 3.1] (constructed by alternating Brock’s continuous Steiner symmetrization [?] with
+Carlen–Loss conformal rotations [?]): u0 = u, ut ≥ 0, ∥ut ∥p = 1, t 7→ Qd (ut ) is non-increasing,
 t 7→ ut is Lp -continuous across each Steiner segment, and limt→∞ ∥ut − 1∥p = 0. By Lemma 2.1(i),
 Φ is conformally invariant (hence incurs zero jump at each Carlen–Loss rotation) and 1-Lipschitz
 in Lp (Sd ), so t 7→ Φ(ut ) is continuous on [0, ∞) with Φ(u0 ) < Φ∗ < 1 = limt→∞ Φ(ut ). By the
@@ -1433,7 +1440,7 @@ proving (11) for every integer d ≥ 3.
 For Part (c), fix N ≥ 1 and g ∈ Cc∞ (RN ) supported in {|x| ≤ R} with ∥g∥L2 (γN ) = 1.
 √
 d (d > N ) via u (ω) := g( d + 1 ω ′ ), where ω ′ =
-Following [2] and [8, Section
+Following [?] and [?, Section
 4],
 lift
 g
@@ -1570,7 +1577,7 @@ g(x) − a ec·x dγN (x),
 2
 
 using ∥ec·x ∥L2 (γN ) = e|c| . Dividing (11) by 2 and letting d → ∞ gives (12) with κLSI ≥ 5 × 10−6
-for all g ∈ Cc∞ (RN ), extending to all g ∈ H 1 (RN , γN ) by standard density (see [8, Section 4]).
+for all g ∈ Cc∞ (RN ), extending to all g ∈ H 1 (RN , γN ) by standard density (see [?, Section 4]).
 
 4
 
@@ -2244,48 +2251,14 @@ factor of 14×–36× remains between our lower and upper bounds in d ∈ {3, 4,
 ∼ 2.3 × 105 remains as d → ∞; narrowing the two-piece exponential barrier τ ∼ e−2b∗ (shared by
 tail-truncation proofs relying on sharp Sobolev/Gross LSI on w> ) is an important open analytic
 problem. Second, our globalization invokes the existence, monotonicity, and Lp -continuity of the
-continuous competing symmetries flow [8, Theorem 3.1] as a black-box result from the literature
-rather than reproving Brock’s continuous Steiner rearrangement [5]. Third, our standalone
+continuous competing symmetries flow [?, Theorem 3.1] as a black-box result from the literature
+rather than reproving Brock’s continuous Steiner rearrangement [?]. Third, our standalone
 Lean 4.36.0 file formalizes the universal algebraic/inductive identities and exact integer certificates
 (d = 3, 4, 6), whereas the analytic steps (Funk–Hecke, Sobolev, flow) are proved in prose and the
 numerical integral/interval enclosures in Claims C02, C04, C05 (plus the independent 30-digit
 cross-check of the zero-box pen-and-paper proof in Claim C03) are verified by the AST-audited
 zero-float mpmath.iv suite. Natural next steps include extending the collinear axis-reduction
-principle to fractional Sobolev stability s ∈ (0, d/2) [7, 10] and investigating whether the global
+principle to fractional Sobolev stability s ∈ (0, d/2) [?, ?] and investigating whether the global
 minimizer of cBE (d) for d ≥ 3 is axially symmetric and strictly positive.
 
-References
-[1] Thierry Aubin. Problèmes isopérimétriques et espaces de Sobolev. Journal of Differential
-Geometry, 11(4):573–598, 1976.
-[2] William Beckner. Sharp Sobolev inequalities on the sphere and the Moser–Trudinger inequality.
-Annals of Mathematics, 138(1):213–242, 1993.
-[3] Gabriele Bianchi and Henrik Egnell. A note on the Sobolev inequality. Journal of Functional
-Analysis, 100(1):18–24, 1991.
-[4] Haïm Brezis and Elliott H. Lieb. Sobolev inequalities with remainder terms. Journal of
-Functional Analysis, 62(1):73–86, 1985.
-
 16
-
-
-[5] Friedemann Brock. Continuous rearrangement and symmetry of solutions of elliptic problems.
-Proceedings of the Indian Academy of Sciences – Mathematical Sciences, 110(2):157–204,
-2000.
-[6] Eric A. Carlen and Michael Loss. Extremals of functionals with competing symmetries.
-Journal of Functional Analysis, 88(2):437–456, 1990.
-[7] Sidy Chen, Rupert L. Frank, and Tobias Weth. Remainder terms in the fractional Sobolev
-inequality. Indiana University Mathematics Journal, 62(4):1381–1397, 2013.
-[8] Jean Dolbeault, Maria J. Esteban, Alessio Figalli, Rupert L. Frank, and Michael Loss. Sharp
-stability for Sobolev and log-Sobolev inequalities, with optimal dimensional dependence.
-Cambridge Journal of Mathematics, 13(2):359–430, 2025. arXiv:2209.08651.
-[9] Leonard Gross. Logarithmic Sobolev inequalities. American Journal of Mathematics,
-97(4):1061–1083, 1975.
-[10] Tobias König. On the sharp constant in the Bianchi–Egnell stability inequality. Bulletin of
-the London Mathematical Society, 55(4):2070–2075, 2023.
-[11] Tobias König. Stability for the Sobolev inequality: existence of a minimizer. Journal of the
-European Mathematical Society, 27(12):5071–5104, 2025. arXiv:2211.14185.
-[12] Elliott H. Lieb and Michael Loss. Analysis, volume 14 of Graduate Studies in Mathematics.
-American Mathematical Society, Providence, RI, 2nd edition, 2001.
-[13] Giorgio Talenti. Best constant in Sobolev inequality. Annali di Matematica Pura ed Applicata,
-110:353–372, 1976.
-
-17

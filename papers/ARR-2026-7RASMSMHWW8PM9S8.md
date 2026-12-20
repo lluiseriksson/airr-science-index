@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, conditional mutual information, Fawzi-Renner inequality, Petz recovery map, universal rotated Petz map, non-Gaussian quantum states, mixed-field Ising chain, collar pinching, Araki expansion, entanglement wedge reconstruction, approximate quantum error correction, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.45/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.70/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267rasmsmhww8pm9s8.v2](https://n2t.net/ark:/77985/a1arr20267rasmsmhww8pm9s8.v2)
 
 ## How to Cite

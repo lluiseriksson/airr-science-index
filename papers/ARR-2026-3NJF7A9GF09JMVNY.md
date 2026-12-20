@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** exterior-power lattice action, center vortices, cosine integral, Bernoulli cumulants, specific heat, k-string binding, SU(N) lattice Yang-Mills, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.88/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263njf7a9gf09jmvny.v1](https://n2t.net/ark:/77985/a1arr20263njf7a9gf09jmvny.v1)
 
 ## How to Cite

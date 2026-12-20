@@ -30,6 +30,8 @@ In single-molecule enzymology, the turnover waiting-time randomness parameter r 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1GWZ44SETM81ETJY v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Enzyme Catalysis:
 Breaking the 1/3 Classical Three-State Randomness
 Ceiling to 1/5, Reversible-Unbinding Phase

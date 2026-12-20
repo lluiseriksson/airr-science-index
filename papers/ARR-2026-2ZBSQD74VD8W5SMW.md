@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Bourgain-Clozel-Kahane sign uncertainty, Cohn-Goncalves sign uncertainty, Fourier uncertainty principle, Fredholm-Schur duality, Sonine-Bochner-Riesz polynomials, Sturm-Sonine Bessel bounds, sphere packing LP bound, zero-float interval arithmetic, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 7.00/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.42/10 (6★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262zbsqd74vd8w5smw.v1](https://n2t.net/ark:/77985/a1arr20262zbsqd74vd8w5smw.v1)
 
 ## How to Cite
@@ -30,11 +30,13 @@ We establish sixteen new, rigorously certified rational lower bounds for the Bou
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2ZBSQD74VD8W5SMW v1 [Mathematics] 9 Dec 2026
+
 Certified Near-Sharp Lower Bounds for the
 Bourgain–Clozel–Kahane Sign Uncertainty Constants
 in Sixteen Open Dimensions via Exact
 Fredholm–Schur Duality
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 2026
 
 Abstract
@@ -90,10 +92,10 @@ artifacts are permanently archived under persistent identifier ARR-2026-2ZBSQD74
 
 Introduction
 
-In 2010, Bourgain, Clozel, and Kahane [1] introduced a quantitative
+In 2010, Bourgain, Clozel, and Kahane [?] introduced a quantitative
 sign uncertainty principle
 R
-for the Fourier transform on Rd (normalized by fb(ξ) = Rd f (x) e−2πix·ξ dx). Following [9, 4],
+for the Fourier transform on Rd (normalized by fb(ξ) = Rd f (x) e−2πix·ξ dx). Following [?, ?],
 ∗
 Independent Researcher; editor@airr.science. Persistent archive: ARR-2026-2ZBSQD74VD8W5SMW (https:
 //airr.science/papers/ARR-2026-2ZBSQD74VD8W5SMW/). Code, witnesses, and Lean 4 formalization licensed
@@ -122,14 +124,14 @@ s ∈ {+1, −1}.
 
 (1)
 
-Remark 1.1 (Exact Sign-Convention Equivalence with [1, 9, 4]). Expanding conditions (i)–(ii)
+Remark 1.1 (Exact Sign-Convention Equivalence with [?, ?, ?]). Expanding conditions (i)–(ii)
 separately for each sign confirms verbatim agreement with the published definitions:
-• For s = +1 (Bourgain–Clozel–Kahane [1], Gonçalves–Oliveira e Silva–Steinerberger [9]):
+• For s = +1 (Bourgain–Clozel–Kahane [?], Gonçalves–Oliveira e Silva–Steinerberger [?]):
 f (0) ≤ 0, fb(0) ≤ 0, f (x) ≥ 0 for |x| ≥ r(f ), and fb(ξ) ≥ 0 for |ξ| ≥ r(fb).
-• For s = −1 (Cohn–Gonçalves [4, Section 1]): (−1)f (0) ≤ 0 ⇐⇒ f (0) ≥ 0, fb(0) ≤ 0,
+• For s = −1 (Cohn–Gonçalves [?, Section 1]): (−1)f (0) ≤ 0 ⇐⇒ f (0) ≥ 0, fb(0) ≤ 0,
 f (x) ≥ 0 for |x| ≥ r(f ), and (−1)fb(ξ) ≥ 0 ⇐⇒ fb(ξ) ≤ 0 for |ξ| ≥ r(fb). That is, f is
 eventually nonnegative with fb(0) ≤ 0, while fb is eventually nonpositive with f (0) ≥ 0—
-identical verbatim to [4, Section 1]. Note that the alternative convention swapping the
+identical verbatim to [?, Section 1]. Note that the alternative convention swapping the
 signs
 of f and fb is equivalent under f 7→ −f (or f 7→ fb, since fb = f for even f ), leaving
 q
@@ -149,9 +151,9 @@ Furthermore, omitting evenness from As (d) does not change As (d), because repla
 SO(d)-radialization f¯ (Lemma 2.1) automatically produces an even radial function without
 increasing r(f ) or r(fb).
 √
-Bourgain, Clozel, and Kahane [1] proved that A+ (d) > 0 for all d ≥ 1 and A+ (d) ≍ d.
-Cohn and Gonçalves [4] established a profound connection between A− (d) and the Cohn–Elkies
-linear programming bound ALP (d) for sphere packing [3], proving A− (d) ≤ ALP (d) for all d ≥ 1,
+Bourgain, Clozel, and Kahane [?] proved that A+ (d) > 0 for all d ≥ 1 and A+ (d) ≍ d.
+Cohn and Gonçalves [?] established a profound connection between A− (d) and the Cohn–Elkies
+linear programming bound ALP (d) for sphere packing [?], proving A− (d) ≤ ALP (d) for all d ≥ 1,
 determining the exact values
 √
 √
@@ -159,23 +161,23 @@ A− (8) = 2,
 A− (24) = 2
 A+ (12) = 2,
 
-via modular-form magic functions inspired by Viazovska’s breakthrough [14, 5], and conjecturing
+via modular-form magic functions inspired by Viazovska’s breakthrough [?, ?], and conjecturing
 A− (2) = (4/3)1/4 (matching the hexagonal lattice). Subsequent work refined regularity, extremizer
-theory, and upper bounds [6, 7, 8, 2], including recent upper bounds in dimensions divisible
-by 4 via positive quasimodular forms [10], neural-guided refinement of the d = 2 upper bound
-from Cohn–Gonçalves’s peer-reviewed A+ (2) ≤ 0.756207 [4, Table 1] to 0.756206237 [11], and
+theory, and upper bounds [?, ?, ?, ?], including recent upper bounds in dimensions divisible
+by 4 via positive quasimodular forms [?], neural-guided refinement of the d = 2 upper bound
+from Cohn–Gonçalves’s peer-reviewed A+ (2) ≤ 0.756207 [?, Table 1] to 0.756206237 [?], and
 sharp one-dimensional enclosures 0.5502 ≤ A+ (1) ≤ 0.5509 via a Fredholm-corrected dual weight
-function in d = 1 [13].
+function in d = 1 [?].
 Despite rapid progress on upper bounds (which only require exhibiting a single primal test
 function f ∈ As (d)), rigorous lower bounds in open dimensions d ≥ 2 have lagged dramatically
 behind. Prior to the present work, the sharpest published lower bounds for d ≥ 2 were:
-• For A+ (d) (d ≥ 2): Gonçalves, Oliveira e Silva, and Steinerberger [9, Theorem 1.2], giving
+• For A+ (d) (d ≥ 2): Gonçalves, Oliveira e Silva, and Steinerberger [?, Theorem 1.2], giving
 −1/d
 the explicit Bessel-minimum volume bound A+ (d) ≥ (1 + | inf t>0 J˜d/2 (t)|) vol(B1d )
 (0.530210 in d = 2, 0.603491 in d = 3, up to 0.943454 in d = 11; note that the factor
 (1 + | inf J˜d/2 |)−1/d < 1 places this bound below vol(B1d )−1/d ).
 • For A− (d) (d ≥ 2, d ∈
-/ {8, 24}): Cohn and Gonçalves [4, eq. (133)], giving the volume bound
+/ {8, 24}): Cohn and Gonçalves [?, eq. (133)], giving the volume bound
 d
 −1/d
 A− (d) ≥ (2 vol(B1 ))
@@ -189,7 +191,7 @@ and 0.676.
 Figure 1: Gap closure across all sixteen open dimensions certified in this work: A+ (d) for
 d ∈ {2, . . . , 11} (left, certificates C01–C10) and A− (d) for d ∈ {2, . . . , 7} (right, certificates C11–
 C16). The shaded regions show the 99.29%–99.98% fraction of each standing open gap eliminated
-relative to [9, 4].
+relative to [?, ?].
 
 1.1
 
@@ -266,17 +268,17 @@ A− (6) ≥
 A+ (4) ≥
 
 Corollary 1.3 (Near-Sharp Gap Closure and Strict Sign Separation). Combining Theorem 1.2
-with the published peer-reviewed upper bounds of Cohn–Gonçalves [4, Table 1] (with [11] refining
+with the published peer-reviewed upper bounds of Cohn–Gonçalves [?, Table 1] (with [?] refining
 the sixth digit of A+ (2)):
 (a) Every certified bound eliminates between 99.29% (A+ (2)) and 99.98% (A+ (3), A− (2), A− (3))
 of the standing open gap.
-(b) A− (2) ∈ [1.07445, 1.074570] (combining Theorem 1.2 with the upper bound 1.074570 of [4,
+(b) A− (2) ∈ [1.07445, 1.074570] (combining Theorem 1.2 with the upper bound 1.074570 of [?,
 Table 1]), placing A− (2) within 1.2×10−4 of the conjectured sharp hexagonal value (4/3)1/4 ≈
 1.07456993.
 (c) Strict separation A+ (d) < A− (d) holds for every d ∈ {2, 3, 4, 5, 6, 7}, since in each case our
-certified lower bound for A− (d) strictly exceeds the published upper bound for A+ (d) in [4,
+certified lower bound for A− (d) strictly exceeds the published upper bound for A+ (d) in [?,
 Table 1].
-(d) By [4, Proposition 2.1], the Cohn–Elkies sphere packing linear programming constant satisfies
+(d) By [?, Proposition 2.1], the Cohn–Elkies sphere packing linear programming constant satisfies
 ALP (d) ≥ A− (d) ≥ R0 for every d ∈ {2, . . . , 7}, where R0 denotes the corresponding certified
 lower bound for A− (d) in Table 1 (C11–C16: 1.07445, 1.14185, 1.2036, 1.2609, 1.3148, and
 1.3655, respectively).
@@ -366,8 +368,8 @@ P
 (−1)m (z/2)2m
 where κ(r, ρ) := J˜ν (2πrρ), ν := d/2 − 1, and J˜µ (z) := Γ(µ + 1)Jµ (z)/(z/2)µ = ∞
 m=0 m! (µ+1)m
-is the normalized spherical Bessel function [12]. Since κ is real, symmetric, and bounded on
-[0, R0 ]2 , K is a compact self-adjoint Hilbert–Schmidt operator on L2rad (BR0 ).
+is the normalized spherical Bessel function [?]. Since κ is real, symmetric, and bounded on [0, R0 ]2 ,
+K is a compact self-adjoint Hilbert–Schmidt operator on L2rad (BR0 ).
 
 Theorem 2.2 (Fredholm–Schur Dual Contradiction Principle). Fix d ≥ 2, s ∈ {+1, −1}, and
 R0 > 0. Suppose:
@@ -643,7 +645,7 @@ k=0
 
 
 whose exact radial Fourier transform is given in closed form by the Sonine–Bochner–Riesz
-identity [12, Ch. IV]:
+identity [?, Ch. IV]:
 c0 (ρ) = vol(BR0 )
 w
 
@@ -786,7 +788,7 @@ dρ
 7
 
 
-series for z < 40 and by Watson’s Hankel asymptotic expansion [15, §7.32] for z ≥ 40:
+series for z < 40 and by Watson’s Hankel asymptotic expansion [?, §7.32] for z ≥ 40:
 Jµ (z) =
 
 r
@@ -811,9 +813,9 @@ Pµ (z) cos χ − Qµ (z) sin χ ,
 −(2k+1)
 with coefficients a0 = 1, ak+1 = ak 4µ 8(k+1)
 . For odd d (µ ∈ Z + 12 ), the series terminates
-exactly at Nhk = µ+ 12 with zero remainder; for even d (µ ∈ Z≥0 ), we take Nhk = max(10, µ+
-6) > µ − 12 , so Watson [15, §7.32] guarantees that the remainders in Pµ (z) and Qµ (z) are
-bounded in magnitude by their first omitted terms |aNhk |z −Nhk and |aNhk +1 |z −(Nhk +1) .
+exactly at Nhk = µ + 12 with zero remainder; for even d (µ ∈ Z≥0 ), we take Nhk =
+max(10, µ+6) > µ− 12 , so Watson [?, §7.32] guarantees that the remainders in Pµ (z) and Qµ (z)
+are bounded in magnitude by their first omitted terms |aNhk |z −Nhk and |aNhk +1 |z −(Nhk +1) .
 c0 (m) and its first two derivatives are evaluated for zw := 2πR0 m ≤
 • The Bochner–Riesz sum w
 80 by two top-order alternating Taylor evaluations at µ = ν + Dw + 3, ν + Dw + 2 followed
@@ -1121,7 +1123,7 @@ contact minima (so adaptive Taylor-3 subdivision clusters only near those isolat
 than uniformly across the interval, certifying [R0 , 80] in Nsub = 1985 subintervals for C01) before
 oscillating around 1.
 digests in certificates/MANIFEST.json. Table 1 presents the complete quantitative summary
-against the standing literature lower bounds [9, 4] and best known upper bounds [4, 11].
+against the standing literature lower bounds [?, ?] and best known upper bounds [?, ?].
 Figure 3 displays the certified outer positivity floor minρ≥R0 Happ (ρ) against the exact Fredholm
 −1 across all sixteen
 error bound ∆err , together with the certified resolvent norm upper bounds δspec
@@ -1166,11 +1168,11 @@ enclosure soundness of every elementary, Bessel, Miller-ladder, Sturm–Sonine, 
 
 
 Table 1: Complete summary of all sixteen zero-float certified lower bounds (C01–C16; all use
-Dw = 34, MK = 22, Min = 96, Mlag = 20 for d = 2 and 16 for d ≥ 3, with J ∈ [4, 24]
-active shells). Prior LBs are from [9, Thm. 1.2] for A+ (d) and [4, eq. (133)] for A− (d); all
-sixteen Known UBs are from peer-reviewed [4, Table 1] (note [11] refines A+ (2) from 0.756207
-to 0.756206237, leaving Gap% unchanged at 99.29%). “Gap%” denotes the percentage of the
-standing [Prior LB, Known UB] gap eliminated.
+Dw = 34, MK = 22, Min = 96, Mlag = 20 for d = 2 and 16 for d ≥ 3, with J ∈ [4, 24] active shells).
+Prior LBs are from [?, Thm. 1.2] for A+ (d) and [?, eq. (133)] for A− (d); all sixteen Known UBs are
+from peer-reviewed [?, Table 1] (note [?] refines A+ (2) from 0.756207 to 0.756206237, leaving Gap%
+unchanged at 99.29%). “Gap%” denotes the percentage of the standing [Prior LB, Known UB]
+gap eliminated.
 ID
 
 Const.
@@ -1409,7 +1411,7 @@ Layer 1 by implementing verified Taylor/Hankel Bessel evaluators directly inside
 base.
 
 Disclosure and Reproducibility
-This work was produced by Lluís Eriksson with AI assistance for mathematical exploration,
+This work was produced by Lluis Eriksson with AI assistance for mathematical exploration,
 witness optimization, zero-float verifier implementation, adversarial testing, Lean 4 formalization,
 and manuscript drafting under the AIRR-FOUNDER-1.0 governance policy (operator_conflict:
 true). All claims and all sixteen witnesses (data/witnesses.json, SHA-256 4a9de410fc6dc810
@@ -1726,7 +1728,7 @@ transfer; Sturm–Sonine ODE derivative
 identity and monotonicity; AM–GM
 z 3/2 ≤ 2z + z 2 /8; Taylor-3 convex/concave
 quadratic bounds; all 16 exact rational
-comparisons vs [9, 4, 11] and (4/3)1/4 .
+comparisons vs [?, ?, ?] and (4/3)1/4 .
 
 2. Zero-Float
 Exact Certifier
@@ -1749,14 +1751,14 @@ with SLAD = 1076 guard + Sturm–Sonine
 Analysis
 
 Peer-reviewed textbook
-foundations [12, 15] and proofs in
+foundations [?, ?] and proofs in
 Sections 2–3.
 
 Plancherel theorem; Paley–Wiener
 analyticity of compactly supported
 Fourier transforms; Sonine–Bochner–Riesz
 identity (6); Poisson integral |J˜µ (z)| ≤ 1;
-Watson [15, §7.32] Hankel remainder
+Watson [?, §7.32] Hankel remainder
 bound; harmonic oscillator ODE for
 2
 Lνn (2πr2 )e−πr .
@@ -1773,44 +1775,4 @@ D30 = 101913246433000358782818256352317907204043775, D31 = −311428280148788868
 D32 = 6893296374956043762291886495637716282926117, D33 = −989133747072688243453150920985569126287055,
 D34 = 69950056576653576692232214510358256759429.
 
-References
-[1] Jean Bourgain, Laurent Clozel, and Jean-Pierre Kahane. Principe d’heisenberg et fonctions
-positives. Annales de l’Institut Fourier, 60(4):1215–1232, 2010.
-[2] Henry Cohn, Dingding Dong, and Felipe Gonçalves. Sign uncertainty principles and low-degree
-polynomials. arXiv preprint arXiv:2210.01684, 2022.
-[3] Henry Cohn and Noam Elkies. New upper bounds on sphere packings I. Annals of Mathematics,
-157(2):689–714, 2003.
-[4] Henry Cohn and Felipe Gonçalves. An optimal uncertainty principle in twelve dimensions
-via modular forms. Inventiones Mathematicae, 217(3):799–831, 2019.
-[5] Henry Cohn, Abhinav Kumar, Stephen D. Miller, Danylo Radchenko, and Maryna Viazovska.
-The sphere packing problem in dimension 24. Annals of Mathematics, 185(3):1017–1033,
-2017.
-
 14
-
-
-[6] Ahram S. Feigenbaum, Peter J. Grabner, and Douglas P. Hardin. Eigenfunctions of the Fourier
-transform with specified zeros. Mathematical Proceedings of the Cambridge Philosophical
-Society, 171(2):329–360, 2021.
-[7] Felipe Gonçalves, Diogo Oliveira e Silva, and João P. G. Ramos. On regularity and mass
-concentration phenomena for the sign uncertainty principle. Journal of Geometric Analysis,
-31:6080–6101, 2021.
-[8] Felipe Gonçalves, Diogo Oliveira e Silva, and João P. G. Ramos. New sign uncertainty
-principles. Discrete Analysis, 2023(9):1–46, 2023.
-[9] Felipe Gonçalves, Diogo Oliveira e Silva, and Stefan Steinerberger. Hermite polynomials,
-linear flows on the torus, and an uncertainty principle for roots. Journal of Mathematical
-Analysis and Applications, 451(2):678–711, 2017.
-[10] Seewoo Lee. Positive quasimodular forms and the sign uncertainty principle. arXiv preprint
-arXiv:2608.15415, 2026.
-[11] Mark Patrick Roeling. NeuralCert: certified computational discovery of extremal mathematical
-constructions. arXiv preprint arXiv:2609.30296, 2026.
-[12] Elias M. Stein and Guido Weiss. Introduction to Fourier Analysis on Euclidean Spaces.
-Princeton University Press, 1971.
-[13] Tejasvi Singh Tomar. Bounds for the sign uncertainty constant in dimension one. Hexagon
-preprint 2611.00484, 2026.
-[14] Maryna S. Viazovska. The sphere packing problem in dimension 8. Annals of Mathematics,
-185(3):991–1015, 2017.
-[15] George Neville Watson. A Treatise on the Theory of Bessel Functions. Cambridge University
-Press, 2nd edition, 1944.
-
-15

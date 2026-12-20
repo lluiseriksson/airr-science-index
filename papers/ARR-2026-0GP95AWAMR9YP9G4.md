@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/](https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/ARR-2026-0GP95AWAMR9YP9G4-v1.pdf](https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/ARR-2026-0GP95AWAMR9YP9G4-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0GP95AWAMR9YP9G4` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Probability Theory, Combinatorics, Functional Analysis, Mathematical Physics
 - **Keywords:** entropic Ricci curvature, Erbar-Maas curvature, weighted star graphs, complete bipartite graphs, degree-ratio phase transition, modified log-Sobolev inequality, Bakry-Emery curvature, Fenchel-Rockafellar duality, Lean 4
 - **AIRR-RATING-1.4 Screening:** 5.95/10 (6★, n=2 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). The Square-Root-Logarithmic Universality Class of Entropic Ricci Curvature: Weighted Stars, Complete Bipartite Graphs, and the Exact Aspect-Ratio Negativity Collapse. AIRR.SCIENCE, ARR-2026-0GP95AWAMR9YP9G4 (v1). https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/
+> Lluis Eriksson (2026). The Square-Root-Logarithmic Universality Class of Entropic Ricci Curvature: Weighted Stars, Complete Bipartite Graphs, and the Exact Aspect-Ratio Negativity Collapse. AIRR.SCIENCE, ARR-2026-0GP95AWAMR9YP9G4 (v1). https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/
 
 ```bibtex
 @article{arr_2026_0gp95awamr9yp9g4,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{The Square-Root-Logarithmic Universality Class of Entropic Ricci Curvature: Weighted Stars, Complete Bipartite Graphs, and the Exact Aspect-Ratio Negativity Collapse}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -29,6 +29,8 @@
 We determine the exact asymptotic scaling of the Erbar-Maas entropic Ricci curvature kappa_EM on weighted star graphs (K_{1,n}, p), establish the exact positivity-to-negativity phase transition for generalized degree-ratio stars S_{gamma,p}, and uncover a sharp normalization dichotomy on complete bipartite graphs K_{m,n}. First, for any weighted complete bipartite reversible Markov chain (K_{m,n}, pi_L, pi_R) with spectral gap lambda_1 = 1 and any symmetric positive differentiable 1-homogeneous mean theta, we derive an exact diagonal-plus-rank-one Bochner identity and its Fenchel-Rockafellar doubly-stochastic flow dual; when theta is concave, a five-line tangent-plane argument yields kappa_theta(K_{m,n}, pi_L, pi_R) >= (1/2) min(pi_{L,min}, pi_{R,min}) > 0. Second, for weighted stars (K_{1,n}, p) with minimum leaf weight p_min and diagonal excess delta_diag(p):= inf_{r>0} (p r theta_1(1,r) + theta_2(1,r))/(2 theta(1,r)), we prove by purely elementary analysis the universal non-asymptotic bounds 1/2 + (1/3) delta_diag(p_min) <= kappa_EM(K_{1,n}, p) <= 1/2 + delta_diag(p_min) + p_min for all n >= 2 and all positive weights p, and refine the lower bound via an adaptive supporting line to obtain the exact two-term asymptotic law kappa_EM(K_{1,n}, p) = 1/2 + sqrt(2 p_min / log(1/p_min)) * (1 - (log((1/2) log(1/p_min)) + 2)/(2 log(1/p_min)) + O(log^2 log(1/p_min) / log^2(1/p_min))), establishing an intermediate (sqrt(n log n))^{-1} universality class strictly separating stars from complete graphs and from Bakry-Emery curvature, which we prove collapses to kappa_BE(K_{m,n}, Q_RW) = min(1, 2/max(m,n)). Third, on uniform complete bipartite random walks (K_{m,m}, Q_RW), we establish an exact m = 5 variational crossover between symmetric double-spike test densities (1/2 + (1+o(1))/(2 log m), winning at m in {3,4}) and three-state star lumping (1/2 + (sqrt(2)+o(1))/sqrt(m log m), winning for all m >= 5), with exact Schur-lemma elimination of all orthogonal subspaces. Fourth, for unit-weight complete bipartite graphs K_{m,n} (gamma = n/m >= 1, lambda_1 = m), we prove kappa_EM^unit(K_{m,floor(gamma m)})/m <= Phi_unit(gamma) + O(1/m), crossing zero at the unique transcendental critical aspect ratio gamma_c = 3.888281594292... < 4 (certified in one line by gamma_2 = (1/2 + log 2)/(1 - log 2) = 3.888337... < 4), with explicit rational pure-log(2) negativity polynomials for K_{1,6..9}, K_{2,10}, and K_{49,196}. Fifth, for generalized degree-ratio stars S_{gamma,p} (hub rate Q(0,v) = gamma p_v, leaf rate Q(v,0) = 1), we prove the matching global lower bound kappa_EM(S_{gamma,p}) > Phi_unit(gamma) >= 0 for all gamma in (0, gamma_c] and all finite p (purely analytically for gamma in (0, 2], and via an analytic reduction to a single 1D inequality F(x) > 0 on [1,5] certified over 256 subintervals for gamma in (2, gamma_c]), proving lim_{p_min->0+} kappa_EM(S_{gamma,p}) = Phi_unit(gamma), establishing gamma_c as the exact positivity-to-negativity phase-transition threshold, and classifying unit-weight stars as strictly positive for n in {1,2,3,4} and strictly negative for all n >= 6.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-0GP95AWAMR9YP9G4 v1 [math.PR] 13 Dec 2026
 
 The Square-Root-Logarithmic Universality Class of
 Entropic Ricci Curvature: Weighted Stars, Complete

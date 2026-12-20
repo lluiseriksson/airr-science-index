@@ -1,6 +1,6 @@
 # Public administration — AIRR.SCIENCE Full-Text Catalogue (1 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/public-administration/](https://airr.science/subjects/public-administration/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/public-administration/](https://airr.science/subjects/public-administration/) · Weekly Issue `2026-W51` (2026-12-20)
 
 ### [Weight sensitivity of leadership in the CAIDP AI Index](https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/)
 - `ARR-2026-7S4DYK6VRE8A9RF8 v1` · 2026-11-19 · Lluis Eriksson · **AIRR 2.95/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24658526) · [**Full Text (Markdown)**](../papers/ARR-2026-7S4DYK6VRE8A9RF8.md) · [PDF](https://airr.science/papers/ARR-2026-7S4DYK6VRE8A9RF8/ARR-2026-7S4DYK6VRE8A9RF8-v1.pdf)

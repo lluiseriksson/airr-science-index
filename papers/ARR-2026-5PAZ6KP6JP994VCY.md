@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Hermite-Biehler, Immanants, Permanents, SIC-POVM, Spherical designs, Bloch quadrupole, Bosonic Fock space, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.30/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.63/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265paz6kp6jp994vcy.v2](https://n2t.net/ark:/77985/a1arr20265paz6kp6jp994vcy.v2)
 
 ## How to Cite

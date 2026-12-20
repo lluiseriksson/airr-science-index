@@ -30,6 +30,8 @@ For an n × n Hermitian positive semidefinite (PSD) matrix H = H* succeq 0 and a
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-7H2E9DK9F58SFTHJ v1 [Linear Algebra] 6 Dec 2026
+
 Complete Unconditional Hurwitz Stability of All S4
 Immanantal Polynomials on 4 × 4 Hermitian Positive
 Semidefinite Matrices, Sharp All-n Permanental

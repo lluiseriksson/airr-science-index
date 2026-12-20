@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Naik improved staggered fermions, HISQ lattice QCD, ghost pole collision, Combes-Thomas decay, hyperbolic Cardano, Bakry-Emery curvature, chiral susceptibility, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.50/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24666969](https://doi.org/10.5281/zenodo.24666969) · **ARK:** [ark:/77985/a1arr20261rgmv3g27p85psq3.v1](https://n2t.net/ark:/77985/a1arr20261rgmv3g27p85psq3.v1)
 
 ## How to Cite

@@ -30,6 +30,8 @@ We uncover three structural mechanisms governing right-half-plane (RHP) Hurwitz 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3Z0C3ED2GS8KJV66 v1 [Linear Algebra] 7 Dec 2026
+
 Compound-Resolvent Min–Max Herglotz Positivity for
 Hermitian Positive Semidefinite Immanants, Complete
 All-Rank-1 Re-Stabilization of Φ5, and Exact m = 5

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Linear Algebra
 - **Keywords:** permanents, immanants, Lieb permanental dominance conjecture, Lavi quadratic permanent inequality, Young subgroups, wreath products, canonical correlations, partial-trace positivity, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.83/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.20/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202601kxw9betb8emv9x.v1](https://n2t.net/ark:/77985/a1arr202601kxw9betb8emv9x.v1)
 
 ## How to Cite

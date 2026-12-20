@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4NHBV622EM8TMTFK/](https://airr.science/papers/ARR-2026-4NHBV622EM8TMTFK/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4NHBV622EM8TMTFK/ARR-2026-4NHBV622EM8TMTFK-v1.pdf](https://airr.science/papers/ARR-2026-4NHBV622EM8TMTFK/ARR-2026-4NHBV622EM8TMTFK-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4NHBV622EM8TMTFK` (`v1`) · **Date:** `2026-12-11` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Spectral Theory (math.SP), Analysis of PDEs (math.AP), Functional Analysis (math.FA)
 - **Keywords:** fractional Laplacian, Berezin-Li-Yau inequality, Yolcu-Yolcu inequality, Polya conjecture, relativistic square-root Laplacian, Hilbert contraction inequality, convolution duality, Holder interpolation, Lean 4
 - **AIRR-RATING-1.4 Screening:** 6.10/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Universal Improvements to the Individual Berezin-Li-Yau Constant for Restricted Fractional Dirichlet Laplacians Across All Orders s in (0, infinity) and All Dimensions n >= 1. AIRR.SCIENCE, ARR-2026-4NHBV622EM8TMTFK (v1). https://airr.science/papers/ARR-2026-4NHBV622EM8TMTFK/
+> Lluis Eriksson (2026). Universal Improvements to the Individual Berezin-Li-Yau Constant for Restricted Fractional Dirichlet Laplacians Across All Orders s in (0, infinity) and All Dimensions n >= 1. AIRR.SCIENCE, ARR-2026-4NHBV622EM8TMTFK (v1). https://airr.science/papers/ARR-2026-4NHBV622EM8TMTFK/
 
 ```bibtex
 @article{arr_2026_4nhbv622em8tmtfk,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Universal Improvements to the Individual Berezin-Li-Yau Constant for Restricted Fractional Dirichlet Laplacians Across All Orders s in (0, infinity) and All Dimensions n >= 1}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -29,6 +29,8 @@
 For any open set Omega subset R^n (n >= 1) of finite positive Lebesgue measure and any real order s in (0, infinity), the restricted fractional Dirichlet Laplacian (-Delta)^s_Omega has discrete spectrum obeying the classical Berezin-Li-Yau / Yolcu-Yolcu individual lower bound lambda_k^{(s)}(Omega) >= (n/(n+2s)) W_k^{(s)}(Omega). While local integration-by-parts methods improve the prefactor for integer orders s in N, they fail for non-integer s because (-Delta)^{s/2} u is nonlocal and leaks outside Omega; moreover, for s in (0, 1), Jensen's inequality reverses to lambda_k^{(s)} <= (lambda_k^{(1)})^s, precluding min-max lifting from s = 1. We resolve this problem across the entire positive half-line s in (0, infinity) and all dimensions n >= 1, with no boundary regularity, convexity, or connectedness hypotheses, through four self-contained theorems. First, we prove a sharp two-vector Hilbert-space contraction inequality <Ke,e> >= Phi(f,delta) = (sqrt(f-delta) - sqrt(((1-f)/f)*delta))_+^2 (whose diagonal section f -> Phi(f, theta*f) is globally C^1 and convex) and apply it to the Riesz-mean Fourier multiplier K_theta(eta) = (1 - theta|eta|^{2s})_+ on L^2(R^n), yielding the nonlocal convolution-duality inequality Phi(f, theta*tau) <= K_theta * mu_Omega and the universal spherical frequency-decay envelope f_bar(u^{1/(2s)}) <= E_{n,s}(u) = O(u^{-(n-1)/(n-1+2s)}) for n >= 2 (and -> 1/2 for n = 1). Second, we prove that for every (n, s) in N x (0, infinity) there exists a universal constant c_{n,s}^{NL} > n/(n+2s) strictly surpassing the classical prefactor, via an elementary antipodal argument for s >= 1/2, subharmonicity of |y|^{2s} for n >= 2 and s in (0, 1/2), and global-in-mu_Omega convolution duality for n = 1 and s in (0, 1/2). For the relativistic square-root Laplacian sqrt(-Delta)_Omega (s = 1/2), we obtain explicit closed-form bounds: 12/(18*sqrt(3)-1-2*pi) = 0.5022238... > 1/2 in 1D (opt 0.5022815), sqrt(40/(74+9*sqrt(3))) = 0.6681961... > 2/3 in 2D (since 256 > 243; opt 0.6682361), and 0.7510766 > 3/4 in 3D via an exact cubic sum-of-squares proof for K_{3,1/2}(17/20) = 3/20 (multi-scale 0.7511555), alongside certified improvements at s = 1/4 (n=1,2,3) and s = 3/4 (n=1..4). Third, for every real s > 1, local integration by parts of order m = floor(s) with Fourier Holder interpolation yields F_k(xi) <= M_Omega min(1, u^{-m/s}), giving large closed-form gains (+2.8% to +136.5% across n <= 4, s <= 7/2) and the exact non-vanishing limit lim_{s->inf} = e^{-1}, alongside the fractional min-max power-lifting dichotomy. Fourth, for all 2s + n > 2, we prove exact nonlocal fractional commutator sum rules and the scale-free s = 1/2 unit Bessel bound sum (lambda_l - lambda_j)^2 |a_{jl}|^2 <= 1. Certified by an AST-audited zero-float mpmath.iv + Fraction suite (C01-C05, AST_AUDIT=(0,0,0)), 8/8 pytest -v -W error checks, and 58/58 standalone Init-only Lean 4.36.0 theorems.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-4NHBV622EM8TMTFK v1 [Spectral Theory (ma...] 11 Dec 2026
 
 Universal Improvements to the Individual
 Berezin–Li–Yau Constant for Restricted Fractional

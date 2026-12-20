@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** combinatorial Hodge Laplacian, Smith normal form, cubical complexes, hypercube 2-Sylow group, Pascal-Boolean triangularization, Walsh-Hadamard diagonalization, homological torsion, non-orientable pseudomanifolds, Klein bottle, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 4.43/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.42/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202642xbqg3fjh87ar56.v2](https://n2t.net/ark:/77985/a1arr202642xbqg3fjh87ar56.v2)
 
 ## How to Cite

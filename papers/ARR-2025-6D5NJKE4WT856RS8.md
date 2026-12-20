@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Relativity and Cosmology
 - **Keywords:** Relativity and Cosmology, heat kernel, Seeley-DeWitt coefficients, induced gravity, Lichnerowicz-Bochner identity, Dirac operator on spheres, Osterwalder-Schrader Pfaffian, Proca-Stueckelberg, supersymmetric multiplets, Karamata majorization, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.50/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.97/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20256d5njke4wt856rs8.v2](https://n2t.net/ark:/77985/a1arr20256d5njke4wt856rs8.v2)
 
 ## How to Cite

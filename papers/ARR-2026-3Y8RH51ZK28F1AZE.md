@@ -30,6 +30,8 @@ Every previous upper bound on the subcritical overlap threshold c_opt^F(n, k) of
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3Y8RH51ZK28F1AZE v1 [Quantum Information] 7 Dec 2026
+
 Shattering Minkowski Packing via Sudakov–Fernique
 Gaussian Width:
 Exact Constant-1 (k in C, k/2 in R) Linear Subcritical

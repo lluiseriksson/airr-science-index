@@ -31,6 +31,8 @@ We establish an exact algebraic and combinatorial theory of unitary gate magic m
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5S6KZQGD5183JVJ5 v1 [Quantum Information] 8 Dec 2026
+
 Hadamard-Parity Obstructions, Exact Quaternionic
 SO(3) Ceilings,
 Combinatorial Weighing-Matrix Gates, and Weingarten

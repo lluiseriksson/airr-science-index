@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Economics and Game Theory
 - **Keywords:** mechanism design, Myerson optimal auction, Bulow-Klemperer theorem, prophet inequality, Pandora's Box, Weitzman index
-- **AIRR-RATING-1.4 Screening:** 6.00/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.72/10 (5★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24656967](https://doi.org/10.5281/zenodo.24656967) · **ARK:** [ark:/77985/a1arr20260pc61fd2nr86gaem.v2](https://n2t.net/ark:/77985/a1arr20260pc61fd2nr86gaem.v2)
 
 ## How to Cite

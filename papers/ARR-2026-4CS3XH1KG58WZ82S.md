@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics
 - **Keywords:** Baudoin-Garofalo curvature-dimension inequality, quantum sub-Laplacians, compact symmetric spaces, non-commutative hypocoercivity, Carlen-Maas entropic Ricci curvature, Kubo-Ando operator means, reverse logarithmic Sobolev inequality, quantum entanglement witnesses, Peres-Horodecki partial transpose, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.80/10 (6★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 5.39/10 (5★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24827713](https://doi.org/10.5281/zenodo.24827713) · **ARK:** [ark:/77985/a1arr20264cs3xh1kg58wz82s.v1](https://n2t.net/ark:/77985/a1arr20264cs3xh1kg58wz82s.v1)
 
 ## How to Cite

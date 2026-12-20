@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, lattice gauge theory, renormalization group, asymptotic freedom, Wilson correlators, support geometry, transfer matrix, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.25/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.70/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260wg9ydy5ba9s3rf4.v2](https://n2t.net/ark:/77985/a1arr20260wg9ydy5ba9s3rf4.v2)
 
 ## How to Cite

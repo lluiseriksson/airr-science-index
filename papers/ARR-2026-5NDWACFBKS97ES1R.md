@@ -30,6 +30,8 @@ For a bounded origin-symmetric open convex body U in R^d, Turan's extremal const
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5NDWACFBKS97ES1R v1 [Mathematics] 13 Dec 2026
+
 Anisotropic Delsarte Separation for the Regular
 Octagon, All-Dimensions Discrete Turán Equality for
 Radius-2 Lee Balls, and Certified Sublattice Turán

@@ -30,6 +30,8 @@ For integers n > k >= 1 and F in {R, C}, let c_opt^F(n, k) denote the supremum o
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-23Y3YEVF708E2BQA v1 [Quantum Information] 7 Dec 2026
+
 Linear Subcritical Law lim sup(ln n)(1 − cC
 opt (n, k)) ≤ κ∗ k,
 Exact Cauchy–Binet–Sion Spectral Tail Confinement,

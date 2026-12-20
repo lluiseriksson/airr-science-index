@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, Gaussian states, vacuum clustering, conditional reattachment, Petz recovery map, rotated Petz recovery, Bures metric, Kubo-Mori metric, conditional mutual information, Klein-Gordon chain, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 6.58/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.82/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260qad31qjam84yr08.v2](https://n2t.net/ark:/77985/a1arr20260qad31qjam84yr08.v2)
 
 ## How to Cite

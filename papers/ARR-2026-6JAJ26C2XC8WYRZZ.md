@@ -3,19 +3,19 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/](https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/ARR-2026-6JAJ26C2XC8WYRZZ-v1.pdf](https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/ARR-2026-6JAJ26C2XC8WYRZZ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6JAJ26C2XC8WYRZZ` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Probability Theory, Functional Analysis, Combinatorics, Mathematical Physics
 - **Keywords:** entropic Ricci curvature, Erbar-Maas curvature, complete graph, Potts semigroup, modified log-Sobolev inequality, discrete optimal transport, Schur complement, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.50/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.45/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266jaj26c2xc8wyrzz.v1](https://n2t.net/ark:/77985/a1arr20266jaj26c2xc8wyrzz.v1)
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Exact Entropic Ricci Curvature of Complete Graphs, Weighted Independent-Update Chains, and Potts Semigroups. AIRR.SCIENCE, ARR-2026-6JAJ26C2XC8WYRZZ (v1). https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/
+> Lluis Eriksson (2026). Exact Entropic Ricci Curvature of Complete Graphs, Weighted Independent-Update Chains, and Potts Semigroups. AIRR.SCIENCE, ARR-2026-6JAJ26C2XC8WYRZZ (v1). https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/
 
 ```bibtex
 @article{arr_2026_6jaj26c2xc8wyrzz,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Exact Entropic Ricci Curvature of Complete Graphs, Weighted Independent-Update Chains, and Potts Semigroups}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -29,6 +29,8 @@
 We determine the exact Erbar-Maas entropic Ricci curvature kappa_EM(K_n, pi) of finite weighted complete graphs (K_n, pi) with independent-update transition rates Q(i,j) = pi_j (i != j, spectral gap lambda_1 = 1) and their tensor-product Potts semigroups (K_n^{otimes d}, pi^{otimes d}). Previously, the sharpest known lower bound on uniform K_n was the Bakry-Emery bound kappa_EM(K_n) >= 1/2 + 1/n, whose excess above 1/2 decays polynomially like 1/n. We prove four main results: (1) an exact weighted-Laplacian Bochner reduction yielding the exact two-point Bernoulli curvature kappa_Ber(p) = 1/2 + (1/2)*lambda_Ber(p), non-asymptotic two-sided Lambert-W enclosures for all p in (0, 1/2), and the universal upper bound kappa_EM(K_n, pi) <= kappa_Ber(pi_min); (2) via positive-clique rank-1 diagonalization, an exact rational secant mass bound, superadditive Schur decoupling, and a parameter-free 1D supporting-line separation at (c, lambda_0) = (4/3, 1/6) with hand-checkable monotone tables, the universal lower bound kappa_EM(K_n, pi) >= 1/2 + (1/2)*min(1/6, lambda_Ber(pi_min)) (strictly beating 1/2 + 1/n for all n >= 13) and the exact identity kappa_EM(K_n, pi) = kappa_Ber(pi_min) whenever pi_min <= p_0 = 1.5310355...e-4 (all uniform K_n with n >= 6532), giving kappa_EM(K_n) = 1/2 + 1/(2 log n) + (log log n + 1)/(2 (log n)^2) + O((log log n)^2/(log n)^3); (3) the exact crossover between the 2-high dipole bound kappa_dip(p) and kappa_Ber(p) at a unique critical probability p_c = 0.149073221193... in (1/7, 1/6) (1/p_c = 6.7081129..., n_c = 7), proving kappa_EM(K_n) <= kappa_dip(n) < kappa_Ber(1/n) for n in {3,4,5,6} and kappa_Ber(p) < kappa_dip(p) for every p in (0, 1/7] (every integer n >= 7); and (4) exact tensorization for the Potts semigroup K_n^{otimes d}, upgrading the Potts MLSI to geodesic convexity, discrete Talagrand T_2, and HWI, together with a self-contained proof that rho_0(K_n) = rho_0(Ber(1/n)) for all n >= 2 and the exact second-order separation rho_0(K_n) - 2*kappa_EM(K_n) = (1 - log 2 + o(1))/(log n)^2. All 52 algebraic theorems are formalized in a standalone Init-only Lean 4.36.0 kernel (zero sorryAx, zero Classical.choice), and all constants and tables are certified to 160 digits via an AST-audited zero-float interval certifier.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-6JAJ26C2XC8WYRZZ v1 [math.PR] 13 Dec 2026
 
 Exact Entropic Ricci Curvature of Complete Graphs,
 Weighted Independent-Update Chains, and Potts

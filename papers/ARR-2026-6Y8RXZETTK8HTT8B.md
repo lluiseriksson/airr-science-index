@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Bilu-Linial conjecture, Ramanujan graphs, interlacing families, matching polynomial, Hermitian adjacency matrix, skew-conference matrix, spectral radius, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=4 models)
+- **AIRR-RATING-1.4 Screening:** 3.76/10 (4★, n=5 models)
 - **DataCite DOI:** [10.5281/zenodo.24731769](https://doi.org/10.5281/zenodo.24731769) · **ARK:** [ark:/77985/a1arr20266y8rxzettk8htt8b.v1](https://n2t.net/ark:/77985/a1arr20266y8rxzettk8htt8b.v1)
 
 ## How to Cite

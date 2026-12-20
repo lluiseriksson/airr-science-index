@@ -30,6 +30,8 @@ We establish a self-contained spectral theory for the local Petz Fisher-informat
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-673TF4ED8A9Z3TRY v1 [Mathematics] 13 Dec 2026
+
 Exact Spin-Product Spectral Law, Harary-Balanced
 Bipartite Rigidity, Clifford/Hadamard/Paley
 Frustration Saturation, and Finite-Drive Curvature

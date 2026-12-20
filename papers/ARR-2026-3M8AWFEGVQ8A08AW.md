@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Matrix Analysis, Polynomial Geometry
 - **Keywords:** eigenvalue localization, Gershgorin circles, Brauer ovals of Cassini, Ostrowski discs, Brualdi lemniscates, Laguerre-Samuelson inequality, Wolkowicz-Styan trace bounds, Bhatia-Davis variance bound, Mirsky matrix spread, Bendixson-Hirsch theorem, Henrici departure from normality, Enestrom-Kakeya theorem
-- **AIRR-RATING-1.4 Screening:** 5.30/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.57/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263m8awfegvq8a08aw.v1](https://n2t.net/ark:/77985/a1arr20263m8awfegvq8a08aw.v1)
 
 ## How to Cite

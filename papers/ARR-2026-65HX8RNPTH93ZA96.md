@@ -30,6 +30,8 @@ We completely resolve the higher-cut (r >= 2) bosonic condensate optimization an
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-65HX8RNPTH93ZA96 v1 [Mathematics] 10 Dec 2026
+
 All-Cut Multipartite Bosonic PPT Balls in D(Symk (Cd)):
 Exact Fock-Diagonal U(d − 1) Condensates, the
 Dimensional-Shift Trace-Minimum Theorem, Universal

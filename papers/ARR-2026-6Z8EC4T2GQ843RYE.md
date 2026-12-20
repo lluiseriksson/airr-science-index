@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Minkowski dimension, Assouad spectrum, iterated sum-product sets, Smith's rule, dyadic-shell min-cut LP, freezing cascades, Cantor-Bendixson rank, plastic constant, Lean 4 formalization, zero-float verification
-- **AIRR-RATING-1.4 Screening:** 4.38/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.38/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266z8ec4t2gq843rye.v2](https://n2t.net/ark:/77985/a1arr20266z8ec4t2gq843rye.v2)
 
 ## How to Cite

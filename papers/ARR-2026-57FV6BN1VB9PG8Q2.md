@@ -30,6 +30,8 @@ A finite subset A of {0, 1,..., n} is an additive h-basis for [0, n] if every in
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-57FV6BN1VB9PG8Q2 v1 [math.NT] 13 Dec 2026
+
 Breaking the 0.45 Barrier on Erdős Problem #791 via
 Joint-Jensen Fourier–Bochner Duality for Finite
 Additive h-Bases

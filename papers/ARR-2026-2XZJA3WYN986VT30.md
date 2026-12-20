@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, Bernoulli cumulant vanishing, hypercube BCH obstruction, multiscale RG drift product, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.60/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.60/10 (4★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731465](https://doi.org/10.5281/zenodo.24731465) · **ARK:** [ark:/77985/a1arr20262xzja3wyn986vt30.v1](https://n2t.net/ark:/77985/a1arr20262xzja3wyn986vt30.v1)
 
 ## How to Cite

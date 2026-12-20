@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Number Theory, Combinatorics
 - **Keywords:** covering systems, squarefree moduli, minimum modulus problem, distortion method, directional convexity, primorial divisibility, subset-elimination operators, product symmetric group, zero-float verification, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.24/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.24/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263rk6rqcg499qkscf.v2](https://n2t.net/ark:/77985/a1arr20263rk6rqcg499qkscf.v2)
 
 ## How to Cite
@@ -36,7 +36,7 @@ Self-Contained Directional-Convexity Certification,
 Forced Primorial 43#,
 Unmerged 2r -Subset Elimination, and Exact 22/40-Orbit
 Exclusion for m1 = 7
-Lluís Eriksson
+Lluis Eriksson
 Eriksson Research Laboratory (editor@airr.science)
 Record: ARR-2026-3RK6RQCG499QKSCF v2 · Policy: AIRR-FOUNDER-1.0
 AI-Assisted Formalization Disclosure: Google Antigravity & Lean 4.36.0

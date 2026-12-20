@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, SU(2) lattice gauge theory, Haar measure, Makeenko-Migdal equation, Ward identity, gauge-compensated flows, Pauli Fierz closure, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.17/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.08/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265v5k6t6dqt9j8sy6.v2](https://n2t.net/ark:/77985/a1arr20265v5k6t6dqt9j8sy6.v2)
 
 ## How to Cite

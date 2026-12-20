@@ -30,10 +30,12 @@ Every Boolean function f: {0,1}^N -> {0,1} of real multilinear polynomial degree
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-783NR17VBE9XSVWM v1 [cs.CC] 13 Dec 2026
+
 The 2d-Granular Parseval Theorem, Sparse (d + 1)-Node
 Lagrange–Farkas Duality, and Block-Sensitivity Bounds
 Below 12 d2 for Degree-d Boolean Functions
-Lluís Eriksson
+Lluis Eriksson
 Independent Research
 https://airr.science
 

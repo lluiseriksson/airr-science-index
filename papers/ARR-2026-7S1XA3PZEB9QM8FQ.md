@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** transfer kernels, diagonal congruence, Hilbert projective diameter, Birkhoff-Hopf contraction, spectral gap, Ising model, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.30/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.27/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267s1xa3pzeb9qm8fq.v2](https://n2t.net/ark:/77985/a1arr20267s1xa3pzeb9qm8fq.v2)
 
 ## How to Cite

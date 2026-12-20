@@ -30,6 +30,8 @@ Classical stochastic biomolecular clocks modeled by N-state continuous-time Mark
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4AVJK8AD7995J9QP v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Biological Clocks:
 Breaking the Barato–Seifert and Aldous–Shepp
 Ceilings, Exact Quantum TUR Violation, and

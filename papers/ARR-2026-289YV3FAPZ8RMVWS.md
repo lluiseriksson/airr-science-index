@@ -30,6 +30,8 @@ Gause's competitive exclusion principle asserts that at a generic steady state, 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-289YV3FAPZ8RMVWS v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Ecology:
 Quadratic Violation of Gause’s Competitive Exclusion
 Principle,

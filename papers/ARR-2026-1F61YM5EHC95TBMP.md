@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** quantum Darwinism, thermodynamics of objectivity, Landauer bound, thermodynamic speed limits, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.50/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.80/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261f61ym5ehc95tbmp.v2](https://n2t.net/ark:/77985/a1arr20261f61ym5ehc95tbmp.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics
 - **Keywords:** quantum query complexity, negative-weight adversary method, k-sum problem, element distinctness, Stirling numbers of the second kind, certificate-size barrier, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 3.90/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 4.27/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24642022](https://doi.org/10.5281/zenodo.24642022) · **ARK:** [ark:/77985/a1arr20263svat6tj6v9navh6.v1](https://n2t.net/ark:/77985/a1arr20263svat6tj6v9navh6.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, affine-line closure rigidity, spectral gap, finite-group convolution, Baer subplane barrier, exact extremal combinatorics, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.53/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.38/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261ntm6km2nk81s8ve.v1](https://n2t.net/ark:/77985/a1arr20261ntm6km2nk81s8ve.v1)
 
 ## How to Cite

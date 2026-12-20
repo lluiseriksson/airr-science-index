@@ -30,6 +30,8 @@ Woodall's conjecture (1976) asserts that in every directed graph D=(V,A), the ma
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2X9SNW6SCQ801TVZ v1 [Discrete Mathematics] 13 Dec 2026
+
 Automatic Hall Surplus, Exact Tropical Farkas Duality,
 and the Sharp (τ, ρ) Realizability Phase Boundary for
 Woodall’s Conjecture

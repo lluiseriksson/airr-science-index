@@ -30,6 +30,8 @@ We resolve three fundamental open problems linking bipartite bosonic quantum ent
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0RAB1GY65P9YJBQ8 v1 [Mathematics] 10 Dec 2026
+
 Complete Global Non-PPT Stability on Herm+(Sym2(C3))
 via the sl3(C) Adjugate Identity, Universal Rank-2
 Prime-3 Exterior QFT Law, and Quintic

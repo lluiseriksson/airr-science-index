@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Functional Analysis
 - **Keywords:** Bessis-Moussa-Villani conjecture, strong BMV property, Hurwitz product, commutator stability, positive semidefinite matrices, golden ratio extremizer, palindromic polynomial, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.00/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.45/10 (5★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731813](https://doi.org/10.5281/zenodo.24731813) · **ARK:** [ark:/77985/a1arr202633e6b3rx2w8zyrma.v2](https://n2t.net/ark:/77985/a1arr202633e6b3rx2w8zyrma.v2)
 
 ## How to Cite

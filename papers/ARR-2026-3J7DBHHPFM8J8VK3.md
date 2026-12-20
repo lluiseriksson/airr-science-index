@@ -30,6 +30,8 @@ We determine the exact Schoenberg snowflaking exponents and sharp Ptolemaic cons
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3J7DBHHPFM8J8VK3 v1 [quant-ph] 13 Dec 2026
+
 Exact Snowflaking Phase Transitions,
 Euler–Schoenberg Sphere Embeddability, and
 Ptolemaic Geometry of Quantum State Spaces

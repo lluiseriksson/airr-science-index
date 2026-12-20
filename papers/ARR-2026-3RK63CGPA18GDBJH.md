@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, hybrid exterior-power action, K4 coercivity, antipodal Burgers caustic, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731451](https://doi.org/10.5281/zenodo.24731451) · **ARK:** [ark:/77985/a1arr20263rk63cgpa18gdbjh.v1](https://n2t.net/ark:/77985/a1arr20263rk63cgpa18gdbjh.v1)
 
 ## How to Cite

@@ -30,11 +30,13 @@ On any closed connected d-dimensional Riemannian manifold (M, g) with normalized
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3KR3HH5HFS904BYJ v1 [Mathematics] 9 Dec 2026
+
 Complete Killing–Cartan Rigidity of Log-Sobolev
 Spectral-Gap Equality on Compact Simple Lie Groups,
 Exact Asymptotics of Projective Spaces, and
 Two-Sided Free Log-Sobolev Bounds on S 1
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 9, 2026
 
 Abstract
@@ -161,7 +163,7 @@ holds for all smooth f ∈ C ∞ (M ) (equivalently
 all f ∈ H 1 (M ) by density). Linearizing (1) around
 R
 the constant function f ≡ 1 via f = 1 + εu ( u dµ = 0) immediately yields the classical Rothaus
-spectral-gap upper bound [15, 16, 9], while the Bakry–Émery curvature-dimension criterion [1, 2]
+spectral-gap upper bound [?, ?, ?], while the Bakry–Émery curvature-dimension criterion [?, ?]
 supplies the universal Ricci lower bound:
 d
 inf Ricg (x) ≤ ρLSI (M ) ≤ λ1 (M ),
@@ -173,14 +175,14 @@ where λ1 (M ) > 0 is the smallest positive eigenvalue of −∆ (with the left-
 d ≥ 2 when Ricg > 0).
 On the round n-sphere S n of unit radius, Ric(S n ) = n − 1 and λ1 (S n ) = n, so the two
 endpoints of (2) coincide: (n/(n − 1))(n − 1) = n = λ1 (S n ), recovering the sharp sphere inequality
-ρLSI (S n ) = λ1 (S n ) = n of Mueller–Weissler [14] (see also [16, 1, 6]). By contrast, on compact
+ρLSI (S n ) = λ1 (S n ) = n of Mueller–Weissler [?] (see also [?, ?, ?]). By contrast, on compact
 simple Lie groups of rank ≥ 2 (such as the Yang–Mills gauge groups SU(N ), SO(N ), Sp(N ))
 and on projective spaces RPn , CPn , HPn , the lower and upper bounds in (2) separate by a
 factor of 2: on SU(N ) with the bi-invariant Hilbert–Schmidt metric gHS (X, Y ) = − Tr(XY ),
 one has Ric(SU(N )) = N/2 whereas λ1 (SU(N )) = (N 2 − 1)/N ∼ N , and on CPn one has
 Ric(CPn ) = 2(n + 1) whereas λ1 (CPn ) = 4(n + 1).
 This persistent factor-of-2 chasm motivates three fundamental questions in geometric analysis,
-random matrix theory, and mathematical gauge theory [16, 2, 13, 10, 11]:
+random matrix theory, and mathematical gauge theory [?, ?, ?, ?, ?]:
 (Q1) Rigidity of spectral-gap saturation on simple Lie groups: Among all compact connected simple
 Lie groups G with a bi-invariant metric—including all non-simply-connected central quotients
 G/Γ—which ones satisfy ρLSI (G) = λ1 (G)?
@@ -194,10 +196,10 @@ intermediate constant as n → ∞?
 (Q3) Macroscopic large-N behavior on classical gauge groups and free LSI on S 1 : As N → ∞, does
 ρLSI (GN )/λ1 (GN ) for GN ∈ {SU(N ), SO(N ), Sp(N )} return to 1, or does it remain bounded
 strictly below 1—and what does this imply for the optimal constant of the Hiai–Petz–Ueda
-[10] free logarithmic Sobolev inequality on the unit circle?
+[?] free logarithmic Sobolev inequality on the unit circle?
 In this paper we resolve (Q1) and (Q2) completely, and resolve (Q3) decisively in the
 negative (proving a permanent macroscopic O(N ) breakdown strictly below 1). Unlike our earlier
-preprints [8, 7]—which analyzed strong-coupling Wilson lattice Yang–Mills Hessians and a → ∞
+preprints [?, ?]—which analyzed strong-coupling Wilson lattice Yang–Mills Hessians and a → ∞
 high-concentration exponential tilts—the present paper investigates the unweighted Riemannian
 Haar/volume measures on compact Lie groups and symmetric spaces themselves, establishing
 exact classification, asymptotic, and free-probabilistic theorems.
@@ -249,7 +251,7 @@ projective spaces FPn for F ∈ {R, C, H} (n ≥ 2) and the Cayley projective pl
 real dimension d = βn where β = dimR F ∈ {1, 2, 4, 8}. Endowed with the canonical Riemannian
 metric induced by the Hopf submersion S β(n+1)−1 (1) → FPn (sectional curvature identically 1
 for β = 1 and pinched in [1, 4] for β ∈ {2, 4, 8}, diameter π/2), every CROSS obeys the unified
-curvature and spectral laws [3]:
+curvature and spectral laws [?]:
 Ric(FPn ) = βn + 3β − 4,
 
 λ1 (FPn ) = 2β(n + 1).
@@ -307,7 +309,7 @@ n
 n→∞ Ric(FP )
 n→∞ λ1 (FP )
 2
-Theorem 1.3 complements recent work of Sehyun Ji [11] on the Bakry–Émery Γ2 constant Λd
+Theorem 1.3 complements recent work of Sehyun Ji [?] on the Bakry–Émery Γ2 constant Λd
 on RPd−1 (which sits strictly above d − 1 in low dimensions, e.g., 5.5 ≤ Λ3 ≤ 5.739 on RP2 ) by
 proving that in the high-dimensional limit n → ∞, the optimal LSI constant ρLSI (FPn ) collapses
 all the way down to Ric(FPn )—and thus to 12 λ1 (FPn )—not only on RPn but identically on CPn
@@ -321,7 +323,7 @@ R
 ρ(θ) dθ = ak − ibk (ak = S 1 cos(kθ)ρ(θ) dθ,
 with Rstandard Fourier coefficients ρ̂k := S 1 e
 bk = S 1 sin(kθ)ρ(θ) dθ, k ≥ 1), define the relative free entropy (minus Voiculescu’s logarithmic
-energy) and relative free Fisher information [4, 10, 12]:
+energy) and relative free Fisher information [?, ?, ?]:
 I(ρ) := −
 1
 Φ(ρ) :=
@@ -407,7 +409,7 @@ inf
 
 (9)
 
-By the Hiai–Petz–Ueda random-matrix transfer of Bakry–Émery from SU(N ) (Ric = N/2) [10],
+By the Hiai–Petz–Ueda random-matrix transfer of Bakry–Émery from SU(N ) (Ric = N/2) [?],
 cfree (S 1 ) ≥ 1/2, while linearizing around ρ ≡ (2π)−1 gives Φ/I → 1 on the first Fourier mode.
 Theorem 1.4 (Macroscopic Large-N Breakdown on Classical Gauge Groups). Let ρ∗ be a
 non-constant trigonometric probability density on S 1 of degree K,
@@ -718,8 +720,8 @@ N →∞ λ1 (GN )
 
 (17)
 
-Remark 1.7 (Exact Normalization Reconciliation with Hiai–Petz–Ueda [10]). In Hiai–Petz–Ueda
-[10, Theorem 2.1],
+Remark 1.7 (Exact Normalization Reconciliation with Hiai–Petz–Ueda [?]). In Hiai–Petz–Ueda
+[?, Theorem 2.1],
 for a probability measure µ = ρ(θ) dθ on the unit circle, the negative free entropy
 RR
 is −Σ(µ) = − S 1 ×S 1 log |eiθ − eiφ | dµ(θ) dµ(φ) = I(ρ), while the relative free Fisher information
@@ -732,7 +734,7 @@ from the Bakry–Émery Ricci curvature Ric(SU(N )) = N/2 in the Hilbert–Schmi
 I(ρ) ≤ 2Φ(ρ), i.e., cfree (S 1 ) ≥ 1/2. Theorem 1.5(d) raises this twenty-year-old lower bound by
 +60% to cfree (S 1 ) ≥ 4/5 (equivalently −Σ(µ) ≤ 85 Φ∗rel (µ)), while Corollary 1.6 shows that the
 spectral-gap ceiling c = 1 fails strictly (cfree (S 1 ) < 0.92826). Notice also that by (11), Φ(ρ) < ∞
-for a smooth or L3 density is directly controlled by its L3 -norm, whereas in [10] every measure on
+for a smooth or L3 density is directly controlled by its L3 -norm, whereas in [?] every measure on
 S 1 with finite free Fisher information automatically admits a density in L3 (S 1 ).
 Figure 1 summarizes all three phenomena simultaneously: the exact quartic sign separation
 between spheres and compact simple Lie groups, the asymptotic collapse ρLSI (FPn )/λ1 (FPn ) → 1/2,
@@ -1053,7 +1055,7 @@ where ρ = 12
 
 P
 
-i=1 ωi is the Weyl vector and ω1 , . . . , ωr are the fundamental weights [5].
+i=1 ωi is the Weyl vector and ω1 , . . . , ωr are the fundamental weights [?].
 
 Pr
 
@@ -1579,7 +1581,7 @@ forcing PSp(r) χ3Λ2 dµ ≥ 1 and hence ρLSI (PSp(r)) < λ1 (PSp(r)) by Propo
 
 Exceptional Types G2 , F4 , E6 , E6 /Z3 , E7 , E7 /Z2 , E8
 
-Using the Bourbaki Cartan matrices [5] (with long roots of squared length 2), exact inversion
+Using the Bourbaki Cartan matrices [?] (with long roots of squared length 2), exact inversion
 yields the fundamental-weight Casimirs c2 (ωi ) = ⟨ωi , ωi + 2ρ⟩:
 G2 :
 
@@ -1774,7 +1776,7 @@ applies.
 Proposition 3.2 applies.
 This completes the proof of Theorem 1.1.
 Proof of Corollary 1.2. For a direct product G = G1 × · · · × Gk with product metric, Gross’s
-tensorization theorem [9] gives ρLSI (G) = mini ρLSI (Gi ), while the spectrum of −∆G is the
+tensorization theorem [?] gives ρLSI (G) = mini ρLSI (Gi ), while the spectrum of −∆G is the
 Minkowski sum of factor spectra, so λ1 (G) = mini λ1 (Gi ). Parts (a) and (b) follow immediately
 14
 
@@ -1801,7 +1803,7 @@ Proof of Theorem 1.3: CROSS Rigidity and Exact Asymptotics
 
 On any compact rank-one symmetric space M = FPn (β ∈ {1, 2, 4} and n ≥ 1, or β = 8 and
 n = 2) with canonical Hopf metric (diameter π/2), geodesic distance r ∈ [0, π/2] from a fixed
-basepoint o ∈ M has radial volume density proportional to cosβ−1 (r) sinβn−1 (r) dr [3], and any
+basepoint o ∈ M has radial volume density proportional to cosβ−1 (r) sinβn−1 (r) dr [?], and any
 radial function f = f (r) satisfies |∇f |2 = (f ′ (r))2 and
 ∆f = f ′′ (r) + (βn − 1) cot r − (β − 1) tan r f ′ (r).
 
@@ -2388,7 +2390,7 @@ P
 P
 
 We apply Lemma 5.1 to the exact normalized Weyl integration formulas for all three classical
-families [13], setting (M, αG ) = (N, 1) for SU(N ), (N, 1/2) for SO(N ), and (2N, 1/2) for Sp(N ),
+families [?], setting (M, αG ) = (N, 1) for SU(N ), (N, 1/2) for SO(N ), and (2N, 1/2) for Sp(N ),
 P
 with ZG := EµG [exp(αG M M
 j=1 V (φj ))]:
@@ -3625,48 +3627,6 @@ via non-class test functions down to the Bakry–Émery Ricci floor 1/2 (analogo
 on projective spaces).
 Open Problem 6.2 (Exact Optimal LSI Constants in Low Rank). Determine the exact values
 of ρLSI (SO(3)), ρLSI (SU(3)), and ρLSI (RP2 )—all now proved strictly smaller than λ1 —and clarify
-their exact relation to the optimal symmetric Bakry–Émery Γ2 constant Λd studied by Ji [11].
-
-References
-[1] Dominique Bakry and Michel Émery. Diffusions hypercontractives. In Séminaire de Probabilités XIX 1983/84, volume 1123 of Lecture Notes in Mathematics, pages 177–206. Springer,
-1985.
-[2] Dominique Bakry, Ivan Gentil, and Michel Ledoux. Analysis and Geometry of Markov
-Diffusion Operators, volume 348 of Grundlehren der mathematischen Wissenschaften. Springer,
-2014.
-[3] Arthur L. Besse. Manifolds all of whose Geodesics are Closed, volume 93 of Ergebnisse der
-Mathematik und ihrer Grenzgebiete. Springer, 1978.
-[4] Philippe Biane. Logarithmic Sobolev inequalities, matrix models and free entropy. Acta
-Mathematica Sinica, English Series, 19(3):497–506, 2003.
-[5] Nicolas Bourbaki. Lie Groups and Lie Algebras, Chapters 4–6. Elements of Mathematics.
-Springer, 2002.
+their exact relation to the optimal symmetric Bakry–Émery Γ2 constant Λd studied by Ji [?].
 
 26
-
-
-[6] Giovanni Brigati, Jean Dolbeault, and Nikita Simonov. Logarithmic Sobolev and interpolation
-inequalities on the sphere: constructive stability results. Annales de l’Institut Henri Poincaré
-C, Analyse non linéaire, 41(5):1289–1321, 2024.
-[7] Lluís Eriksson. Exact high-concentration log-Sobolev limits for eigenfunction exponential
-tilts on compact manifolds and classical Lie groups. AIRR Preprint, 2026. ARR-20261NCC481Y788QP94T, https://airr.science/papers/ARR-2026-1NCC481Y788QP94T/.
-[8] Lluís Eriksson. Universal sharp 4d non-Abelian Wilson Hessian bound, Von Mises–
-Fisher functional inequalities, and improved strong-coupling Yang–Mills thresholds.
-AIRR Preprint, 2026. ARR-2026-2PP2F51Q8488RAMM, https://airr.science/papers/
-ARR-2026-2PP2F51Q8488RAMM/.
-[9] Leonard Gross. Logarithmic Sobolev inequalities. American Journal of Mathematics,
-97(4):1061–1083, 1975.
-[10] Fumio Hiai, Dénes Petz, and Yoshimichi Ueda. Free logarithmic Sobolev inequality on the
-unit circle. Canadian Mathematical Bulletin, 49(3):389–406, 2006.
-[11] Sehyun Ji. Bounds for the optimal constant of the Bakry–émery Γ2 criterion inequality on
-RPd−1 . arXiv preprint arXiv:2408.13954, 2024.
-[12] Michel Ledoux and Ionel Popescu. Mass transportation proofs of free functional inequalities,
-and free Poincaré inequalities. Journal of Functional Analysis, 257(4):1175–1221, 2009.
-[13] Elizabeth S. Meckes. The Random Matrix Theory of the Classical Compact Groups, volume
-218 of Cambridge Tracts in Mathematics. Cambridge University Press, 2019.
-[14] Carl E. Mueller and Fred B. Weissler. Hypercontractivity for the heat semigroup for ultraspherical polynomials and on the n-sphere. Journal of Functional Analysis, 48(2):252–283,
-1982.
-[15] Oscar S. Rothaus. Logarithmic Sobolev inequalities and the spectrum of Sturm–Liouville
-operators. Journal of Functional Analysis, 39(1):42–56, 1980.
-[16] Oscar S. Rothaus. Diffusion on compact Riemannian manifolds and logarithmic Sobolev
-inequalities. Journal of Functional Analysis, 42(1):102–109, 1981.
-
-27

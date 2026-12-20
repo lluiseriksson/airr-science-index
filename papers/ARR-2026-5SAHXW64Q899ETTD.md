@@ -30,6 +30,8 @@ We resolve Open Problem 6.3 of ARR-2026-40E514RJH19R4V2A and establish the compl
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5SAHXW64Q899ETTD v1 [Mathematics] 8 Dec 2026
+
 Exceptional SU(4)/{±I} ∼
 = SO(6) Reduction, Sharp
 Three-Tier L4-Hadamard Obstructions, Exact All-n

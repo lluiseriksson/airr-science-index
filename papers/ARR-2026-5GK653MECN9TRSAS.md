@@ -30,12 +30,14 @@ Lieb's 1966 permanental dominance conjecture asserts that dbar_lambda(A) <= per(
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5GK653MECN9TRSAS v1 [Mathematics] 13 Dec 2026
+
 Unconditional All-m Stepped Dual Hahn Law,
 Universal Ghost-Mode Annihilation Beyond Four
 Rows, and Exact-Q Resolution of Lieb’s Permanental
 Dominance Conjecture Through Order 17 and
 Three-Row Order 23
-Lluís Eriksson
+Lluis Eriksson
 December 2026
 
 Abstract
@@ -91,24 +93,25 @@ zero ofReduceBool), and every finite-order certificate (385 irreps of S18 and al
 Introduction
 
 For an n × n Hermitian positive semidefinite (PSD) matrix A ∈ PSDn and an irreducible character
-χλ of the symmetric group Sn indexed by a partition λ ⊢ n of degree fλ = χλ (1), Schur [15]
+χλ of the symmetric group Sn indexed by a partition λ ⊢ n of degree fλ = χλ (1), Schur [?]
 P
 Q
 introduced the immanant dλ (A) = σ∈Sn χλ (σ) ni=1 Ai,σ(i) and proved that det(A) ≤ d¯λ (A) for
-the normalized immanant d¯λ (A) := fλ−1 dλ (A). Half a century later, Lieb [9] conjectured the dual
+the normalized immanant d¯λ (A) := fλ−1 dλ (A). Half a century later, Lieb [?] conjectured the dual
 upper bound:
 d¯λ (A) ≤ per(A)
 ∀ A ∈ PSDn , ∀ λ ⊢ n.
 (1)
-Classical all-n resolutions cover two-row and two-column partitions [9], hooks [5], and rich classes
-obtained via Ψ-functions and partition node diagrams [11, 16, 12, 13, 14]. On the fixed-order frontier, complete unconditional resolutions progressed through n ≤ 13 via Pate’s tensor methods [14],
-n ≤ 15 in [8], and n ≤ 16 via exact-Q t-swap cones and rectangular Dual Hahn orthogonality
-in [4]. Most recently, [3] introduced stepped multi-branch t-swap operators on (b, c) ⊠ (r), proved
+Classical all-n resolutions cover two-row and two-column partitions [?], hooks [?], and rich classes
+obtained via Ψ-functions and partition node diagrams [?, ?, ?, ?, ?]. On the fixed-order frontier,
+complete unconditional resolutions progressed through n ≤ 13 via Pate’s tensor methods [?],
+n ≤ 15 in [?], and n ≤ 16 via exact-Q t-swap cones and rectangular Dual Hahn orthogonality
+in [?]. Most recently, [?] introduced stepped multi-branch t-swap operators on (b, c) ⊠ (r), proved
 the stepped Dual Hahn eigenvalue formula unconditionally for m = 3, and via Ghost-Mode Total
 Annihilation resolved (1) for every non-rectangular three-row partition for all n ≥ 1—leaving even
 three-row rectangles (2k, 2k, 2k) (k ≥ 3, n = 6k ≥ 18) as the sole remaining obstruction among all
 three-row shapes, while leaving the m ≥ 4, k ≥ 2 stepped multi-branch Dual Hahn law open as
-Conjecture 3.5 of [3].
+Conjecture 3.5 of [?].
 This paper resolves that open all-m conjecture, establishes its universal multi-row cascade
 (including an exact closed-form single-block phase transition at m ≥ 4), resolves the first open
 even three-row rectangle (6, 6, 6) at n = 18, and advances the full unconditional order frontier
@@ -128,7 +131,7 @@ Throughout, (x)d = d−1
 i=0 (x + i) denotes the
 i=0 (x − i) denotes the falling factorial and x
 rising factorial (Pochhammer symbol). For integers m ≥ 2, b ≥ 1, r ≥ 1, 0 ≤ s, t ≤ min(b, r),
-define the normalized Dual Hahn hypergeometric polynomial [7]
+define the normalized Dual Hahn hypergeometric polynomial [?]
 
 Q
 
@@ -221,7 +224,7 @@ X
 (3)
 
 
-Theorem 1.1 resolves Conjecture 3.5 of [3] unconditionally for all m ≥ 3 and k ≥ 1. Its
+Theorem 1.1 resolves Conjecture 3.5 of [?] unconditionally for all m ≥ 3 and k ≥ 1. Its
 proof (Section 3) is concise: in the Howe (GL2 , GLm ) harmonic realization, all m − 3 auxiliary
 coordinates collapse into a single shifted exponent N = a0 + m − 3 via bivariate Pochhammer Chu–
 Vandermonde, after which both sides satisfy the exact finite-difference recurrence ∆a0 Gt (a0 , N ) =
@@ -332,12 +335,12 @@ with the self-contained all-n three-row theorems proved in this paper (Theorem 1
 3
 
 
-Proposition A.5) and the published resolutions of n ≤ 13 [14] (which cover (2, 2, 2) and (4, 4, 4)),
+Proposition A.5) and the published resolutions of n ≤ 13 [?] (which cover (2, 2, 2) and (4, 4, 4)),
 Lieb’s conjecture (1) holds unconditionally for every three-row partition of every order n ≤
 23.
 Theorem 1.4 (Complete Unconditional Resolution of Order n = 17). Lieb’s permanental dominance conjecture (1) holds unconditionally for every partition λ ⊢ 17 (p(17) = 297) and every
 A ∈ PSD17 . Specifically:
-• 1 trivial partition (17) holds with equality, and 70 partitions (explicitly itemized in Appendix B) are proved unconditionally using only published classical results [9, 5] and the
+• 1 trivial partition (17) holds with equality, and 70 partitions (explicitly itemized in Appendix B) are proved unconditionally using only published classical results [?, ?] and the
 self-contained theorems proved in this manuscript (Theorem 1.2 and Proposition A.5, with the
 sole k = 1 even-b boundary case (6, 25 , 1) verified below the m = 7 single-block threshold since
 (7)
@@ -464,9 +467,9 @@ P
 Hence dGλ1 ,λ2 (A) = n! ω∈Sn ∥MS,T (ω)∥HS ≥ 0, proving positivity for A1 and Etswap . For Btriv
 p,q,t
 
-and Bsgn , on each complementary principal submatrix A[K, K] (|K| = r), Schur’s theorem [15]
-gives dδ (A[K, K]) ≥ 0, so averaging the product dGp,q,t (A[K c , K c ]) · dδ (A[K, K]) ≥ 0 over all
-K ⊂ [n] gives dG (A) ≥ 0.
+and Bsgn , on each complementary principal submatrix A[K, K] (|K| = r), Schur’s theorem [?] gives
+dδ (A[K, K]) ≥ 0, so averaging the product dGp,q,t (A[K c , K c ]) · dδ (A[K, K]) ≥ 0 over all K ⊂ [n]
+gives dG (A) ≥ 0.
 
 3
 
@@ -738,7 +741,7 @@ to cp=1 (⋆w(p) )(ξ) kq=1 (⋆u(q) )(ξ, η), and set ΨL := Πν ◦ c̃T0 : 
 ΨL ⊗ idSymr (Cm ) : (Cm )⊗L ⊗ Symr (Cm ) → Vc,k ⊗ Symr (Cm ). The image Vc,k = span{ξ α U β : |α| =
 c, |β| = k} ⊂ C[ξ, η] is the coordinate space of the partial flag variety Fl(1, 2; (Cm )∗ ) in bidegree
 (c, k) (all Plücker relations ξa Ub,c + ξb Uc,a + ξc Ua,b ≡ 0 vanish identically in C[ξ, η]), which by
-Borel–Weil [6, 10] is the irreducible GLm -module S ν (Cm ) (twisted by detb ). Under Schur–Weyl
+Borel–Weil [?, ?] is the irreducible GLm -module S ν (Cm ) (twisted by detb ). Under Schur–Weyl
 L
 duality (Cm )⊗L ∼
 = µ⊢L S µ (Cm ) ⊗ V µ , the central idempotent eν ∈ Q[SL ] is the GLm -equivariant
@@ -1313,7 +1316,7 @@ With Theorem 1.1 proved unconditionally for all m ≥ 3, we establish Theorem 1.
 Proof of Theorem 1.2. Fix m ≥ 3, a ≥ b > c ≥ 1 (k = b − c ≥ 1), d = a + c − 2b, and set r := a.
 Note that a = b + r − k − c, so λ = (a, bm−2 , c) = λk,c is the bottom Pieri branch of (bm−2 , c) ⊠ (r),
 while the (m − 1)-row branches are λj,0 = (b + r − j, bm−3 , c + j) for 0 ≤ j ≤ k.
-Part (a). By Dual Hahn orthogonality [7] (reviewed in Appendix A.3), the polynomials
+Part (a). By Dual Hahn orthogonality [?] (reviewed in Appendix A.3), the polynomials
 (m)
 {Rt (s; b, r)}bs=0 form an orthogonal basis on t ∈ {0, . . . , b} with respect to the positive measure
  
@@ -1875,7 +1878,7 @@ and hence d¯(b,b,b) (A) ≤ d¯(2b,b) (A) ≤ per(A). Since the even rectangles
 13
 
 
-(n = 12) lie inside Pate’s published unconditional resolution of n ≤ 13 [14], (6, 6, 6) at n = 18
+(n = 12) lie inside Pate’s published unconditional resolution of n ≤ 13 [?], (6, 6, 6) at n = 18
 (p(18) = 385) is the unique minimal open three-row partition.
 
 5.1
@@ -1914,7 +1917,7 @@ nal Rt values, and exact Littlewood–Richardson products), verify the identity-
 P
 check ν⊢18 ck,ν fν = 0 on each generator, and solve the resulting 384 × 384 rational linear system
 P384
-k=1 yk ck,ν fν = −δν,(6,6,6) (ν ̸= (18)) exactly over Q in 0.64 s via Dixon p-adic lifting [2].
+k=1 yk ck,ν fν = −δν,(6,6,6) (ν ̸= (18)) exactly over Q in 0.64 s via Dixon p-adic lifting [?].
 The resulting rational weight vector y = (y1 , . . . , y384 ) ∈ Q384 satisfies yk > 0 strictly for all
 k = 1, . . . , 384 (mink yk ≈ 1.724 × 10−16 , maxk yk ≈ 4.806 × 10−1 ). Because each generator has
 zero trace sum, enforcing exact equality −δν,(6,6,6) across all 384 non-trivial irreps automatically
@@ -1922,7 +1925,7 @@ forces the coefficient of d¯(18) (A) = per(A) to equal +1 identically, with zer
 other partition of 18. By Proposition 2.2, each Gk (A) ≥ 0 on PSD18 , establishing (8).
 Finally, for any 1 ≤ n ≤ 23, an even three-row rectangle (2k, 2k, 2k) ⊢ n satisfies 6k = n ≤ 23,
 forcing k ∈ {1, 2, 3} (formalized as three_row_even_rects_le_23 in LiebAllMStepped.lean).
-Combining (2, 2, 2) and (4, 4, 4) [14], (6, 6, 6) (proved above), all odd rectangles and off-diagonal
+Combining (2, 2, 2) and (4, 4, 4) [?], (6, 6, 6) (proved above), all odd rectangles and off-diagonal
 three-row shapes (Proposition A.5), and all non-rectangular diagonal three-row shapes (Theorem 1.2(b) at m = 3), every three-row partition of every order n ≤ 23 satisfies (1).
 
 6
@@ -2010,7 +2013,7 @@ to 1.018552 (t ≤ 3) to exact 1.000000 (t ≤ 5, pure unconditional). (b) Famil
 1. Trivial partition (1): (17), where d¯(17) (A) = per(A).
 2. Analytic theorems (70, itemized in Appendix B): Every λ ⊢ 17 covered exclusively by
 published classical theorems and the self-contained theorems proved in this paper: 8 two-row
-and 9 two-column partitions [9], 13 hooks [5], 23 three-row partitions (every three-row partition
+and 9 two-column partitions [?], 13 hooks [?], 23 three-row partitions (every three-row partition
 of 17 has a + c ̸= 2b since 3 ∤ 17, and hence is resolved by Proposition A.5(iii)), 11 equal-middle
 partitions with m ≥ 4 satisfying d ≥ m − 2 or (m = 4, d ≤ −2) (Proposition A.5(iii)), and
 5 equal-middle partitions with m ∈ {4, 5} resolved by Theorem 1.2(b). A single partition
@@ -2026,8 +2029,8 @@ wt = πt (1 − Rt (1; 2, 5)) > 0 (t = 1, 2) yield d¯(6,25 ,1) (A) ≤ d¯(7,25
 unconditionally to per(A) by Proposition A.5(iii).
 3. Pure exact-Q zero-slack identities (226): On the pure elementary t-swap cone of S17
 (12,036 generators across A1 , Btriv , Bsgn , and Etswap with t ∈ {2, 3, 4}; zero n ≤ 16 induction),
-every one of the 226 remaining partitions achieves dual LP optimum 1.00000000. Extracting
-a primal simplex vertex basis and applying Dixon p-adic lifting [2] produces 226 exact rational
+every one of the 226 remaining partitions achieves dual LP optimum 1.00000000. Extracting a
+primal simplex vertex basis and applying Dixon p-adic lifting [?] produces 226 exact rational
 certificates (deposited as data/exact_certs_n17.json.gz, 11.8 MB compressed / 34.61 MB
 uncompressed) satisfying
 per(A) − d¯λ (A) =
@@ -2126,8 +2129,8 @@ This Work
 (3-Row n)
 
 Figure 3: (a) Complete unconditional partition budget for n = 17 (297/297 partitions: 71 analytic/trivial plus 226 self-contained zero-slack pure exact-Q identities). (b) Unconditional order
-frontier of Lieb’s 1966 permanental dominance conjecture from n ≤ 4 [9] through n ≤ 13 [14],
-n ≤ 15 [8], n ≤ 16 [4], to n ≤ 17 (all partitions) and n ≤ 23 (all three-row partitions) in this work.
+frontier of Lieb’s 1966 permanental dominance conjecture from n ≤ 4 [?] through n ≤ 13 [?],
+n ≤ 15 [?], n ≤ 16 [?], to n ≤ 17 (all partitions) and n ≤ 23 (all three-row partitions) in this work.
 
 7
 
@@ -2155,7 +2158,7 @@ Three concrete open problems stand at the new frontier established by this paper
 1. Next even three-row rectangle (8, 8, 8) at n = 24 and all-k even rectangles (2k)3 : Our
 ablation at n = 12 and n = 18 shows that elementary t-swaps up to t = 2k − 1 suffice for
 k = 2, 3 without any plethysm or tensor-product generators; determining whether an explicit
-multi-block t-swap construction closes (2k, 2k, 2k) for all k ≥ 1 would complete 100% of threerow Lieb [9].
+multi-block t-swap construction closes (2k, 2k, 2k) for all k ≥ 1 would complete 100% of threerow Lieb [?].
 2. Four-row single-step even-b boundary (b + 1, b, b, b − 1) (b ≥ 10 even): Resolving this
 sharp post-phase-transition family requires coupling at least two blocks (going beyond singleblock Dual Hahn orthogonality).
 3. Two-step Ghost-Mode Annihilation (a, b, c) ⊠ (r): Extending Theorem 1.1 to two-step
@@ -2366,7 +2369,7 @@ Section 9.6].
 
 A.2
 
-(s; b, r) in (2) [7,
+(s; b, r) in (2) [?,
 
 The k-Box Top-Branch and m = 3 Stepped Multi-Branch Anchor
 
@@ -2753,7 +2756,7 @@ Step 1 (Base cases). For r = 0, R = R
 t
 (2)
 by Proposition A.1. For c = 0 (k = b, s = 0), (b) ⊠ (r) has R(b, 0, r; t; j, 0) = Rt (j; b, r) by
-Proposition A.1, while Sheppard’s terminating 3 F2 (1) transformation [1] gives
+Proposition A.1, while Sheppard’s terminating 3 F2 (1) transformation [?] gives
 b 0, r; t; j, 0) =
 R(b,
 
@@ -3314,7 +3317,7 @@ Krawtchouk expansion proved below, |Rt (s; b, r)| ≤ 1 holds for all 0 ≤ s, t
 nonnegative weights wt = πt (1 − Rt (c; b, r)) ≥ 0 yield d¯λ (A) ≤ d¯(a+c,bm−2 ) (A) directly!
 Since (a+c, bm−2 ) has (m−1) rows and invariant (a+c)+b−2b = a+c−b = b+d ≥ (m−1)−2,
 induction on m yields d¯λ (A) ≤ per(A).
-Proof. (i) This is the standard discrete orthogonality of Dual Hahn polynomials Rn (λ(x); γ, δ, N ) [7,
+Proof. (i) This is the standard discrete orthogonality of Dual Hahn polynomials Rn (λ(x); γ, δ, N ) [?,
 Section 9.6], evaluated at N = min(b, r), γ = m − 2, and δ = |r − b|.
 (d) (−r−m+1)(d)
 P
@@ -3324,7 +3327,7 @@ P
  
  
 (m−1)(t)
-t t+m−2 / r by Chu–Vandermonde [1]. Writing t+m−2 / r = Qt−1 m−1+i (pair=
+t t+m−2 / r by Chu–Vandermonde [?]. Writing t+m−2 / r = Qt−1 m−1+i (pair=
 (−1)
 (t)
 i=0 r−t+1+i
@@ -3469,7 +3472,7 @@ Itemized 70-Partition Analytic Ledger for n = 17 and Archival
 Package Specification
 
 Table 2 lists every one of the 70 analytically resolved partitions of n = 17 referenced in Theorem 1.4,
-grouped by its exact proof source (relying exclusively on [9, 5] and the self-contained theorems
+grouped by its exact proof source (relying exclusively on [?, ?] and the self-contained theorems
 proved in this manuscript). Together with the trivial partition (17) and the 226 self-contained pure
 exact-Q certificates in data/exact_certs_n17.json.gz, they exhaust all p(17) = 297 partitions
 of 17.
@@ -3492,20 +3495,20 @@ Count
 
 Explicit Partitions of n = 17
 
-Two-row [9]
+Two-row [?]
 
 8
 
 (16, 1), (15, 2), (14, 3), (13, 4), (12, 5), (11, 6), (10, 7), (9, 8)
 
-Two-column [9]
+Two-column [?]
 
 9
 
 (28 , 1), (27 , 13 ), (26 , 15 ), (25 , 17 ), (24 , 19 ), (23 , 111 ), (22 , 113 ), (2, 115 ),
 (117 )
 
-Hooks [5]
+Hooks [?]
 
 13
 
@@ -3550,40 +3553,4 @@ R2 (1; 2, 5) = −7/5 < 1 =⇒ d¯(6,25 ,1) ≤ d¯(7,25 ) ≤ per)
 
 (7)
 
-References
-[1] W. N. Bailey. Generalized Hypergeometric Series. Cambridge University Press, 1935.
-[2] J. D. Dixon. Exact solution of linear equations using p-adic expansions. Numerische Mathematik, 40:137–141, 1982.
-[3] L. Eriksson. All-n resolution of Lieb’s 1966 permanental dominance conjecture for nonrectangular three-row partitions via ghost-mode annihilation. AIRR Sovereign Archive,
-ARR-2026-6PEDTG8MFM8GEAH4, 2026.
-[4] L. Eriksson. The universal Dual Hahn 3 F2 eigenvalue law, the Ramanujan–Krawtchouk contraction identity, and all-n resolution of Lieb’s 1966 permanental dominance conjecture. AIRR
-Sovereign Archive, ARR-2026-2N5EFWSTPX80SRGN, 2026.
-[5] P. Heyfron. Immanant dominance orderings for hook partitions. Linear and Multilinear
-Algebra, 24:65–78, 1988.
-[6] R. Howe. Remarks on classical invariant theory. Transactions of the American Mathematical
-Society, 313(2):539–570, 1989.
-[7] R. Koekoek, P. A. Lesky, and R. F. Swarttouw. Hypergeometric Orthogonal Polynomials and
-Their q-Analogues. Springer, 2010.
-[8] Y. Li. Lieb’s permanental dominance conjecture for ordinary immanants through order fifteen.
-arXiv preprint arXiv:2609.13412, 2026.
-[9] E. H. Lieb. Proofs of some conjectures on permanents. Journal of Mathematics and Mechanics,
-16(2):127–134, 1966.
-[10] I. G. Macdonald. Symmetric Functions and Hall Polynomials. Oxford University Press, 2nd
-edition, 1995.
-[11] R. Merris and W. Watkins. Inequalities and identities for generalized matrix functions. Linear
-Algebra and its Applications, 64:223–242, 1985.
 24
-
-
-[12] T. H. Pate. Immanant inequalities and partition node diagrams. Journal of the London
-Mathematical Society, 46(1):65–80, 1992.
-[13] T. H. Pate. Row appending maps, Ψ-functions, and immanant inequalities for Hermitian
-positive semi-definite matrices. Proceedings of the London Mathematical Society, 68(3):471–
-496, 1994.
-[14] T. H. Pate. Tensor inequalities, ξ-functions and Lieb’s permanent dominance conjecture.
-Linear Algebra and its Applications, 295:31–59, 1999.
-[15] I. Schur. Über endliche Gruppen und Hermitesche Formen. Mathematische Zeitschrift, 1:184–
-207, 1918.
-[16] J. R. Stembridge. Some conjectures for immanants. Canadian Journal of Mathematics,
-44(5):1079–1099, 1992.
-
-25

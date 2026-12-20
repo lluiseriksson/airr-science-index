@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** AQFT, Petz recovery map, Accardi-Cecchini conditional expectation, Takesaki modular invariance, JRSWW twirled recovery, split property, Araki conditional mutual information, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.50/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265hg8p9baq78c5ab2.v2](https://n2t.net/ark:/77985/a1arr20265hg8p9baq78c5ab2.v2)
 
 ## How to Cite

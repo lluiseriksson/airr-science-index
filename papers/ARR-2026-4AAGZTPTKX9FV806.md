@@ -30,6 +30,8 @@ Littlewood's 1948 conjecture, proved independently by Konyagin (1981) and McGehe
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4AAGZTPTKX9FV806 v2 [Mathematics] 10 Dec 2026
+
 Improved Constants in Littlewood’s L1 Conjecture via
 Exact H 2 Outer-Product Telescoping and Coupled
 Multi-Scale Duality

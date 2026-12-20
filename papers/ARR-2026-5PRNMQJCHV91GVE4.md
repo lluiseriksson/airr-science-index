@@ -30,6 +30,8 @@ On the hypercubic lattice Z^4, eliminating O(a^2) rotational and scaling artifac
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5PRNMQJCHV91GVE4 v1 [Mathematical physics] 8 Dec 2026
+
 Ghost-Free O(a4) Osterwalder–Seiler Reflection
 Positivity,
 Exact 5/8 Optical Screening of the Static Quark

@@ -30,6 +30,8 @@ Synthesizing ARR-2026-0182ZZAHR696AVKK through ARR-2026-3MED5ZCHQ08H197R with th
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2VBSQVVEPW9CC9JR v1 [math.NT] 13 Dec 2026
+
 Complete Unconditional Resolution of the
 Generalized Fermat–Beal Families x3r ± y 4m = z 17k and
 +

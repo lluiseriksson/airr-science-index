@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Quantum Gibbs samplers, Super-Poincare inequalities, Quantum Christoffel operator, exact-Q LDL^T rapid-mixing certificates, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 6.12/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.78/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263tft8a9xe99yyv6w.v2](https://n2t.net/ark:/77985/a1arr20263tft8a9xe99yyv6w.v2)
 
 ## How to Cite

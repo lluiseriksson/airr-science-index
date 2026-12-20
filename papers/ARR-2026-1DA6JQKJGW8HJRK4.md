@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Classical Analysis and ODEs, Functional Analysis
 - **Keywords:** discrete fractional Laplacian, fractional Hardy inequality, Herbst constant, pure power weight, complete monotonicity, ground state representation, Ciaurri-Roncal weight, zero-float verification, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.00/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 4.35/10 (4★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261da6jqkjgw8hjrk4.v1](https://n2t.net/ark:/77985/a1arr20261da6jqkjgw8hjrk4.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 For 0 < sigma < 1 let (-Delta)^sigma be the spectral fractional power of the discrete Laplacian on Z and let c_sigma = 4^sigma Gamma((1+2*sigma)/4)^2 / Gamma((1-2*sigma)/4)^2 be Herbst's sharp constant of the continuum fractional Hardy inequality on the line. Ciaurri and Roncal found an explicit Hardy weight w_sigma for (-Delta)^sigma, 0 < sigma < 1/2, and Keller and Nietschmann proved that w_sigma is optimal; its leading coefficient at infinity is c_sigma. We show that w_sigma lies strictly below the pure power weight c_sigma |n|^{-2*sigma} at every n != 0, so the pure-power inequality <(-Delta)^sigma u, u> >= c_sigma sum_{n!=0} |u_n|^2 |n|^{-2*sigma} does not follow from these results. We prove that it nevertheless holds, with c_sigma sharp and with an explicit positive remainder of exact order |n|^{-1/2-3*sigma}, for every sigma in (0, 1/2); the deficit of w_sigma is compensated by the mass of w_sigma at the origin through an explicit supersolution that is harmonic at 0. For 1/2 < sigma < 1, where no Hardy inequality holds on Z, we prove the sharp pure-power inequality on Z\{0} with the same constant c_sigma, by analytic continuation of the Ciaurri-Roncal ground state; here the resulting weight lies strictly above c_sigma |n|^{-2*sigma}. Both regimes are governed by one complete-monotonicity lemma for x^{2*sigma} Gamma(x + 1/2 - sigma) / Gamma(x + 1/2 + sigma). Consequently the discrete and continuum sharp constants coincide for every sigma in (0, 1)\{1/2}: there is no breaking threshold, in contrast with the discrete half-line. The proofs are complemented by a zero-float rational interval certificate, 50-digit checks, and an Init-only Lean 4 formalisation of the combinatorial core.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-1DA6JQKJGW8HJRK4 v1 [Mathematics] 12 Dec 2026
 
 THE SHARP HARDY CONSTANT FOR FRACTIONAL POWERS OF THE
 DISCRETE LAPLACIAN WITH THE PURE POWER WEIGHT:

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Smith Normal Form, hypercube, star graph, Walsh-Hadamard transform, Pell-Lucas sequence, spanning trees, distance matrix, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.45/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=4 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263rs4pxjztf9af9d2.v1](https://n2t.net/ark:/77985/a1arr20263rs4pxjztf9af9d2.v1)
 
 ## How to Cite

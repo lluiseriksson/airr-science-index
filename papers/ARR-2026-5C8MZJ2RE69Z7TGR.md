@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Linear Algebra
 - **Keywords:** permanents, immanants, Lieb permanental dominance conjecture, Lavi quadratic permanent inequality, permanent-on-top conjecture, hafnian, Schur-Weyl duality, Funk-Hecke theorem, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.54/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.59/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265c8mzj2re69z7tgr.v1](https://n2t.net/ark:/77985/a1arr20265c8mzj2re69z7tgr.v1)
 
 ## How to Cite
@@ -30,13 +30,13 @@ Lavi (December 2026) formulated a generalized quadratic conjecture for permanent
 
 ## Full Text
 
-AIRR.SCIENCE · ARR-2026-5C8MZJ2RE69Z7TGR v1 [Combinatorics] 13 Dec 2026
+AIRR.SCIENCE · ARR-2026-5C8MZJ2RE69Z7TGR v1 [Mathematics] 13 Dec 2026
 
 Laplace–Hafnian Duality, Exponential
 Permanent-on-Top Blowup, Point-Stabilizer
 Breakdown at Order Eight, and All-Order Survival of
 Lavi’s Quadratic Permanent Inequality
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 13, 2026
 
 Abstract

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Analysis
 - **Keywords:** Miyadera teacher-habit conjecture, run-length constrained binary sequences, transfer matrix, polynomial-exponential dichotomy, singular perturbation, phase-transition scaling, Sylvester matrix equation, m-bonacci numbers, Lean 4 formalization, zero-float verification
-- **AIRR-RATING-1.4 Screening:** 4.83/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.75/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262qtq7dznhh9en8mm.v2](https://n2t.net/ark:/77985/a1arr20262qtq7dznhh9en8mm.v2)
 
 ## How to Cite

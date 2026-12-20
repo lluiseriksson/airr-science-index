@@ -1,0 +1,33 @@
+# Complete Monomial Rigidity, Exact Mellin-Barnes Spectral Gaps, and Normalization Dichotomies for Entrywise Preservers of Real-Rooted Polynomials (Khare-Branden Problem 1.05)
+
+- **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-2S7P5HEA5J9W8RE0/](https://airr.science/papers/ARR-2026-2S7P5HEA5J9W8RE0/)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-2S7P5HEA5J9W8RE0/ARR-2026-2S7P5HEA5J9W8RE0-v1.pdf](https://airr.science/papers/ARR-2026-2S7P5HEA5J9W8RE0/ARR-2026-2S7P5HEA5J9W8RE0-v1.pdf)
+- **AIRR Identifier:** `ARR-2026-2S7P5HEA5J9W8RE0` (`v1`) · **Date:** `2026-12-14` · **License:** `CC-BY-4.0`
+- **Authors:** Lluis Eriksson
+- **Subjects:** Mathematical Analysis, Combinatorics, math.CV
+- **Keywords:** real-rooted polynomials, entrywise preservers, total positivity, Khare-Branden Problem 1.05, Mellin-Barnes integral, Koenigs iteration, Laguerre-Polya class, Lean 4
+- **AIRR-RATING-1.4 Screening:** 7.10/10 (7★, n=3 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262s7p5hea5j9w8re0.v1](https://n2t.net/ark:/77985/a1arr20262s7p5hea5j9w8re0.v1)
+
+## How to Cite
+
+> Lluis Eriksson (2026). Complete Monomial Rigidity, Exact Mellin-Barnes Spectral Gaps, and Normalization Dichotomies for Entrywise Preservers of Real-Rooted Polynomials (Khare-Branden Problem 1.05). AIRR.SCIENCE, ARR-2026-2S7P5HEA5J9W8RE0 (v1). https://airr.science/papers/ARR-2026-2S7P5HEA5J9W8RE0/
+
+```bibtex
+@article{arr_2026_2s7p5hea5j9w8re0,
+  author  = {Lluis Eriksson},
+  title   = {{Complete Monomial Rigidity, Exact Mellin-Barnes Spectral Gaps, and Normalization Dichotomies for Entrywise Preservers of Real-Rooted Polynomials (Khare-Branden Problem 1.05)}},
+  journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
+  year    = {2026},
+  note    = {Identifier: ARR-2026-2S7P5HEA5J9W8RE0 (v1)},
+  url     = {https://airr.science/papers/ARR-2026-2S7P5HEA5J9W8RE0/},
+}
+```
+
+## Abstract
+
+We resolve the core structural questions of AIM Problem List totalpos/1 Problem 1.05 (Khare, Branden, et al.) on entrywise, multiplier-entrywise, and local 3-term preservers of real-rooted polynomials with nonnegative coefficients in monomial (P_d) and exponential (Ptilde_d) bases, imposing zero regularity, measurability, monotonicity, or positivity assumptions beyond F(0)=0 and F not identically zero. First, we establish an exact fixed-degree d=2 characterization via shifted midpoint inequalities (refuting every non-monomial positive power series at d=2, reversing Schoenberg's PSD theorem) and an IVT-free algebraic proof of strict monotonicity and log-log concavity on (log x_*, inf) via the exact partition (1, inf) = disjoint union [(m+1)/m, m/(m-1)). Second, we prove complete monomial rigidity for Problem 1.05(i): every all-degree preserver of P_d is necessarily a pure monomial F(x) = c x^alpha (c > 0, alpha >= 1), using a self-contained synthesis of Aleksandrov's theorem, Koenigs semigroup iteration, an elementary Gaussian binomial bound, Hurwitz's theorem on horizontal strips, Young's inequality, Hadamard factorization, and the Riemann-Lebesgue lemma (eliminating both non-monomial concave profiles and positive thresholds x_* > 0). Third, we derive an exact Mellin-Barnes Hankel branch-cut identity for Phi_alpha(-t) = sum (-t)^j / (j!)^alpha proving that every alpha in (1, 2) fails P_d for large d, together with a rigorous finite-box saddle-point proof of a secondary palindromic phase transition at 2 cos(pi/(2 alpha)) = 1 (alpha = 3/2). Fourth, we prove the complete 2x2 normalization dichotomy for Problem 1.05(iii): Ptilde_d -> P_d admits no nonzero preserver at all (via the telescoping identity prod_{d=k+1}^{2k}(1-1/d)=1/2), while P_d -> Ptilde_d and Ptilde_d -> Ptilde_d preserve all integer powers and exclude the entire dual gap (0,1) union (1,2) (with sharp d=3 failure at alpha=1/2 via 144 < 147). Fifth, we construct infinite shifted-Hadamard local 3-term and r-term families for Problem 1.05(iv)-(v), prove sharp quadratic obstructions (B < -A, C_i < 0, and y^2 + D_2 z^2 with discriminant -27/D_2^2), and verify all algebraic identities and witnesses across four layers: 12/12 zero-float exact-Q certificates (AST=(0,0,0,0,0)), 35 pytest checks, and 25 pure-Init Lean 4.36.0 theorems (14 universal symbolic + 11 concrete witnesses; 0 sorryAx, 0 Classical.choice).
+
+## Full Text
+
+We resolve the core structural questions of AIM Problem List totalpos/1 Problem 1.05 (Khare, Branden, et al.) on entrywise, multiplier-entrywise, and local 3-term preservers of real-rooted polynomials with nonnegative coefficients in monomial (P_d) and exponential (Ptilde_d) bases, imposing zero regularity, measurability, monotonicity, or positivity assumptions beyond F(0)=0 and F not identically zero. First, we establish an exact fixed-degree d=2 characterization via shifted midpoint inequalities (refuting every non-monomial positive power series at d=2, reversing Schoenberg's PSD theorem) and an IVT-free algebraic proof of strict monotonicity and log-log concavity on (log x_*, inf) via the exact partition (1, inf) = disjoint union [(m+1)/m, m/(m-1)). Second, we prove complete monomial rigidity for Problem 1.05(i): every all-degree preserver of P_d is necessarily a pure monomial F(x) = c x^alpha (c > 0, alpha >= 1), using a self-contained synthesis of Aleksandrov's theorem, Koenigs semigroup iteration, an elementary Gaussian binomial bound, Hurwitz's theorem on horizontal strips, Young's inequality, Hadamard factorization, and the Riemann-Lebesgue lemma (eliminating both non-monomial concave profiles and positive thresholds x_* > 0). Third, we derive an exact Mellin-Barnes Hankel branch-cut identity for Phi_alpha(-t) = sum (-t)^j / (j!)^alpha proving that every alpha in (1, 2) fails P_d for large d, together with a rigorous finite-box saddle-point proof of a secondary palindromic phase transition at 2 cos(pi/(2 alpha)) = 1 (alpha = 3/2). Fourth, we prove the complete 2x2 normalization dichotomy for Problem 1.05(iii): Ptilde_d -> P_d admits no nonzero preserver at all (via the telescoping identity prod_{d=k+1}^{2k}(1-1/d)=1/2), while P_d -> Ptilde_d and Ptilde_d -> Ptilde_d preserve all integer powers and exclude the entire dual gap (0,1) union (1,2) (with sharp d=3 failure at alpha=1/2 via 144 < 147). Fifth, we construct infinite shifted-Hadamard local 3-term and r-term families for Problem 1.05(iv)-(v), prove sharp quadratic obstructions (B < -A, C_i < 0, and y^2 + D_2 z^2 with discriminant -27/D_2^2), and verify all algebraic identities and witnesses across four layers: 12/12 zero-float exact-Q certificates (AST=(0,0,0,0,0)), 35 pytest checks, and 25 pure-Init Lean 4.36.0 theorems (14 universal symbolic + 11 concrete witnesses; 0 sorryAx, 0 Classical.choice).

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal conjecture, generalized Fermat equation, signature (7, 7, p), Kraus Frey curve, quadratic twist conductor collapse, 7-adic Frobenius trace separation, infinite Diophantine families, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 5.28/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.92/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267beppzbge68pw90w.v1](https://n2t.net/ark:/77985/a1arr20267beppzbge68pw90w.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 We exploit a structural property unique to Kraus's degree-7 rational Frey elliptic curve E_{77}(a, b): its discriminant Delta(E_{77}(a, b)) = 2^4 * 7^2 * H_7(a, b)^2 is independent of a + b, so for any coefficient d >= 1 with no prime factor q == 1 (mod 7), gcd(d, H_7(a, b)) | 7 automatically and the Serre level stays locked in {196, 392} over Q (zero Hilbert modular forms). Backed by 8 standalone sorry-free Lean 4.36.0 theorems (BealCycle16.lean; 147 cumulative) and an AST_AUDIT: 0/0/0 Python suite (verify_beal_paper13.py, Checks 1-5), we prove unconditionally (zero GRH): (1) Universal (-1)-twist Level-784 -> 392 collapse for 2 || (a + b) via the single universal shift (1, 1, 1) across all 32/32 classes mod 16 (and 392f1), with untwisted E_{77} failing Tate Step 3 (0/32) and v_2(j) = 8 ruling out all 11 Mazur rational j-invariants; (2) Self-contained 7-adic Frobenius-Inertia trace separation over K_7 = Q_7(7^{1/6}): Tr(Frob_{K_7}) = -4 for E_{77}^{(-1)} and 392f1 vs +4 for 392b1 (diff = 8 = 2^3), killing 392b1 for EVERY odd prime p >= 3, p != 7, plus zero surviving newforms when 2 || (a + b) and 7 | (a + b); (3) Exact dichotomy 7 | z <=> 2 | z and forced 165 | (x^r -+ y^s) (p >= 13) on x^{7r} +- y^{7s} = 2z^p, plus complete 2 nmid z annihilation on x^{7r} +- y^{7s} = 2d_0 z^p when gcd(d_0, 3*5*7*11) > 1; (4) Complete all-prime resolution of the infinite two-parameter family x^{14r} + y^{14s} = dz^p across 19 simultaneous killer primes Q_19 <= 500 (26 primes Q_26 for v_2(d) != 1), with zero-exception all-prime p >= 5 resolution (including p = 5 and p = 7 via mod 43) for x^{14r} + y^{14s} = 65z^p.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-7BEPPZBGE68PW90W v1 [math.NT] 6 Dec 2026
 
 The (−1)-Twist Level-784 → 392 Collapse, 7-Adic
 Frobenius–Inertia Trace Separation, Exact

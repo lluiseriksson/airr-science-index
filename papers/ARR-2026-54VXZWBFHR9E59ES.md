@@ -30,6 +30,8 @@ We establish four structural theorems advancing the open finite free information
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-54VXZWBFHR9E59ES v1 [Mathematics] 13 Dec 2026
+
 Tri-Geometry Calogero–Sutherland Matrix Riccati
 Laws,
 Compact Unitary Isoperimetry, and

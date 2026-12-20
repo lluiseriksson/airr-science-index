@@ -30,6 +30,8 @@ For an origin-symmetric convex body K in R^d with polar dual K^o, the polar tran
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-69R3RAJGQQ9P7SXC v1 [Mathematics] 13 Dec 2026
+
 The Exact 3D Cube–Octahedron Polar Transference
 Constant
 Is the Golden Ratio: Global Proof, Uniqueness, and

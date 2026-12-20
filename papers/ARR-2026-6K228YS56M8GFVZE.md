@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal Conjecture, Generalized Fermat equations, Bennett-Skinner Frey curve, Bennett-Vatsal-Yazdani theorem, Manin modular symbols, Sturm bound Eisenstein reducibility, Ribet level lowering, Lean 4 formal verification, 128-bit Diophantine search
-- **AIRR-RATING-1.4 Screening:** 5.28/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.88/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266k228ys56m8gfvze.v1](https://n2t.net/ark:/77985/a1arr20266k228ys56m8gfvze.v1)
 
 ## How to Cite

@@ -1,6 +1,10 @@
-# Algebraic geometry — AIRR.SCIENCE Full-Text Catalogue (6 Papers)
+# Algebraic geometry — AIRR.SCIENCE Full-Text Catalogue (7 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/algebraic-geometry/](https://airr.science/subjects/algebraic-geometry/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/algebraic-geometry/](https://airr.science/subjects/algebraic-geometry/) · Weekly Issue `2026-W51` (2026-12-20)
+
+### [The Denominator 220 in the Hodge Character Test for Klein Eightfolds](https://airr.science/papers/ARR-2026-10JZYCZ2F99HMA4T/)
+- `ARR-2026-10JZYCZ2F99HMA4T v1` · 2026-12-18 · Drew Garman · **AIRR 5.15/10 (5★)** · [**Full Text (Markdown)**](../papers/ARR-2026-10JZYCZ2F99HMA4T.md) · [PDF](https://airr.science/papers/ARR-2026-10JZYCZ2F99HMA4T/ARR-2026-10JZYCZ2F99HMA4T-v1.pdf)
+- The denominator table of Pastrana and Villaflor leaves two character tests (e = 220 and e = 2046) unresolved for Klein eightfolds of degree at most 10^6. We give an explicit integral coefficient identity for all four degree classes at denominator 220, reducing…
 
 ### [The Grassmannian Degree Law for Passive k-Plane Spectral Routing](https://airr.science/papers/ARR-2026-19WV17S3599GS8JR/)
 - `ARR-2026-19WV17S3599GS8JR v1` · 2026-09-09 · Lluis Eriksson · **AIRR 4.83/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24648889) · [**Full Text (Markdown)**](../papers/ARR-2026-19WV17S3599GS8JR.md) · [PDF](https://airr.science/papers/ARR-2026-19WV17S3599GS8JR/ARR-2026-19WV17S3599GS8JR-v1.pdf)

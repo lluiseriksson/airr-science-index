@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Gribov-Zwanziger measure, lattice Landau gauge, Faddeev-Popov operator, Popoviciu inequality, Brascamp-Lieb inequality, Zwanziger horizon function, Osterwalder-Schrader reflection positivity, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.32/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.60/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260pjhg1p2b09s2sxm.v2](https://n2t.net/ark:/77985/a1arr20260pjhg1p2b09s2sxm.v2)
 
 ## How to Cite

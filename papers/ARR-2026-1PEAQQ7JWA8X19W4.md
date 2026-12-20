@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Osterwalder-Schrader reconstruction, Ising model, Dobrushin uniqueness, transfer operator, spectral gap, Doob h-transform, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.35/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.25/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261peaqq7jwa8x19w4.v2](https://n2t.net/ark:/77985/a1arr20261peaqq7jwa8x19w4.v2)
 
 ## How to Cite

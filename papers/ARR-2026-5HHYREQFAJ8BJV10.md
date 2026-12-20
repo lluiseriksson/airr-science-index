@@ -30,6 +30,8 @@ Building on ARR-2026-0182ZZAHR696AVKK, ARR-2026-1Y5Y150A8M8Q9A9K, ARR-2026-6X4F1
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5HHYREQFAJ8BJV10 v1 [math.NT] 13 Dec 2026
+
 First-Principles Manin M-Symbol Decomposition of
 S2(Γ0(864))new , Breaking the Non-Split Cartan Wall on
 x3 + y 6m = z p (13/16 Classes for All p ≥ 11), and the

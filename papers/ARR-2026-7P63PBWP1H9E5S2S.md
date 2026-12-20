@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics
 - **Keywords:** Bakry-Emery curvature, distance-regular graphs, strongly regular graphs, Cameron graph, locally Petersen graphs, Conway-Smith graph, twisted Grassmann graphs, Latin square graphs, Steiner systems, Golay codes, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 6.25/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.52/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267p63pbwp1h9e5s2s.v1](https://n2t.net/ark:/77985/a1arr20267p63pbwp1h9e5s2s.v1)
 
 ## How to Cite

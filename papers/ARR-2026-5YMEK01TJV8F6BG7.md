@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5YMEK01TJV8F6BG7/](https://airr.science/papers/ARR-2026-5YMEK01TJV8F6BG7/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5YMEK01TJV8F6BG7/ARR-2026-5YMEK01TJV8F6BG7-v1.pdf](https://airr.science/papers/ARR-2026-5YMEK01TJV8F6BG7/ARR-2026-5YMEK01TJV8F6BG7-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-5YMEK01TJV8F6BG7` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Functional Analysis, math.CV, Operator Algebra
 - **Keywords:** multivariable von Neumann inequality, Schur-Agler class, polydisk, tridisk, Fejer-Euler identity, Landau constant, Bohr-Agler radius, Haar unitary matrices, Lean 4
 - **AIRR-RATING-1.4 Screening:** 7.10/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). The Fejer-Euler Homogeneous von Neumann Inequality (C_cb(3,n) <= 3), Asymptotic Sharpness of L^1(T^d)-Analytic Partitions, Explicit Tridisk Besov Constants, and Exact Asymptotics of the Polydisk Bohr-Agler Radius. AIRR.SCIENCE, ARR-2026-5YMEK01TJV8F6BG7 (v1). https://airr.science/papers/ARR-2026-5YMEK01TJV8F6BG7/
+> Lluis Eriksson (2026). The Fejer-Euler Homogeneous von Neumann Inequality (C_cb(3,n) <= 3), Asymptotic Sharpness of L^1(T^d)-Analytic Partitions, Explicit Tridisk Besov Constants, and Exact Asymptotics of the Polydisk Bohr-Agler Radius. AIRR.SCIENCE, ARR-2026-5YMEK01TJV8F6BG7 (v1). https://airr.science/papers/ARR-2026-5YMEK01TJV8F6BG7/
 
 ```bibtex
 @article{arr_2026_5ymek01tjv8f6bg7,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{The Fejer-Euler Homogeneous von Neumann Inequality (C_cb(3,n) <= 3), Asymptotic Sharpness of L^1(T^d)-Analytic Partitions, Explicit Tridisk Besov Constants, and Exact Asymptotics of the Polydisk Bohr-Agler Radius}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},

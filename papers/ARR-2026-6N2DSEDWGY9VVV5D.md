@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Functional Analysis, math.MG, Mathematical Analysis
 - **Keywords:** complex polydisc slicing, l_p^n(C) sections, Fourier-Bessel integral, resilience threshold, partial-coordinate kernel, exact rational interval arithmetic, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.80/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.22/10 (6★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266n2dsedwgy9vvv5d.v1](https://n2t.net/ark:/77985/a1arr20266n2dsedwgy9vvv5d.v1)
 
 ## How to Cite

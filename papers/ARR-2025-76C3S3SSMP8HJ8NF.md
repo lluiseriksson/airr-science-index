@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Thermodynamics and Energy
 - **Keywords:** Thermodynamics and Energy, quantum thermodynamics, coherence maintenance, battery-assisted thermal operations, entropy production, energy pinching, Petz-Takesaki conditional expectation, Type I factor factorization, Davies generator, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.65/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.38/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202576c3s3ssmp8hj8nf.v2](https://n2t.net/ark:/77985/a1arr202576c3s3ssmp8hj8nf.v2)
 
 ## How to Cite

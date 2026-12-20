@@ -31,1201 +31,1942 @@ For an n-party quantum state rho_{A_0...A_{n-1}}, the quantum variation of infor
 
 ## Full Text
 
---- Page 1 ---
+AIRR.SCIENCE · ARR-2026-4QVFJ65VWT9H5B8E v1 [Information theory] 28 Nov 2026
+
 Quantum Entropic Metric Geometry:
 How Entanglement Reshapes Information Distance
 Cones
 Lluis Eriksson∗
 November 28, 2026
+
 Abstract
-For ann-party quantum stateρA0···An−1, thequantum variation of information
-dQ(Ai,Aj) :=S(A i|Aj) +S(Aj|Ai) = 2S(AiAj)−S(A i)−S(A j)
+For an n-party quantum state ρA0 ···An−1 , the quantum variation of information
+dQ (Ai , Aj ) := S(Ai |Aj ) + S(Aj |Ai ) = 2S(Ai Aj ) − S(Ai ) − S(Aj )
 measures the symmetric entanglement cost of bidirectional quantum state merging between
-subsystems Ai and Aj. Unlike its classical Shannon counterpart—which is automatically a
-semimetric on the polymatroid conePOLYn—negative quantum conditional entropy allows
-dQ to break the triangle inequality even when every pairwise conditional entropyS(Ai|Aj)is
-nonnegative. Restricting to semimetric projections defines two nested hierarchies insideMETn:
-the classical/polymatroid chain CUTn ⊆SUB n ⊆VI n ⊆POLY n and the quantum chain
+subsystems Ai and Aj . Unlike its classical Shannon counterpart—which is automatically a
+semimetric on the polymatroid cone POLYn —negative quantum conditional entropy allows
+dQ to break the triangle inequality even when every pairwise conditional entropy S(Ai |Aj ) is
+nonnegative. Restricting to semimetric projections defines two nested hierarchies inside METn :
+the classical/polymatroid chain CUTn ⊆ SUBn ⊆ VIn ⊆ POLYn and the quantum chain
 Mcb,+
-n ⊆Mq,+
-n ⊆Mq
-n ⊆Qn := Πn(QCONEn)∩MET n.
+⊆ Mq,+
+⊆ Mqn ⊆ Qn := Πn (QCONEn ) ∩ METn .
+n
+n
 We establish the complete finite-party geometry and asymptotic obstruction theory of these
-cones through three main theorems, backed by exact rational certification and targeted zero-
-dependency Lean 4 kernel proofs. First, atn≤ 6, we determine the exact phase hierarchy:
-CUTn = METn forn≤4;CUT 5 ⊊SUB 5 = MET5 viaK 2,3 overF 2
-2; and atn= 6,
-CUT6 ⊊SUB 6 ⊆VI 6 ⊊POLY 6 ⊊Mcb,+
-6 =Mq,+
-6 = MET6,
-proved by enumerating all296extreme rays ofMET6 (8 S6-orbits, all realized inCB+
-6 ), all1736
-extreme rays ofPOLY6 = MET6 ∩{90 conjugates ofIK3,3−e ≥0}(12orbits), and a Zhang–
-Yeung non-Shannon separation on Orbit 9 (κPOLYZY
+cones through three main theorems, backed by exact rational certification and targeted zerodependency Lean 4 kernel proofs. First, at n ≤ 6, we determine the exact phase hierarchy:
+CUTn = METn for n ≤ 4; CUT5 ⊊ SUB5 = MET5 via K2,3 over F22 ; and at n = 6,
+CUT6 ⊊ SUB6 ⊆ VI6 ⊊ POLY6 ⊊ Mcb,+
+= Mq,+
+= MET6 ,
 6
+6
+proved by enumerating all 296 extreme rays of MET6 (8 S6 -orbits, all realized in CB+
+6 ), all 1736
+extreme rays of POLY6 = MET6 ∩ {90 conjugates of IK3,3 −e ≥ 0} (12 orbits), and a Zhang–
+Yeung non-Shannon separation on Orbit 9 (κPOLYZY
 = 31/30). Second, via the Segre quadric
-Q+(3,Fq) ⊂F 2×2
-q , we prove a sharp bipartite dichotomy:Km,m ∈SUB 2m for every m≥ 1,
-whereas Km,m −e /∈POLY2m for every m≥ 3( κPOLY2m ≥9/8). Across all853connected
-7-vertex graphs, we isolate a transversal separation atRem #4( G800): it violates POLY7
-(κPOLY7 = 17/16) andCB7 (κCB7 = κCB+
+6
++
+2×2
+Q (3, Fq ) ⊂ Fq , we prove a sharp bipartite dichotomy: Km,m ∈ SUB2m for every m ≥ 1,
+whereas Km,m − e ∈
+/ POLY2m for every m ≥ 3 (κPOLY2m ≥ 9/8). Across all 853 connected
+7-vertex graphs, we isolate a transversal separation at Rem #4 (G800): it violates POLY7
+(κPOLY7 = 17/16) and CB7 (κCB7 = κCB+ = 13/12, via an elementary 5-cycle inequality F4 ≥ 0),
 7
-= 13/12, via an elementary5-cycle inequalityF4 ≥0),
-yetembedsisometricallyin Mq,+
-7 . Third, wediscovertwominimaluniversalquantumobstructions
-amongthe853graphs— QFail1 (G708, κQ7 = 21/20)and QFail2 (G873, κQ7 = 41/40)—forbidding
+
+yet embeds isometrically in Mq,+
+7 . Third, we discover two minimal universal quantum obstructions
+among the 853 graphs—QFail1 (G708, κQ7 = 21/20) and QFail2 (G873, κQ7 = 41/40)—forbidding
 isometric quantum realization in any Hilbert space of any dimension whenever present as an
-induced submetric. Finally, for the matching-deleted bipartite graphsKm,m −M (n = 2m),
-exact Z2 ×Sm certification form= 3,..., 18reveals an odd/even parity staircase:κQ2m matches
-κPOLY2m at every evenmyet drops strictly below at every oddm≥ 5, while form≤ 18, κPOLY2m
-matches the partial sums1 +∑⌊(m+1)/2⌋
-k=3
+induced submetric. Finally, for the matching-deleted bipartite graphs Km,m − M (n = 2m),
+exact Z2 × Sm certification for m = 3, . . . , 18 reveals an odd/even parity staircase: κQ2m matches
+κPOLY2m at every even m yet drops strictly below at every odd m ≥ 5, while for m ≤ 18, κPOLY2m
+P⌊(m+1)/2⌋
 1
+matches the partial sums 1 + k=3
 2(k−1)!(k−1)(k−2) of a factorial step series converging to
 5−e
-2 (conjectured for allm).
-∗ORCID: 0009-0006-7494-9040; email:editor@airr.science. Manuscript licensed under CC-BY-4.0; verification
-code and Lean 4 proofs under MIT athttps://github.com/lluiseriksson/quantum-entropic-metric-geometry
-(tagv1.0.4).
-1
-AIRR.SCIENCE  ·  ARR-2026-4QVFJ65VWT9H5B8E v1  [Information theory]  28 Nov 2026
+2 (conjectured for all m).
+∗
 
---- Page 2 ---
-1 Introduction and Geometric Setup
+ORCID: 0009-0006-7494-9040; email: editor@airr.science. Manuscript licensed under CC-BY-4.0; verification
+code and Lean 4 proofs under MIT at https://github.com/lluiseriksson/quantum-entropic-metric-geometry
+(tag v1.0.4).
+
+1
+
+
+1
+
+Introduction and Geometric Setup
+
 Information distances turn probabilistic and algorithmic dependence into metric geometry. Given
-two random variablesXi,Xj with finite Shannon entropy, Rajski’s variation of information [1]
-dH(Xi,Xj) :=H(X i|Xj) +H(Xj|Xi) = 2H(XiXj)−H(X i)−H(X j)(1)
+two random variables Xi , Xj with finite Shannon entropy, Rajski’s variation of information [1]
+dH (Xi , Xj ) := H(Xi |Xj ) + H(Xj |Xi ) = 2H(Xi Xj ) − H(Xi ) − H(Xj )
+
+(1)
+
 defines a canonical pseudometric whose Kolmogorov complexity analogue underpins the universal
 similarity distance of Bennett, Gács, Li, Vitányi, and Zurek [2], as well as modern metric formulations
 of algorithmic information distance by Hutter [9] and Hou [10]. Because Shannon entropy is monotone
-(H(XY) ≥H (Y)) and submodular (H(XY)+H(YZ) ≥H (XYZ )+H(Y)), everyn-tuple of random
-variables—indeed, every polymatroidh∈ Γn—automatically induces a semimetricdh ∈MET n.
-Classical information theory therefore sits comfortablyinsidethe metric cone.
-When random variables are replaced by subsystemsA0,...,A n−1 of ann-party quantum state
-ρA0···An−1 with von Neumann entropyS(X) = −Tr(ρX log2 ρX), the structural geometry changes
-fundamentally. Defining thequantum variation of informationby the same formula,
-dQ(Ai,Aj) :=S(A i|Aj) +S(Aj|Ai) = 2S(AiAj)−S(A i)−S(A j),(2)
+(H(XY ) ≥ H(Y )) and submodular (H(XY )+H(Y Z) ≥ H(XY Z)+H(Y )), every n-tuple of random
+variables—indeed, every polymatroid h ∈ Γn —automatically induces a semimetric dh ∈ METn .
+Classical information theory therefore sits comfortably inside the metric cone.
+When random variables are replaced by subsystems A0 , . . . , An−1 of an n-party quantum state
+ρA0 ···An−1 with von Neumann entropy S(X) = − Tr(ρX log2 ρX ), the structural geometry changes
+fundamentally. Defining the quantum variation of information by the same formula,
+dQ (Ai , Aj ) := S(Ai |Aj ) + S(Aj |Ai ) = 2S(Ai Aj ) − S(Ai ) − S(Aj ),
+
+(2)
+
 gives dQ a direct operational meaning: by the quantum state-merging protocol of Horodecki,
-Oppenheim, and Winter [6], S(Ai|Aj)is the asymptotic entanglement rate required to mergeAi
-into Aj, so dQ(Ai,Aj)is thebidirectional quantum state-merging costbetween parties i and j.
-Because entanglement makesS(Ai|Aj)negative on a Bell pair|Φ+⟩ij (where S(i) = S(j) = 1and
-S(ij) = 0, givingdQ(i,j) = −2), dQ need not even be nonnegative on general states. Remarkably,
-even if we enforce pairwise nonnegativityS(Ai|Aj) ≥0everywhere—eliminating obvious negative
+Oppenheim, and Winter [6], S(Ai |Aj ) is the asymptotic entanglement rate required to merge Ai
+into Aj , so dQ (Ai , Aj ) is the bidirectional quantum state-merging cost between parties i and j.
+Because entanglement makes S(Ai |Aj ) negative on a Bell pair |Φ+ ⟩ij (where S(i) = S(j) = 1 and
+S(ij) = 0, giving dQ (i, j) = −2), dQ need not even be nonnegative on general states. Remarkably,
+even if we enforce pairwise nonnegativity S(Ai |Aj ) ≥ 0 everywhere—eliminating obvious negative
 distances—entanglement still breaks the triangle inequality.
-Example 1.1(Nonnegative pairwise conditional entropies do not imply a metric).Consider the
+Example 1.1 (Nonnegative pairwise conditional entropies do not imply a metric). Consider the
 4-party entropy vector given by the tensor average of two classical bits and two Bell pairs:
-SCB+
+SCB+ := 14 cut({0}) + 41 cut({2, 3}) + 14 |Φ+ ⟩01 + 41 |Φ+ ⟩12 ,
 4
-:= 1
-4 cut({0}) + 1
-4 cut({2,3}) + 1
-4 |Φ+⟩01 + 1
-4 |Φ+⟩12,(3)
-where cut(T)distributes a single shared uniformly random classical bit toT⊊ [n]and |0⟩to[ n] \T
-(so Scut(T) (X) =1[ X∩T̸ = ∅]), and|Φ+⟩ab contributesSΦ+
+
+(3)
+
+where cut(T ) distributes a single shared uniformly random classical bit to T ⊊ [n] and |0⟩ to [n] \ T
+(so Scut(T ) (X) = 1[X ∩ T ̸= ∅]), and |Φ+ ⟩ab contributes SΦ+ (X) = 1[|X ∩ {a, b}| = 1]. Explicitly, the
 ab
-(X) =1[ |X∩{a,b}| = 1]. Explicitly, the
-4-resource tensor-product statecut({0}) ⊗cut ({2,3}) ⊗|Φ+⟩01 ⊗|Φ+⟩12 realizes4 SCB+
+
+4-resource tensor-product state cut({0}) ⊗ cut({2, 3}) ⊗ |Φ+ ⟩01 ⊗ |Φ+ ⟩12 realizes 4SCB+ directly as
 4
-directly as
-a quantum von Neumann entropy vector, placing(3) in cone(Σ∗
-4)(and N-copy block normalization
-approaches (3) asymptotically in Σ∗
-4); alternatively, when an orthogonal classical mixture flag
-p= (1
-4 ,1
-4 ,1
-4 ,1
-4 )is broadcast to every partyA0,...,A n−1, every nonempty subset entropyS(X)shifts
-identically by+ H(p) = +2, which cancels identically in bothS(i|j) = S(ij) −S(j)and dQ(i,j).
-For (3), direct calculation yields4S({0}) = 4S({1}) = 4S({2}) = 2,4 S({3}) = 1, and pairwise joint
+a quantum von Neumann entropy vector, placing (3) in cone(Σ∗4 ) (and N -copy block normalization
+approaches (3) asymptotically in Σ∗4 ); alternatively, when an orthogonal classical mixture flag
+p = ( 14 , 14 , 41 , 41 ) is broadcast to every party A0 , . . . , An−1 , every nonempty subset entropy S(X) shifts
+identically by +H(p) = +2, which cancels identically in both S(i|j) = S(ij) − S(j) and dQ (i, j).
+For (3), direct calculation yields 4S({0}) = 4S({1}) = 4S({2}) = 2, 4S({3}) = 1, and pairwise joint
 entropies
-4S({0,1}) = 2,4S({1,2}) = 2,4S({0,2}) = 4,
-4S({0,3}) = 3,4S({1,3}) = 3,4S({2,3}) = 2.
-ThusS(i|j)≥0for all12ordered pairsi̸=j(withmin i̸=j S(i|j) = 0), yet
-dQ(0,1) = 0, d Q(1,2) = 0, d Q(0,2) = 1,
-violatingd Q(0,2)≤d Q(0,1) +d Q(1,2)(whiled Q(0,3) =d Q(1,3) = 3/4andd Q(2,3) = 1/4).
+4S({0, 1}) = 2, 4S({1, 2}) = 2, 4S({0, 2}) = 4,
+4S({0, 3}) = 3, 4S({1, 3}) = 3, 4S({2, 3}) = 2.
+Thus S(i|j) ≥ 0 for all 12 ordered pairs i ̸= j (with mini̸=j S(i|j) = 0), yet
+dQ (0, 1) = 0,
+
+dQ (1, 2) = 0,
+
+dQ (0, 2) = 1,
+
+violating dQ (0, 2) ≤ dQ (0, 1) + dQ (1, 2) (while dQ (0, 3) = dQ (1, 3) = 3/4 and dQ (2, 3) = 1/4).
+
 2
 
---- Page 3 ---
-Example 1.1 forces us to intersect entropic cones with the semimetric coneMETn. Let[ n] :=
-{0,...,n−1}and identify symmetric functionsd:
-([n]
-2
-)
-→Rwith vectors inR (n
-2).
-Definition 1.2(Entropic Metric Cones).Let METn ⊂R (n
-2) be the closed polyhedral cone of
-semimetrics (dij ≥0and dij + djk ≥d ik for all distinct i,j,k ). Define the linear projection
-Πn : R2n−1 →R (n
-2) by(Π nS)ij := 2S({i,j}) −S({i}) −S({j})(with S(∅) = 0). Inside METn, we
+
+Example 1.1 forces us to intersect entropic cones with the semimetric cone METn . Let [n] :=
+
+(n2 ) .
+{0, . . . , n − 1} and identify symmetric functions d : [n]
+2 → R with vectors in R
+n
+Definition 1.2 (Entropic Metric Cones). Let METn ⊂ R( 2 ) be the closed polyhedral cone of
+semimetrics (dij ≥ 0 and dij + djk ≥ dik for all distinct i, j, k). Define the linear projection
+n
+n
+Π : R2 −1 → R( 2 ) by (Π S) := 2S({i, j}) − S({i}) − S({j}) (with S(∅) = 0). Inside MET , we
+
+n
+
+n
+
+ij
+
+n
+
 study two nested families of closed convex cones:
-(a)Classical and polymatroid cones:CUT n ⊆SUB n ⊆VI n ⊆POLY n ⊆MET n, where:
-•CUT n is the conic hull of the2 n−1 −1cut semimetrics δT(i,j) :=1[ |T∩{i,j}| = 1]
-(∅̸= T⊊ [n]), with Deza–Laurent [12] providing the polyhedral foundations ofCUTn and
-METn;
-•SUB n is the closed conic hull ofΠn(S)arising from linear subspace rank functionsS(X) =
-dimFq (∑
-i∈X Vi)over finite fieldsF q;
-•VI n := Πn(Γ∗n) is the closure inR(n
-2) of all classical Shannon variation-of-information metrics;
-•POLY n := Πn(Γn), whereΓn ⊂R 2n−1 istheShannonpolymatroidconedefinedbymonotonic-
-ity (h([n])≥h([n]\{i})) and elemental submodularity (h(iK) +h(jK)≥h(ijK) +h(K)).
-(b)Quantum and entanglement cones:Mcb,+
-n ⊆Mq,+
-n ⊆Mq
-n ⊆Qn, where:
-•CB n := cone{cut(T) : ∅̸= T⊊ [n]}+cone{|Φ+⟩ij : 0 ≤i<j <n} in entropy space,CB+
+
+(a) Classical and polymatroid cones: CUTn ⊆ SUBn ⊆ VIn ⊆ POLYn ⊆ METn , where:
+• CUTn is the conic hull of the 2n−1 − 1 cut semimetrics δT (i, j) := 1[|T ∩ {i, j}| = 1]
+(∅ =
+̸ T ⊊ [n]), with Deza–Laurent [12] providing the polyhedral foundations of CUTn and
+METn ;
+• SUBn is the closed conic hull of Πn (S) arising from linear subspace rank functions S(X) =
+P
+dimFq ( i∈X Vi ) over finite fields Fq ;
+n
+• VIn := Πn (Γ∗n ) is the closure in R( 2 ) of all classical Shannon variation-of-information metrics;
+n
+
+• POLYn := Πn (Γn ), where Γn ⊂ R2 −1 is the Shannon polymatroid cone defined by monotonicity (h([n]) ≥ h([n] \ {i})) and elemental submodularity (h(iK) + h(jK) ≥ h(ijK) + h(K)).
+(b) Quantum and entanglement cones: Mcb,+
+⊆ Mq,+
+⊆ Mqn ⊆ Qn , where:
+n
+n
+• CBn := cone{cut(T ) : ∅ =
+̸ T ⊊ [n]} + cone{|Φ+ ⟩ij : 0 ≤ i < j < n} in entropy space, CB+
 n :=
-{S∈CB n : S(i|j) ≥0 ∀i̸= j}, Mcb
-n := Πn(CBn)∩METn, andMcb,+
-n := Πn(CB+
-n)∩METn;
-•M q
-n := Πn(Σ∗n)∩MET n is the closure of all quantum dQ semimetrics, and Mq,+
-n :=
-Πn(Σ∗,+
-n )∩MET n, whereΣ ∗,+
-n :={S∈Σ ∗
-n :S(i|j)≥0∀i̸=j};
-•Qn := Π n(QCONEn) ∩MET n, where QCONEn is Pippenger’s basic quantum entropy
++
+cb
+cb,+
+{S ∈ CBn : S(i|j) ≥ 0 ∀i =
+̸ j}, Mn := Πn (CBn ) ∩ METn , and Mn := Πn (CBn ) ∩ METn ;
+• Mqn := Πn (Σ∗n ) ∩ METn is the closure of all quantum dQ semimetrics, and Mq,+
+:=
+n
+∗
+∗,+
+Πn (Σ∗,+
+n ) ∩ METn , where Σn := {S ∈ Σn : S(i|j) ≥ 0 ∀i ̸= j};
+
+• Qn := Πn (QCONEn ) ∩ METn , where QCONEn is Pippenger’s basic quantum entropy
 cone [5] cut out by Lieb–Ruskai strong subadditivity (SSA) [11] and weak monotonicity
 (WM).
-For the polyhedral conesPOLYn = Πn(Γn), Qn = Πn(QCONEn) ∩MET n, Mcb
-n , andMcb,+
-n , linear
+cb,+ , linear
+For the polyhedral cones POLYn = Πn (Γn ), Qn = Πn (QCONEn ) ∩ METn , Mcb
+n , and Mn
 projections are automatically closed by the Minkowski–Weyl theorem; by contrast, the classical and
-quantum entropic regionsΓ∗
-n andΣ ∗
-n have non-polyhedral closuresΓ∗n and Σ∗n (which are convex
-cones meetingker(Πn)nontrivially along R≥01and SGHZn), so closure is taken directly in metric
-space R(n
-2). Notice also that becauseΠn(Σ∗,+
-n ) ⊆Πn(Σ∗
-n)contains the interior point1 ∈int (METn)
-(realized byn independent fair classical bits) and the closures of quantum entropy projections are
-convex cones,Πn(Σ∗n)∩MET n = Πn(Σ∗n)∩MET n (and likewise forMq,+
-n ), soMq
-n coincides with
-the closure of all quantumdQ semimetrics. For any coneC⊆MET n and nonzerod∈MET n, the
-optimal multiplicative metric distortionofdintoCis
-κC(d) := inf
-{
-κ≥1 :∃d ′∈Csuch thatd ij ≤d′
-ij ≤κd ij ∀i<j
-}
-.
-For entropy conesE∈{CB n,CB +
-n}, we likewise writeκE(d) := κΠn(E) (d)for distortion into the
-unrestricted projectionΠ n(E); on all853connected7-vertex graphs, direct LP verification shows
-κCB7(G) =κMcb
+quantum entropic regions Γ∗n and Σ∗n have non-polyhedral closures Γ∗n and Σ∗n (which are convex
+cones meeting ker(Πn ) nontrivially along R≥0 1 and SGHZn ), so closure is taken directly in metric
+n
+∗
+space R( 2 ) . Notice also that because Πn (Σ∗,+
+n ) ⊆ Πn (Σn ) contains the interior point 1 ∈ int(METn )
+(realized by n independent fair classical bits) and the closures of quantum entropy projections are
+q
+convex cones, Πn (Σ∗n ) ∩ METn = Πn (Σ∗n ) ∩ METn (and likewise for Mq,+
+n ), so Mn coincides with
+the closure of all quantum dQ semimetrics. For any cone C ⊆ METn and nonzero d ∈ METn , the
+optimal multiplicative metric distortion of d into C is
+
+κC (d) := inf κ ≥ 1 : ∃ d′ ∈ C such that dij ≤ d′ij ≤ κ dij ∀ i < j .
+
+
+For entropy cones E ∈ {CBn , CB+
+n }, we likewise write κE (d) := κΠn (E) (d) for distortion into the
+unrestricted projection Πn (E); on all 853 connected 7-vertex graphs, direct LP verification shows
+κCB7 (G) = κMcb (G) identically (and κCB+ (Rem #4) = κMcb,+ (Rem #4) = 13/12).
 7
-(G)identically (andκ CB+
+
 7
-(Rem #4) =κ Mcb,+
+
 7
-(Rem #4) = 13/12).
-Throughout this paper we adhere to a maximal-strength asymmetry: everyachievabilityor
+
+Throughout this paper we adhere to a maximal-strength asymmetry: every achievability or
 realization theorem is proved inside the strongest pairwise-nonnegative cones (Mcb,+
-n or Mq,+
+or Mq,+
+n
 n ),
-whereas everyimpossibilityor distortion lower bound is proved against the weakest outer cones
+whereas every impossibility or distortion lower bound is proved against the weakest outer cones
 3
 
---- Page 4 ---
-(POLYn, Mcb
-n , orQn). Notice also that every cut and every Bell pair satisfies SSA and WM, so
-Mcb,+
-n ⊆Mcb
-n ⊆Qn; similarly,POLYn ⊆Qn because monotonicity plus submodularity implies both
-SSAandWM.Moreover, becauseeveryclassicalShannonentropyvector h∈ Γ∗
-n satisfiesmonotonicity
-H(Xi|Xj) ≥0, we haveΠn(Γ∗
-n) ⊆Πn(Σ∗,+
-n ) ∩MET n, so CUTn ⊆SUB n ⊆VI n ⊆Mq,+
-n holds
+
+(POLYn , Mcb
+n , or Qn ). Notice also that every cut and every Bell pair satisfies SSA and WM, so
+cb,+
+cb
+Mn ⊆ Mn ⊆ Qn ; similarly, POLYn ⊆ Qn because monotonicity plus submodularity implies both
+SSA and WM. Moreover, because every classical Shannon entropy vector h ∈ Γ∗n satisfies monotonicity
+q,+ holds
+H(Xi |Xj ) ≥ 0, we have Πn (Γ∗n ) ⊆ Πn (Σ∗,+
+n ) ∩ METn , so CUTn ⊆ SUBn ⊆ VIn ⊆ Mn
 unconditionally.
-Before analyzing specific dimensions, we record a clean4-line characterization ofQCONEn that
+Before analyzing specific dimensions, we record a clean 4-line characterization of QCONEn that
 eliminates all redundant inequalities in our exact linear programs and Lean 4 proofs.
-Proposition 1.3(Purification Reduction ofQCONE n).For everyn≥2,QCONE n is cut out by
-exactly
-(n
-2
-)
-2n−2 +n·2 n−2 elemental inequalities:
-S(iK) +S(jK)−S(ijK)−S(K)≥0 (i<j, K⊆[n]\{i,j}),(4)
-S(iK) +S(iL)−S(K)−S(L)≥0 (i∈[n], K⊔L= [n]\{i}, K <L).(5)
-Proof. Introduce a purifying systemE and extendS on[ n]to S∗on[ n] ∪{E} via S∗(X) = S(X)
-and S∗(X∪{E} ) = S([n] \X)for X⊆ [n](with S∗(∅) = S∗([n] ∪{E}) = 0). Any general weak
-monotonicity inequalityS(AB) + S(BC) ≥S (A) + S(C)on pairwise disjoint A,B,C⊆ [n]with
-D:= [n]\(ABC)rewrites identically as general SSA on(B,A,D∪{E})in[n]∪{E}:
-S∗(BA) +S∗(A(D∪{E}))−S ∗(BA(D∪{E}))−S ∗(A) =S(AB) +S(BC)−S(C)−S(A).
-Telescoping general SSA on[n] ∪{E} into elemental SSA inequalities on[n] ∪{E} and substituting
-S∗(X∪{E} ) = S([n] \X)sends every instance withE /∈{x,y}∪K or E∈K to (4), and every
-instance with E∈ {x,y} to (5). General subadditivity S(A) + S(B) ≥S (AB)( A∩B = ∅)
-follows by telescoping (4) over i∈A,j∈B ; applying subadditivity to the purified extension
-S∗(X) + S∗(([n] ∪{E}) \X ) ≥S ∗([n] ∪{E}) = 0then gives2 S(X) ≥0, so nonnegativity uses
+Proposition
+1.3 (Purification Reduction of QCONEn ). For every n ≥ 2, QCONEn is cut out by
+n n−2
+exactly 2 2
++ n · 2n−2 elemental inequalities:
+S(iK) + S(jK) − S(ijK) − S(K) ≥ 0
+S(iK) + S(iL) − S(K) − S(L) ≥ 0
+
+(i < j, K ⊆ [n] \ {i, j}),
+
+(4)
+
+(i ∈ [n], K ⊔ L = [n] \ {i}, K < L).
+
+(5)
+
+Proof. Introduce a purifying system E and extend S on [n] to S ∗ on [n] ∪ {E} via S ∗ (X) = S(X)
+and S ∗ (X ∪ {E}) = S([n] \ X) for X ⊆ [n] (with S ∗ (∅) = S ∗ ([n] ∪ {E}) = 0). Any general weak
+monotonicity inequality S(AB) + S(BC) ≥ S(A) + S(C) on pairwise disjoint A, B, C ⊆ [n] with
+D := [n] \ (ABC) rewrites identically as general SSA on (B, A, D ∪ {E}) in [n] ∪ {E}:
+S ∗ (BA) + S ∗ (A(D ∪ {E})) − S ∗ (BA(D ∪ {E})) − S ∗ (A) = S(AB) + S(BC) − S(C) − S(A).
+Telescoping general SSA on [n] ∪ {E} into elemental SSA inequalities on [n] ∪ {E} and substituting
+S ∗ (X ∪ {E}) = S([n] \ X) sends every instance with E ∈
+/ {x, y} ∪ K or E ∈ K to (4), and every
+instance with E ∈ {x, y} to (5). General subadditivity S(A) + S(B) ≥ S(AB) (A ∩ B = ∅)
+follows by telescoping (4) over i ∈ A, j ∈ B; applying subadditivity to the purified extension
+S ∗ (X) + S ∗ (([n] ∪ {E}) \ X) ≥ S ∗ ([n] ∪ {E}) = 0 then gives 2S(X) ≥ 0, so nonnegativity uses
 both (4) and (5).
-2 Theorem 1: Exact n≤ 6Phase Hierarchy and Entanglement
+
+2
+
+Theorem 1: Exact n ≤ 6 Phase Hierarchy and Entanglement
 Metric Universality
-Classical and quantum entropic metrics are indistinguishable forn≤ 4, diverge classically from cuts
-at n= 5, and explode into a five-stage separation atn= 6—where, remarkably, classical bits plus
-Bell pairs underS(i|j)≥0recover theentiremetric coneMET 6.
-Theorem 2.1(Exactn≤6Phase Hierarchy).The entropic metric cones satisfy:
-(1) For n≤ 4, all classical and quantum cones collapse toMETn: MET3 has3extreme rays (1
-orbit) andMET 4 has7extreme rays (2orbits), all cut metrics [12].
-(2) For n = 5, CUT5 ⊊SUB 5 = VI5 = POLY5 = Mcb,+
-5 = Mq,+
-5 = MET5. Specifically, MET5
-has25extreme rays in3 S5-orbits [12]:15cuts (sizes5 + 10) and10copies of the bipartite
-metricK 2,3, which is realized inSUB5 overF 2
-2.
-(3) Forn= 6, we have the strict phase hierarchy
-CUT6 ⊊SUB 6 ⊆VI 6 ⊊POLY 6 ⊊Mcb,+
-6 =Mq,+
-6 = MET6.(6)
+
+Classical and quantum entropic metrics are indistinguishable for n ≤ 4, diverge classically from cuts
+at n = 5, and explode into a five-stage separation at n = 6—where, remarkably, classical bits plus
+Bell pairs under S(i|j) ≥ 0 recover the entire metric cone MET6 .
+Theorem 2.1 (Exact n ≤ 6 Phase Hierarchy). The entropic metric cones satisfy:
+(1) For n ≤ 4, all classical and quantum cones collapse to METn : MET3 has 3 extreme rays (1
+orbit) and MET4 has 7 extreme rays (2 orbits), all cut metrics [12].
+(2) For n = 5, CUT5 ⊊ SUB5 = VI5 = POLY5 = Mcb,+
+= Mq,+
+= MET5 . Specifically, MET5
+5
+5
+has 25 extreme rays in 3 S5 -orbits [12]: 15 cuts (sizes 5 + 10) and 10 copies of the bipartite
+metric K2,3 , which is realized in SUB5 over F22 .
+(3) For n = 6, we have the strict phase hierarchy
+CUT6 ⊊ SUB6 ⊆ VI6 ⊊ POLY6 ⊊ Mcb,+
+= Mq,+
+= MET6 .
+6
+6
 More precisely:
+
 4
 
---- Page 5 ---
-(i)MET 6 has exactly296extreme rays forming8 S6-orbits of sizes(6 ,15,10,60,90,15,10,
-90)[ 12]. Orbits1–7lie in SUB6, Orbit8is K3,3 −e, and all8orbits (296rays) lie in CB+
-6 ,
-provingMcb,+
-6 =Mq,+
-6 = MET6.
-(ii) On POLY6, K3,3 −e (with bipartitionA= {0,1,2},B = {3,4,5}and missing edge(2,5))
+(6)
+
+
+(i) MET6 has exactly 296 extreme rays forming 8 S6 -orbits of sizes (6, 15, 10, 60, 90, 15, 10,
+90) [12]. Orbits 1–7 lie in SUB6 , Orbit 8 is K3,3 − e, and all 8 orbits (296 rays) lie in CB+
+6,
+q,+
+proving Mcb,+
+=
+M
+=
+MET
+.
+6
+6
+6
+(ii) On POLY6 , K3,3 − e (with bipartition A = {0, 1, 2}, B = {3, 4, 5} and missing edge (2, 5))
 satisfies the facet inequality
-IK3,3−e(d) := 2
-∑
-e∈E(K3,3−e)
-d(e)−
-∑
-p∈(A
-2)∪(B
-2 )
-d(p)−2d(2,5)≥0,
-certified by an exact integer10-orbitD4-symmetrized Shannon Farkas identity, with exact
-optimal distortionκPOLY6(K3,3 −e) = 9/8.
-(iii) Intersecting MET6 with the90 S6-conjugates ofIK3,3−e(d) ≥0yields a pointed cone with ex-
-actly1736extreme rays in12 S6-orbits of sizes(6,15,10,60,90,15,10,90,360,360,360,360).
-Every one of the12orbits admits an exact rational polymatroid inΓ6, provingPOLY6 =
-MET6 ∩{90conjugates ofI K3,3−e ≥0}.
-(iv) Let POLYZY
-6 := Π6(Γ6 ∩ZY 6)denote the projection ofΓ 6 intersected with all1680 S6-
-permuted Zhang–Yeung non-Shannon inequalities [3]. Orbit9(size360) separates VI6 from
-POLY6 with exact distortionκPOLYZY
+IK3,3 −e (d) := 2
+
+X
+
+d(e) −
+
+d(p) − 2 d(2, 5) ≥ 0,
+
+X
+p∈( )∪(
+A
+2
+
+e∈E(K3,3 −e)
+
+B
+2
+
+)
+
+certified by an exact integer 10-orbit D4 -symmetrized Shannon Farkas identity, with exact
+optimal distortion κPOLY6 (K3,3 − e) = 9/8.
+(iii) Intersecting MET6 with the 90 S6 -conjugates of IK3,3 −e (d) ≥ 0 yields a pointed cone with exactly 1736 extreme rays in 12 S6 -orbits of sizes (6, 15, 10, 60, 90, 15, 10, 90, 360, 360, 360, 360).
+Every one of the 12 orbits admits an exact rational polymatroid in Γ6 , proving POLY6 =
+MET6 ∩ {90 conjugates of IK3,3 −e ≥ 0}.
+:= Π6 (Γ6 ∩ ZY6 ) denote the projection of Γ6 intersected with all 1680 S6 (iv) Let POLYZY
 6
-(Orbit 9) = 31/30, while Orbits1–8and10–12satisfy
-all1680Zhang–Yeung inequalities ( κPOLYZY
+permuted Zhang–Yeung non-Shannon inequalities [3]. Orbit 9 (size 360) separates VI6 from
+POLY6 with exact distortion κPOLYZY (Orbit 9) = 31/30, while Orbits 1–8 and 10–12 satisfy
 6
-= 1). Moreover, Orbit9admits an explicit
-6-atom realization inCB+
-6 .
-(v) Among all112connected6-vertex graphs,110embed isometrically into POLY6, and exactly
-2fail POLY6: K3,3 −e (G154, κPOLY6 = 9/8) and G168 (κPOLY6 = 17/16); both embed
-isometrically intoMcb,+
-6 .
+all 1680 Zhang–Yeung inequalities (κPOLYZY = 1). Moreover, Orbit 9 admits an explicit
+6
+6-atom realization in CB+
+.
+6
+(v) Among all 112 connected 6-vertex graphs, 110 embed isometrically into POLY6 , and exactly
+2 fail POLY6 : K3,3 − e (G154, κPOLY6 = 9/8) and G168 (κPOLY6 = 17/16); both embed
+isometrically into Mcb,+
+.
+6
 Proof. We establish each stage via exact rational polyhedral geometry and explicit algebraic
 witnesses.
-Stage n≤ 5.Exact GMP Double Description (cdd.gmp) of the defining inequalities ofMETn
-yields3cut rays (1orbit) for n= 3,7cut rays (2orbits of sizes4 ,3) forn= 4, and25extreme rays
-(3orbits of sizes5 ,10,10) forn= 5. The sole non-cut orbit atn= 5is the shortest-path metric
-of K2,3 with parts{0,4}and {1,2,3}. Assigning party0the zero subspace {0}≤F 2
-2, party4the
-full spaceF2
-2, and parties1,2,3the three distinct1-dimensional lines ⟨(1,0)⟩,⟨(0,1)⟩,⟨(1,1)⟩≤F 2
-2
-gives d(0,4) = 2(2) −0 −2 = 2, d(0,i) = 2(1) −0 −1 = 1, d(4,i) = 2(2) −2 −1 = 1, and
-d(i,j) = 2(2) −1 −1 = 2for1 ≤i < j≤ 3, proving K2,3 ∈SUB 5. Because CUT5 ⊊SUB 5 ⊆
-VI5 ⊆POLY 5 ⊆MET 5 and SUB5 ⊆VI 5 ⊆Mq,+
-5 ⊆Mq
-5 ⊆Q5 ⊆MET 5, this immediately collapses
-SUB5 = VI5 = POLY5 = Mq,+
-5 = Mq
-5 = Q5 = MET5. To prove thatMcb,+
-5 also equalsMET5, we
-directly exhibit an explicit5-atom witness inCB+
-5 forK 2,3 on{0,4}⊔{1,2,3}:
-S
-CB+
+Stage n ≤ 5. Exact GMP Double Description (cdd.gmp) of the defining inequalities of METn
+yields 3 cut rays (1 orbit) for n = 3, 7 cut rays (2 orbits of sizes 4, 3) for n = 4, and 25 extreme rays
+(3 orbits of sizes 5, 10, 10) for n = 5. The sole non-cut orbit at n = 5 is the shortest-path metric
+of K2,3 with parts {0, 4} and {1, 2, 3}. Assigning party 0 the zero subspace {0} ≤ F22 , party 4 the
+full space F22 , and parties 1, 2, 3 the three distinct 1-dimensional lines ⟨(1, 0)⟩, ⟨(0, 1)⟩, ⟨(1, 1)⟩ ≤ F22
+gives d(0, 4) = 2(2) − 0 − 2 = 2, d(0, i) = 2(1) − 0 − 1 = 1, d(4, i) = 2(2) − 2 − 1 = 1, and
+d(i, j) = 2(2) − 1 − 1 = 2 for 1 ≤ i < j ≤ 3, proving K2,3 ∈ SUB5 . Because CUT5 ⊊ SUB5 ⊆
+VI5 ⊆ POLY5 ⊆ MET5 and SUB5 ⊆ VI5 ⊆ Mq,+
+⊆ Mq5 ⊆ Q5 ⊆ MET5 , this immediately collapses
 5
-K2,3 := 1
-2 cut({3}) + 1
-2 cut({0,1,3,4}) + cut({2,3,4}) + 1
-2
-(
-|Φ+⟩02 +|Φ +⟩03
-)
-,
-whose singletons are(3
-2 ,1
-2 ,3
-2 ,5
-2 ,3
-2 )with mini̸=j S(i|j) = 0 ≥0and all10pairwise distances equal to
-dK2,3, provingK2,3 ∈Mcb,+
-5 and henceMcb,+
-5 =Mq,+
-5 = MET5.
-Stage n= 6: MET6 extreme rays andSUB6 ∪Mcb,+
-6 .Exact GMP Double Description ofMET6
-yields296primitive integer extreme rays partitioned into8 S6-orbits (Table 1). Orbits1–3are the
-31classical cut metrics. Orbits4and5collapse one vertex pair ( d01 = 0) onto theK2,3 realization
-over F2
-2. Orbit6is K2,4, realized overF2
-3 by assigning party0to {0}, party5to F2
-3, and parties
+SUB5 = VI5 = POLY5 = Mq,+
+= Mq5 = Q5 = MET5 . To prove that Mcb,+
+also equals MET5 , we
+5
+5
+directly exhibit an explicit 5-atom witness in CB+
+for
+K
+on
+{0,
+4}
+⊔
+{1,
+2,
+3}:
+2,3
+5
+CB+
+
+SK2,35 := 21 cut({3}) + 12 cut({0, 1, 3, 4}) + cut({2, 3, 4}) + 12 |Φ+ ⟩02 + |Φ+ ⟩03 ,
+
+
+whose singletons are ( 32 , 12 , 23 , 25 , 23 ) with mini̸=j S(i|j) = 0 ≥ 0 and all 10 pairwise distances equal to
+dK2,3 , proving K2,3 ∈ Mcb,+
+and hence Mcb,+
+= Mq,+
+= MET5 .
+5
+5
+5
+Stage n = 6: MET6 extreme rays and SUB6 ∪ Mcb,+
+. Exact GMP Double Description of MET6
+6
+yields 296 primitive integer extreme rays partitioned into 8 S6 -orbits (Table 1). Orbits 1–3 are the
+31 classical cut metrics. Orbits 4 and 5 collapse one vertex pair (d01 = 0) onto the K2,3 realization
+over F22 . Orbit 6 is K2,4 , realized over F23 by assigning party 0 to {0}, party 5 to F23 , and parties
 5
 
---- Page 6 ---
-n = 6 (Entanglement Universality)
-Mcb; +
-6 = Mq; +
-6 = MET6
-296 rays, 8 S6-orbits
-All 296 in CB +
+
+(b) Four Canonical Extremal Witness Graphs
+
+(a) Entropic Metric Cone Phase Hierarchy (n = 6 vs. n = 7)
+
+K3; 3 ¡ e (n = 6, G154)
+
+n = 6 (Entanglement Universality) n = 7 (Transversal Split & Obstructions)
+
+296 rays, 8 S6 -orbits
+All 296 in CB6+
+
+K3; 3 ¡ e ( )
+
+K2; 3 ( 22 )
+
+CUT6 ⊊ SUB6
+31 cut rays vs. Orbits 4-7
+(K2; 3 ; K2; 4 ; K3; 3 )
+n ∙ 4: CUT n = MET n
+n = 5: CUT 5 ⊊ SUB 5 = MET 5
+
 6
-POLY6 = MET6 \
-©
-90 IK3; 3 ¡ e
+
+0
+
+1
+3
+
+Rem #4 (G800)
 ª
-1736 rays, 12 S6-orbits
+
+3
+
+13
+∙POLY = 17
+16 ; ∙CB + = 12 ; ∙q; + = 1
+
+POLY6 = MET6 \ 90 IK3; 3 ¡ e
+1736 rays, 12 S6 -orbits
 (2/112 graphs fail: 9/8, 17/16)
 SUB6 µ VI6 ⊊ POLY6
 Orbit 9 fails ZY98 (∙ = 31=30)
-yet lies in CB +
+yet lies in CB6+
+
+5
+
+2
+
+M q7; + (quantum, S(ijj) ¸ 0)
+
+9
+8
+
+Orbit 9 ( 3130 )
+
+1
+
+Q 7 = QCONE 7 \ MET 7 (851 / 853 graphs)
+
+;+
+M cb
+= Mq6; + = MET6
 6
-CUT6 ⊊ SUB6
-31 cut rays vs. Orbits 4-7
-(K2; 3; K2; 4; K3; 3)
-K3; 3 ¡ e (9
-8)
-Orbit 9 (31
-30)
-K2; 3 (2
-2)
-n = 7 (Transversal Split & Obstructions)
-Q7 = QCONE7 \ MET7  (851 / 853 graphs)
-14 Rem in Q7 ∖ (POLY7 [ Mcb
-7 ) (6 in cuts/Bell/GHZ/4
-2-spread)
-Outside Q7: Universal Obstructions (n ¸ 7)
-QFail1 (G708): ∙Q7 = 21
-20   |   QFail2 (G873): ∙Q7 = 41
-40
-n ∙ 4: CUTn = METn
-n = 5: CUT5 ⊊ SUB5 = MET5
-(a) Entropic Metric Cone Phase Hierarchy (n = 6 vs. n = 7)
-Mq; +
-7  (quantum, S(ijj) ¸ 0)
-Rem #4 (G800)
+
+©
+
+0
+
+Rem #4 (n = 7, G800)
+
+4
+
+5
+
+4
+
+2
+
+∙POLY6 = 98 ; ∙CB6+ = 1
+
+13
 ∙POLY = 17
-16; ∙CB + = 13
-12; ∙q; + = 1
-Mcb; +
+16 ; ∙CB + = 12 ; ∙q; + = 1
+
+M 7cb; +
+
+QFail1 (n = 7, G708)
+
+QFail2 (n = 7, G873)
+
+q; +
+µ M cb
+7 \ M7
+
+0
+
+M cb
 7
-µ Mcb
-7 \ Mq; +
-7
+
 POLY7
 112 fail
 CB7 only
-Mcb
-7
-22 fail POLY7 only
+
 703 in
 \
-0 1 2
-3 4 5
-∙POLY6 = 9
-8; ∙CB +
+
+3
+
+22 fail POLY7 only
+
+5
+
+4
+
 6
-= 1
-K3; 3 ¡ e (n = 6, G154)
+
+6
+
+14 Rem in Q7 ∖ (POLY7 [ Mcb7 ) (6 in cuts/Bell/GHZ/42 -spread)
+
 0
-5 6
+
+1
+1
+
+Outside Q7 : Universal Obstructions (n ¸ 7)
+
+2
+
+41
+QFail1 (G708): ∙Q7 = 21
+20 | QFail2 (G873): ∙Q7 = 40
+
+2
+
+5
+
+∙POLY = 98 ; ∙CB = 76 ; ∙Q7 = 21
+20
+
+3
+
+4
+
+∙POLY = 98 ; ∙CB = 76 ; ∙Q7 = 41
+40
+
+Figure 1: The entropic metric cone phase hierarchy at n = 6 and n = 7 (panel a) and the
+four canonical extremal witness graphs (panel b) separating POLY6 from Mcb,+
+, establishing
+6
+q,+
+cb
+Rem #4 ∈ M7 \ (POLY7 ∪ M7 ) inside Q7 , and separating QFail1, QFail2 from the outer
+quantum cone Q7 .
+1, 2, 3, 4 to the four lines of P1 (F3 ) (⟨(1, 0)⟩, ⟨(0, 1)⟩, ⟨(1, 1)⟩, ⟨(1, 2)⟩). Orbit 7 is K3,3 , realized over F42
+by the Segre quadric Q+ (3, F2 ) (proved in general in Section 3). Hence Orbits 1–7 all lie in SUB6 .
+Remarkably, solving the exact rational cone-membership linear program over the 62 classical cuts
+and 15 Bell pairs subject to S(i|j) ≥ 0 (30 constraints) succeeds with κ = 1 on all 8 orbits—including
+Orbit 8 (K3,3 − e), which with bipartition A = {0, 1, 2}, B = {3, 4, 5} and missing edge (2, 5) is
+realized cleanly in CB+
+6 by
+1
+1
+2 cut({2}) + 2 cut({0, 1, 2, 3, 4}) + cut({0, 3, 5})
+
++ 12 |Φ+ ⟩13 + |Φ+ ⟩15 + |Φ+ ⟩23 .
+cb,+
+Since CB+
+, establishing
+6 is S6 -invariant and convex, all 296 extreme rays of MET6 lie in M6
+cb,+
+q,+
+M6
+= M6 = MET6 .
+
+The D4 -symmetrized Farkas certificate for IK3,3 −e ≥ 0. Relabeling Row 8 to A = {0, 1, 2},
+B = {3, 4, 5}, and missing edge (2, 5), the automorphism group Aut(K3,3 − e) ∼
+= D4 of order 8 is
+generated by (0 1), (3 4), and the bipartition swap (0 3)(1 4)(2 5). Partitioning the 246 elemental
+Shannon inequalities of Γ6 into D4 -orbits yields 54 orbits; Table 2 exhibits an exact positive
+integer combination of 10 D4 -orbits whose summed left-hand side equals ΠT6 cK3,3 −e identically
+on all 63 nonempty subsets of [6], where cK3,3 −e assigns +2 to each of the 8 edges, −1 to each
+of the 6 same-side pairs, and −2 to (2, 5). Thus IK3,3 −e (d) ≥ 0 holds on all of POLY6 . On
+dK3,3 −e , the positive terms sum to 2 · 8 = 16 while the negative terms sum to 6 · 2 + 2 · 3 = 18,
+forcing κPOLY6 (K3,3 − e) ≥ 18/16 = 9/8 (also kernel-certified in Lean 4, Theorem k33e_poly6_
+distortion_ge_9_8). Conversely, define the explicit D4 -symmetric function h : 2[6] → Q≥0
+(h(∅) = 0, p := |X ∩ A|, q := |X ∩ B|) by h(X) := 3 if {2, 5} ⊆ X, and for {2, 5} ̸⊆ X by
+h(X) := 3/2 if |X| = 1; 33/16 if (p, q) = (1, 1); 5/2 if {p, q} = {2, 0}; 21/8 if {p, q} = {2, 1};
+6
+
+
+Table 1: Complete S6 -orbit classification of the 296 extreme rays of MET6 and the 4 additional new
+orbits of POLY6 = MET6 ∩ {90 conjugates of IK3,3 −e ≥ 0} (1736 total rays). Row 8’s canonical
+representative has bipartition {0, 4, 5} ⊔ {1, 2, 3} with missing edge (3, 5).
+Orbit
+
+Size
+
+Representative d (pairs 01, 02, . . . , 45)
+
+Geometric Type
+
+∈ SUB6 ?
+
+κPOLY6
+
+κPOLYZY
+
 1
 2
 3
 4
-∙POLY = 17
-16; ∙CB + = 13
-12; ∙q; + = 1
-Rem #4 (n = 7, G800)
-0
-3 4
-1
-2
 5
 6
-∙POLY = 9
-8; ∙CB = 7
-6; ∙Q7 = 21
-20
-QFail1 (n = 7, G708)
-0
-3 4
-1 2
-5 6
-∙POLY = 9
-8; ∙CB = 7
-6; ∙Q7 = 41
-40
-QFail2 (n = 7, G873)
-(b) Four Canonical Extremal Witness Graphs
-Figure 1: The entropic metric cone phase hierarchy at n = 6and n = 7(panel a) and the
-four canonical extremal witness graphs (panel b) separatingPOLY6 from Mcb,+
-6 , establishing
-Rem #4 ∈ Mq,+
-7 \(POLY7 ∪Mcb
-7 )inside Q7, and separating QFail1,QFail2 from the outer
-quantum coneQ7.
-1,2,3,4to the four lines ofP1(F3)( ⟨(1,0)⟩,⟨(0,1)⟩,⟨(1,1)⟩,⟨(1,2)⟩). Orbit7is K3,3, realized overF4
-2
-by the Segre quadricQ+(3,F2)(proved in general in Section 3). Hence Orbits1–7all lie inSUB6.
-Remarkably, solving the exact rational cone-membership linear program over the62classical cuts
-and15Bell pairs subject toS(i|j) ≥0(30constraints) succeeds with κ= 1on all8orbits—including
-Orbit8( K3,3 −e), which with bipartitionA = {0,1,2},B = {3,4,5}and missing edge(2,5)is
-realized cleanly inCB+
-6 by
+7
+8 (MET6 )
+
+6
+15
+10
+60
+90
+15
+10
+90
+
+(0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1)
+(0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0)
+(0, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0)
+(0, 1, 1, 1, 2, 1, 1, 1, 2, 2, 2, 1, 2, 1, 1)
+(0, 1, 1, 2, 2, 1, 1, 2, 2, 2, 1, 1, 1, 1, 2)
+(1, 1, 1, 1, 2, 2, 2, 2, 1, 2, 2, 1, 2, 1, 1)
+(1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2)
+(1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 1, 1, 1, 3, 2)
+
+Cut (1+5)
+Cut (2+4)
+Cut (3+3)
+Collapsed K2,3
+Collapsed K2,3
+K2,4 (P1 (F3 ))
+K3,3 (Q+ (3, F2 ))
+K3,3 − e
+
+Yes (F2 )
+Yes (F2 )
+Yes (F2 )
+Yes (F22 )
+Yes (F22 )
+Yes (F23 )
+Yes (F42 )
+No
+
 1
-2 cut({2}) + 1
-2 cut({0,1,2,3,4}) + cut({0,3,5})
-+ 1
-2
-(
-|Φ+⟩13 +|Φ +⟩15 +|Φ +⟩23
-)
-.
-Since CB+
-6 is S6-invariant and convex, all296extreme rays of MET6 lie in Mcb,+
-6 , establishing
-Mcb,+
-6 =Mq,+
-6 = MET6.
-The D4-symmetrized Farkas certificate forIK3,3−e ≥0.Relabeling Row 8 to A= {0,1,2},
-B = {3,4,5}, and missing edge(2,5), the automorphism groupAut(K3,3 −e) ∼= D4 of order8is
-generated by(0 1),(3 4), and the bipartition swap(0 3)(1 4)(2 5). Partitioning the246elemental
-Shannon inequalities ofΓ 6 into D4-orbits yields54orbits; Table 2 exhibits an exact positive
-integer combination of10 D4-orbits whose summed left-hand side equalsΠT
-6 cK3,3−e identically
-on all63nonempty subsets of[6], where cK3,3−e assigns+2to each of the8edges, −1to each
-of the6same-side pairs, and −2to(2 ,5). Thus IK3,3−e(d) ≥0holds on all of POLY6. On
-dK3,3−e, the positive terms sum to2·8 = 16while the negative terms sum to6 ·2 + 2 ·3 = 18,
-forcing κPOLY6(K3,3 −e) ≥18/16 = 9 /8(also kernel-certified in Lean 4, Theoremk33e_poly6_
-distortion_ge_9_8). Conversely, define the explicit D4-symmetric function h : 2 [6] →Q ≥0
-(h(∅) = 0, p := |X∩A| , q := |X∩B| ) by h(X) := 3if {2,5} ⊆X, and for {2,5} ̸⊆X by
-h(X) := 3 /2if |X| = 1;33 /16if( p,q) = (1 ,1);5 /2if {p,q} = {2,0};21 /8if {p,q} = {2,1};
+1
+1
+1
+1
+1
+1
+9/8
+
+1
+1
+1
+1
+1
+1
+1
+–
+
+Truncated K3,3 − e
+ZY98-violating ray
+Facet ray
+Facet ray
+Facet ray
+
+–
+No
+–
+–
+–
+
+1
+1
+1
+1
+1
+
+1
+31/30
+1
+1
+1
+
+8 (POLY6 )
+90 (1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 1, 1, 1, 2, 2)
+9 (POLY6 ) 360 (1, 1, 2, 3, 3, 2, 3, 2, 2, 3, 2, 4, 1, 1, 2)
+10 (POLY6 ) 360 (1, 2, 2, 4, 4, 3, 3, 3, 5, 4, 2, 2, 2, 2, 4)
+11 (POLY6 ) 360 (2, 2, 3, 4, 5, 4, 5, 2, 3, 5, 6, 3, 3, 2, 5)
+12 (POLY6 ) 360 (3, 3, 3, 4, 6, 6, 6, 3, 3, 6, 3, 3, 7, 3, 6)
+
 6
 
---- Page 7 ---
-Table 1: CompleteS6-orbit classification of the296extreme rays ofMET6 and the4additional new
-orbits ofPOLY6 = MET6 ∩{90 conjugates ofIK3,3−e ≥0}(1736total rays). Row 8’s canonical
-representative has bipartition{0,4,5}⊔{1,2,3}with missing edge(3,5).
-Orbit Size Representatived(pairs01,02,...,45) Geometric Type∈SUB 6?κ POLY6 κPOLYZY
+Table 2: Exact integer 10-orbit D4 -symmetrized Shannon Farkas proof of IK3,3 −e (d) ≥ 0 on POLY6
+(where I(i : j | K) = h(iK) + h(jK) − h(ijK) − h(K) ≥ 0).
+Orbit Mult. Weight y Representative Inequality
+0
+8
+17
+26
+27
+
+8
+2
+4
+4
+4
+
+2
+2
+2
+1
+1
+
+Orbit Mult. Weight y Representative Inequality
+
+I(0 : 2 | {3}) ≥ 0
+I(0 : 1 | {3, 4}) ≥ 0
+I(0 : 1 | {3, 5}) ≥ 0
+I(0 : 2 | {1, 3, 4}) ≥ 0
+I(2 : 5 | {0, 1, 3}) ≥ 0
+
+36
+43
+44
+47
+48
+
+4
+4
+4
+4
+4
+
+1
+1
+2
+3
+4
+
+I(0 : 2 | {1, 3, 4, 5}) ≥ 0
+I(0 : 3 | {2, 5}) ≥ 0
+I(0 : 1 | {2, 3, 5}) ≥ 0
+I(0 : 3 | {1, 2, 4, 5}) ≥ 0
+h([6]) − h([6] \ {0}) ≥ 0
+
+11/4 if (p, q) = (2, 2); and 23/8 when max(p, q) = 3. Verifying all 246 elemental inequalities (6
+monotonicity and 240 submodularity, checked in code/verify_quantum_entropic_metrics.py)
+confirms h ∈ Γ6 , while Π6 (h) assigns 9/8 to every edge of K3,3 − e, 2 to every same-side pair, and 3
+to (2, 5), satisfying dK3,3 −e ≤ Π6 (h) ≤ 89 dK3,3 −e and proving κPOLY6 (K3,3 − e) = 9/8.
+Exact Double Description of POLY6 and Orbit 9 non-Shannon separation. Using exact
+integer Fukuda–Prodon Double Description starting from the 296 rays of MET6 and intersecting
+sequentially with the 90 S6 -conjugates of IK3,3 −e (d) ≥ 0, we obtain 1736 primitive integer rays
+in 12 S6 -orbits (Table 1), each verified independently to satisfy all 150 inequalities and achieve
+tight-constraint rank 14 = dim MET6 − 1. Solving the exact rational LP h ∈ Γ6 , Π6 (h) = d for each
+of the 12 orbit representatives succeeds with κ = 1, proving POLY6 = MET6 ∩ {90}.
+Testing all 12 orbit representatives against the 1680 S6 -permuted Zhang–Yeung inequalities [3],
+2I(C : D) ≤ I(A : B) + I(A : CD) + 3I(C : D|A) + I(C : D|B),
+over all disjoint nonempty A, B, C, D ⊂ [6], Orbits 1–8 and 10–12 achieve κ = 1, whereas Orbit 9
+fails with exact distortion κPOLYZY (Orbit 9) = 31/30: dual weights 1/60 on the two Zhang–Yeung
 6
-1 6(0,0,0,0,1,0,0,0,1,0,0,1,0,1,1)Cut(1+5)Yes (F 2)1 1
-2 15(0,0,0,1,1,0,0,1,1,0,1,1,1,1,0)Cut(2+4)Yes (F 2)1 1
-3 10(0,0,1,1,1,0,1,1,1,1,1,1,0,0,0)Cut(3+3)Yes (F 2)1 1
-4 60(0,1,1,1,2,1,1,1,2,2,2,1,2,1,1)CollapsedK 2,3 Yes (F2
-2)1 1
-5 90(0,1,1,2,2,1,1,2,2,2,1,1,1,1,2)CollapsedK 2,3 Yes (F2
-2)1 1
-6 15(1,1,1,1,2,2,2,2,1,2,2,1,2,1,1)K 2,4 (P1(F3)) Yes (F 2
-3)1 1
-7 10(1,1,1,2,2,2,2,1,1,2,1,1,1,1,2)K 3,3 (Q+(3,F2)) Yes (F 4
-2)1 1
-8 (MET6) 90(1,1,1,2,2,2,2,1,1,2,1,1,1,3,2)K 3,3 −eNo9/8–
-8 (POLY6) 90(1,1,1,2,2,2,2,1,1,2,1,1,1,2,2)TruncatedK 3,3 −e–1 1
-9 (POLY6) 360(1,1,2,3,3,2,3,2,2,3,2,4,1,1,2)ZY98-violating rayNo131/30
-10 (POLY6) 360(1,2,2,4,4,3,3,3,5,4,2,2,2,2,4)Facet ray –1 1
-11 (POLY6) 360(2,2,3,4,5,4,5,2,3,5,6,3,3,2,5)Facet ray –1 1
-12 (POLY6) 360(3,3,3,4,6,6,6,3,3,6,3,3,7,3,6)Facet ray –1 1
-Table 2: Exact integer10-orbitD4-symmetrized Shannon Farkas proof ofIK3,3−e(d) ≥0on POLY6
-(whereI(i:j|K) =h(iK) +h(jK)−h(ijK)−h(K)≥0).
-Orbit Mult. WeightyRepresentative Inequality Orbit Mult. WeightyRepresentative Inequality
-0 8 2I(0 : 2|{3})≥036 4 1I(0 : 2|{1,3,4,5})≥0
-8 2 2I(0 : 1|{3,4})≥043 4 1I(0 : 3|{2,5})≥0
-17 4 2I(0 : 1|{3,5})≥044 4 2I(0 : 1|{2,3,5})≥0
-26 4 1I(0 : 2|{1,3,4})≥047 4 3I(0 : 3|{1,2,4,5})≥0
-27 4 1I(2 : 5|{0,1,3})≥048 4 4h([6])−h([6]\{0})≥0
-11/4if( p,q) = (2 ,2); and23 /8when max(p,q) = 3. Verifying all246elemental inequalities (6
-monotonicity and240submodularity, checked in code/verify_quantum_entropic_metrics.py)
-confirms h∈ Γ6, whileΠ 6(h)assigns9 /8to every edge ofK3,3 −e,2to every same-side pair, and3
-to(2,5), satisfyingd K3,3−e ≤Π 6(h)≤ 9
-8 dK3,3−e and provingκPOLY6(K3,3 −e) = 9/8.
-Exact Double Description ofPOLY6 and Orbit 9 non-Shannon separation.Using exact
-integer Fukuda–Prodon Double Description starting from the296rays ofMET6 and intersecting
-sequentially with the90 S6-conjugates of IK3,3−e(d) ≥0, we obtain1736primitive integer rays
-in12 S6-orbits (Table 1), each verified independently to satisfy all150inequalities and achieve
-tight-constraint rank14 = dim MET6 −1. Solving the exact rational LPh∈ Γ6,Π6(h) = d for each
-of the12orbit representatives succeeds withκ= 1, provingPOLY 6 = MET6 ∩{90}.
-Testing all12orbit representatives against the1680 S6-permuted Zhang–Yeung inequalities [3],
-2I(C:D)≤I(A:B) +I(A:CD) + 3I(C:D|A) +I(C:D|B),
-over all disjoint nonemptyA,B,C,D⊂ [6], Orbits1–8and10–12achieve κ= 1, whereasOrbit9
-fails with exact distortionκPOLYZY
-6
-(Orbit9) = 31/30: dual weights1/60on the two Zhang–Yeung
-instances( A,B,C,D ) = ( {2},{5},{1},{4})and( {5},{2},{1},{4})combined with32elemental
-Shannon terms satisfyα·d Orb9 = 31/30and β·d Orb9 = 1(clearing denominators yields an integer
-inequality c9 ·d≥ 0evaluating to −4on Orbit9). Since VI6 ⊆POLY ZY
+instances (A, B, C, D) = ({2}, {5}, {1}, {4}) and ({5}, {2}, {1}, {4}) combined with 32 elemental
+Shannon terms satisfy α · dOrb9 = 31/30 and β · dOrb9 = 1 (clearing denominators yields an integer
+inequality c9 · d ≥ 0 evaluating to −4 on Orbit 9). Since VI6 ⊆ POLYZY
 6 , this strictly separates
-VI6 ⊊POLY 6. Meanwhile, Orbit9lies inCB +
-6 via the explicit6-atom entropy vector inCB+
+VI6 ⊊ POLY6 . Meanwhile, Orbit 9 lies in CB+
+via
+the
+explicit
+6-atom
+entropy
+vector in CB+
 6
-2 cut({0,1,2}) + 1
-2 cut({5}) + 1
-2 cut({0,1,3,4,5}) + 1
-2 |Φ+⟩14 + 1
-2 |Φ+⟩15 + 1
-2 |Φ+⟩24.
+6
+2 cut({0, 1, 2}) + 21 cut({5}) + 12 cut({0, 1, 3, 4, 5}) + 21 |Φ+ ⟩14 + 21 |Φ+ ⟩15 + 12 |Φ+ ⟩24 .
 7
 
---- Page 8 ---
-Finally, checking all112connected6-vertex graphs in exact rational arithmetic confirms that
-110embed isometrically into POLY6 while onlyG154 (K3,3 −e, κPOLY6 = 9/8) andG168 (edges
-{(0,2),(0,3),(0,5),(1,2),(1,3),(2,3),(2,4),(3,4),(4,5)}, κPOLY6 = 17/16) fail; both lie inMcb,+
-6 .
-3 Theorem 2: Hyperbolic-Quadric Dichotomy andn = 7Transver-
-sal Separation
-At n= 7, the inclusionPOLY6 ⊊Mcb,+
-6 shatters into genuine transversal incomparability: classical
+
+Finally, checking all 112 connected 6-vertex graphs in exact rational arithmetic confirms that
+110 embed isometrically into POLY6 while only G154 (K3,3 − e, κPOLY6 = 9/8) and G168 (edges
+{(0, 2), (0, 3), (0, 5), (1, 2), (1, 3), (2, 3), (2, 4), (3, 4), (4, 5)}, κPOLY6 = 17/16) fail; both lie in Mcb,+
+.
+6
+
+3
+
+Theorem 2: Hyperbolic-Quadric Dichotomy and n = 7 Transversal Separation
+
+At n = 7, the inclusion POLY6 ⊊ Mcb,+
+shatters into genuine transversal incomparability: classical
+6
 polymatroids and classical-plus-Bell entanglement separate in opposite directions, while full bipartite
 entanglement with linear subspace atoms contains both on our benchmark witness.
-Theorem 3.1(Hyperbolic-Quadric Dichotomy andn= 7Separation).
-(1) Segre Quadric Dichotomy:For every prime powerq and every1 ≤m≤q + 1, the two
-opposite reguli of the hyperbolic quadricQ+(3,Fq) ⊂F 2×2
-q realize the complete bipartite metric
-Km,m ∈SUB 2m ⊆VI 2m; because arbitrarily large prime powersq exist, Km,m ∈SUB 2m holds
-for every m≥ 1. By contrast, for every m≥ 3, deleting a single edge breaks polymatroid
-realizability:K m,m −e /∈POLY2m, withκPOLY2m(Km,m −e)≥9/8.
-(2) Exhaustive n= 7Graph Partition:Across all853connected7-vertex graphs,38fail POLY7,
-128fail CB7,16fail both POLY7 and CB7, and exactly2( QFail1 = G708, QFail2 = G873)
-fail Q7, leaving703in POLY7 ∩Mcb
-7 ,112in POLY7 \Mcb
-7 ,22in Mcb
-7 \POLY 7, and14in
-Q7 \(POLY 7 ∪Mcb
-7 ).
-(3) Bipartite-vs-Subspace Separation atRem #4:The7-vertex graph Rem #4( G800, index4
-of the14remaining graphs, edge set {(0,5),(0,6),(1,5),(1,6),(2,3),(2,5),(2,6),(3,4),(4,5),
-(4,6),(5,6)}) satisfies:
-(i)Rem #4/∈POLY 7, with exact Farkas-certified distortionκPOLY7(Rem #4) = 17/16;
-(ii)Rem #4/∈M cb
-7 (even withoutS(i|j)≥0), certified by the elementary5-cycle inequality
-F4(d) :=
-∑
-x∈{0,1,2,3,4}
-(
-d(x,5) +d(x,6)
-)
-−d(5,6)−
-∑
+Theorem 3.1 (Hyperbolic-Quadric Dichotomy and n = 7 Separation).
+(1) Segre Quadric Dichotomy: For every prime power q and every 1 ≤ m ≤ q + 1, the two
+opposite reguli of the hyperbolic quadric Q+ (3, Fq ) ⊂ F2×2
+realize the complete bipartite metric
+q
+Km,m ∈ SUB2m ⊆ VI2m ; because arbitrarily large prime powers q exist, Km,m ∈ SUB2m holds
+for every m ≥ 1. By contrast, for every m ≥ 3, deleting a single edge breaks polymatroid
+realizability: Km,m − e ∈
+/ POLY2m , with κPOLY2m (Km,m − e) ≥ 9/8.
+(2) Exhaustive n = 7 Graph Partition: Across all 853 connected 7-vertex graphs, 38 fail POLY7 ,
+128 fail CB7 , 16 fail both POLY7 and CB7 , and exactly 2 (QFail1 = G708, QFail2 = G873)
+cb
+cb
+fail Q7 , leaving 703 in POLY7 ∩ Mcb
+7 , 112 in POLY7 \ M7 , 22 in M7 \ POLY7 , and 14 in
+cb
+Q7 \ (POLY7 ∪ M7 ).
+(3) Bipartite-vs-Subspace Separation at Rem #4: The 7-vertex graph Rem #4 (G800, index 4
+of the 14 remaining graphs, edge set {(0, 5), (0, 6), (1, 5), (1, 6), (2, 3), (2, 5), (2, 6), (3, 4), (4, 5),
+(4, 6), (5, 6)}) satisfies:
+(i) Rem #4 ∈
+/ POLY7 , with exact Farkas-certified distortion κPOLY7 (Rem #4) = 17/16;
+(ii) Rem #4 ∈
+/ Mcb
+7 (even without S(i|j) ≥ 0), certified by the elementary 5-cycle inequality
+F4 (d) :=
+
+X
+
+d(x, 5) + d(x, 6) − d(5, 6) −
+
+
+X
+
+d(e) ≥ 0
+
+(7)
+
 e∈C5
-d(e)≥0(7)
-where C5 = {(0,3),(3,1),(1,2),(2,4),(4,0)}, satisfying mincuts F4 = 0over all126cuts,
-minBell F4 = 0over all21Bell pairs, F4(dRem#4) = −1, and exact distortionsκCB7 =
-κCB+
+
+x∈{0,1,2,3,4}
+
+where C5 = {(0, 3), (3, 1), (1, 2), (2, 4), (4, 0)}, satisfying mincuts F4 = 0 over all 126 cuts,
+minBell F4 = 0 over all 21 Bell pairs, F4 (dRem#4 ) = −1, and exact distortions κCB7 =
+κCB+ = 13/12 on Rem #4;
 7
-= 13/12onRem #4;
-(iii)Rem #4 ∈Mq,+
-7 isometrically (κ= 1), realized by an explicit binary-qubit state combining
-|Φ+⟩34, a private bit, anF2
-2 atom, and anF4
-2-spreadK2,4 subspace atom withmini̸=j S(i|j) =
-0≥0.
-Consequently,POLY7 and Mcb
-7 (as well asMcb,+
-7 ) are incomparable, andMq,+
-7 ̸⊆POLY 7∪Mcb
+
+(iii) Rem #4 ∈ Mq,+
+isometrically (κ = 1), realized by an explicit binary-qubit state combining
 7
-(witnessed byRem #4∈M q,+
-7 \(POLY 7 ∪Mcb
-7 )).
-Proof. Part (1): Segre QuadricQ+(3,Fq).Identify F4
-q with the spaceF2×2
-q of2 ×2matrices over
-Fq. For each projective pointu= [u0 : u1] ∈P 1(Fq)( q+ 1points in total), define the2-dimensional
+|Φ+ ⟩34 , a private bit, an F22 atom, and an F42 -spread K2,4 subspace atom with mini̸=j S(i|j) =
+0 ≥ 0.
+cb,+
+Consequently, POLY7 and Mcb
+) are incomparable, and Mq,+
+̸⊆ POLY7 ∪Mcb
+7 (as well as M7
+7
+7
+q,+
+cb
+(witnessed by Rem #4 ∈ M7 \ (POLY7 ∪ M7 )).
+
+Proof. Part (1): Segre Quadric Q+ (3, Fq ). Identify F4q with the space F2×2
+of 2 × 2 matrices over
+q
+Fq . For each projective point u = [u0 : u1 ] ∈ P1 (Fq ) (q + 1 points in total), define the 2-dimensional
 left-regulus and right-regulus subspaces
-Lu :=
-{
-xuT :x∈F 2
-q
-}
-, M v :=
-{
-vyT :y∈F 2
-q
-}
-.
+Lu := xuT : x ∈ F2q ,
+
+Mv := vy T : y ∈ F2q .
+
+
 8
 
---- Page 9 ---
-If u̸= u′in P1(Fq), any matrixA∈L u ∩Lu′ has row space contained inspan(u) ∩span (u′) = {0},
-so Lu ∩Lu′ = {0}and dim(Lu + Lu′) = 4(verified algebraically over an arbitrary field in Lean 4,
-segre_same_regulus_disjoint). Likewise Mv ∩Mv′ = {0}for v̸ = v′. Conversely, for any
-pair( u,v) ∈P 1(Fq)2, every matrixA∈L u ∩Mv has row space inspan(u)and column space in
-span(v), soLu∩Mv = span(vuT)is exactly1-dimensional ( segre_opp_regulus_rank_one), giving
-dim(Lu + Mv) = 2 + 2 −1 = 3. Measuring entropy in units of2log2 q (dividing rank by2), the
-2(q+ 1)subspaces{L u},{Mv}yield
-d(Lu,Lu′) =d(Mv,Mv′) = 1
-2 (2·4−2−2) = 2, d(L u,Mv) = 1
-2 (2·3−2−2) = 1,
-realizing Kq+1,q+1 ∈SUB 2q+2, and restricting tom≤q + 1points per regulus givesKm,m ∈SUB 2m.
-For the fracture converse (m≥ 3), any missing edgee= (a,b)in Km,m −e lies inside an induced
-3 + 3subgraph on A′⊔B ′ containing a∈A ′,b∈B ′. Because Km,m −e has diameter3and
-d(u,v) = 1,d(u,u′) = 2,d(a,b) = 3on A′⊔B′, this6-vertex restriction is isometric toK3,3 −e, so
-Theorem 2.1 givesκPOLY2m(Km,m −e)≥9/8.
-Part (2): Exhaustiven= 7graph classification.Using exact rational linear programming
-(DomainMatrix over Q) across all853connected7-vertex graphs in the Graph Atlas confirms the
-exact counts(38,128,16,2)in POLY7, CB7, POLY7 ∩CB 7 failures, andQ7 failures, respectively
+
+If u =
+̸ u′ in P1 (Fq ), any matrix A ∈ Lu ∩ Lu′ has row space contained in span(u) ∩ span(u′ ) = {0},
+so Lu ∩ Lu′ = {0} and dim(Lu + Lu′ ) = 4 (verified algebraically over an arbitrary field in Lean 4,
+segre_same_regulus_disjoint). Likewise Mv ∩ Mv′ = {0} for v =
+̸ v ′ . Conversely, for any
+1
+2
+pair (u, v) ∈ P (Fq ) , every matrix A ∈ Lu ∩ Mv has row space in span(u) and column space in
+span(v), so Lu ∩ Mv = span(vuT ) is exactly 1-dimensional (segre_opp_regulus_rank_one), giving
+dim(Lu + Mv ) = 2 + 2 − 1 = 3. Measuring entropy in units of 2 log2 q (dividing rank by 2), the
+2(q + 1) subspaces {Lu }, {Mv } yield
+d(Lu , Lu′ ) = d(Mv , Mv′ ) = 12 (2 · 4 − 2 − 2) = 2,
+
+d(Lu , Mv ) = 21 (2 · 3 − 2 − 2) = 1,
+
+realizing Kq+1,q+1 ∈ SUB2q+2 , and restricting to m ≤ q + 1 points per regulus gives Km,m ∈ SUB2m .
+For the fracture converse (m ≥ 3), any missing edge e = (a, b) in Km,m − e lies inside an induced
+3 + 3 subgraph on A′ ⊔ B ′ containing a ∈ A′ , b ∈ B ′ . Because Km,m − e has diameter 3 and
+d(u, v) = 1, d(u, u′ ) = 2, d(a, b) = 3 on A′ ⊔ B ′ , this 6-vertex restriction is isometric to K3,3 − e, so
+Theorem 2.1 gives κPOLY2m (Km,m − e) ≥ 9/8.
+Part (2): Exhaustive n = 7 graph classification. Using exact rational linear programming
+(DomainMatrix over Q) across all 853 connected 7-vertex graphs in the Graph Atlas confirms the
+exact counts (38, 128, 16, 2) in POLY7 , CB7 , POLY7 ∩ CB7 failures, and Q7 failures, respectively
 (Figure 2a).
-Part (3): Proof ofRem #4separation.Exact Farkas dual certification yieldsκPOLY7(Rem #4) =
-17/16(with a44-term Shannon proof). To proveRem #4/∈CB 7, evaluateF4 from (7) directly:
-• All126classical cuts δT:If5 ,6lie on the same side of the cut (d(5,6) = 0), then for each
-x∈{ 0,..., 4}, d(x,5) +d(x,6) = 21[ xseparated from{5,6}], while each separated vertex inC5
-contributes at most2cut edges of C5, soF4(δT) ≥0. If5 ,6lie on opposite sides (d(5,6) = 1),
-then d(x,5) + d(x,6) = 1for all five x, giving ∑
-x(d(x,5) + d(x,6)) = 5; meanwhile an odd
-5-cycleC 5 can have at most4cut edges, soF4(δT)≥5−1−4 = 0.
-• All21Bell pairs |Φ+⟩ab:Recall dΦ+
+Part (3): Proof of Rem #4 separation. Exact Farkas dual certification yields κPOLY7 (Rem #4) =
+17/16 (with a 44-term Shannon proof). To prove Rem #4 ∈
+/ CB7 , evaluate F4 from (7) directly:
+• All 126 classical cuts δT : If 5, 6 lie on the same side of the cut (d(5, 6) = 0), then for each
+x ∈ {0, . . . , 4}, d(x, 5) + d(x, 6) = 2 1[x separated from {5, 6}], while each separated vertex in C5
+contributes at most 2 cut edges of C5 , so F4 (δT ) ≥ 0. If 5, 6 lie on opposite sides (d(5, 6) = 1),
+P
+then d(x, 5) + d(x, 6) = 1 for all five x, giving x (d(x, 5) + d(x, 6)) = 5; meanwhile an odd
+5-cycle C5 can have at most 4 cut edges, so F4 (δT ) ≥ 5 − 1 − 4 = 0.
+• All 21 Bell pairs |Φ+ ⟩ab : Recall dΦ+ (i, j) = −2 for {i, j} = {a, b}, +1 if |{i, j} ∩ {a, b}| = 1, and
 ab
-(i,j) = −2for {i,j} = {a,b},+1if |{i,j}∩{a,b}| = 1, and
-0otherwise. Checking the four S2 ×D5 orbits of{a,b}: for {5,6}, F4 = 10 −(−2) −0 = 12; for
-{a,b}with a∈{ 5,6},b∈C 5, F4 = (−1+4) −1−2 = 0; forab∈E (C5), F4 = 4−0−(−2+2) = 4;
-and for non-adjacenta,b∈C 5,F 4 = 4−0−4 = 0.
-Both exhaustive checks are also kernel-verified over all128bitmasks and21pairs in Lean 4
-(F4_nonneg_on_all_128_cuts, F4_nonneg_on_all_21_bells). On dRem#4, vertices0 ,1,2,4are
-adjacent to{5,6}while vertex3sits at distance2from {5,6}; onC5,(2 ,3)and(3 ,4)are edges,
-(0,4),(1,2),(2,4)have distance2, and(0,3),(1,3)have distance3, while(5,6)is an edge. Thus
-F4(dRem#4) = (8·1 + 2·2)−
-(
-1 + (3 + 3 + 2 + 2 + 2)
-)
-= 12−13 =−1,
-forcing κCB7(Rem #4) ≥13/12, which is matched by an explicitCB+
+0 otherwise. Checking the four S2 × D5 orbits of {a, b}: for {5, 6}, F4 = 10 − (−2) − 0 = 12; for
+{a, b} with a ∈ {5, 6}, b ∈ C5 , F4 = (−1+4)−1−2 = 0; for ab ∈ E(C5 ), F4 = 4−0−(−2+2) = 4;
+and for non-adjacent a, b ∈ C5 , F4 = 4 − 0 − 4 = 0.
+Both exhaustive checks are also kernel-verified over all 128 bitmasks and 21 pairs in Lean 4
+(F4_nonneg_on_all_128_cuts, F4_nonneg_on_all_21_bells). On dRem#4 , vertices 0, 1, 2, 4 are
+adjacent to {5, 6} while vertex 3 sits at distance 2 from {5, 6}; on C5 , (2, 3) and (3, 4) are edges,
+(0, 4), (1, 2), (2, 4) have distance 2, and (0, 3), (1, 3) have distance 3, while (5, 6) is an edge. Thus
+F4 (dRem#4 ) = (8 · 1 + 2 · 2) − 1 + (3 + 3 + 2 + 2 + 2) = 12 − 13 = −1,
+
+
+forcing κCB7 (Rem #4) ≥ 13/12, which is matched by an explicit CB+
 7 primal realization (κCB7 =
-κCB+
+κCB+ = 13/12).
 7
-= 13/12).
-Finally, to realizeRem #4isometrically in Mq,+
-7 , recall thatF4
-2 ∼= F2
-4 admits a2-spread of
-five mutually disjoint2-planes W0,W1,W2,W3,W4 ≤F 4
-2 (the five points of P1(F4), satisfying
-Wa ∩Wb = {0}and Wa + Wb = F4
-2 for a̸= b). Define the4-atom binary-qubit / classical-subspace
-state
-SRem#4(X) := 1
+Finally, to realize Rem #4 isometrically in Mq,+ , recall that F4 ∼
+= F2 admits a 2-spread of
+2
+
+7
+
 4
-(
-2S|Φ+⟩34(X) + 2Sbit(3)(X) + 2SF2
+
+five mutually disjoint 2-planes W0 , W1 , W2 , W3 , W4 ≤ F42 (the five points of P1 (F4 ), satisfying
+Wa ∩ Wb = {0} and Wa + Wb = F42 for a =
+̸ b). Define the 4-atom binary-qubit / classical-subspace
+state
+
+
+(8)
+SRem#4 (X) := 14 2S|Φ+ ⟩34 (X) + 2Sbit(3) (X) + 2SF2 (X) + SF4 (X) ,
 2
-(X) +SF4
-2
-(X)
-)
-,(8)
+
 where:
 9
 
---- Page 10 ---
-•S F2
 2
-assigns(0,1,2,3)↦→(⟨e 1⟩,⟨e2⟩,⟨e1 +e2⟩,⟨e1 +e2⟩)and(4,5,6)↦→{0}inF 2
-2;
-•S F4
+
+
+• SF2 assigns (0, 1, 2, 3) 7→ (⟨e1 ⟩, ⟨e2 ⟩, ⟨e1 + e2 ⟩, ⟨e1 + e2 ⟩) and (4, 5, 6) 7→ {0} in F22 ;
 2
-assigns(0 ,1,2,3,4,5,6) ↦→(W0,W1,W2,W2,W4,F4
-2,{0})in F4
-2 (a K2,4-spread atom with
-2,3glued toW 2).
-Clearing the factor1 /4realizes4 SRem#4 by an exact finite tensor product of two Bell pairs on
-(3,4), two private classical bits at party3, two copies of F2
-2, and one copy of F4
-2. Checking
-all21pairs reproduces dRem#4 identically (with singletons S(i) = (1 ,1,1,2,1,1,0)and total
-entropy S([7]) = 5 /2), and every ordered pairi̸= j satisfies S(i|j) ≥0(minimum0), proving
-Rem #4∈M q,+
-7 .
-4 Theorem 3: Universal Quantum Obstructions and theKm,m −M
+
+• SF4 assigns (0, 1, 2, 3, 4, 5, 6) 7→ (W0 , W1 , W2 , W2 , W4 , F42 , {0}) in F42 (a K2,4 -spread atom with
+2
+2, 3 glued to W2 ).
+Clearing the factor 1/4 realizes 4SRem#4 by an exact finite tensor product of two Bell pairs on
+(3, 4), two private classical bits at party 3, two copies of F22 , and one copy of F42 . Checking
+all 21 pairs reproduces dRem#4 identically (with singletons S(i) = (1, 1, 1, 2, 1, 1, 0) and total
+entropy S([7]) = 5/2), and every ordered pair i =
+̸ j satisfies S(i|j) ≥ 0 (minimum 0), proving
+Rem #4 ∈ Mq,+
+.
+7
+
+4
+
+Theorem 3: Universal Quantum Obstructions and the Km,m − M
 Parity Staircase
+
 While Mq,+
-7 absorbs Rem #4and all but2of the853connected7-vertex graphs, those remaining2
-graphs break even the outer quantum coneQ7—and thereby induce universal obstructions across
-all n≥ 7. Pushing further to bipartite graphs with a removed matchingKm,m −M exposes an
+absorbs Rem #4 and all but 2 of the 853 connected 7-vertex graphs, those remaining 2
+7
+graphs break even the outer quantum cone Q7 —and thereby induce universal obstructions across
+all n ≥ 7. Pushing further to bipartite graphs with a removed matching Km,m − M exposes an
 unexpected parity oscillation between polymatroids and quantum states.
-Theorem 4.1(Universal Obstructions and theKm,m −MParity Staircase).
-(1) Universal Quantum Impossibility (n≥ 7):Among all853connected7-vertex graphs,
-exactly two failQ7:
-•QFail1 (G708), edges{(0,3),(0,4),(1,2),(1,3),(1,4),(2,5),(3,5),(3,6),(4,5),(4,6)}, with
-exact Farkas-certified distortionκQ7(QFail1) = 21/20(andκ POLY7 = 9/8,κ CB7 = 7/6);
-•QFail2 (G873), edges{(0,3),(0,4),(1,2),(1,5),(1,6),(2,5),(2,6),(3,5),(3,6),(4,5),(4,6)},
-with exact Farkas-certified distortionκQ7(QFail2) = 41/40(and κPOLY7 = 9/8, κCB7 = 7/6).
-By isometric restriction, no metric space(X,d)of any cardinalityn≥ 7containing an isometric
-copy ofQFail1orQFail2can be realized by any quantum state in any Hilbert space.
-(2) The Km,m−M Matching Barrier (m= 5,n = 10):On K5,5 −M, an exact15-orbit Z2 ×S5
-SSA+WM identity certifies the valid quantum metric inequality (per-pair weights(11,−8,−3))
+Theorem 4.1 (Universal Obstructions and the Km,m − M Parity Staircase).
+(1) Universal Quantum Impossibility (n ≥ 7): Among all 853 connected 7-vertex graphs,
+exactly two fail Q7 :
+• QFail1 (G708), edges {(0, 3), (0, 4), (1, 2), (1, 3), (1, 4), (2, 5), (3, 5), (3, 6), (4, 5), (4, 6)}, with
+exact Farkas-certified distortion κQ7 (QFail1) = 21/20 (and κPOLY7 = 9/8, κCB7 = 7/6);
+• QFail2 (G873), edges {(0, 3), (0, 4), (1, 2), (1, 5), (1, 6), (2, 5), (2, 6), (3, 5), (3, 6), (4, 5), (4, 6)},
+with exact Farkas-certified distortion κQ7 (QFail2) = 41/40 (and κPOLY7 = 9/8, κCB7 = 7/6).
+By isometric restriction, no metric space (X, d) of any cardinality n ≥ 7 containing an isometric
+copy of QFail1 or QFail2 can be realized by any quantum state in any Hilbert space.
+(2) The Km,m − M Matching Barrier (m = 5, n = 10): On K5,5 − M , an exact 15-orbit Z2 × S5
+SSA+WM identity certifies the valid quantum metric inequality (per-pair weights (11, −8, −3))
 11
-∑
+
+X
 r̸=s
-d(ar,bs)−8
-4∑
+
+d(ar , bs ) − 8
+
+4
+X
+
+d(ar , br ) − 3
+
 r=0
-d(ar,br)−3
-∑
-{u,u′}∈(A
-2)∪(B
-2 )
-d(u,u′)≥0 (onQ 10),(9)
+
+d(u, u′ ) ≥ 0
+
+X
+{u,u′ }∈( )∪(
+A
+2
+
+B
+2
+
+(on Q10 ),
+
+(9)
+
+)
+
 yielding the strict triple separation
 12
-11 =κQ10(K5,5 −M)< 9
-8 =κPOLY10(K5,5 −M)< 4
-3 =κCUT10(K5,5 −M).
-(3) Exact Odd/Even Parity Staircase (m= 3,..., 18):For all m= 3,..., 18( n= 2m), exact
-rationalZ 2 ×Sm primal and dual certification gives the values in Table 5. In particular:
-•For everyevenm∈{4,6,...,18},κ Q2m(Km,m −M) =κ POLY2m(Km,m −M).
-•For everyoddm∈{5,7,...,17},κ Q2m(Km,m −M)<κ POLY2m(Km,m −M).
+9
+4
+= κQ10 (K5,5 − M ) <
+= κPOLY10 (K5,5 − M ) <
+= κCUT10 (K5,5 − M ).
+11
+8
+3
+(3) Exact Odd/Even Parity Staircase (m = 3, . . . , 18): For all m = 3, . . . , 18 (n = 2m), exact
+rational Z2 × Sm primal and dual certification gives the values in Table 5. In particular:
+• For every even m ∈ {4, 6, . . . , 18}, κQ2m (Km,m − M ) = κPOLY2m (Km,m − M ).
+• For every odd m ∈ {5, 7, . . . , 17}, κQ2m (Km,m − M ) < κPOLY2m (Km,m − M ).
+
 10
 
---- Page 11 ---
-1.00 1.02 1.04 1.06 1.08 1.10 1.12 1.14
-Polymatroid distortion ∙POLY7
-0.95
-1.00
-1.05
-1.10
-1.15
-1.20
-1.25Classical+Bell distortion ∙CB7
-703 graphs: (1; 1)
-112 fail CB7 only
-(∙CB 2 [15
-14; 5
-4])
-22 fail POLY7 only
-(∙POLY 2
-©17
-16; 9
-8
-ª
-)
-Rem #4 (G800) + 4 others
-(17
-16; 13
-12); ∙Q7 = 1
-(∙q; + = 1 for 3/5: G800, G956, G957)
-QFail1 (G708, 21
-20)
-QFail2 (G873, 41
-40)
-+ G874 (Q7: 1)
+
+(b) Why Odd m = 5 Breaks the POLY 10 Barrier
+
 (a) Exhaustive Atlas of All 853 Connected 7-Vertex Graphs
-0 1 2 3 4 5
-Number of pairs / singletons k (m = 5)
-0.0
-0.5
-1.0
-1.5
-2.0
-2.5
+
+3.5
+112 fail CB 7 only
+5
+(∙CB 2 [ 15
+14 ; 4 ])
+
+1.20
+1.15
+
+QFail1 (G708, 21
+20 )
+QFail2 (G873, 41
+40 )
++ G874 (Q 7 : 1)
+
+71 > 3
+22
+
 3.0
-3.5Optimal entropy profile S
-71
-22 > 3
-Purification: S([10]) = 0
-(b) Why Odd m = 5 Breaks the POLY10 Barrier
+
+Optimal entropy profile S
+
+Classical+Bell distortion ∙CB7
+
+1.25
+
+Rem #4 (G800) + 4 others
+13
+( 17
+16 ; 12 ); ∙Q7 = 1
+(∙q; + = 1 for 3/5: G800, G956, G957)
+
+1.10
+1.05
+
+2.5
+2.0
+1.5
+1.0
 Monotone ceiling S([10]) ∙ 3
-POLY10 one-sided S(0; k; 0) (∙ = 9
-8)
-Q10 one-sided S(0; k; 0) (∙ = 12
-11)
+POLY10 one-sided S(0; k; 0) (∙ = 98 )
+Q10 one-sided S(0; k; 0) (∙ = 1211 )
 Q10 pure full-pair S(k; 0; 0)
 Non-monotone entropy hump ( > 3)
-Figure 2: (a) Complete distortion atlas of all853connected7-vertex graphs in( κPOLY7,κCB7)
-coordinates. (b) Comparison of the optimal entropy profiles along one bipartition sideS(0,k, 0)
-and full-pair subsetsS(k,0,0)at m = 5( n = 10): omitting monotonicity allowsQ10 to form a
-pure-state entropy hump exceeding3before purifying toS([10]) = 0, droppingκQ10 = 12/11below
-κPOLY10 = 9/8.
-•Across allm= 3,...,18,κ POLY2m(Km,m −M)obeys the exact factorial step series
-κPOLY2m(Km,m −M) = 1 +
-⌊(m+1)/2⌋∑
-k=3
+
+703 graphs: (1; 1)
+
+0.5
+
+1.00
+0.95
+
+1.00
+
+1.02
+
+22 fail POLY 7 only
+© 9ª
+(∙POLY 2 17
+16 ; 8 )
+
+1.04
+1.06
+1.08
+1.10
+Polymatroid distortion ∙POLY7
+
+0.0
+1.12
+
+1.14
+
+0
+
+Purification: S([10]) = 0
+
 1
-2(k−1)!(k−1)(k−2) ,(10)
-whose infinite limit evaluates in closed form to5−e
-2 ≈1.14085908577.
-Proof. Part (1): Isometric restriction andQFail1, QFail2.If ι : [k] ↪→[n]is an isometric
-embedding of(Y,d Y)into(X,d), any metricd ′∈Qn withd≤d ′≤κdlifts to an abstract entropy
-vector S∈QCONE n withΠ n(S) = d′. By definition,QCONEn is cut out by strong subadditivity
-and all weak monotonicity inequalitiesS(A) + S(B) ≥S (A\B ) + S(B\A )( A,B⊆ [n]), which by
-Proposition 1.3 are equivalent to(4)–(5). Restricting S to subsets ofι([k])retains the sub-family of
-SSA and WM inequalities supported onι([k]), soS|ι([k]) ∈QCONE k (verified formally in Lean 4,
-isometric_restriction_preserves_qcone) andΠ k(S|ι([k])) =d′|ι([k]). ThusκQk(dY)≤κ Qn(d).
-ForQFail1 (G708), exact basis inversion produces a36-term integer Farkas identity (30elemental
-SSA and6elemental WM inequalities) proving α·d G708 = 42and β·d G708 = 40, soκQ7(QFail1) ≥
-42/40 = 21/20(kernel-certified in Lean 4,qfail1_q7_distortion_ge_21_20). Conversely, the left
-half of Table 3 lists an explicitAut(G708)-symmetric pure-state rational primalS1 ∈QCONE 7
-(40 S1(X) ∈Z , S1([7]) = 0, S1(X) = S1([7] \X )) verified incode/verify_quantum_entropic_
-metrics.py against all896elemental SSA+WM inequalities (672SSA+ 224WM from Proposi-
-tion 1.3) and achievingdG708 ≤Π7(S1) ≤21
-20 dG708 (e.g., dQ(0,3) = (2 ·95 −67 −81)/40 = 21/20),
-provingκQ7(QFail1) = 21/20.
-For QFail2 (G873), its Z3
-2 automorphism group (1 ↔2,3 ↔4,5 ↔6) yields a completely
-symmetric46-term integer Farkas identity (36SSA and10WM terms) certifying the Q7-valid
+2
+3
+4
+Number of pairs / singletons k (m = 5)
+
+5
+
+Figure 2: (a) Complete distortion atlas of all 853 connected 7-vertex graphs in (κPOLY7 , κCB7 )
+coordinates. (b) Comparison of the optimal entropy profiles along one bipartition side S(0, k, 0)
+and full-pair subsets S(k, 0, 0) at m = 5 (n = 10): omitting monotonicity allows Q10 to form a
+pure-state entropy hump exceeding 3 before purifying to S([10]) = 0, dropping κQ10 = 12/11 below
+κPOLY10 = 9/8.
+• Across all m = 3, . . . , 18, κPOLY2m (Km,m − M ) obeys the exact factorial step series
+⌊(m+1)/2⌋
+
+κPOLY2m (Km,m − M ) = 1 +
+
+X
+k=3
+
+1
+,
+2(k − 1)!(k − 1)(k − 2)
+
+(10)
+
+whose infinite limit evaluates in closed form to 5−e
+2 ≈ 1.14085908577.
+Proof. Part (1): Isometric restriction and QFail1, QFail2. If ι : [k] ,→ [n] is an isometric
+embedding of (Y, dY ) into (X, d), any metric d′ ∈ Qn with d ≤ d′ ≤ κd lifts to an abstract entropy
+vector S ∈ QCONEn with Πn (S) = d′ . By definition, QCONEn is cut out by strong subadditivity
+and all weak monotonicity inequalities S(A) + S(B) ≥ S(A \ B) + S(B \ A) (A, B ⊆ [n]), which by
+Proposition 1.3 are equivalent to (4)–(5). Restricting S to subsets of ι([k]) retains the sub-family of
+SSA and WM inequalities supported on ι([k]), so S|ι([k]) ∈ QCONEk (verified formally in Lean 4,
+isometric_restriction_preserves_qcone) and Πk (S|ι([k]) ) = d′ |ι([k]) . Thus κQk (dY ) ≤ κQn (d).
+For QFail1 (G708), exact basis inversion produces a 36-term integer Farkas identity (30 elemental
+SSA and 6 elemental WM inequalities) proving α · dG708 = 42 and β · dG708 = 40, so κQ7 (QFail1) ≥
+42/40 = 21/20 (kernel-certified in Lean 4, qfail1_q7_distortion_ge_21_20). Conversely, the left
+half of Table 3 lists an explicit Aut(G708)-symmetric pure-state rational primal S1 ∈ QCONE7
+(40 S1 (X) ∈ Z, S1 ([7]) = 0, S1 (X) = S1 ([7] \ X)) verified in code/verify_quantum_entropic_
+metrics.py against all 896 elemental SSA+WM inequalities (672 SSA + 224 WM from Proposition 1.3) and achieving dG708 ≤ Π7 (S1 ) ≤ 21
+20 dG708 (e.g., dQ (0, 3) = (2 · 95 − 67 − 81)/40 = 21/20),
+proving κQ7 (QFail1) = 21/20.
+For QFail2 (G873), its Z32 automorphism group (1 ↔ 2, 3 ↔ 4, 5 ↔ 6) yields a completely
+symmetric 46-term integer Farkas identity (36 SSA and 10 WM terms) certifying the Q7 -valid
+
 11
 
---- Page 12 ---
-Table 3: Explicit matching pure-stateAut(G)-symmetric rational primals inQCONE7 for QFail1
-(G708, left,40 S1(X) ∈Z , κ≤ 21/20) andQFail2 (G873, right,80 S2(X) ∈Z , κ≤ 41/40) across
-all26complementary orbit pairs (S([7]) = 0, S(X) = S([7] \X)). Both satisfy all896elemental
+
+Table 3: Explicit matching pure-state Aut(G)-symmetric rational primals in QCONE7 for QFail1
+(G708, left, 40 S1 (X) ∈ Z, κ ≤ 21/20) and QFail2 (G873, right, 80 S2 (X) ∈ Z, κ ≤ 41/40) across
+all 26 complementary orbit pairs (S([7]) = 0, S(X) = S([7] \ X)). Both satisfy all 896 elemental
 SSA+WM inequalities of Proposition 1.3.
-QFail1(G708)QFail2(G873)
-Rep.XMult.40S 1(X)Rep.XMult.80S 2(X)
-{0}4 67{0}2 98
-{1}4 81{1}4 142
-{0,1}8 114{0,1}4 240
-{2}2 53{1,2}2 182
-{0,2}4 120{0,1,2}2 240
-{1,2}4 88{3}4 166
-{0,1,2}8 118{0,3}4 173
-{3}4 81{1,3}8 234
-{0,3}8 95{0,1,3}8 238
-{1,3}8 102{1,2,3}4 234
-{0,1,3}16 116{3,5,6}4 238
-{2,3}4 109{3,4}2 246
-{0,2,3}8 123{0,3,4}2 236
-{1,2,3}8 109{1,3,4}4 246
-{3,4}2 121{1,5,6}4 236
-{0,3,4}4 116{0,5,6}2 246
-{1,3,4}4 123{5,6}2 236
-{2,3,4}2 131{5}4 156
-{0,1,5}4 126{0,5}4 209
-{0,1,6}4 130{1,5}8 190
-{1,5}2 121{0,1,5}8 243
-{1,2,5}2 111{1,2,5}4 209
-{1,3,5}4 123{3,4,5}4 243
-{0,3,6}4 109{3,5}8 202
-{0,2,6}2 125{0,3,5}8 209
-{0,6}2 107{1,3,5}16 236
+QFail1 (G708)
+Rep. X
+
+Mult.
+
+{0}
+{1}
+{0, 1}
+{2}
+{0, 2}
+{1, 2}
+{0, 1, 2}
+{3}
+{0, 3}
+{1, 3}
+{0, 1, 3}
+{2, 3}
+{0, 2, 3}
+{1, 2, 3}
+{3, 4}
+{0, 3, 4}
+{1, 3, 4}
+{2, 3, 4}
+{0, 1, 5}
+{0, 1, 6}
+{1, 5}
+{1, 2, 5}
+{1, 3, 5}
+{0, 3, 6}
+{0, 2, 6}
+{0, 6}
+
+d(u, 5) + d(u, 6) + 3
+
+QFail2 (G873)
+
+40 S1 (X)
+
+Rep. X
+
+Mult.
+
+80 S2 (X)
+
+4
+4
+8
+2
+4
+4
+8
+4
+8
+8
+16
+4
+8
+8
+2
+4
+4
+2
+4
+4
+2
+2
+4
+4
+2
+2
+
+67
+81
+114
+53
+120
+88
+118
+81
+95
+102
+116
+109
+123
+109
+121
+116
+123
+131
+126
+130
+121
+111
+123
+109
+125
+107
+
+{0}
+{1}
+{0, 1}
+{1, 2}
+{0, 1, 2}
+{3}
+{0, 3}
+{1, 3}
+{0, 1, 3}
+{1, 2, 3}
+{3, 5, 6}
+{3, 4}
+{0, 3, 4}
+{1, 3, 4}
+{1, 5, 6}
+{0, 5, 6}
+{5, 6}
+{5}
+{0, 5}
+{1, 5}
+{0, 1, 5}
+{1, 2, 5}
+{3, 4, 5}
+{3, 5}
+{0, 3, 5}
+{1, 3, 5}
+
+2
+4
+4
+2
+2
+4
+4
+8
+8
+4
+4
+2
+2
+4
+4
+2
+2
+4
+4
+8
+8
+4
+4
+8
+8
+16
+
+X
+
+d(v, 5) + d(v, 6) + 2 d(0, 3) + d(0, 4) + d(0, 5) + d(0, 6)
+
+98
+142
+240
+182
+240
+166
+173
+234
+238
+234
+238
+246
+236
+246
+236
+246
+236
+156
+209
+190
+243
+209
+243
+202
+209
+236
+
 inequality
 5
-∑
+
+X
 u∈{3,4}
-(
-d(u,5) +d(u,6)
-)
-+ 3
-∑
+
+
 v∈{1,2}
-(
-d(v,5) +d(v,6)
-)
-+ 2
-(
-d(0,3) +d(0,4)
-)
-+d(0,5) +d(0,6)
-−5d(5,6)−2d(3,4)−d(1,2)−3
-(
-d(0,1) +d(0,2)
-)
-−
-∑
+
+− 5 d(5, 6) − 2 d(3, 4) − d(1, 2) − 3 d(0, 1) + d(0, 2) −
+
+
+X
+
+d(v, u) ≥ 0.
+
 v∈{1,2}
 u∈{3,4}
-d(v,u)≥0.
-On dG873, the positive terms evaluate to40and the negative terms evaluate to41, giving
-κQ7(QFail2) ≥41/40(kernel-certified in Lean 4,qfail2_q7_distortion_ge_41_40). Conversely,
-the right half of Table 3 gives an explicitZ3
-2-symmetric pure-state rational primalS2 ∈QCONE 7
-(80 S2(X) ∈Z , S2([7]) = 0, S2(X) = S2([7] \X)) satisfying all896elemental SSA+WM inequalities
-(672SSA+ 224WM) and dG873 ≤Π7(S2) ≤41
-40 dG873 (for example,dQ(0,3) = (2·173−98−166)/80 =
-41/40and dQ(1,2) = (2 ·182 −142 −142)/80 = 1), completing the proof thatκQ7(QFail2) = 41/40.
-Part (2): Symmetry reduction and them= 5certificate.Let Km,m−M have bipartitionA=
-{a0,...,a m−1}, B = {b0,...,b m−1}, and missing matchingM = {(ar,br)}m−1
+
+On dG873 , the positive terms evaluate to 40 and the negative terms evaluate to 41, giving
+κQ7 (QFail2) ≥ 41/40 (kernel-certified in Lean 4, qfail2_q7_distortion_ge_41_40). Conversely,
+the right half of Table 3 gives an explicit Z32 -symmetric pure-state rational primal S2 ∈ QCONE7
+(80 S2 (X) ∈ Z, S2 ([7]) = 0, S2 (X) = S2 ([7] \ X)) satisfying all 896 elemental SSA+WM inequalities
+(672 SSA + 224 WM) and dG873 ≤ Π7 (S2 ) ≤ 41
+40 dG873 (for example, dQ (0, 3) = (2·173−98−166)/80 =
+41/40 and dQ (1, 2) = (2 · 182 − 142 − 142)/80 = 1), completing the proof that κQ7 (QFail2) = 41/40.
+Part (2): Symmetry reduction and the m = 5 certificate. Let Km,m −M have bipartition A =
+{a0 , . . . , am−1 }, B = {b0 , . . . , bm−1 }, and missing matching M = {(ar , br )}m−1
 r=0 . Its automorphism
-groupG=Z 2 ×Sm acts by diagonal permutations of indicesr∈[m]and the swapA↔B. Every
-subset X⊆A⊔B is classified up toG by counts( k11,k10,k01)of pairs r where |X∩{a r,br}|
+group G = Z2 × Sm acts by diagonal permutations of indices r ∈ [m] and the swap A ↔ B. Every
+subset X ⊆ A ⊔ B is classified up to G by counts (k11 , k10 , k01 ) of pairs r where |X ∩ {ar , br }|
 12
 
---- Page 13 ---
-Table 4: Exact integer15-orbitZ2 ×S5 SSA+WM Farkas proof of(9) at m= 5( n= 10), certifying
-11 dedge−3 dsame−2 dmatch ≥0and κQ10(K5,5−M) = 12/11. Weights11yrescale the dual multipliers
-ysolving ∑
-OyOMO= ΠT(β−α)(with βedge = 1, αsame = 3/11, αmatch = 2/11). Signature3-tuples
-(k11,k10,k01)count(1 ,1),(1 ,0), and(0,1)background pairs on the remainingm−1matching edges
-(SSA-match, WM, with the active party’s removed matching mate placed inL rather thanK for
-WM);5-tuples( u,v,k 11,k10,k01)record mate-inclusion bits u,v∈{ 0,1}for the active pair followed
-by the background signature on the remainingm−2pairs (SSA-same,SSA-edge).
-Weight (11y) Inequality Orbit Signature Weight (11y) Inequality Orbit Signature
-2SSA-match(0,0,1)4WM (1,0,0)
-10SSA-same(0,0,0,0,1)2SSA-same(0,0,1,1,0)
-2SSA-match(0,0,2)2SSA-same(0,0,1,2,0)
-6SSA-same(0,0,0,0,2)2SSA-match(1,0,2)
-2SSA-match(0,1,2)4SSA-same(1,1,1,0,1)
-2SSA-same(0,0,0,1,2)2SSA-match(1,0,3)
-2WM (2,2,0)4SSA-same(1,1,2,0,0)
-2SSA-edge(0,1,0,0,3)OrbitΠ T (β−α):11d edge −3dsame −2dmatch ≥0
-has signature(1 ,1),(1 ,0), or(0 ,1), canonicalized underk10 ↔k01 to k10 ≥k01 with k11 + k10 +
-k01 ≤m . By convexity and G-invariance of QCONE2m and POLY2m, a G-symmetric metric
-(dedge,dsame,dmatch)(here(1 ,2,3)) is realized within distortionκif and only if aG-invariant entropy
-vector S(k11,k10,k01)achieves it under allG-orbits of elemental SSA (3matching-pair types), WM,
+
+Table 4: Exact integer 15-orbit Z2 × S5 SSA+WM Farkas proof of (9) at m = 5 (n = 10), certifying
+11 dedge −3 dsame −2 dmatch ≥ 0 and κQ10 (K5,5 −M ) = 12/11. Weights 11y rescale the dual multipliers
+P
+y solving O yO MO = ΠT (β − α) (with βedge = 1, αsame = 3/11, αmatch = 2/11). Signature 3-tuples
+(k11 , k10 , k01 ) count (1, 1), (1, 0), and (0, 1) background pairs on the remaining m − 1 matching edges
+(SSA-match, WM, with the active party’s removed matching mate placed in L rather than K for
+WM); 5-tuples (u, v, k11 , k10 , k01 ) record mate-inclusion bits u, v ∈ {0, 1} for the active pair followed
+by the background signature on the remaining m − 2 pairs (SSA-same, SSA-edge).
+Weight (11y)
+2
+10
+2
+6
+2
+2
+2
+2
+
+Inequality Orbit
+
+Signature
+
+Weight (11y)
+
+Inequality Orbit
+
+Signature
+
+SSA-match
+SSA-same
+SSA-match
+SSA-same
+SSA-match
+SSA-same
+WM
+SSA-edge
+
+(0, 0, 1)
+(0, 0, 0, 0, 1)
+(0, 0, 2)
+(0, 0, 0, 0, 2)
+(0, 1, 2)
+(0, 0, 0, 1, 2)
+(2, 2, 0)
+(0, 1, 0, 0, 3)
+
+4
+WM
+(1, 0, 0)
+2
+SSA-same
+(0, 0, 1, 1, 0)
+2
+SSA-same
+(0, 0, 1, 2, 0)
+2
+SSA-match
+(1, 0, 2)
+4
+SSA-same
+(1, 1, 1, 0, 1)
+2
+SSA-match
+(1, 0, 3)
+4
+SSA-same
+(1, 1, 2, 0, 0)
+Orbit ΠT (β − α): 11dedge − 3dsame − 2dmatch ≥ 0
+
+has signature (1, 1), (1, 0), or (0, 1), canonicalized under k10 ↔ k01 to k10 ≥ k01 with k11 + k10 +
+k01 ≤ m. By convexity and G-invariance of QCONE2m and POLY2m , a G-symmetric metric
+(dedge , dsame , dmatch ) (here (1, 2, 3)) is realized within distortion κ if and only if a G-invariant entropy
+vector S(k11 , k10 , k01 ) achieves it under all G-orbits of elemental SSA (3 matching-pair types), WM,
 and monotonicity.
-At m= 5, Table 4 gives the exact15-orbit integer Farkas certificate on the33-variable reduced
-system proving11dedge −3dsame −2dmatch ≥0on Q10 (kernel-certified in Lean 4, Theoremk55m_
-q10_distortion_ge_12_11). Distributing the orbit weights uniformly across the20edges,20
-same-side pairs, and5matching pairs and clearing20yields (9). Evaluating(9) on(1 ,2,3)gives
-11 ·20 ·1 = 220versus8 ·5 ·3 + 3 ·20 ·2 = 240, proving κQ10 ≥240/220 = 12/11(matched by
-an exact rational primal in Table 5). Solving the same symmetry-reduced system forPOLY10 and
-CUT10 yieldsκ POLY10 = 9/8andκ CUT10 = 4/3.
-Part (3): The Parity Staircase and(5−e)/2series.Exact rational primal and dual solutions
-for m= 3,..., 18appear in Table 5 and Figure 3. Geometrically, the odd/even split reflects how
+At m = 5, Table 4 gives the exact 15-orbit integer Farkas certificate on the 33-variable reduced
+system proving 11dedge − 3dsame − 2dmatch ≥ 0 on Q10 (kernel-certified in Lean 4, Theorem k55m_
+q10_distortion_ge_12_11). Distributing the orbit weights uniformly across the 20 edges, 20
+same-side pairs, and 5 matching pairs and clearing 20 yields (9). Evaluating (9) on (1, 2, 3) gives
+11 · 20 · 1 = 220 versus 8 · 5 · 3 + 3 · 20 · 2 = 240, proving κQ10 ≥ 240/220 = 12/11 (matched by
+an exact rational primal in Table 5). Solving the same symmetry-reduced system for POLY10 and
+CUT10 yields κPOLY10 = 9/8 and κCUT10 = 4/3.
+Part (3): The Parity Staircase and (5 − e)/2 series. Exact rational primal and dual solutions
+for m = 3, . . . , 18 appear in Table 5 and Figure 3. Geometrically, the odd/even split reflects how
 Weak Monotonicity interacts with purification complementarity across the bipartition (Figure 2b).
-Under POLY2m, monotonicity locks every subset entropy below the global capS([2m]) = 3(for
-instance, the minimal-entropy primal satisfiesSPOLY(0,k, 0) = (0 ,3
-2 ,5
-2 ,23
-8 ,3,3)at m = 5and
-(0,3
-2 ,5
-2 ,23
-8 ,3,3,3)at m = 6). Under Q2m, the optimal pure-state solution obeysS(X) = S(Xc)
-and S([2m]) = 0, permittingS(X)to rise above3at mid-size subsets before returning to0. When
-m= 2kiseven, Aand Bbisect symmetrically into halves of sizek, enabling complementary midpoint
-WM constraints (specificallyWM(0,0,3)paired with WM(1,1,0)in the exactm= 6dual) to clamp
-the one-sided profileS(0,j, 0)onto the monotone polymatroid ceiling. Whenm= 2k−1isodd, no
-equal integer bisection ofA exists, leaving a parity slack of1party that allows a non-monotone
-entropy hump exceeding3(e.g., SQ10(A) = 71 /22 > 3at m = 5), lowering κQ2m strictly below
-κPOLY2m.
-Finally, verifying(10) for m= 3,..., 18is immediate from Table 5, where successive increments
-for k= 3,..., 9are1 /8,1 /72,1 /576,1 /4800,1 /43200,1 /423360, and1 /4515840. To evaluate the
+Under POLY2m , monotonicity locks every subset entropy below the global cap S([2m]) = 3 (for
+instance, the minimal-entropy primal satisfies SPOLY (0, k, 0) = (0, 32 , 25 , 23
+8 , 3, 3) at m = 5 and
+(0, 32 , 52 , 23
+3,
+3,
+3)
+at
+m
+=
+6).
+Under
+Q
+,
+the
+optimal
+pure-state
+solution
+obeys S(X) = S(X c )
+,
+2m
+8
+and S([2m]) = 0, permitting S(X) to rise above 3 at mid-size subsets before returning to 0. When
+m = 2k is even, A and B bisect symmetrically into halves of size k, enabling complementary midpoint
+WM constraints (specifically WM(0, 0, 3) paired with WM(1, 1, 0) in the exact m = 6 dual) to clamp
+the one-sided profile S(0, j, 0) onto the monotone polymatroid ceiling. When m = 2k − 1 is odd, no
+equal integer bisection of A exists, leaving a parity slack of 1 party that allows a non-monotone
+entropy hump exceeding 3 (e.g., SQ10 (A) = 71/22 > 3 at m = 5), lowering κQ2m strictly below
+κPOLY2m .
+Finally, verifying (10) for m = 3, . . . , 18 is immediate from Table 5, where successive increments
+for k = 3, . . . , 9 are 1/8, 1/72, 1/576, 1/4800, 1/43200, 1/423360, and 1/4515840. To evaluate the
+
 13
 
---- Page 14 ---
-Table 5: Exact rationalZ2 ×Sm-certified distortions ofKm,m −Mform= 3,...,18(n= 2m).
-m n κ CUT2m κPOLY2m κQ2m Parity GapκPOLY −κQ
-3 61 1 1 0
-4 81 1 1 0
-5 104/3 9/8 12/11 3/88
-6 124/3 9/8 9/8 0
-7 143/2 41/36 25/22 1/396
-8 163/2 41/36 41/36 0
-9 188/5 73/64 65/57 1/3648
-10 208/5 73/64 73/64 0
-11 225/3 1369/1200 397/348 1/34800
-12 245/3 1369/1200 1369/1200 0
-13 26 –9857/8640 1871/1640 1/354240
-14 28 –9857/8640 9857/8640 0
-15 30 –26833/23520 22589/19800 1/3880800
-16 32 –26833/23520 26833/23520 0
-17 34 –735991/645120 81649/71568 1/45803520
-18 36 –735991/645120 735991/645120 0
-infinite series in closed form, note that forj=k−1≥2,
-∞∑
-j=2
+
+Table 5: Exact rational Z2 × Sm -certified distortions of Km,m − M for m = 3, . . . , 18 (n = 2m).
+m
+
+n
+
+κCUT2m
+
+κPOLY2m
+
+κQ2m
+
+Parity Gap κPOLY − κQ
+
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+
+6
+8
+10
+12
+14
+16
+18
+20
+22
+24
+26
+28
+30
+32
+34
+36
+
 1
-j!j(j−1) =
-∞∑
-j=2
-( 1
-j!(j−1) − 1
-j!j
-)
-=
-∫1
+1
+4/3
+4/3
+3/2
+3/2
+8/5
+8/5
+5/3
+5/3
+–
+–
+–
+–
+–
+–
+
+1
+1
+9/8
+9/8
+41/36
+41/36
+73/64
+73/64
+1369/1200
+1369/1200
+9857/8640
+9857/8640
+26833/23520
+26833/23520
+735991/645120
+735991/645120
+
+1
+1
+12/11
+9/8
+25/22
+41/36
+65/57
+73/64
+397/348
+1369/1200
+1871/1640
+9857/8640
+22589/19800
+26833/23520
+81649/71568
+735991/645120
+
 0
-(1−t)(e t −1−t)
-t2 dt.
+0
+3/88
+0
+1/396
+0
+1/3648
+0
+1/34800
+0
+1/354240
+0
+1/3880800
+0
+1/45803520
+0
+
+infinite series in closed form, note that for j = k − 1 ≥ 2,
+∞
+X
+
+∞
+X
+1
+1
+1
+=
+−
+j!
+j(j
+−
+1)
+j!(j
+−
+1)
+j!
+j
+j=2
+j=2
+
+
+=
+
+Z 1
+0
+
+(1 − t)(et − 1 − t)
+dt.
+t2
+
 Using the exact derivative identity
 d
 dt
-(
-1 +t−e t
+
+1 + t − et
 t
-)
-= (1−t)(e t −1−t)
-t2 −1,
-integrating overt∈ [0,1]yields ∑∞
-j=2
+
+!
+
+=
+
+(1 − t)(et − 1 − t)
+− 1,
+t2
+
 1
-j!j(j−1) = 1 + (2−e) −0 = 3 −e. Halving and adding1gives
-the exact transcendental limit1 +3−e
-2 = 5−e
-2 ≈1.14085908577.
-5 Formal and Exact Rational Verification
-All numerical classifications and exact rational certificates in Theorems 2.1–4.1 are verified deter-
-ministically overQ in Python, while the39theorems mechanized in zero-dependency Lean 4.36.0
+integrating over t ∈ [0, 1] yields ∞
+j=2 j!j(j−1) = 1 + (2 − e) − 0 = 3 − e. Halving and adding 1 gives
+5−e
+the exact transcendental limit 1 + 3−e
+2 = 2 ≈ 1.14085908577.
+
+P
+
+5
+
+Formal and Exact Rational Verification
+
+All numerical classifications and exact rational certificates in Theorems 2.1–4.1 are verified deterministically over Q in Python, while the 39 theorems mechanized in zero-dependency Lean 4.36.0
 independently machine-check the core algebraic, structural, and Farkas-kernel identities (including
 Proposition 1.3, isometric restriction, and the principal distortion lower bounds), hosted at
-https://github.com/lluiseriksson/quantum-entropic-metric-geometry(tagv1.0.4):
-1. Exact Rational Python Verifier(code/verify_quantum_entropic_metrics.py, tests/
+https://github.com/lluiseriksson/quantum-entropic-metric-geometry (tag v1.0.4):
+1. Exact Rational Python Verifier (code/verify_quantum_entropic_metrics.py, tests/
 test_verification.py): uses scipy.optimize.linprog solely to locate candidate supports
 and then performs all polyhedral enumerations (cdd.gmp and exact Fukuda–Prodon Double
-Description), linear system inversions (sparseDomainMatrix over Q), primal feasibility checks,
-and Farkas dual identity verifications strictly in exact integer andfractions.Fraction arith-
-metic. All4module-level test suites in pytest pass cleanly, covering all296rays of MET6,
-all1736rays of POLY6 (with exact rank-14tightness verification), all112connected6-vertex
-graphs, all853connected7-vertex graphs, and the fullm= 3...18parity staircase.
+Description), linear system inversions (sparse DomainMatrix over Q), primal feasibility checks,
+and Farkas dual identity verifications strictly in exact integer and fractions.Fraction arithmetic. All 4 module-level test suites in pytest pass cleanly, covering all 296 rays of MET6 ,
+all 1736 rays of POLY6 (with exact rank-14 tightness verification), all 112 connected 6-vertex
+graphs, all 853 connected 7-vertex graphs, and the full m = 3 . . . 18 parity staircase.
 14
 
---- Page 15 ---
-5 6 7 8 9 10 11 12 13 14 15 16 17 18
-Bipartition half-size m (n = 2m parties in Km; m ¡ M)
-1.09
-1.10
-1.11
-1.12
-1.13
-1.14
-1.15Optimal metric distortion ∙
-12
-11
-9
-8
-9
-8
-25
-22
+
+(a) Exact Parity Staircase: ∙Q2m vs. ∙POLY2m (m = 5
+
+… 18)
+
+(b) Factorial Decay of Steps & Odd-m Splitting Gap
+
+1.15
 41
 36
+
+10−2
+
 65
 57
-73
-64
-(a) Exact Parity Staircase: ∙Q2m  vs. ∙POLY2m  (m = 5 …18)
-4 6 8 10 12 14 16 18
-1.0
-1.2
-1.4
-1.6
-Macro gap: ∙CUT ! 2
+25
+22
+9
+8
+
 ∙CUT
 ∙POLY
 ∙Q
+
+1.6
+9
+8
+
+1.12
+
+Macro gap: ∙CUT ! 2
+
+1.4
+1.2
+
+1.11
+
+1.0
+4
+
+1.10
+1.09
+
+8
+
+10
+
+12
+
+14
+
+16
+
+18
+
 Conjectured asymptote (5 ¡ e)=2 ¼ 1:140859
-∙POLY2m  (monotone plateau on (2k¡1; 2k))
-∙Q2m  (SSA + WM odd/even parity staircase)
+∙POLY2m (monotone plateau on (2k¡1; 2k))
+∙Q2m (SSA + WM odd/even parity staircase)
 Odd m: ∙Q2m < ∙POLY2m
 Even m: ∙Q2m = ∙POLY2m
-5 7 9 11 13 15 17
-Odd half-size m = 2k ¡ 1
-10−9
-10−8
-10−7
-10−6
-10−5
-10−4
-10−3
-10−2
-10−1
+
+12
+11
+
+5
+
+6
+
+6
+
+7
+8
+9 10 11 12 13 14 15 16
+Bipartition half-size m (n = 2m parties in Km; m ¡ M)
+
+17
+
+18
+
 Exact rational gap (log scale)
+
+Optimal metric distortion ∙
+
+1.14
+1.13
+
+Polymatroid step 2(k¡1)! (k1¡1)(k¡2)
+Odd-m quantum gap ∙POLY ¡ ∙Q
+
+10−1
+73
+64
 3
 88
+
+10−3
+
 1
 396
+
+10−4
+
 1
 3648
+
+10−5
+
 1
 34800
+
+10−6
+
 1
 354240
+
+10−7
+
 1
 3880800
+
+10−8
+10−9
+
 1
 45803520
-(b) Factorial Decay of Steps & Odd-m Splitting Gap
-Polymatroid step 1
-2(k¡1)! (k¡1)(k¡2)
-Odd-m quantum gap ∙POLY ¡ ∙Q
-Figure 3: (a) TheKm,m −M distortion staircase (m = 5 ... 18): κPOLY2m steps at oddm and
-plateaus on(2 k−1,2k), whileκQ2m locks ontoκPOLY2m at every evenmand drops strictly below at
-every oddm, both consistent with convergence toward(5−e)/2(Open Problem 6.2). Inset: macro
-gap againstκCUT2m →2. (b) Factorial decay of the step increments and the odd-mquantum parity
+
+5
+
+7
+
+9
+11
+13
+Odd half-size m = 2k ¡ 1
+
+15
+
+17
+
+Figure 3: (a) The Km,m − M distortion staircase (m = 5 . . . 18): κPOLY2m steps at odd m and
+plateaus on (2k−1, 2k), while κQ2m locks onto κPOLY2m at every even m and drops strictly below at
+every odd m, both consistent with convergence toward (5 − e)/2 (Open Problem 6.2). Inset: macro
+gap against κCUT2m → 2. (b) Factorial decay of the step increments and the odd-m quantum parity
 gap on a logarithmic scale.
-2. Targeted Lean 4.36.0 Kernel Mechanization(lean/QuantumEntropicMetrics.lean):
-compiles withlean -DwarningAsError=true with0errors,0warnings,0imports,0 sorry,0
-native_decide, and0 Classical.choice axioms (verified via#print axioms). It proves: (i)
-the general integer Conic Farkas Distortion Theorem (farkas_distortion_bound); (ii) purifi-
-cation duality (purification_ssa_gives_wm); (iii) isometric restriction validity forQCONEn
-(isometric_restriction_preserves_qcone); (iv) theCB+
-4 triangle violation underS(i|j) ≥0;
-(v) the Segre quadricQ+(3,F)incidence and rank-one intersection identities over an arbitrary
-field (segre_same_regulus_disjoint, segre_opp_regulus_rank_one); (vi)F4 ≥0across all
-128classical cuts and21Bell pairs together with F4(dRem#4) = −1; and (vii) unconditional
-kernel-verified distortion bounds forK3,3−e(9/8), QFail1 (21/20), QFail2 (41/40), andK5,5−M
-atm= 5(12/11).
-Attribution and Verification Scope.Classical variation-of-information metrics trace to Ra-
-jski [1], polyhedral cut and metric cones to Deza and Laurent [12], algorithmic information distance
+2. Targeted Lean 4.36.0 Kernel Mechanization (lean/QuantumEntropicMetrics.lean):
+compiles with lean -DwarningAsError=true with 0 errors, 0 warnings, 0 imports, 0 sorry, 0
+native_decide, and 0 Classical.choice axioms (verified via #print axioms). It proves: (i)
+the general integer Conic Farkas Distortion Theorem (farkas_distortion_bound); (ii) purification duality (purification_ssa_gives_wm); (iii) isometric restriction validity for QCONEn
+(isometric_restriction_preserves_qcone); (iv) the CB+
+4 triangle violation under S(i|j) ≥ 0;
++
+(v) the Segre quadric Q (3, F) incidence and rank-one intersection identities over an arbitrary
+field (segre_same_regulus_disjoint, segre_opp_regulus_rank_one); (vi) F4 ≥ 0 across all
+128 classical cuts and 21 Bell pairs together with F4 (dRem#4 ) = −1; and (vii) unconditional
+kernel-verified distortion bounds for K3,3 −e (9/8), QFail1 (21/20), QFail2 (41/40), and K5,5 −M
+at m = 5 (12/11).
+Attribution and Verification Scope. Classical variation-of-information metrics trace to Rajski [1], polyhedral cut and metric cones to Deza and Laurent [12], algorithmic information distance
 to Bennett et al. [2], Hutter [9], and Hou [10], non-Shannon polymatroid facets to Zhang and
 Yeung [3], strong subadditivity of von Neumann entropy to Lieb and Ruskai [11], quantum entropy
 cones to Pippenger [5] and Linden–Winter [7], and quantum state merging to Horodecki, Oppenheim,
-and Winter [6]. Our exact rational certifications hold unconditionally forn≤ 7and m≤ 18; the
-persistence of (10) for m≥ 19is stated below as an open problem rather than a proved theorem.
+and Winter [6]. Our exact rational certifications hold unconditionally for n ≤ 7 and m ≤ 18; the
+persistence of (10) for m ≥ 19 is stated below as an open problem rather than a proved theorem.
 Parts of the computational exploration, exact certificate extraction, and Lean 4 proof engineering
 were carried out with Google Antigravity AI assistance under author supervision and independent
 exact-rational and kernel verification.
+
 15
 
---- Page 16 ---
-6 Open Problems
-Open Problem6.1 (Sep #0and Multipartite vs. Subspace+Bell Realizability).In our classification
-of the14graphs in Q7 \(POLY7 ∪Mcb
-7 ),6graphs (including Rem #4 = G800) are already
-realized by Bell pairs plusF4
-2-spread subspace atoms, whereas the remaining8—starting with
-Sep #0( G550, edge set{(0,1),(0,5),(0,6),(1,2),(1,4),(2,3),(2,5),(3,4),(4,5)}, κPOLY7 = 9/8,
-κCB7 = 8/7, κQ7 = 1)—defy all mixtures of classical cuts, Bell pairs, GHZ states, andF4
-2-spread
-atoms. Does Sep #0embed isometrically into Mq,+
-7 via non-stabilizer or higher-rank multipartite
-entangled states, or is it separated fromMq,+
-7 by constrained quantum entropy inequalities beyond
+
+6
+
+Open Problems
+
+Open Problem 6.1 (Sep #0 and Multipartite vs. Subspace+Bell Realizability). In our classification
+of the 14 graphs in Q7 \ (POLY7 ∪ Mcb
+7 ), 6 graphs (including Rem #4 = G800) are already
+realized by Bell pairs plus F42 -spread subspace atoms, whereas the remaining 8—starting with
+Sep #0 (G550, edge set {(0, 1), (0, 5), (0, 6), (1, 2), (1, 4), (2, 3), (2, 5), (3, 4), (4, 5)}, κPOLY7 = 9/8,
+κCB7 = 8/7, κQ7 = 1)—defy all mixtures of classical cuts, Bell pairs, GHZ states, and F42 -spread
+atoms. Does Sep #0 embed isometrically into Mq,+
+via non-stabilizer or higher-rank multipartite
+7
+q,+
+entangled states, or is it separated from M7 by constrained quantum entropy inequalities beyond
 SSA+WM (such as Cadney–Linden–Winter [8] or holographic inequalities)?
-Open Problem6.2 (Analytic Proof of the(5 −e)/2Staircase Limit).Establish analytically for
-all m≥ 3that κPOLY2m(Km,m −M )equals the partial sum (10) and that κQ2m(Km,m −M ) =
-κPOLY2m(Km,m −M )for every even m= 2k. Together with the isometric sandwichκPOLY4k−4 ≤
-κQ4k−2 ≤κPOLY4k−2 fork≥3, this would rigorously prove
-limm→∞κQ2m(Km,m −M) = limm→∞κPOLY2m(Km,m −M) = 5−e
-2 .
-Open Problem6.3 (Bourgain’s Expander Barrier inQn).By Bourgain’s theorem and the Linial–
-London–Rabinovich bound [4], any n-vertex constant-degree expander graphG incurs classical
-ℓ1/cut distortionκCUTn(G) = Ω(logn). By contrast, POLYn and Qn are far richer thanCUTn,
-and ourKm,m −M family exhibits bounded distortion<1.15even as κCUT2m →2. Does κQn(G)
-remain O(1)on bounded-degree expanders, or does anω(1)—perhapsΩ( logn)—entropic metric
-distortion barrier survive inQn?
+Open Problem 6.2 (Analytic Proof of the (5 − e)/2 Staircase Limit). Establish analytically for
+all m ≥ 3 that κPOLY2m (Km,m − M ) equals the partial sum (10) and that κQ2m (Km,m − M ) =
+κPOLY2m (Km,m − M ) for every even m = 2k. Together with the isometric sandwich κPOLY4k−4 ≤
+κQ4k−2 ≤ κPOLY4k−2 for k ≥ 3, this would rigorously prove
+lim κQ2m (Km,m − M ) = lim κPOLY2m (Km,m − M ) =
+
+m→∞
+
+m→∞
+
+5−e
+.
+2
+
+Open Problem 6.3 (Bourgain’s Expander Barrier in Qn ). By Bourgain’s theorem and the Linial–
+London–Rabinovich bound [4], any n-vertex constant-degree expander graph G incurs classical
+ℓ1 /cut distortion κCUTn (G) = Ω(log n). By contrast, POLYn and Qn are far richer than CUTn ,
+and our Km,m − M family exhibits bounded distortion < 1.15 even as κCUT2m → 2. Does κQn (G)
+remain O(1) on bounded-degree expanders, or does an ω(1)—perhaps Ω(log n)—entropic metric
+distortion barrier survive in Qn ?
+
 References
-[1] C. Rajski,A metric space of discrete probability distributions, Information and Control4(1961),
+[1] C. Rajski, A metric space of discrete probability distributions, Information and Control 4 (1961),
 371–377.
-[2] C. H. Bennett, P. Gács, M. Li, P. M. B. Vitányi, and W. H. Zurek,Information distance, IEEE
-Transactions on Information Theory44(1998), no. 4, 1407–1423.
-[3] Z. Zhang and R. W. Yeung,On characterization of entropy function via information inequalities,
-IEEE Transactions on Information Theory44(1998), no. 4, 1440–1452.
-[4] N. Linial, E. London, and Y. Rabinovich,The geometry of graphs and some of its algorithmic
-applications, Combinatorica15(1995), no. 2, 215–245.
-[5] N. Pippenger,The inequalities of quantum information theory, IEEE Transactions on Informa-
-tion Theory49(2003), no. 4, 773–789.
-[6] M. Horodecki, J. Oppenheim, and A. Winter,Partial quantum information, Nature436
-(2005), 673–676; alsoQuantum state merging and negative information, Communications in
-Mathematical Physics269(2007), 107–136.
-[7] N. Linden and A. Winter,A new inequality for the von Neumann entropy, Communications in
-Mathematical Physics259(2005), 129–138.
-[8] J. Cadney, N. Linden, and A. Winter,Infinitely many constrained inequalities for the von
-Neumann entropy, IEEE Transactions on Information Theory58(2012), no. 6, 3657–3663.
+[2] C. H. Bennett, P. Gács, M. Li, P. M. B. Vitányi, and W. H. Zurek, Information distance, IEEE
+Transactions on Information Theory 44 (1998), no. 4, 1407–1423.
+[3] Z. Zhang and R. W. Yeung, On characterization of entropy function via information inequalities,
+IEEE Transactions on Information Theory 44 (1998), no. 4, 1440–1452.
+[4] N. Linial, E. London, and Y. Rabinovich, The geometry of graphs and some of its algorithmic
+applications, Combinatorica 15 (1995), no. 2, 215–245.
+[5] N. Pippenger, The inequalities of quantum information theory, IEEE Transactions on Information Theory 49 (2003), no. 4, 773–789.
+[6] M. Horodecki, J. Oppenheim, and A. Winter, Partial quantum information, Nature 436
+(2005), 673–676; also Quantum state merging and negative information, Communications in
+Mathematical Physics 269 (2007), 107–136.
+[7] N. Linden and A. Winter, A new inequality for the von Neumann entropy, Communications in
+Mathematical Physics 259 (2005), 129–138.
+[8] J. Cadney, N. Linden, and A. Winter, Infinitely many constrained inequalities for the von
+Neumann entropy, IEEE Transactions on Information Theory 58 (2012), no. 6, 3657–3663.
 16
 
---- Page 17 ---
-[9] M. Hutter,Properties of Algorithmic Information Distance, arXiv:2507.21988 (2025).
-[10] F. Hou,Complete bipartite embeddings, lattice non-embeddability, and non-Euclidean powers of
+
+[9] M. Hutter, Properties of Algorithmic Information Distance, arXiv:2507.21988 (2025).
+[10] F. Hou, Complete bipartite embeddings, lattice non-embeddability, and non-Euclidean powers of
 information distance, arXiv:2609.38919 (2026).
-[11] E. H. Lieb and M. B. Ruskai,Proof of the strong subadditivity of quantum-mechanical entropy,
-Journal of Mathematical Physics14(1973), 1938–1941.
-[12] M. M. Deza and M. Laurent,Geometry of Cuts and Metrics, Algorithms and Combinatorics
+[11] E. H. Lieb and M. B. Ruskai, Proof of the strong subadditivity of quantum-mechanical entropy,
+Journal of Mathematical Physics 14 (1973), 1938–1941.
+[12] M. M. Deza and M. Laurent, Geometry of Cuts and Metrics, Algorithms and Combinatorics
 15, Springer, 1997.
+
 17

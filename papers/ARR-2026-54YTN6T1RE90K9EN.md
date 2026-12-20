@@ -30,6 +30,8 @@ We establish new polynomial-time approximation ratios for the Quantum XY Hamilto
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-54YTN6T1RE90K9EN v1 [Quantum Information] 10 Dec 2026
+
 Breaking 0.674 for the Quantum XY Hamiltonian via
 Exact Three-Branch Two-Qubit Extremal States
 Lluis Eriksson

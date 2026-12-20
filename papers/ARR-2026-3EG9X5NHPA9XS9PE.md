@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Analysis, Probability Theory, Combinatorics, Mathematical Physics
 - **Keywords:** Jack polynomials, Kaneko hypergeometric functions, Clausen quadratic transformation, Selberg integral, Dyson beta ensembles, Stieltjes crystallization, Polya-Schur theory, finite free probability, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.67/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.93/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263eg9x5nhpa9xs9pe.v1](https://n2t.net/ark:/77985/a1arr20263eg9x5nhpa9xs9pe.v1)
 
 ## How to Cite

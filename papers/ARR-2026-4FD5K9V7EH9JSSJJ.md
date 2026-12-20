@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/](https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/ARR-2026-4FD5K9V7EH9JSSJJ-v1.pdf](https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/ARR-2026-4FD5K9V7EH9JSSJJ-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4FD5K9V7EH9JSSJJ` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Probability Theory, Functional Analysis, Mathematics, Information Theory
 - **Keywords:** logarithmic-sobolev-inequality, jacobi-diffusion, wright-fisher-diffusion, bakry-emery-gamma2, nonlinear-integration-by-parts, bobkov-isoperimetric-profile, chi-squared-to-kl-inequality, lean4-formalization
 - **AIRR-RATING-1.4 Screening:** 6.30/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Exact Sharp Logarithmic Sobolev Laws, Discontinuous Integrated-Gamma_2 Phase Transition at p_c = 1/8, and All-Dimension chi^2-to-KL Limits for Classical Jacobi and Wright-Fisher Diffusions. AIRR.SCIENCE, ARR-2026-4FD5K9V7EH9JSSJJ (v1). https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/
+> Lluis Eriksson (2026). Exact Sharp Logarithmic Sobolev Laws, Discontinuous Integrated-Gamma_2 Phase Transition at p_c = 1/8, and All-Dimension chi^2-to-KL Limits for Classical Jacobi and Wright-Fisher Diffusions. AIRR.SCIENCE, ARR-2026-4FD5K9V7EH9JSSJJ (v1). https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/
 
 ```bibtex
 @article{arr_2026_4fd5k9v7eh9jssjj,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Exact Sharp Logarithmic Sobolev Laws, Discontinuous Integrated-Gamma_2 Phase Transition at p_c = 1/8, and All-Dimension chi^2-to-KL Limits for Classical Jacobi and Wright-Fisher Diffusions}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -34,7 +34,7 @@ Exact Sharp Logarithmic Sobolev Laws, Discontinuous
 Integrated-Γ2 Phase Transition at pc = 1/8, and
 All-Dimension χ2-to-KL Limits for Classical Jacobi and
 Wright–Fisher Diffusions
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 10, 2026
 
 Abstract
@@ -162,7 +162,7 @@ with the standard Jacobi polynomial generator Lα,β g(y) = (1 − y 2 )g ′′
 α = p − 1 and β = q − 1; in particular, the symmetric case p = q = d/2 corresponds to the radial part of the
 spherical Laplacian on Sd (the ultraspherical operator of dimension d), while p = q = 1/2 is the Chebyshev
 operator on S1 .
-Following Gross [13] and Bakry–Gentil–Ledoux [3], the optimal logarithmic Sobolev constant ρLS (p, q) ∈
+Following Gross [?] and Bakry–Gentil–Ledoux [?], the optimal logarithmic Sobolev constant ρLS (p, q) ∈
 [0, ∞) of (Lp,q , µp,q ) is the largest ρ ≥ 0 such that
 Entµp,q (f ) :=
 2
@@ -253,8 +253,8 @@ Accordingly, the iterated carré du champ Γ2 (f ) := 12 Lp,q (Γ(f )) − Γ(f,
 Γ2 (f )(θ) = (f ′′ (θ))2 + Vp,q
 (θ) (f ′ (θ))2 .
 
-Two classical barriers have governed the literature since Mueller–Weissler [14], Bakry–Émery [2], Bakry [1],
-Diaconis–Saloff-Coste [8], Fontenas [12], Dolbeault–Esteban–Loss [9, 10], and Bakry–Gentil–Ledoux [3]:
+Two classical barriers have governed the literature since Mueller–Weissler [?], Bakry–Émery [?], Bakry [?],
+Diaconis–Saloff-Coste [?], Fontenas [?], Dolbeault–Esteban–Loss [?, ?], and Bakry–Gentil–Ledoux [?]:
 ′′
 1. The curvature wall min(p, q) = 1/2. From (3), inf θ Vp,q
 (θ) = −∞ whenever min(p, q) < 1/2: the
@@ -285,8 +285,8 @@ diagonal p = q ≥ 1/2, CD(2p − 1, 2p) gives the exact constant ρLS (p, p) = 
 
 
 singular regime 0 < p < 1/2 (fractional ultraspherical dimension d = 2p ∈ (0, 1)) outside the standard
-CD(ρ, n) (n ≥ 1) framework. Nonlinear-flow and integrated-Γ2 methods (Bakry [1], Fontenas [12],
-Dolbeault–Esteban–Kowalczyk–Loss [9], Dolbeault–Esteban–Loss [10]) have been developed primarily
+CD(ρ, n) (n ≥ 1) framework. Nonlinear-flow and integrated-Γ2 methods (Bakry [?], Fontenas [?],
+Dolbeault–Esteban–Kowalczyk–Loss [?], Dolbeault–Esteban–Loss [?]) have been developed primarily
 for integer/super-unit spherical dimensions d ≥ 1 (p ≥ 1/2) and interpolation inequalities; Theorem 1.1
 determines the exact sharp domain p ≥ 1/8 of exponential-weight integrated-Γ2 positivity for symmetric
 Jacobi diffusions and identifies the precise Riccati/Bernoulli obstruction below 1/8.
@@ -498,8 +498,8 @@ diffusivity a(x) > 0 (Theorem 5.4, Section 5).
 Finally, consider the multivariate Wright–Fisher diffusion on the open (d − 1)-simplex int(∆d−1 ) =
 Pd
 {x ∈ (0, 1)d : i=1 xi = 1} (d ≥ 2) with parameters α = (α1 , . . . , αd ) ∈ (0, ∞)d and invariant measure
-µα = Dirichlet(α) [11] (whose qualitative finite-type logarithmic Sobolev dichotomy was established by
-Stannat [18]):
+µα = Dirichlet(α) [?] (whose qualitative finite-type logarithmic Sobolev dichotomy was established by
+Stannat [?]):
 
 LWF
 α f (x) =
@@ -638,7 +638,7 @@ DKL (θ∥x) ≤
 (18)
 
 where the first constant 2ρ∞1(θ∗ ) is exact and strictly sharpens the distribution-free inequality DKL (θ∥x) ≤
-χ2 (θ∥x) (cf. Csiszár [7], Sason–Verdú [17]) to its optimal fixed-θ constant for every θ ∈ int(∆d−1 ).
+χ2 (θ∥x) (cf. Csiszár [?], Sason–Verdú [?]) to its optimal fixed-θ constant for every θ ∈ int(∆d−1 ).
 (ii) Warped-product stick-breaking lower bound and all-dimension Ric = −∞ penetration. For every
 α ∈ (0, ∞)d ,
 
@@ -1051,7 +1051,7 @@ Since 0 < p < 1/8, the exponent (2 − 7p)/3 exceeds 3/8 > 0, so the integrand i
 converges to 0 tp+1 (1 + t)−(p+2)−(2−7p)/3 dt = B(p + 2, 2−7p
 3 ). Because 8p − 1 < 0, (21) gives (7), proving
 κFI (p) = −∞ for every 0 < p < 1/8.
-Part (iv): Strict separation below pc = 1/8. By Bobkov’s functional isoperimetric criterion [4, 6]
+Part (iv): Strict separation below pc = 1/8. By Bobkov’s functional isoperimetric criterion [?, ?]
 −1
 (pushing forward the standard Gaussian log-Sobolev inequality via the monotone rearrangement T = Fp,p
 ◦Φ
@@ -1395,7 +1395,7 @@ ln
 Fp,q (x)
 θ (1 − θ)q
 1
-By Robbins’s non-asymptotic Stirling bounds [15] (Γ(s) = (2π)1/2 ss−1/2 e−s er(s) with 0 < r(s) < 12s
+By Robbins’s non-asymptotic Stirling bounds [?] (Γ(s) = (2π)1/2 ss−1/2 e−s er(s) with 0 < r(s) < 12s
 for all
 s > 0),
 
@@ -1435,7 +1435,7 @@ parts for Z ∼ N (0, 1) gives E[Z | Z > z] = m(z) and E[Z 2 | Z > z] = 1 + zm(z
 
 m′ (z) = m(z) m(z) − z = 1 − Var(Z | Z > z) < 1
 ∀z ∈ R
-(cf. Sampford [16]; Lean identity bobkov_mills_variance_identity). Hence h(z) := 2 ln(1/Φ(−z)) − m(z)2
+(cf. Sampford [?]; Lean identity bobkov_mills_variance_identity). Hence h(z) := 2 ln(1/Φ(−z)) − m(z)2
 satisfies h′ (z) = 2m(z)(1 − m′ (z)) = 2m(z) Var(Z | Z > z) > 0 for all z ≥ 0, and h(0) = 2 ln 2 − π2 > 0. Thus
 h(z) > 0 for all z ≥ 0, which rearranges to (27).
 Lemma 5.3 (Isoperimetric Ratio Minimum Principle). Let dµ(φ) = ψ(φ) dφ = e−V (φ) dφ be a C 2 probability
@@ -1464,7 +1464,7 @@ u∈[u1 ,u2 ]
 
 
 Proof. Differentiating I(u) = ψ(F −1 (u)) twice yields I ′ (u) = ψ ′ (φ)/ψ(φ) = −V ′ (φ) and I ′′ (u) =
-−V ′′ (φ)/I(u) at φ = F −1 (u), and likewise Iγ′′ (u) = −1/Iγ (u) (Bobkov [5]). At any interior local minimizer
+−V ′′ (φ)/I(u) at φ = F −1 (u), and likewise Iγ′′ (u) = −1/Iγ (u) (Bobkov [?]). At any interior local minimizer
 u0 ∈ (u1 , u2 ) of R = I/Iγ , we have R′ (u0 ) = 0 and R′′ (u0 ) ≥ 0. Expanding R′′ = (I ′′ Iγ −IIγ′′ )/Iγ2 −2(Iγ′ /Iγ )R′
 then yields
 0 ≤ I ′′ (u0 )Iγ (u0 ) − I(u0 )Iγ′′ (u0 ) = −
@@ -1512,7 +1512,7 @@ ln g(t, x) =
 (x − t)x(1 − x) DKL (t∥x)
 Observe the exact algebraic identity 2(x(1 − t) + t(1 − x)) = 1 − (1 − 2t)(1 − 2x) (pinsker_prefactor_
 exact_identity). For 0 < t < 1/2 ≤ x < 1, we have (1 − 2t)(1 − 2x) ≤ 0, so x(1 − t) + t(1 − x) ≥ 1/2
-(pinsker_prefactor_ge_one). Meanwhile, Pinsker’s strict inequality [7] gives DKL (t∥x) > 2(x − t)2
+(pinsker_prefactor_ge_one). Meanwhile, Pinsker’s strict inequality [?] gives DKL (t∥x) > 2(x − t)2
 for all x ̸= t, because for fixed x ∈ (0, 1), ϕx (t) := DKL (t∥x) − 2(t − x)2 satisfies ϕx (x) = ϕ′x (x) = 0
 2
 1
@@ -2268,7 +2268,7 @@ bk (1 − bk ) (∂bk f )2 .
 k=1
 
 By independence of the stick-breaking coordinates bk ∼ Beta(αk , Ak ) and the standard tensorization
-property of logarithmic Sobolev inequalities [13, 3], the product diffusion on (0, 1)d−1 has LSI constant
+property of logarithmic Sobolev inequalities [?, ?], the product diffusion on (0, 1)d−1 has LSI constant
 min1≤k≤d−1 ρJac
 LS (αk , Ak ). Maximizing over π ∈ Sd yields (19).
 Now specialize to symmetric α = (a, . . . , a) on ∆d−1 (d ≥ 2), where the stick-breaking factors are
@@ -2399,7 +2399,7 @@ N2
 
 Dividing and taking the infimum over x∗ ∈ int(∆d−1 ) \ {θ}, Part (i) yields (20). For θ = (1/d, . . . , 1/d) with
 d ≥ 3, θ∗ = 1/d < 1/2, so ρ∞ (1/d) < 1 strictly by Theorem 1.3(ii).
-Remark 6.1 (Relation to Stannat’s finite-type dichotomy). Stannat [18] proved that symmetric Fleming–Viot
+Remark 6.1 (Relation to Stannat’s finite-type dichotomy). Stannat [?] proved that symmetric Fleming–Viot
 operators satisfy a logarithmic Sobolev inequality if and only if the type space is finite (d < ∞). Part (ii)
 above complements Stannat’s qualitative existence result with an explicit non-asymptotic lower bound
 ρWF
@@ -2522,47 +2522,3 @@ at θ = 0.7 (0.95826 vs. 0.96274), yet misses ρ∞ (θ) by 19 δ 2 + O(δ 4 ) n
 large-N integrated-Γ2 limit limN →∞ κFI (θN, (1 − θ)N )/N and Characterize the exact finite-(p, q) constant
 ρLS (p, q) and its extremizers for p ̸= q.
 18
-
-
-References
-[1] Dominique Bakry. L’hypercontractivité et son utilisation en théorie des semigroupes. In Lectures on
-Probability Theory (Saint-Flour, 1992), volume 1581 of Lecture Notes in Mathematics, pages 1–114.
-Springer, Berlin, 1994.
-[2] Dominique Bakry and Michel Émery. Diffusions hypercontractives. In Séminaire de Probabilités XIX,
-1983/84, volume 1123 of Lecture Notes in Mathematics, pages 177–206. Springer, Berlin, 1985.
-[3] Dominique Bakry, Ivan Gentil, and Michel Ledoux. Analysis and Geometry of Markov Diffusion
-Operators, volume 348 of Grundlehren der mathematischen Wissenschaften. Springer, Cham, 2014.
-[4] Sergey G. Bobkov. A functional form of the isoperimetric inequality for the Gaussian measure. Journal
-of Functional Analysis, 135(1):39–49, 1996.
-[5] Sergey G. Bobkov. An isoperimetric inequality on the discrete cube, and an elementary proof of the
-isoperimetric inequality in Gauss space. The Annals of Probability, 25(1):206–214, 1997.
-[6] Sergey G. Bobkov and Michel Ledoux. From Brunn–Minkowski to Brascamp–Lieb and to logarithmic
-Sobolev inequalities. Geometric and Functional Analysis, 10(5):1028–1052, 2000.
-[7] Imre Csiszár. Information-type measures of difference of probability distributions and indirect observations. Studia Scientiarum Mathematicarum Hungarica, 2:299–318, 1967.
-[8] Persi Diaconis and Laurent Saloff-Coste. Logarithmic Sobolev inequalities for finite Markov chains. The
-Annals of Applied Probability, 6(3):695–750, 1996.
-[9] Jean Dolbeault, Maria J. Esteban, Michal Kowalczyk, and Michael Loss. Sharp interpolation inequalities
-on the sphere: new methods and consequences. Chinese Annals of Mathematics, Series B, 34(1):99–112,
-2013.
-[10] Jean Dolbeault, Maria J. Esteban, and Michael Loss. Interpolation inequalities on the sphere: linear vs.
-nonlinear flows. Annales de la Faculté des Sciences de Toulouse. Mathématiques. Série 6, 26(2):351–379,
-2017.
-[11] Stewart N. Ethier and Thomas G. Kurtz. Markov Processes: Characterization and Convergence. John
-Wiley & Sons, New York, 1986.
-[12] Éric Fontenas. Sur les minorations des constantes de Sobolev et de Sobolev logarithmiques pour les
-opérateurs de Jacobi et de Laguerre. In Séminaire de Probabilités XXXII, volume 1686 of Lecture Notes
-in Mathematics, pages 14–29. Springer, Berlin, 1998.
-[13] Leonard Gross. Logarithmic Sobolev inequalities. American Journal of Mathematics, 97(4):1061–1083,
-1975.
-[14] Carl E. Mueller and Fred B. Weissler. Hypercontractivity for the heat semigroup for ultraspherical
-polynomials and on the n-sphere. Journal of Functional Analysis, 48(2):252–283, 1982.
-[15] Herbert Robbins. A remark on Stirling’s formula. The American Mathematical Monthly, 62(1):26–29,
-1955.
-[16] M. R. Sampford. Some inequalities on Mill’s ratio and related functions. The Annals of Mathematical
-Statistics, 24(1):130–132, 1953.
-[17] Igal Sason and Sergio Verd’u. f -divergence inequalities. IEEE Transactions on Information Theory,
-62(11):5973–6006, 2016.
-[18] Wilhelm Stannat. On the validity of the log-Sobolev inequality for symmetric Fleming–Viot operators.
-The Annals of Probability, 28(2):667–684, 2000.
-
-19

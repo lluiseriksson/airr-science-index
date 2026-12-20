@@ -30,6 +30,8 @@ We introduce a multi-degree telescoping perspective barrier for the Appell-energ
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1WXPDHEAB28E0TKH v1 [Functional Analysis] 11 Dec 2026
+
 Multi-Degree Telescoping Perspective Barriers and
 Improved Explicit Poincaré and KLS Constants for
 Isotropic Log-Concave Measures

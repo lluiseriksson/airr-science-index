@@ -30,6 +30,8 @@ We establish four structural theorems advancing signed, complex Hermitian, quate
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5EH1FZPQ0S89GTTT v1 [Combinatorics] 13 Dec 2026
+
 All-r Inductive Lorentz–KKT Spectral Turán Bounds,
 Non-Abelian U (d) Positive Square-Energy Turán Law,
 Breaking the 2/3 Triangle-Free Barrier in Hamming

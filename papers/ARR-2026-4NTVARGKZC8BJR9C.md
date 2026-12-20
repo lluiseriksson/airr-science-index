@@ -33,7 +33,7 @@ Let f(z) = sum_{n=0}^infty a_n z^n be a transcendental entire function, with max
 An Improved Upper Bound B ≤ 121/200 for the Erdős
 Maximum-Term Constant via Coupled Multi-Jump
 Duality and Directed Transition-Graph Contraction
-Lluís Eriksson
+Lluis Eriksson
 December 12, 2026
 
 Abstract

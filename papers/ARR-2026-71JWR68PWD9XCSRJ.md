@@ -30,6 +30,8 @@ We establish polynomial-time semidefinite programming (SDP) approximation algori
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-71JWR68PWD9XCSRJ v1 [Quantum Information] 13 Dec 2026
+
 Surpassing the 1/d and 1/d2 Barriers for 2-Local Qudit
 Hamiltonians Across All Local Dimensions d ≥ 2
 Lluis Eriksson

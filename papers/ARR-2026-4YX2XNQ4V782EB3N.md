@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Linearized Reed-Solomon codes, sum-rank metric, Overbeck attack, Frobenius shift, code-based cryptography, finite fields, Lean 4, zero-float certificates
-- **AIRR-RATING-1.4 Screening:** 4.62/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.85/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264yx2xnq4v782eb3n.v2](https://n2t.net/ark:/77985/a1arr20264yx2xnq4v782eb3n.v2)
 
 ## How to Cite

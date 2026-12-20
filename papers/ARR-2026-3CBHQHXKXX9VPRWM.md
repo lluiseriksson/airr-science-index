@@ -30,12 +30,14 @@ We develop the analytical, operator-theoretic, and geometric foundations of non-
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3CBHQHXKXX9VPRWM v1 [Mathematics] 13 Dec 2026
+
 Non-Commutative Schrijver Theory on the Quantum
 Birkhoff Polytope:
 Geodesic Log-Convexity, Comonotonic Congruence
 Trace-Log Duality,
 and Symplectic Spherical 2-Design Rank-2 Bounds
-Lluís Eriksson
+Lluis Eriksson
 December 8, 2026
 
 Abstract
@@ -179,7 +181,7 @@ k∈S
 When each Ak = diag(ak,1 , . . . , ak,n ) is diagonal, Dn (A1 , . . . , An ) reduces identically to the matrix
 permanent per(ak,j ). The natural non-commutative analogue of the Birkhoff polytope Bn of n × n
 doubly stochastic matrices is the quantum Birkhoff polytope (the convex compact set of doubly
-stochastic n-tuples of density operators, cf. [2, 5, 6]):
+stochastic n-tuples of density operators, cf. [?, ?, ?]):
 (
 
 Qn (C) :=
@@ -204,11 +206,11 @@ k=1
 We write Dn (C) := {Q ∈ H+
 n : tr(Q) = 1} for the set of n × n quantum density matrices.
 
-In 1989, Bapat [2] conjectured the non-commutative van der Waerden inequality Dn (A1 , . . . , An ) ≥
-n!/nn for all A ∈ Qn (C), which Gurvits [6, 7] proved via capacity preservation of H-stable polyP
+In 1989, Bapat [?] conjectured the non-commutative van der Waerden inequality Dn (A1 , . . . , An ) ≥
+n!/nn for all A ∈ Qn (C), which Gurvits [?, ?] proved via capacity preservation of H-stable polyP
 nomials pA (x) = det( nk=1 xk Ak ). In the classical commutative setting A ∈ Bn , however, two
 strictly deeper structural inequalities hold:
-• Schrijver’s continuous permanental inequality (1998) [16]: For every A = (aij ) ∈ Bn ,
+• Schrijver’s continuous permanental inequality (1998) [?]: For every A = (aij ) ∈ Bn ,
 eij = aij (1 − aij ),
 setting a
 n
@@ -223,7 +225,7 @@ per(A)
 
 i,j=1
 
-• Gurvits’s Bethe–Schrijver inequality (2011) [8]: Using KKT duality on the Bethe free
+• Gurvits’s Bethe–Schrijver inequality (2011) [?]: Using KKT duality on the Bethe free
 energy functional together with (3), Gurvits proved that for every A ∈ Bn ,
 per(A) ≥
 
@@ -239,7 +241,7 @@ i,j=1
 and more generally log per(A) ≥ maxQ∈Bn i,j Qij log(Aij /Qij ) + (1 − Qij ) log(1 − Qij )
 for
 √ every entrywise positive A (later complemented by the tight upper bound per(A) ≤
-( 2)n Bethe(A) of Anari and Rezaei [1]).
+( 2)n Bethe(A) of Anari and Rezaei [?]).
 P
 
 2
@@ -247,7 +249,7 @@ P
 
 Because (1 − aij )1−aij is strictly log-convex in aij around 1/n, (4) automatically upgrades van
 der Waerden’s bound to an O(1)-exponent quantitative stability law on Bn . By contrast, in the
-non-commutative setting Qn (C), recent quantitative Bapat–Gurvits stability bounds [4] obtained
+non-commutative setting Qn (C), recent quantitative Bapat–Gurvits stability bounds [?] obtained
 P
 via the single-step capacity drop only yield an O(1/n)-exponent in nk=1 ∥Ak − n1 In ∥2F , leaving
 the non-commutative lifts of (3) and (4) completely open.
@@ -324,7 +326,7 @@ Theorem 1.2 (Riemannian Geodesic Log-Convexity of Mixed Discriminants). Let n �
 ery X1 , . . . , Xn , Y1 , . . . , Yn ∈ H++
 and every t ∈ [0, 1], let Xk #t Yk := Xk (Xk Yk Xk )t Xk
 n
-be the Kubo–Ando weighted geometric mean [10]. Then
+be the Kubo–Ando weighted geometric mean [?]. Then
 Dn X1 #t Y1 , . . . , Xn #t Yn
 
 
@@ -336,7 +338,7 @@ In particular,
 for every A ∈ Qn (C) with 0 ≺ Ak ≺ In , the map s 7→ log Dn A1 (In −A1 )s , . . . , An (In −
 
 An )s is convex on R.
-In classical Bethe–Schrijver theory, Gurvits [8] passes from (3) to (4) via diagonal scaling
+In classical Bethe–Schrijver theory, Gurvits [?] passes from (3) to (4) via diagonal scaling
 aij = eαi +βj qij (1 − qij ). In the non-commutative setting, the natural operator-scaling relation is
 congruence Ak = eαk G Qk (In − Qk ) G with G ∈ H++
 n , where G fails to commute with Qk . Our
@@ -734,8 +736,8 @@ closed-form interior rank-2 family A(t) ∈ Q3 (R) (t ∈ (0, 23 )) whose exact 
 7
 R(t) = (7 − 18t + 12t2 )/(4(1 − t)3 ) (yielding R( 16 ) = 234
 125 = 1.872 < 2 and limt→0+ R(t) = 4 ).
-Moreover, at the unique dimension n = 5 where spherical 2-designs on S 2 fail to exist [14],
-the pure-rational cyclic skew-symmetric Paley matrix V = 12 S5 ∈ Q5×5 breaks strictly below 53 :
+Moreover, at the unique dimension n = 5 where spherical 2-designs on S 2 fail to exist [?], the
+pure-rational cyclic skew-symmetric Paley matrix V = 21 S5 ∈ Q5×5 breaks strictly below 53 :
 D5 (P1 , . . . , P5 ) = 1 +
 
 5
@@ -758,7 +760,7 @@ dimensions and contrasts it with the classical Birkhoff polytope Bn .
 
 Riemannian Geodesic Log-Convexity of Mixed Discriminants
 
-We begin by proving Theorem 1.2. Recall Bapat’s rank-1 identity [2]: for any vectors w1 , . . . , wn ∈
+We begin by proving Theorem 1.2. Recall Bapat’s rank-1 identity [?]: for any vectors w1 , . . . , wn ∈
 Cn ,
 ∂n
 Dn (w1 w1∗ , . . . , wn wn∗ ) =
@@ -788,7 +790,7 @@ n = 4 (rank-2 / Q4 )
 n = 5 (rank-2 / Q5 )
 
 =2
-≥ 2 [16]
+≥ 2 [?]
 ≥ 2 (rank-2)
 ≥ 2 (rank-2)
 
@@ -807,7 +809,7 @@ All n ≥ 2 (balanced proj.)
 All n ≥ 2 (basis rank-2 limits)
 
 ≥ 2 (rank-2)
-≥ 1 [7]
+≥ 1 [?]
 ≥2
 
 ≤ 5/3 < 7/4 < 2
@@ -956,13 +958,11 @@ Comonotonic Congruence Trace-Log Inequality and Bethe–
 Schrijver Duality
 
 We now prove Theorem 1.3. The core inequality (10) is an exact non-commutative trace-logarithm
-bound whose proof requires only seven lines via exterior powers and Löwner’s theorem [13]
-(cf. [3, 9]).
+bound whose proof requires only seven lines via exterior powers and Löwner’s theorem [?] (cf. [?, ?]).
 Proof of Theorem 1.3. Part (a). Since Q, M ∈ H++
 commute and are comonotonic, there exists
 n
-n
-an orthonormal basis {e1 , . . . , en } of C in which both matrices are simultaneously diagonal with
+an orthonormal basis {e1 , . . . , en } of Cn in which both matrices are simultaneously diagonal with
 monotonically non-increasing eigenvalues:
 Q=
 
@@ -1023,22 +1023,13 @@ M ⪯
 
 i=1
 
-!
-
-mi IVk Cn .
-
-V V
+By functoriality of k ( k (XY Z) = (
 V
+positive definite operator k G,
 V
-V
-By functoriality of k ( k (XY Z) = ( k X)( k Y )( k Z)) and conjugation by the Hermitian
-Vk
 
-positive definite operator
 k
 ^
-
-G,
 
 k
 ^
@@ -1049,19 +1040,37 @@ k
 
 G
 
+mi IVk Cn .
+
+X)(
+
+Vk
+
+Y )(
+
+Vk
+
 k
 ^
+
+!
+
+k
+^
+
+!
+
+Vk
+
+V
 
 !
 
 M
 
-k
-^
-
-!
-
 G
+
+Z)) and conjugation by the Hermitian
 
 ⪯
 
@@ -1077,7 +1086,7 @@ mi
 
 i=1
 
-By Löwner’s theorem [13], the scalar logarithm is operator monotone on positive definite operators
+By Löwner’s theorem [?], the scalar logarithm is operator monotone on positive definite operators
 V
 of any finite dimension; applying log on k Cn yields
 log
@@ -1410,8 +1419,8 @@ which is (13).
 
 Part (d). Let DUm (X∥Y ) := tr(X(log X − log Y )) denote the Umegaki quantum relative entropy
 on H++
-joint convexity theorem [12] (subadditivity under the partial trace of a
-n . By Lieb’s L
+joint convexity theorem [?] (subadditivity under the partial trace of a
+n . By Lieb’sL
 P
 block-diagonal state k Qk 7→ k Qk ), for every Q ∈ Qn (C) and every x ∈ Rn++ ,
 n
@@ -1459,7 +1468,7 @@ x k Ak .
 k=1
 
 Since nk=1 tr(Qk log(xk Ak )) = nk=1 log xk + nk=1 tr(Qk log Ak ), negating both sides and taking
-the infimum over x ∈ Rn++ yields (14). Finally, by Gurvits’s operator-Sinkhorn theorem [5],
+the infimum over x ∈ Rn++ yields (14). Finally, by Gurvits’s operator-Sinkhorn theorem [?],
 e k C ∗ with C ∈ GLn (C)
 every strictly positive tuple admits an operator scaling Ak = eαk C Q
 e ∈ Qn (C); writing the polar decomposition C = GU with G = (CC ∗ )1/2 ∈ H++ and
@@ -1496,7 +1505,7 @@ Universal Loewner Sandwich, Balanced Projections, and the
 Capacity Barrier
 
 We prove Theorem 1.4 via an elementary merging induction and Gurvits’s degree-bounded capacity
-theorem [7, 11].
+theorem [?, ?].
 Lemma 4.1 (Exact Merging Inequality). For every n ≥ 2 and every probability vector p =
 P
 (p1 , . . . , pn ) ∈ ∆n−1 (pi ≥ 0, ni=1 pi = 1),
@@ -1713,7 +1722,7 @@ j=1 uj is convex on R (since det( j=1 e Aj ) =
 
 nonnegative coefficients cα ≥ 0, its logarithm is convex by Hölder’s inequality), hence attains its
 global minimum 0 at u = 0.
-By Gurvits’s exact truncated degree-bounded capacity theorem [7, Theorem 1.1] (see also [11]),
+By Gurvits’s exact truncated degree-bounded capacity theorem [?, Theorem 1.1] (see also [?]),
 for every H-stable homogeneous polynomial p of degree n with nonnegative coefficients and
 individual degrees degxj (p) ≤ kj ,
 n
@@ -2487,7 +2496,7 @@ P
 
 P
 
-• n = 4 (SIC-POVM tetrahedron [15]): ⃗rk ∈ √13 {(1, 1, 1), (1, −1, −1), (−1, 1, −1), (−1, −1, 1)}
+• n = 4 (SIC-POVM tetrahedron [?]): ⃗rk ∈ √13 {(1, 1, 1), (1, −1, −1), (−1, 1, −1), (−1, −1, 1)}
 (corresponding to spinors z0 = (1, 0)T , zr = ( √13 ,
 
 q
@@ -2786,7 +2795,7 @@ P
 over irreducible zero-diagonal unit-column matrices V ∈ Cn×n : does complex phase cancellation
 drive this limit all the way down to 1, or does a universal strictly-greater-than-1 floor persist?
 Open Problem 8.3 (Quantum Anari–Rezaei Upper Bound). Does the non-commutative analogue
-of the Anari–Rezaei theorem [1],
+of the Anari–Rezaei theorem [?],
 √
 
 Dn (A1 , . . . , An ) ≤ ( 2)n sup exp FBethe (A; Q) ,
@@ -2796,45 +2805,4 @@ hold for all n ≥ 1 and all A1 , . . . , An ∈ H++
 n ? Our preliminary probes on Q3 , Q4 , Q5 found zero
 violations, with equality attained at direct sums of 2 × 2 balanced blocks.
 
-References
-[1] Nima Anari and Alireza Rezaei. A tight analysis of Bethe approximation for permanent.
-Proceedings of the 60th Annual IEEE Symposium on Foundations of Computer Science
-(FOCS), pages 1434–1445, 2019.
-[2] Ravindra B. Bapat. Mixed discriminants of positive semidefinite matrices. Linear Algebra
-and its Applications, 126:107–124, 1989.
 19
-
-
-[3] Rajendra Bhatia. Positive Definite Matrices. Princeton University Press, 2007.
-[4] Lluís Eriksson. Quantitative non-commutative stability of Bapat–Gurvits’s mixed discriminant
-theorem, universal U (r) exterior-gauge invariance, and exact Laguerre convexity phase
-transitions of the Marcus–Spielman–Srivastava polynomial. AIRR Sovereign Preprint Archive,
-2026. Record ARR-2026-4D93M3C01B8KFVAJ.
-[5] Leonid Gurvits. Classical complexity and quantum entanglement. Journal of Computer and
-System Sciences, 69(3):448–484, 2004.
-[6] Leonid Gurvits. Hyperbolic polynomials approach to van der Waerden/Schrijver–Valiant like
-conjectures: sharper bounds, simpler proofs and algorithmic applications. Proceedings of the
-38th Annual ACM Symposium on Theory of Computing (STOC), pages 417–426, 2006.
-[7] Leonid Gurvits. Van der Waerden/Schrijver–Valiant like conjectures and stable (aka hyperbolic) homogeneous polynomials: one theorem for all. Electronic Journal of Combinatorics,
-15(1):R66, 2008.
-[8] Leonid Gurvits. Unleashing the power of Schrijver’s permanental inequality with the help
-of the Bethe approximation. Electronic Colloquium on Computational Complexity (ECCC),
-18:Report No. 169, 2011. arXiv:1106.2844.
-[9] Fumio Hiai and Dénes Petz. The Golden–Thompson trace inequality is complemented. Linear
-Algebra and its Applications, 181:153–185, 1993.
-[10] Fumio Kubo and Tsuyoshi Ando. Means of positive linear operators. Mathematische Annalen,
-246(3):205–224, 1980.
-[11] Monique Laurent and Alexander Schrijver. On Leonid Gurvits’s proof for permanents.
-American Mathematical Monthly, 117(10):903–911, 2010.
-[12] Elliott H. Lieb. Convex trace functions and the Wigner–Yanase–Dyson conjecture. Advances
-in Mathematics, 11(3):267–288, 1973.
-[13] Karl Löwner. Über monotone Matrixfunktionen. Mathematische Zeitschrift, 38:177–216,
-1934.
-[14] Yoshio Mimura. A construction of spherical 2-design. Graphs and Combinatorics, 6(4):369–372,
-1990.
-[15] Joseph M. Renes, Robin Blume-Kohout, Andrew J. Scott, and Carlton M. Caves. Symmetric informationally complete quantum measurements. Journal of Mathematical Physics,
-45(6):2171–2180, 2004.
-[16] Alexander Schrijver. Counting 1-factors in regular bipartite graphs. Journal of Combinatorial
-Theory, Series B, 72(1):122–135, 1998.
-
-20

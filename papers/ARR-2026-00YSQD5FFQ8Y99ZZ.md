@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, lattice Yang-Mills theory, flat connections, Wilson Hessian, Morse-Bott theory, Kogut-Susskind Hamiltonian, Osterwalder-Seiler transfer matrix, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.49/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.67/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202600ysqd5ffq8y99zz.v2](https://n2t.net/ark:/77985/a1arr202600ysqd5ffq8y99zz.v2)
 
 ## How to Cite

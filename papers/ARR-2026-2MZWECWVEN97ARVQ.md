@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** projective duality, Gauss map, Tjurina number, Milnor number, osculating absorption, scheme-theoretic fibre, ramification
-- **AIRR-RATING-1.4 Screening:** 7.00/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.08/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262mzwecwven97arvq.v2](https://n2t.net/ark:/77985/a1arr20262mzwecwven97arvq.v2)
 
 ## How to Cite

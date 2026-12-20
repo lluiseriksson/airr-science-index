@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Yang-Mills, SU(N) lattice gauge theory, large-field stability, Peierls bound, reflection positivity, Chessboard estimate, Haar shelling, D4 root lattice, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.65/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.47/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202665sszvf5x69h3vm3.v1](https://n2t.net/ark:/77985/a1arr202665sszvf5x69h3vm3.v1)
 
 ## How to Cite

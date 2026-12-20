@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Number theory
 - **Keywords:** Beal conjecture, generalized Fermat equation, blocking primes, Frey curves, modular method, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.97/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.02/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260182zzahr696avkk.v1](https://n2t.net/ark:/77985/a1arr20260182zzahr696avkk.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 We investigate the Generalized Fermat-Beal equation A^p + B^q = C^r (gcd(A,B,C)=1, p,q,r >= 3) across three layers: (1) a constructive 3-modulus Generalized CRT Master Orbit-Scaling Theorem reducing N_l^{unit}(p,q,r) to a 1-variable intersection governed solely by (g_12,g_23,g_13), yielding Universal Coprime-Exponent Invariance, sharp Left-vs-Cross asymmetry, genuine non-FLT (G_0=1) blocking primes (including unique blocking prime l=7 for pairwise-coprime (2u,6v,3w) with 3 nmid u, 2 nmid w, multi-prime cascades, and k=2 obstructions), and universal Z_l-local solvability; (2) Beal-specific Level-9 and Level-18 minimal Frey curves E*_{x,y} and E**_{x,y} for x^3 + y^4 = z^p paired with an elementary 3-adic parity obstruction on X_0(13), unconditionally eliminating four infinite congruence families for all primes p >= 11 without exception (and p >= 3 via known results); and (3) an overflow-free 128-bit exhaustive sweep of 758,167,027,729 pairs for A^p + B^q = C^r across 19 open signatures up to 3.38e38 with zero counterexamples, backed by 20 zero-Classical.choice Lean 4.36.0 kernel theorems.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-0182ZZAHR696AVKK v1 [Mathematics] 13 Dec 2026
 
 The Master Orbit-Scaling Law, Asymmetric
 Blocking-Prime Dichotomy, and Beal-Specific

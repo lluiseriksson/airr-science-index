@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal conjecture, generalized Fermat equations, signature (7, 7, p), Q(zeta_7)+ cubic splitting, Serre local congruence, Second Case, Frey-Hellegouarch curves, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.47/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265sd9edkgvq9c492s.v1](https://n2t.net/ark:/77985/a1arr20265sd9edkgvq9c492s.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 We resolve the primary open problems left by Papers #12 and #13 and establish a unified Second-Case (p nmid z) framework across all four classical generalized Fermat-Beal signatures (3,3,p), (3,4,p), (5,5,p), and (7,7,p), assuming strong primitivity gcd(x,y)=1. Backed by 8 standalone sorry-free Lean 4.36.0 theorems (BealCycle17.lean; 155 cumulative) and an AST_AUDIT 0/0/0 zero-float Python suite (verify_beal_paper14.py), we prove unconditionally (zero GRH, zero Hilbert modular forms): (1) The 2-division cubics of 196a1, 392c1, and 392f1 split over Q(zeta_7)+ with square discriminants (49, 2401, 49), forcing 4 | (p+1-a_p) for all p == +-1 (mod 7) and eliminating p | H_7(x^r, +-y^s) for every prime p >= 5, p != 7; (2) Serre's good-reduction G_{Q_p} congruence at q = p removes the p != q caveat across all Q_19/Q_26 primes, resolving x^{14r} + y^{14s} = dz^p for EVERY prime p >= 5 (zero exceptions) for d in {5, 10, 13, 17, 26, 34, 65}, and killing the Second Case on Branch I (196a1) for 157/165 (95.15%) and odd-z d=2 (392f1) for 159/165 (96.36%) of primes 5 <= p < 1000; (3) Explicit rational 2-torsion on all 8 obstruction curves (24a1, 36a1, 72a1, 96a1, 100a1, 200b1, 288a1, 288e1) closes the Second Case for all p >= 7 on (3,3,p) and (5,5,p) and all p >= 11 on level-96/288 (3,4,p), while full 3-torsion of CM curve 27a1 over Q(zeta_3) characterizes |a_p|=1 iff 4p-1=27k^2; and Wave 12 advances our overflow-free 128-bit frontier to 6,892,443,469,762 pairs (0 hits).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-5SD9EDKGVQ9C492S v1 [math.NT] 6 Dec 2026
 
 Universal Q(ζ7)+ Cubic Splitting, Complete
 All-Prime p ∤ H7 Elimination on Signature (7, 7, p),

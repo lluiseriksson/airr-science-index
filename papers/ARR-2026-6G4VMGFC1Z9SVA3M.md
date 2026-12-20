@@ -30,6 +30,8 @@ For a complex polynomial P(z) = prod_{j=1}^n (z - z_j) of degree n >= 2 and expo
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6G4VMGFC1Z9SVA3M v1 [math.CV] 13 Dec 2026
+
 Sharp Phase Transitions, Universal Logarithmic
 Bounds,
 and Exact Structural Resolutions of Borcea’s

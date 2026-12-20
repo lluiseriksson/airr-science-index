@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, non-prime translation spectral constant, characteristic-2 cross additive energy, matching pair-hit stability, max-2-plane cliff cap, Bose-Burton theorem, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.67/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.15/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265wvw1bc9am9qrtzs.v1](https://n2t.net/ark:/77985/a1arr20265wvw1bc9am9qrtzs.v1)
 
 ## How to Cite

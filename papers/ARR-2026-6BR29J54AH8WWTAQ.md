@@ -30,6 +30,8 @@ Let g(n) denote the minimum cardinality of a finite additive 2-basis A subset N_
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6BR29J54AH8WWTAQ v1 [math.NT] 13 Dec 2026
+
 A Two-Domain Pinned-Phase Semidefinite Duality
 Bound
 for Finite Additive 2-Bases (Erdős Problem #791)

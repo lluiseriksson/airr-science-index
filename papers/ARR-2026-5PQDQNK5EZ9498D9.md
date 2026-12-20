@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** hypercube inducibility, Goldwasser-Hansen Conjecture 9.5, affine subspace inducibility, cyclic modular codes, Fourier moments, syndrome sampling, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.82/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.07/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265pqdqnk5ez9498d9.v1](https://n2t.net/ark:/77985/a1arr20265pqdqnk5ez9498d9.v1)
 
 ## How to Cite

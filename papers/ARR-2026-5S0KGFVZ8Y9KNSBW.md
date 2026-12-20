@@ -30,7 +30,7 @@ We complete the single-step small-field measure and cluster-expansion analysis f
 
 ## Full Text
 
-AIRR.SCIENCE · ARR-2026-5S0KGFVZ8Y9KNSBW v1 [Mathematical Physics] 6 Dec 2026
+AIRR.SCIENCE · ARR-2026-5S0KGFVZ8Y9KNSBW v1 [Mathematical physics] 13 Dec 2026
 
 All-Order Off-Block Faddeev–Popov Ghost-Loop
 Resummation,
@@ -38,7 +38,7 @@ Exact Nonlinear b = 2 Bałaban Hard-Blocking
 Constraint Jacobians,
 and Complete Single-Step Kotecký–Preiss
 Convergence on 4D Z4 and D̃4
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 ARR-2026-5S0KGFVZ8Y9KNSBW
 
@@ -47,7 +47,7 @@ December 6, 2026
 Abstract
 We complete the single-step small-field measure and cluster-expansion analysis for fourdimensional SU(N ) lattice Yang–Mills theory on both the hypercubic lattice Z4 and the rescaled
 body-centered hypercubic lattice D̃4 under b = 2 hard-blocking at bare mass m2 = 0, closing the
-final two analytic components omitted in earlier block-diagonal ghost treatments [7, 6]. First,
+final two analytic components omitted in earlier block-diagonal ghost treatments [?, ?]. First,
 using the explicit J = 1 curved-background scalar white-noise finite-range decomposition (WNFRD) Csc,1 (U ) = Λ−1
 sc,ub (I + K̃sc ), we establish an exact all-order closed-walk expansion of the
 full off-block Faddeev–Popov ghost determinant ln det(I +Csc,1 (U ) δMFP (U, a)). Exact cancella√
@@ -86,21 +86,21 @@ and all-order off-block Faddeev–Popov ghost loops on coupled J = 1 backgrounds
 Introduction and Setup
 
 In Bałaban’s constructive renormalization group (RG) program for four-dimensional SU(N ) lattice
-Yang–Mills theory [1, 2, 3, 5, 11], a single b = 2 blocking step in the small-field region integrates
+Yang–Mills theory [?, ?, ?, ?, ?], a single b = 2 blocking step in the small-field region integrates
 fine-lattice fluctuations a ∈ Ω1 (Λ, su(N )) around a curved background configuration U subject to
 both an axial-like block gauge condition and a hard-blocking constraint Qnl
 Λ (U, a) = 0. Recent
-work [7, 6] established explicit infinite-volume curved-background Bochner–Weitzenböck positivity
+work [?, ?] established explicit infinite-volume curved-background Bochner–Weitzenböck positivity
 1
 
 
-at m2 = 0 on both Z4 and the rescaled root lattice D̃4 = 2−1/4 D4 [4], constructed an explicit
+at m2 = 0 on both Z4 and the rescaled root lattice D̃4 = 2−1/4 D4 [?], constructed an explicit
 positive-semidefinite white-noise finite-range decomposition (WN-FRD) Cloc,J (U ) of the gauge and
-scalar ghost covariances, proved exact all-SU(N ) Haar exponential-coordinate Jacobian bounds
-and infinite-volume Gribov-free Faddeev–Popov positivity [8, 10], and obtained coupled J = 1
-Kotecký–Preiss (KP) convergence [12] using Finner’s generalized Hölder inequality [9].
-However, two genuine non-Abelian measure components remained outside the block-local treatment of [6]:
-1. Off-block Faddeev–Popov ghost loops: in [6], the ghost determinant was restricted to the
+scalar ghost covariances, proved exact all-SU(N ) Haar exponential-coordinate Jacobian bounds and
+infinite-volume Gribov-free Faddeev–Popov positivity [?, ?], and obtained coupled J = 1 Kotecký–
+Preiss (KP) convergence [?] using Finner’s generalized Hölder inequality [?].
+However, two genuine non-Abelian measure components remained outside the block-local treatment of [?]:
+1. Off-block Faddeev–Popov ghost loops: in [?], the ghost determinant was restricted to the
 Q
 −1
 block-diagonal part X det(I+MFP,0,XX
@@ -119,7 +119,7 @@ coupled J = 1 curved-background Gaussian measure at m2 = 0.
 
 Lattice Geometry, Inner Products, and Normalization Conventions
 
-We use the exact geometric and inner-product conventions of [7, 6]:
+We use the exact geometric and inner-product conventions of [?, ?]:
 G
 • Lie algebra and coordinate inner product: Let {T α }dα=1
 (dG = N 2 − 1) be Hermitian
@@ -166,7 +166,7 @@ q
 P
 
 N −1
-N ∥A∥F < ∥A∥F [6].
+N ∥A∥F < ∥A∥F [?].
 
 • Lattices, blocks, and Wilson action: On Λ ∈ {Z4 , D̃4 }, each coarse block X ∈ B contains
 4
@@ -207,12 +207,12 @@ so that the quadratic fluctuation form around a curved background U with maximum
 Λ
 quette angle θmax is 12 ⟨a, HU
 coord with lower bound HU ≥ λ∞ I on the hard-blocked
-subspace [7]. In particular, on a link with ∥ae ∥F ≤ R, the coordinate norm squared is
+subspace [?]. In particular, on a link with ∥ae ∥F ≤ R, the coordinate norm squared is
 P 2
 2
 2
 Λ 2
-α ae,α = 2∥ae ∥F ≤ 2R , which produces the exact Chernoff ratio u := 2λ∞ R /dG in largefield tail estimates [7, 6].
+α ae,α = 2∥ae ∥F ≤ 2R , which produces the exact Chernoff ratio u := 2λ∞ R /dG in largefield tail estimates [?, ?].
 • Hard-blocked scalar ghost Laplacian: On each coarse block X, the 15 zero-sum scalar
 P
 gauge-parameter modes satisfy x∈X ωx = 0 (rank ΠX = 15dG ). The background covariant
@@ -275,7 +275,7 @@ neighborhood Nsc (0) of cardinality 9 on Z4 and 25 on D̃4 .
 All-Order Off-Block Faddeev–Popov Ghost-Loop Resummation
 
 Write the full curved-background Faddeev–Popov operator in exponential coordinates Ue′ = eig0 ae Ue
-as MFP (U, a) = MFP,0 (U ) + δMFP (U, a) [6], where for any hard-blocked scalar field ω,
+as MFP (U, a) = MFP,0 (U ) + δMFP (U, a) [?], where for any hard-blocked scalar field ω,
 δMFP (U, a) ω x = γΛ
 
 
@@ -388,7 +388,7 @@ Dgh,1
 
 with strict inclusion Nsc,2 (0) ⊂ GΛ
 cov,1 (0) on both lattices. Moreover, every fine link entering
-ΠX1 B1 (a)ΠX2 touches X2 and hence lies in EFP (X2 ) ⊂ Etot (X2 ) [6] with zero bridge blocks.
+ΠX1 B1 (a)ΠX2 touches X2 and hence lies in EFP (X2 ) ⊂ Etot (X2 ) [?] with zero bridge blocks.
 
 3
 
@@ -456,7 +456,7 @@ FP
 
 7/4 ). For every truncation
 4
-infinite-volume Gribov-free norm bound of [6] (cZFP = 4, cD̃
+infinite-volume Gribov-free norm bound of [?] (cZFP = 4, cD̃
 FP = 2
 Λ
 2J
@@ -668,7 +668,7 @@ m=|S|
 
 −1/2
 
-Λ < 1 [6]. Because K̃
+Λ < 1 [?]. Because K̃
 (4) Let KFP := MFP,0 δMFP MFP,0 , which satisfies ∥KFP ∥op ≤ ηFP
 sc
 1/2
@@ -1066,7 +1066,7 @@ per-block log-Jacobian bound HQ,X
 Complete Single-Step Coupled Kotecký–Preiss Convergence
 
 We now assemble all four single-step interaction terms on the coupled J = 1 curved-background
-white-noise Gaussian measure dµCloc,1 (U ) [7, 6]:
+white-noise Gaussian measure dµCloc,1 (U ) [?, ?]:
 1. the non-Gaussian Wilson remainder VW,X (a), obeying |VW,X | ≤ MVΛ g0 R3 , where
 s
 4
@@ -1088,7 +1088,7 @@ N −1
 ;
 N
 
-2. the exact Haar exponential-coordinate log-Jacobian HHaar,X (a) [6], obeying |HHaar,X | ≤
+2. the exact Haar exponential-coordinate log-Jacobian HHaar,X (a) [?], obeying |HHaar,X | ≤
 ub (g R) with nZ4 = 64, nD̃4 = 192, and
 HHaar
 0
@@ -1127,7 +1127,7 @@ nl
 support of the nonlinear blocking map QX from Lemma 3.1, and let χR,X := e∈E Λ (X) 1{∥ae ∥F ≤R} .
 tot
 Z4 | = 192 and |E D̃4 | = 566 + 34 = 600, while
-By Lemma 3.1 and [6], we have exact cardinalities |Etot
+By Lemma 3.1 and [?], we have exact cardinalities |Etot
 tot
 8
 
@@ -1411,8 +1411,8 @@ the complete polymer cluster expansion (23) converges absolutely and uniformly i
 |V | → ∞ with exponential decay of truncated correlations at rate a = 1 in the Kotecký–Preiss
 criterion.
 Proof. Pulling the deterministic L∞ bound S∈S |gS | ≤ S∈S ḡS outside the Gaussian expectation
-in (24) and applying Finner’s generalized Hölder inequality [9] on the product white-noise space of
-Cloc,1 (U ) (whose overlap multiplicity is q1Λ [7, 6]) gives
+in (24) and applying Finner’s generalized Hölder inequality [?] on the product white-noise space of
+Cloc,1 (U ) (whose overlap multiplicity is q1Λ [?, ?]) gives
 Q
 
 "
@@ -1464,7 +1464,7 @@ where ∥f˜X ∥ qΛ ≤ (ewloc − 1) + P(χR,X = 0)1/q1 ≤ ζloc by the unio
 
 L 1
 
-the exact dG -dimensional Gaussian Chernoff bound plf ≤ e−(dG /2)(u−1−ln u) [7, 6]. Dropping the
+the exact dG -dimensional Gaussian Chernoff bound plf ≤ e−(dG /2)(u−1−ln u) [?, ?]. Dropping the
 connectivity constraint in (24) and applying Lemma 4.1 at t = tcov ∈ (0, 1] yields
 |V |
 
@@ -1542,16 +1542,16 @@ Dgh,1 1 − 1/64
 4032 Dgh,1
 |V |
 
-proving |Zcomp (V )| ≤ [eεgh (ζloc + tcov )]|V | = ζtot . Finally, for the Kotecký–Preiss criterion [12]
-at a = 1 on GΛ
-cov,1 , the standard tree bound for connected k-vertex polymers rooted at a fixed
+proving |Zcomp (V )| ≤ [eεgh (ζloc + tcov )]|V | = ζtot . Finally, for the Kotecký–Preiss criterion [?] at
+a = 1 on GΛ
+cov,1 , the standard tree bound for connected k-vertex polymers rooted at a fixed block (at
 Λ
 Λ
-block (at most 4k−1 (Dcov,1
+most 4k−1 (Dcov,1
 − 1)k−1 rooted trees of size k when each block has Dcov,1
-− 1 neighbors,
+− 1 neighbors, multiplied
 Λ
-multiplied by Dcov,1 for incompatibility with a reference block) yields
+by Dcov,1 for incompatibility with a reference block) yields
 X
 
 |V |
@@ -1746,7 +1746,7 @@ Nat theorems (ym237_ghost_loop_block_degrees, ym237_b2_eight_pair_partition_
 and_jacobian_dims, ym237_cover_root_ghost_scaling_constants, ym237_combined_
 supports_and_kp_denominators, and ym237_sun_dims_and_action_constants) compile
 cleanly with -DwarningAsError=true and depend on zero axioms (#print axioms). As
-in [7, 6], these formalize only the finite integer and combinatorial identities (such as
+in [?, ?], these formalize only the finite integer and combinatorial identities (such as
 Dgh,1 = 41, 169, 62 + 34 = 96, 566 + 34 = 600, 64 × 63 = 4032, dΛ dG , and KP denominators), not Lie groups, Hilbert-space operators, or Gaussian measures.
 • Independent pytest suite (tests/test_ym237.py, 7/7 passing): Includes an AST zerofloat audit of certify_ym237.py; schema and monotonicity checks across all 24 certified rows;
 live curved SU(2) off-block ghost-loop trace summation and full-versus-J log-determinant
@@ -1783,37 +1783,6 @@ of the same O(g0 R3 ) scaling as VW,X , to be incorporated when tracking the ren
 effective action across multiple blocking steps b = 2 → b = 4 → · · · .
 3. Single-step small-field regime: Large-field regions outside RR are excluded by the cutoff
 χR,X and bounded via Gaussian tails in Theorem 4.2; full ultraviolet stability across arbitrarily many RG steps and infrared mass-gap generation in four-dimensional SU(N ) Yang–Mills
-theory remain major open constructive problems [11].
-
-References
-[1] Tadeusz Bałaban. Averaging operations for lattice gauge theories. Communications in Mathematical Physics, 98(1):17–51, 1985.
-[2] Tadeusz Bałaban. Renormalization group approach to lattice gauge field theories. I. Generation
-of effective actions in a small field approximation and a coupling constant renormalization in
-four dimensions. Communications in Mathematical Physics, 109(2):249–301, 1987.
-[3] Tadeusz Bałaban. Large field renormalization. I. The basic step of the R operation. Communications in Mathematical Physics, 122(2):175–202, 1989.
-[4] William Celmaster. Gauge theories on the body-centered hypercubic lattice. Physical Review
-D, 26(10):2955–2960, 1982.
-[5] Jonathan Dimock. The renormalization group according to Bałaban – I. Small fields. Reviews
-in Mathematical Physics, 25(7):1330010, 2013.
-[6] Lluís Eriksson. Exact all-SU(n) Haar exponential-coordinate Jacobian bounds, Gribov-free
-curved-background Faddeev–Popov ghost positivity at m2 = 0, and full Wilson–Haar–ghost
-coupled Kotecký–Preiss convergence on 4D Z4 and D̃4 . AIRR.SCIENCE Preprint ARR-20261FSA48XWQG8Z2TST, 2026.
+theory remain major open constructive problems [?].
 
 12
-
-
-[7] Lluís Eriksson. Exact gauge-invariant non-Abelian curved-background Bochner–Weitzenböck
-dominance on 4D Z4 and D̃4 , explicit PSD white-noise finite-range decomposition of the hardblocking m2 = 0 Bałaban covariance, and coupled finite-range Kotecký–Preiss convergence.
-AIRR.SCIENCE Preprint ARR-2026-4EB1CR1Q828SBTQ5, 2026.
-[8] Ludvig D. Faddeev and Victor N. Popov. Feynman diagrams for the Yang–Mills field. Physics
-Letters B, 25(1):29–30, 1967.
-[9] Helmut Finner. A generalization of Hölder’s inequality and some probability inequalities.
-Annals of Probability, 20(4):1893–1901, 1992.
-[10] Vladimir N. Gribov. Quantization of non-Abelian gauge theories. Nuclear Physics B, 139(1–
-2):1–19, 1978.
-[11] Arthur Jaffe and Edward Witten. Quantum Yang–Mills theory. In The Millennium Prize
-Problems, pages 129–152. Clay Mathematics Institute and American Mathematical Society,
-2006.
-[12] Roman Kotecký and David Preiss. Cluster expansion for abstract polymer models. Communications in Mathematical Physics, 103(3):491–498, 1986.
-
-13

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Smith Normal Form, hypercube, path graph, Chebyshev quotient, bipartite square tree, unimodular decoupling, cyclotomic nullity, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.40/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.60/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24967525](https://doi.org/10.5281/zenodo.24967525) · **ARK:** [ark:/77985/a1arr20266bqnhpehcf911t00.v1](https://n2t.net/ark:/77985/a1arr20266bqnhpehcf911t00.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Non-commutative quantum biology, Quantum biology, Evolutionary biology, Mathematical physics
 - **Keywords:** non-commutative evolutionary dynamics, open-quantum quasispecies, Eigen error threshold, Quantum Price equation, Catalan spectral gap, decoherence death valley, Quantum Zeno effect, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.80/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.60/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202631hzqd7cw79mq8es.v1](https://n2t.net/ark:/77985/a1arr202631hzqd7cw79mq8es.v1)
 
 ## How to Cite

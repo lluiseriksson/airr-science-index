@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Optimal Transport, Linear Algebra
 - **Keywords:** quantum Wasserstein distance, quantum optimal transport, quantum error-correcting codes, Knill-Laflamme distance, stabilizer states, absolutely maximally entangled states, GHZ coherence, Werner-Holevo channel, partial transpose, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.73/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263gcnvm2ffh8q888v.v1](https://n2t.net/ark:/77985/a1arr20263gcnvm2ffh8q888v.v1)
 
 ## How to Cite

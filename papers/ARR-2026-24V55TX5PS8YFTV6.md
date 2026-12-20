@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Analysis of PDEs, Functional Analysis, Spectral Theory
 - **Keywords:** discrete Rellich inequality, integer lattice Z^d, sharp constants, Hardy-type quadratic form, critical supersolutions, anisotropic harmonic correction, Taylor-Bernstein certificates, zero-float verification, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.85/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 5.65/10 (6★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202624v55tx5ps8yftv6.v1](https://n2t.net/ark:/77985/a1arr202624v55tx5ps8yftv6.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Let mu_d be the sharp constant in the discrete Rellich inequality sum_{x in Z^d} |Delta u(x)|^2 >= mu_d sum_{x != 0} u(x)^2 / |x|^4 for finitely supported u: Z^d -> R with u(0) = 0, where Delta is the nearest-neighbour Laplacian. Gupta showed mu_d ~ d^2 in order, and the leading asymptotics mu_d ~ 4d^2 are known (Huang-Ye; three-term asymptotics by Lizama). However, no exact value of mu_d was known in any dimension d >= 2, and the problem was described as wide open for Z^d with d > 2m (m = 2, so d > 4). We prove mu_d = C_d = d^2(d-4)^2/16 for 5 <= d <= 8 (mu_5 = 25/16, mu_6 = 9, mu_7 = 441/16, mu_8 = 64), so the lattice constant coincides with Rellich's continuum constant, and we prove strict inequality mu_d < C_d for every d >= 10 (mu_10 < 213.91 < 225, mu_11 < 284.31 < 5929/16, mu_12 < 363.11 < 576, and mu_d <= 4d^2 + 2d < C_d for d >= 13). The lower bounds come from a pointwise square completion reducing the fourth-order problem to the second-order Hardy-type form Q(u) = sum_{x != 0} (-Delta u)(x) u(x) / |x|^2, whose sharp constant kappa_d we prove equals d(d-4)/4 for 5 <= d <= 8 and satisfies kappa_d < d(d-4)/4 for d >= 10 (Theorem 1.2). Positive critical supersolutions establish the lower bounds: for d = 5, 6, 7 we use completely monotone radial tails (|x|^2 + beta)^(-(d-4)/4) reduced to a univariate axis inequality via a Bernstein convexity lemma; for d = 8 we add an explicit harmonic quartic correction and certify the bivariate far field in (1/|x|, sum theta_j^4) by exact interval-polynomial Taylor-Bernstein arithmetic and Jensen moment bounds. In the remaining dimension d = 9 we prove kappa_9 >= 107/10 and 11449/100 <= mu_9 <= C_9 = 2025/16. All certificates are verified in exact rational arithmetic by an AST-audited zero-float verifier (AST=(0,0,0)), independently in 50-digit mpmath arithmetic, by 22 pytest -W error tests, and in pure Init-only Lean 4.36.0 (-DwarningAsError=true).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-24V55TX5PS8YFTV6 v1 [Mathematics] 12 Dec 2026
 
 Sharp Rellich constants on the integer lattice Zd:
 coincidence with the continuum for 5 ≤ d ≤ 8, strict inequality for

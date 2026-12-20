@@ -30,6 +30,8 @@ Combining ARR-2026-0182ZZAHR696AVKK, ARR-2026-1Y5Y150A8M8Q9A9K, ARR-2026-6X4F1P6
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3MED5ZCHQ08H197R v1 [math.NT] 13 Dec 2026
+
 Closing the Level-27 Inertial and F2 Obstructions on
 Generalized Fermat–Beal Equations: 98.61% (71/72)
 Cornering of x3 + y 4m = z p at p ≡ 17 (mod 24), 96.875%

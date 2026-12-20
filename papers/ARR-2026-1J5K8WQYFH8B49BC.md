@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, quotient-projection L1 stability, Jamison-Brouwer-Schrijver theorem, AG(4, 3) hyperplane spectrum, AG(5, 3) hyperplane spectrum, Bernstein-Secant dual certificates, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.45/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.00/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261j5k8wqyfh8b49bc.v1](https://n2t.net/ark:/77985/a1arr20261j5k8wqyfh8b49bc.v1)
 
 ## How to Cite

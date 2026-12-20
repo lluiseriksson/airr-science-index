@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, lattice gauge theory, Wilson action, thermodynamic limit, Kotecky-Preiss cluster expansion, Dobrushin polymer positivity, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.15/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.02/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265sgnydasrb9v9vf9.v2](https://n2t.net/ark:/77985/a1arr20265sgnydasrb9v9vf9.v2)
 
 ## How to Cite

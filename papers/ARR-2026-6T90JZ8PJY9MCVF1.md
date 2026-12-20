@@ -30,6 +30,8 @@ We establish three sharp, all-coupling, all-rank functional-inequality theorems 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6T90JZ8PJY9MCVF1 v1 [Mathematical physics] 13 Dec 2026
+
 Sharp All-Coupling Log-Sobolev Laws, the All-Rank
 Wilson-vs.-Heat-Kernel LSI Chasm, and the
 Open-vs.-Periodic Topological Freezing Dichotomy in

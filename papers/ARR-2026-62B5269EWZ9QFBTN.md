@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Analysis of PDEs, Functional Analysis, Spectral Theory
 - **Keywords:** discrete Hardy-Rellich inequality, fourth-order biharmonic operator, polyharmonic lattice operator, integer lattice Z^d, sharp constants, all-order breaking law, linear pair reduction, Tensor Bernstein certificates, zero-float verification, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.40/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 4.55/10 (5★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202662b5269ewz9qfbtn.v1](https://n2t.net/ark:/77985/a1arr202662b5269ewz9qfbtn.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 For m >= 1 and d > 2m let mu_{m,d} be the sharp constant in the lattice Hardy-Rellich inequality sum_{x in Z^d} |D^m u|^2 >= mu_{m,d} sum_{x != 0} u(x)^2 / |x|^{2m} over finitely supported u with u(0) = 0, where D^m = Delta^{m/2} for even m and D^m = grad Delta^{(m-1)/2} for odd m. The continuum constant is C_{m,d} = prod_{j=0}^{m-1} ((d - 2m + 4j)/2)^2. Exact values of mu_{m,d} were previously known only for m <= 3. For the biharmonic order m = 4, where C_{4,d} = (d(d-4)(d-8)(d+4)/16)^2, we prove: (1) mu_{4,9} = C_{4,9} = 342225/256 exactly; (2) 10450 <= mu_{4,10} <= C_{4,10} = 11025 and 28000 <= mu_{4,11} <= C_{4,11} = 12006225/256; (3) mu_{4,d} < C_{4,d} for d = 12, 13 by exact Ritz quotients; and (4) mu_{4,d} <= 16 d^4 + 48 d^3 + 12 d^2 - 6 d < C_{4,d} for every d >= 14. For every order m >= 1 we prove an explicit breaking law: testing with u = delta_{e_1} yields mu_{m,d} <= ((-Delta)^m)_{00} < C_{m,d} if and only if d >= d_delta(m), with d_delta(m) = 12, 13, 13, 14, 15, 16, 17, 19, 20, 22 for m = 1,..., 10 and d_delta(m) = 2m + 1 for every m >= 11. In particular, for every m >= 11 and every admissible d > 2m, mu_{m,d} < C_{m,d} (no coincidence dimension exists). The proof combines a Bessel-function majorant M_m(d) <= (2d)^m exp(m^2/(4d)), a monotonicity lemma, and induction in m from m = 11. The lower bounds rest on a four-step chain (two square completions and two Allegretto-Piepenbrink steps) and a linear pair reduction identity 2 H_rho psi - rho^2 psi / V = -Delta^0(V(-Delta^0 psi)) for rho = V(-Delta^0 psi)/psi, extending to a general m-step scheme that is lossless in the continuum. All certificates are verified by an AST-audited zero-float verifier (AST_AUDIT=(0,0,0), ALL_PASS), independently cross-checked at 50 digits (HP_ALL_OK), tested by 23/23 pytest -W error checks, and kernel-checked in pure Init-only Lean 4.36.0 (-DwarningAsError=true, no sorryAx).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-62B5269EWZ9QFBTN v1 [Mathematics] 12 Dec 2026
 
 Sharp fourth-order Hardy–Rellich constants on Zd and a universal
 high-dimension breaking law for lattice Hardy–Rellich constants of

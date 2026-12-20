@@ -30,6 +30,8 @@ For integers n > k >= 0 and 1 <= p, q <= infty, let lambda_3(n, k, p, q) denote 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3BADM8NJY39VGA5B v1 [math.CA] 13 Dec 2026
+
 The Nazarov–Shcheglova Conjecture
 for Sharp One-Dimensional Sobolev Inequalities:
 Complete L2 and Second-Order Theory, Quantitative

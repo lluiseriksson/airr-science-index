@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills glueball correlator, plaquette susceptibility, Osterwalder-Seiler reflection positivity, Migdal-Rusakov character expansion, Gross-Witten-Wadia crossover, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.77/10 (4★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731261](https://doi.org/10.5281/zenodo.24731261) · **ARK:** [ark:/77985/a1arr20267qj1hpn56j8jn92p.v1](https://n2t.net/ark:/77985/a1arr20267qj1hpn56j8jn92p.v1)
 
 ## How to Cite

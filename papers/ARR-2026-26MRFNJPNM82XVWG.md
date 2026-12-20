@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Digital Signal Processing
 - **Keywords:** Digital Signal Processing, MIMO FIR filters, matrix polynomials, tangential interpolation, linear-phase filters, block Krylov methods, Bernstein polynomials, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.03/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.07/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202626mrfnjpnm82xvwg.v2](https://n2t.net/ark:/77985/a1arr202626mrfnjpnm82xvwg.v2)
 
 ## How to Cite

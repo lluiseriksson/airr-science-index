@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** A_alpha matrix, Nikiforov PSD threshold, Hadamard obstruction, spectral spread, Richardson graph filtering, quaternionic matrix, equiangular tight frames, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=4 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265swt7nnms88bpv4a.v1](https://n2t.net/ark:/77985/a1arr20265swt7nnms88bpv4a.v1)
 
 ## How to Cite

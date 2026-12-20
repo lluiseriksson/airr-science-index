@@ -30,6 +30,8 @@ We determine the exact critical negative-type (Hilbert-space snowflaking) expone
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-40RFV64DEM9F6BHG v1 [Mathematics] 13 Dec 2026
+
 The Cut-Locus Branch-Point Obstruction: Exact
 Negative-Type Snowflaking Classification on Compact
 Rank-1 Symmetric Spaces and Quantum State Spaces

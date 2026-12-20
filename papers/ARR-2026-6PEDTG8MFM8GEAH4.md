@@ -30,16 +30,18 @@ In a companion paper (ARR-2026-2N5EFWSTPX80SRGN), we established the Universal D
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6PEDTG8MFM8GEAH4 v1 [Mathematics] 13 Dec 2026
+
 Dual Krawtchouk Interior Contraction, the Stepped
 Multi-Branch Dual Hahn Law, Ghost-Mode Total
 Annihilation, and All-n Resolution of Lieb’s 1966
 Conjecture for All Non-Rectangular Three-Row
 Partitions
-Lluís Eriksson
+Lluis Eriksson
 December 2026
 
 Abstract
-In a companion paper [3], we established the Universal Dual Hahn 3 F2 Eigenvalue Law and
+In a companion paper [?], we established the Universal Dual Hahn 3 F2 Eigenvalue Law and
 (m)
 the Ramanujan–Krawtchouk contraction |Rt (s; b, r)| ≤ 1 whenever |b − r| ≥ m − 2, resolving
 Lieb’s 1966 permanental dominance conjecture d¯λ (A) ≤ per(A) for all off-diagonal three-row
@@ -58,7 +60,7 @@ Rt (s; b, b + m − 3) = u=0
 monomial weights Qs,u ≥ 0 summing to 1. This unconditionally proves the d = −1 interior
 (m)
 contraction |Rt (s; b, b + m − 3)| ≤ 1 for all m ≥ 3, b ≥ 1, 0 ≤ s ≤ b, and 0 ≤ t ≤ b − 1,
-resolving Conjecture 7.1 of [3] and closing all odd-c diagonal three-row shapes (2b − c, b, c) and
+resolving Conjecture 7.1 of [?] and closing all odd-c diagonal three-row shapes (2b − c, b, c) and
 |a + c − 2b| = 1 odd-c four-row shapes in a single rectangular block.
 Second, we establish the Stepped Multi-Branch Dual Hahn Law for the multiplicity-free Pieri
 Lmin(k,r) Lmin(c,r−j) (b+r−j−s, bm−3 , c+j, s)
@@ -111,10 +113,10 @@ P
 a+b−c+1−2j
 with pj > 0, j pj = 1 (and for m = 3, the exact arithmetic progression pj = (b−c+1)(a+1)
 ).
-As unconditional, self-contained all-n consequences (with Appendix A reproducing all rectangular Dual Hahn foundations from [3] so the proof is completely standalone), Lieb’s 1966
+As unconditional, self-contained all-n consequences (with Appendix A reproducing all rectangular Dual Hahn foundations from [?] so the proof is completely standalone), Lieb’s 1966
 conjecture holds for every three-row partition (a, b, c) of every order n ≥ 1 except the single
-one-parameter family of even three-row rectangles (2k, 2k, 2k) (where k = 1 is classical [12]
-and k = 2 is settled by the finite certificate of [2]), as well as all m-row single-step shapes
+one-parameter family of even three-row rectangles (2k, 2k, 2k) (where k = 1 is classical [?]
+and k = 2 is settled by the finite certificate of [?]), as well as all m-row single-step shapes
 (a, bm−2 , b − 1) (m ≥ 3, a ≥ b + m − 2) and all four-row flank shapes (a, b, b, c) with |a + c − 2b| = 1
 
 1
@@ -136,7 +138,7 @@ Introduction and Main Results
 For an n × n Hermitian positive semidefinite matrix A ⪰ 0 and a partition λ ⊢ n with irreducible Sn P
 Q
 character χλ of degree f λ = χλ (id), the normalized immanant is d¯λ (A) := f1λ π∈Sn χλ (π) ni=1 ai,π(i) .
-Schur [14] proved det(A) ≤ d¯λ (A) for all λ ⊢ n; Lieb’s 1966 permanental dominance conjecture [7]
+Schur [?] proved det(A) ≤ d¯λ (A) for all λ ⊢ n; Lieb’s 1966 permanental dominance conjecture [?]
 asserts the dual universal upper bound
 
 d¯λ (A) ≤ per(A)
@@ -145,10 +147,10 @@ d¯λ (A) ≤ per(A)
 
 (1)
 
-Classical results settled hooks [4, 16], two-row partitions [9, 10], two-column partitions and selected
-single-box row extensions [11, 12], totally nonnegative matrices [15], and finite orders through
-n ≤ 15 [6] and n ≤ 16 [2].
-In [3], we introduced an exact orthogonal-polynomial bridge: on the rectangular Pieri inducS(m−1)b+r
+Classical results settled hooks [?, ?], two-row partitions [?, ?], two-column partitions and selected
+single-box row extensions [?, ?], totally nonnegative matrices [?], and finite orders through n ≤ 15 [?]
+and n ≤ 16 [?].
+In [?], we introduced an exact orthogonal-polynomial bridge: on the rectangular Pieri inducS(m−1)b+r
 (bm−1 ) ⊠ 1 ) = Lmin(b,r) V (b+r−s, bm−2 , s) , the t-swap reduced-density-matrix
 tion IndS(m−1)b
 r
@@ -174,7 +176,7 @@ Rt (s; b, r)
 and the Ramanujan–Krawtchouk Positive Trinomial Identity proves |Rt (s; b, r)| ≤ 1 if and only if
 |b − r| ≥ m − 2. For m = 3, this resolved every off-diagonal three-row shape (a, b, c) (a + c ̸= 2b)
 and every odd three-row rectangle (2k + 1)3 , leaving two concrete open problems:
-(1) Conjecture 7.1 of [3]: prove that one step below threshold (d = −1, i.e. r = b + m − 3), the
+(1) Conjecture 7.1 of [?]: prove that one step below threshold (d = −1, i.e. r = b + m − 3), the
 (m)
 uniform contraction |Rt (s; b, b + m − 3)| ≤ 1 still holds for all interior indices 0 ≤ t ≤ b − 1
 (resolving all odd-c diagonal three-row shapes (2b − c, b, c));
@@ -187,7 +189,7 @@ immanants (together with unconditional arbitrary-m single-step and four-row flan
 isolating the one-parameter family of even three-row rectangles (2k, 2k, 2k) as the sole remaining
 obstruction in all of three-row Lieb’s conjecture and certifying its exact cone barrier. To keep this
 manuscript completely self-contained and independently verifiable without relying on unrefereed
-companion work, Appendix A reproduces full proofs of all rectangular Dual Hahn inputs from [3].
+companion work, Appendix A reproduces full proofs of all rectangular Dual Hahn inputs from [?].
 
 1.1
 
@@ -203,7 +205,7 @@ Recall the symmetric Krawtchouk polynomials Kt (u; 1/2, N ) := 2 F1 (−t, −u;
 
 (m)
 
-an average of signs on the Boolean hypercube [5]. Whereas [3] expanded Rt (s; b, r) in Ks (u; 1/2, b)
+an average of signs on the Boolean hypercube [?]. Whereas [?] expanded Rt (s; b, r) in Ks (u; 1/2, b)
 (in the spectral variable s), the key to d = −1 is to dualize and expand in the swap variable
 t ∈ {0, . . . , b − 1}.
 Theorem 1.1 (Dual Krawtchouk Positive Monomial Identity & Resolution of Conjecture 7.1). Fix
@@ -293,7 +295,7 @@ s,u Kt u; 2 , b − 1 .
 
 u=0
 
-(c) Consequently, Conjecture 7.1 of [3] holds unconditionally: for all m ≥ 3 and all (b, r) with
+(c) Consequently, Conjecture 7.1 of [?] holds unconditionally: for all m ≥ 3 and all (b, r) with
 |b − r| = m − 3 (writing q := min(b, r)),
 (m)
 
@@ -317,7 +319,7 @@ d¯(b+r, bm−2 ) (A) for all A ⪰ 0.
 To conquer the even-diagonal three-row locus (2b − 2k, b, 2k)—where the rectangular block
 (b, b) ⊠ (b) is strictly obstructed—we introduce stepped Pieri blocks. Fix m ≥ 3, b ≥ c ≥ 0 with
 step k := b − c ≥ 0, and r ≥ 1. Set L := (m − 2)b + c, n := L + r, H := SL × Sr ⊂ Sn , and
-e := e(bm−2 ,c) ⊗ e(r) ∈ Q[H]. By the Pieri rule [13, 8], removing or adding a horizontal strip of size r
+e := e(bm−2 ,c) ⊗ e(r) ∈ Q[H]. By the Pieri rule [?, ?], removing or adding a horizontal strip of size r
 to the stepped shape (bm−2 , c) can place boxes only in row 1, row m − 1 (at most k = b − c boxes),
 and row m (at most c boxes), because rows 2, . . . , m − 2 are locked by row 1 (length b). Hence the
 induction is still multiplicity-free:
@@ -350,7 +352,7 @@ T
 Let St := AvgH (σt ) be the t-swap average and Gt (A) := n!
 g∈Sn deσt e (Pg APg ) ≥ 0 (swap-test PSD
 λ
-by Lemma 2.1 of [3]). By Schur’s Lemma, eSt acts on eV j,s as a rational scalar µt (j, s).
+by Lemma 2.1 of [?]). By Schur’s Lemma, eSt acts on eV j,s as a rational scalar µt (j, s).
 
 P
 
@@ -563,7 +565,7 @@ a + b − c + 1 − 2j
 
 (11)
 
-Combining Theorems 1.1–1.3 with [3] yields a near-complete unconditional all-n resolution of
+Combining Theorems 1.1–1.3 with [?] yields a near-complete unconditional all-n resolution of
 three-row Lieb’s conjecture together with unconditional arbitrary-m and four-row extensions.
 Theorem 1.4 (All-n Resolution for All Non-Rectangular Three-Row Shapes & Multi-Row Extensions). For every n ≥ 1 and every n × n Hermitian positive semidefinite matrix A ⪰ 0, Lieb’s
 permanental dominance inequality d¯λ (A) ≤ per(A) holds unconditionally for:
@@ -572,14 +574,14 @@ permanental dominance inequality d¯λ (A) ≤ per(A) holds unconditionally for:
 
 (I) Every three-row partition (a, b, c) (a ≥ b ≥ c ≥ 1) that is not an even rectangle
 (2k, 2k, 2k):
-• off-diagonal shapes a + c ̸= 2b (Corollary A.5 / [3]);
+• off-diagonal shapes a + c ̸= 2b (Corollary A.5 / [?]);
 • all non-rectangular diagonal shapes (2b − c, b, c) (1 ≤ c < b, both even and odd c, both
 even and odd b), via the single-step Ghost-Mode identity (10)–(11) directly against two-row
 immanants (and for odd c, also via a single rectangular block (b, b) ⊠ (b) by Theorem 1.1);
-• all odd three-row rectangles (2k + 1)3 (Theorem A.4(d) / [3]).
+• all odd three-row rectangles (2k + 1)3 (Theorem A.4(d) / [?]).
 Thus, from self-contained analytic proofs alone, every three-row partition except even rectangles
 (2k, 2k, 2k) (k ≥ 1) is unconditionally resolved; combining with the classical two-column case
-(2, 2, 2) [12] and the finite exact-Q certificate for (4, 4, 4) [2] leaves only (2k, 2k, 2k) with k ≥ 3
+(2, 2, 2) [?] and the finite exact-Q certificate for (4, 4, 4) [?] leaves only (2k, 2k, 2k) with k ≥ 3
 (n = 6k ≥ 18) open.
 (II) Unconditional arbitrary-m single-step and four-row flank families: every m-row
 single-step shape λ = (a, bm−2 , b − 1) with m ≥ 3, b ≥ 2, and a ≥ b + m − 2 cascades
@@ -592,10 +594,10 @@ Finally, we explain why Ghost-Mode Annihilation stops sharply at the even rectan
 and certify an exact dual cone barrier at (4, 4, 4).
 Theorem 1.5 (Sharp Structural Obstruction at Even Three-Row Rectangles). (a) (Pieri uniqueness) Among all two-row-times-trivial Pieri blocks (p, q) ⊠ (r) (p ≥ q ≥ 0, p + q + r = 3b),
 the rectangle (b, b, b) occurs exclusively in the rectangular block (b, b) ⊠ (b), which is strictly
-obstructed for every even b = 2k [3].
+obstructed for every even b = 2k [?].
 base of one(b) (Exact-Q dual barrier at (4, 4, 4), n = 12) Over the 4,294-generator exact cone C12
 block/two-block/three-block swap, signed-swap, and induction generators (I, II, A1, A2, A1b,
-A2b, B_triv, B_sgn of [2]) with all partitions resolved by Theorem 1.4 and classical theorems
+A2b, B_triv, B_sgn of [?]) with all partitions resolved by Theorem 1.4 and classical theorems
 bounded by 1, there exists an explicit rational dual witness x ∈ Q76
 ≥0 with zero violations across
 all 4,294 generators and
@@ -607,7 +609,7 @@ x(4,4,4) =
 125,000
 
 (Numerically, even adding all 1,466 branching and multi-swap generators D_br1, E_tswap
-of [2] leaves a strict dual barrier 1.22902 > 1, which closes to 1.00000 only upon adjoining
+of [?] leaves a strict dual barrier 1.22902 > 1, which closes to 1.00000 only upon adjoining
 tensor-product W -function generators W3_prod on S6 × S6 .)
 
 2
@@ -1267,7 +1269,7 @@ m−1 )
 (0 ≤ s′ ≤ min(b, r)) of V (b
 ⊠ 1r , the skew diagram λ̃s′ /λj,s is a horizontal strip of size k if and
 ′
-only if s ≤ s ≤ min(c + j, s + j, r) (each with multiplicity 1). Hence, by Theorem 1.2 of [3],
+only if s ≤ s ≤ min(c + j, s + j, r) (each with multiplicity 1). Hence, by Theorem 1.2 of [?],
 
 
 T = f
@@ -1804,9 +1806,9 @@ n := b + c + r ≥ 1.
 b = 1. For c = b (k = 0, j = 0),
 Step 1 (Base cases). For r = 0, t = j = s = 0 and R = R
 (3)
-both equal Rt (s; b, r) by Theorem 1.2 of [3]. For c = 0 (k = b, s = 0), the block (b) ⊠ (r) has
+both equal Rt (s; b, r) by Theorem 1.2 of [?]. For c = 0 (k = b, s = 0), the block (b) ⊠ (r) has
 (2)
-R(b, 0, r; t; j, 0) = Rt (j; b, r) by Theorem 1.2 of [3], while
+R(b, 0, r; t; j, 0) = Rt (j; b, r) by Theorem 1.2 of [?], while
 b−j 
 
 
@@ -1841,7 +1843,7 @@ R(b,
 (d−a)N
 −N, a, e−b
 a, b
-by Sheppard’s terminating 3 F2 (1) transformation [1], 3 F2 −N,
+by Sheppard’s terminating 3 F2 (1) transformation [?], 3 F2 −N,
 d, e ; 1 = (d)N 3 F2 e, a−d−N +1 ; 1 ,
 applied with (N, a, b′ , d, e) = (j, −t, b − j + 1, b − j − t + 1, −r).
 Step 2 (Six-term one-box Mackey identity for R). Assume b > c ≥ 1 (k = b − c ≥ 1) and
@@ -2564,7 +2566,7 @@ t t v
 
 X
 
-which transforms in one line into (7) at s = 0 via Sheppard’s 3 F2 (1) transformation [1] with
+which transforms in one line into (7) at s = 0 via Sheppard’s 3 F2 (1) transformation [?] with
 (N, a, b′ , d, e) = (j, −t, k − j + m − 2, b − j − t + 1, −r).
 Proposition 3.4 (All-m Schur–Weyl Generating Identity and Unconditional S2 Annihilation). For
 every m ≥ 3, b ≥ c ≥ 0 (k = b − c), and r ≥ 1, let wL := (e1 ∧ · · · ∧ em−1 )⊗c ⊗ (e1 ∧ · · · ∧ em−2 )⊗k ∈
@@ -2689,7 +2691,7 @@ Proof of Theorem 1.3. Fix m ≥ 3, b > c ≥ 1 (k = b − c ≥ 1), and r = a �
 (m)
 (m,b,a)
 (m)
-a−b−m+2 ≥ 0, Theorem 1.4(b) of [3] gives |Rt (b; b, a)| ≤ 1, so ut := πt
+a−b−m+2 ≥ 0, Theorem 1.4(b) of [?] gives |Rt (b; b, a)| ≤ 1, so ut := πt
 (1−Rt (b; b, a)) ≥ 0
 for all 0 ≤ t ≤ b with u0 = 0. Split the eigenvalue sum on λj,s into two parts:
 b
@@ -2783,7 +2785,7 @@ X
 (m+p)
 
 By Dual Hahn orthogonality against Ru
-(0) ≡ 1 (Theorem 1.3 of [3]), the inner sum vanishes
+(0) ≡ 1 (Theorem 1.3 of [?]), the inner sum vanishes
 identically for every s ≥ 1, proving S1 (j, s) = 0 for all j ∈ {0, . . . , k} and all s ≥ 1. At s = 0, the
 P
 (b+a+m−2−j
@@ -3014,7 +3016,7 @@ Proof of Theorems 1.4 and 1.5: Landscape and Obstruction
 Proof of Theorem 1.4. Part (I) (Three-row partitions). Let λ = (a, b, c) with a ≥ b ≥ c ≥ 1.
 By the complete dichotomy (three_row_complete_dichotomy in Lean 4.36.0), exactly one of four
 cases holds:
-1. a + c ̸= 2b: resolved unconditionally by Theorem 1.5(I) of [3].
+1. a + c ̸= 2b: resolved unconditionally by Theorem 1.5(I) of [?].
 
 16
 
@@ -3129,17 +3131,17 @@ P
 gives d¯(a,b,c) (A) ≤ b−c
 pj = 1. Because every summand
 j=0 pj d(a+b−j, c+j) (A) with pj > 0,
-on the right-hand side is a two-row partition, d¯(a+b−j, c+j) (A) ≤ per(A) [9, 10, 3], yielding
+on the right-hand side is a two-row partition, d¯(a+b−j, c+j) (A) ≤ per(A) [?, ?, ?], yielding
 d¯(a,b,c) (A) ≤ per(A) in one step. (When c is odd, Theorem 1.1 also gives a single rectangularblock proof d¯(2b−c,b,c) (A) ≤ d¯(2b,b) (A) ≤ per(A).)
-3. a = b = c with b odd: resolved unconditionally by Theorem 1.5(II) of [3].
-4. a = b = c with b = 2k even: (2, 2, 2) is a two-column partition [12] and (4, 4, 4) is settled in [2],
+3. a = b = c with b odd: resolved unconditionally by Theorem 1.5(II) of [?].
+4. a = b = c with b = 2k even: (2, 2, 2) is a two-column partition [?] and (4, 4, 4) is settled in [?],
 leaving only k ≥ 3.
 Part (II) (Unconditional arbitrary-m single-step and four-row flank extensions, plus
 conditional stepped cascade). Fix m ≥ 3, b ≥ 2, and a ≥ b + m − 2, and consider the single-step
 shape λ = (a, bm−2 , b − 1) (k = 1). By Theorem 1.2(c)(ii) and Theorem 1.3 (both unconditional
 at k = 1 for all m ≥ 3), d¯(a, bm−2 , b−1) (A) is bounded above by a convex combination of the two
 (m − 1)-row partitions µ0 := (a + b, bm−3 , b − 1) and µ1 := (a + b − 1, bm−2 ). Note that µ1 satisfies
-(a + b − 1) + b ≥ 2b + (m − 1) − 2, so µ1 lies in Family (III) of Theorem 1.5 of [3] and cascades
+(a + b − 1) + b ≥ 2b + (m − 1) − 2, so µ1 lies in Family (III) of Theorem 1.5 of [?] and cascades
 unconditionally to per(A); meanwhile µ0 has a′ = a + b > b + (m − 1) − 2 and step k = 1, so inducting
 on m ≥ 3 (with base case m = 3 in Part (I)) proves d¯µ0 (A) ≤ per(A) and hence d¯λ (A) ≤ per(A)
 unconditionally. Similarly, for four-row flank shapes (a, b, b, c) with |a + c − 2b| = 1 and c odd, set
@@ -3156,8 +3158,8 @@ Finally, under Conjecture 3.5 for m ≥ 4 and k = b − c ≥ 2, the identical i
 applies to every (a, bm−2 , c) with a ≥ b + m − 2 and 1 ≤ c < b: Theorem 1.3 produces (m − 1)-row
 summands µj := (a + b − j, bm−3 , c + j) (0 ≤ j ≤ b − c) with a′ := a + b − j ≥ a + c > b + (m − 1) − 2
 (stepped_mrow_cascade_step), where c′ = c + j < b falls into the inductive hypothesis and c′ = b
-(j = b − c) falls into Family (III) of [3], closing in particular the four-row diagonal (2b − c, b, b, c) for
-all c ≤ b − 2.
+(j = b − c) falls into Family (III) of [?], closing in particular the four-row diagonal (2b − c, b, b, c)
+for all c ≤ b − 2.
 Proof of Theorem 1.5. Part (a). For a two-row partition (p, q) (p ≥ q ≥ 0) to satisfy that
 17
 
@@ -3349,7 +3351,7 @@ Conjecture 6.1 (Even Three-Row Rectangles via Tensor-Product W -Functions). For 
 k ≥ 3 (n = 6k ≥ 18) and every 6k × 6k Hermitian positive semidefinite matrix A ⪰ 0,
 d¯(2k, 2k, 2k) (A) ≤ per(A).
 Moreover, in light of Theorem 1.5, any all-k algebraic certificate within the swap/induction cone
-family of [2] must incorporate either tensor-product W -function generators (generalizing the S6 × S6
+family of [?] must incorporate either tensor-product W -function generators (generalizing the S6 × S6
 W3_prod split that breaks the 1.22902 cone barrier at k = 2) or higher-degree Schur–Weyl polynomial
 sum-of-squares identities on Sym2k (C3 )⊗3 .
 Similarly, proving Conjecture 3.5 for m ≥ 4, k ≥ 2 (extending our m = 3 one-box Mackey proof
@@ -3362,7 +3364,7 @@ A
 Self-Contained Proofs of the Rectangular Dual Hahn Foundations
 
 For complete standalone readability—eliminating any dependence on the unrefereed companion
-manuscript [3]—we reproduce here concise, self-contained proofs of the five rectangular Dual Hahn
+manuscript [?]—we reproduce here concise, self-contained proofs of the five rectangular Dual Hahn
 19
 
 
@@ -3772,42 +3774,4 @@ with r := a + c − b, so d¯(a,b,c) (A) ≤ d¯(a+c, b) (A) ≤ per(A); and (ii
 whose right-hand side satisfies (a + c) + b ≥ 2b + (m − 1) − 2 and therefore cascades inductively to
 per(A).
 
-References
-[1] W. N. Bailey. Generalized Hypergeometric Series. Cambridge University Press, 1935.
-[2] L. Eriksson. Unconditional resolution of Lieb’s 1966 permanental dominance conjecture for ordinary Sn immanants through order sixteen.
-AIRR Sovereign Archive,
-ARR-2026-38CM130E8P8FJS1N, 2026.
-[3] L. Eriksson. The universal Dual Hahn 3 F2 eigenvalue law, the Ramanujan–Krawtchouk contraction identity, and all-n resolution of Lieb’s 1966 permanental dominance conjecture. AIRR
-Sovereign Archive, ARR-2026-2N5EFWSTPX80SRGN, 2026.
-[4] P. Heyfron. Immanant dominance orderings for hook partitions. Linear and Multilinear Algebra,
-24:65–78, 1988.
-[5] R. Koekoek, P. A. Lesky, and R. F. Swarttouw. Hypergeometric Orthogonal Polynomials and
-Their q-Analogues. Springer, 2010.
-[6] Y. Li. Lieb’s permanental dominance conjecture for ordinary immanants through order fifteen.
-arXiv preprint arXiv:2609.13412, 2026.
-[7] E. H. Lieb. Proofs of some conjectures on permanents. Journal of Mathematics and Mechanics,
-16(2):127–134, 1966.
-[8] I. G. Macdonald. Symmetric Functions and Hall Polynomials. Oxford University Press, 2nd
-edition, 1995.
-[9] R. Merris and W. Watkins. Inequalities and identities for generalized matrix functions. Linear
-Algebra and its Applications, 64:223–242, 1985.
-[10] T. H. Pate. Immanant inequalities and partition node diagrams. Journal of the London
-Mathematical Society, 46(1):65–80, 1992.
-[11] T. H. Pate. Row appending maps, Ψ-functions, and immanant inequalities for Hermitian
-positive semi-definite matrices. Proceedings of the London Mathematical Society, 68(3):471–496,
-1994.
-[12] T. H. Pate. Tensor inequalities, ξ-functions and Lieb’s permanent dominance conjecture. Linear
-Algebra and its Applications, 295:31–59, 1999.
-[13] B. E. Sagan. The Symmetric Group: Representations, Combinatorial Algorithms, and Symmetric
-Functions. Springer, 2nd edition, 2001.
-[14] I. Schur. Über endliche Gruppen und Hermitesche Formen. Mathematische Zeitschrift, 1:184–207,
-1918.
 22
-
-
-[15] J. R. Stembridge. Immanants of totally positive matrices are nonnegative. Bulletin of the
-London Mathematical Society, 23:422–428, 1991.
-[16] J. R. Stembridge. Some conjectures for immanants. Canadian Journal of Mathematics,
-44(5):1079–1099, 1992.
-
-23

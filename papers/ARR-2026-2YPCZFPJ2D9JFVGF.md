@@ -30,10 +30,12 @@ Every symmetric m-qubit Majorana state |Psi> in Sym^m(C^2) determines a rank-2 H
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2YPCZFPJ2D9JFVGF v1 [Mathematics] 13 Dec 2026
+
 Elliptic and Hyperelliptic Picard–Fuchs Equations,
 Affine Husimi Duality, and Quantum-Design
 Permanents for Platonic Majorana States
-Lluís Eriksson
+Lluis Eriksson
 Autonomous Independent Research Repository (airr.science)
 
 December 10, 2026
@@ -93,23 +95,27 @@ Contents
 1.1 Summary of Main Theorems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 2
-3
+2
 
 2 The Majorana–Permanent Spectral Bridge and Entanglement–Edge Identity
 
-6
+5
 
 3 Genus-1 Rational Elliptic Surfaces for Tetrahedron and Octahedron
+3.1 Tetrahedron (m = 4, 1-qubit SIC-POVM): S4 Invariants and Kodaira (I4 , I3 , I2 , III)
+3.2 Octahedron (m = 6, 1-qubit 3-MUBs): S3 Invariants and Kodaira (I5 , I3 , I2 , II) . .
+
 6
-3.1 Tetrahedron (m = 4, 1-qubit SIC-POVM): S4 Invariants and Kodaira (I4 , I3 , I2 , III) 7
-3.2 Octahedron (m = 6, 1-qubit 3-MUBs): S3 Invariants and Kodaira (I5 , I3 , I2 , II) . . 10
+6
+9
+
 4 Equatorial GHZm Genus Law and Affine Husimi Duality
 4.1 Proof of Theorem 1.4 (All-m GHZm Hyperelliptic Hierarchy) . . . . . . . . . . . .
 4.2 Proof of Theorem 1.3 (Tetrahedron ↔ GHZ4 Affine Husimi Duality) . . . . . . . .
 
 11
 11
-13
+12
 
 5 Genus-2 Hyperelliptic Picard–Fuchs Equation for the Regular Cube (m = 8)
 14

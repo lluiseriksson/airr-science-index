@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** SU(N) lattice gauge theory, Baker-Campbell-Hausdorff, zero-cubic law, exterior-power action, Bernoulli cumulants, K4 tetrahedron, D4 lattice, hypercube spanning-tree obstruction, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.05/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.15/10 (3★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264tyqpe37sk8srb2a.v1](https://n2t.net/ark:/77985/a1arr20264tyqpe37sk8srb2a.v1)
 
 ## How to Cite

@@ -30,6 +30,8 @@ Tuza's Conjecture (1981) asserts that in every finite graph G, the minimum numbe
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0A6X7NTV5C944BBB v1 [Combinatorics] 8 Dec 2026
+
 Tuza’s Conjecture for K4-Free Graphs with Maximum
 Average Degree Below 67/7 via Matching-Subtracted
 Star Reducibility

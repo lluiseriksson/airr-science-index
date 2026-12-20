@@ -3,19 +3,19 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7RH9G4SKYD8RH8QP/](https://airr.science/papers/ARR-2026-7RH9G4SKYD8RH8QP/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7RH9G4SKYD8RH8QP/ARR-2026-7RH9G4SKYD8RH8QP-v1.pdf](https://airr.science/papers/ARR-2026-7RH9G4SKYD8RH8QP/ARR-2026-7RH9G4SKYD8RH8QP-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7RH9G4SKYD8RH8QP` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics, Mathematics, Quantum Mechanics, Spectral Theory
 - **Keywords:** stability of relativistic matter, Lieb-Thirring inequality, magnetic fields, diamagnetic inequality, completely monotone majorant, Hardy-Lieb-Thirring inequality, Barta inequality, Birman-Schwinger principle, Thomas-Fermi-Weizsacker theory, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.60/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.25/10 (6★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267rh9g4skyd8rh8qp.v1](https://n2t.net/ark:/77985/a1arr20267rh9g4skyd8rh8qp.v1)
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Diamagnetic Exponential-Majorant Lieb-Thirring Bounds, Critical Ball Hardy-Lieb-Thirring Decomposition, and Improved Stability Constants for Relativistic Matter. AIRR.SCIENCE, ARR-2026-7RH9G4SKYD8RH8QP (v1). https://airr.science/papers/ARR-2026-7RH9G4SKYD8RH8QP/
+> Lluis Eriksson (2026). Diamagnetic Exponential-Majorant Lieb-Thirring Bounds, Critical Ball Hardy-Lieb-Thirring Decomposition, and Improved Stability Constants for Relativistic Matter. AIRR.SCIENCE, ARR-2026-7RH9G4SKYD8RH8QP (v1). https://airr.science/papers/ARR-2026-7RH9G4SKYD8RH8QP/
 
 ```bibtex
 @article{arr_2026_7rh9g4skyd8rh8qp,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Diamagnetic Exponential-Majorant Lieb-Thirring Bounds, Critical Ball Hardy-Lieb-Thirring Decomposition, and Improved Stability Constants for Relativistic Matter}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -30,11 +30,13 @@ We establish four interconnected, rigorously certified improvements to longstand
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-7RH9G4SKYD8RH8QP v1 [Mathematical Physics] 10 Dec 2026
+
 Diamagnetic Exponential-Majorant Lieb–Thirring
 Bounds,
 Critical Ball Hardy–Lieb–Thirring Decomposition, and
 Improved Stability Constants for Relativistic Matter
-Lluís Eriksson
+Lluis Eriksson
 AIRR Science Identifier: ARR-2026-7RH9G4SKYD8RH8QP
 Companion repository: https://github.com/lluiseriksson/relativistic-matter-stability-bounds
 
@@ -176,15 +178,15 @@ p via the closed magnetic quadratic form on Cc (R ),
 2
 and units are chosen with ℏ = c = 1. Since (p + A) + m − m ≥ |p + A| − m, stability of the
 second kind (HN,K (A) ≥ −C(N + K) uniformly in N, K, the nuclear positions {Rk }, and A) is
-equivalent to nonnegativity HN,K (A) ≥ 0 in the massless scale-invariant limit m = 0 [13, 14].
-Two independent necessary conditions govern stability: by Kato’s inequality |p| ≥ π2 |x|−1 [9] and
-the single-atom instability theorem, every nuclear charge must satisfy Zk α ≤ 2/π; simultaneously,
-even for arbitrarily small Z > 0, collapse occurs for sufficiently many nuclei whenever α >
-128/(15π) ≈ 2.7162 [3, 14]. On the sufficiency side, four foundational quantitative benchmarks have
-stood unchanged for decades:
+equivalent to nonnegativity HN,K (A) ≥ 0 in the massless scale-invariant limit m = 0 [? ? ].
+Two independent necessary conditions govern stability: by Kato’s inequality |p| ≥ π2 |x|−1
+[? ] and the single-atom instability theorem, every nuclear charge must satisfy Zk α ≤ 2/π;
+simultaneously, even for arbitrarily small Z > 0, collapse occurs for sufficiently many nuclei
+whenever α > 128/(15π) ≈ 2.7162 [? ? ]. On the sufficiency side, four foundational quantitative
+benchmarks have stood unchanged for decades:
 
 1. Magnetic
-relativistic Lieb–Thirring inequality [2]: Daubechies proved Tr(|p + A| − V )− ≤
+relativistic Lieb–Thirring inequality [? ]: Daubechies proved Tr(|p + A| − V )− ≤
 R
 mag
 mag
@@ -194,28 +196,27 @@ L1,3,1/2 R3 V+4 dx with Lmag
 1
 3
 cl
-2 1/3 . While Fourier-based methods [1, 8, 16] recently
+2 1/3 . While Fourier-based methods [? ? ? ]
 where Lcl
 1,3,1/2 = 24π 2 and K3,1/2 = 4 (6π )
-reduced the non-magnetic constant to 1.75177 Lcl
-1,3,1/2 , they rely on exact momentum-space
-diagonalization and do not apply to arbitrary A ∈ L2loc (R3 ; R3 ), where Laptev–Weidl dimensional
-lifting is unavailable for σ = 1/2.
+recently reduced the non-magnetic constant to 1.75177 Lcl
+1,3,1/2 , they rely on exact momentumspace diagonalization and do not apply to arbitrary A ∈ L2loc (R3 ; R3 ), where Laptev–Weidl
+dimensional lifting is unavailable for σ = 1/2.
 
-2. Critical relativistic ball Hardy–Lieb–Thirring inequality [6, 14]: Let HBAR be the Friedrichs
+2. Critical relativistic ball Hardy–Lieb–Thirring inequality [? ? ]: Let HBAR be the Friedrichs
 2
 realization of |p + A| − π|x|
 on L2 (BR ) (functions supported in BR = {|x| ≤ R}). Lieb and
-Yau [14, Thm. 11] proved TrL2 (BR ) (HB0 R − Λ)− ≤ M0 R3 Λ4 with M0 = 4.4827 (compared with
+Yau [? , Thm. 11] proved TrL2 (BR ) (HB0 R − Λ)− ≤ M0 R3 Λ4 with M0 = 4.4827 (compared with
 1
 the free semiclassical constant 18π
-≈ 0.017684), and Frank, Lieb, and Seiringer [6, Sec. 4]
+≈ 0.017684), and Frank, Lieb, and Seiringer [? , Sec. 4]
 transferred this to arbitrary A at the cost of 6(e/4)3 ≈ 1.8830, yielding MA = 8.4411.
-3. Critical-charge (Zα = 2/π) stability of relativistic matter [6, 14]: Stability at Zk α ≤ 2/π was
-established for qα ≤ 1/47 (α ≤ 1/94 at q = 2) without magnetic fields [14, Thm. 2], and for
+3. Critical-charge (Zα = 2/π) stability of relativistic matter [? ? ]: Stability at Zk α ≤ 2/π was
+established for qα ≤ 1/47 (α ≤ 1/94 at q = 2) without magnetic fields [? , Thm. 2], and for
 qα ≤ 1/66.5 (α ≤ 1/133 at q = 2, narrowly above the physical value 1/137.036) with arbitrary
-magnetic fields [6, Thm. 2.1].
-4. Subcritical Thomas–Fermi–Weizsäcker (TFW) stability [15]: Lieb, Loss, and Siedentop proved
+magnetic fields [? , Thm. 2.1].
+4. Subcritical Thomas–Fermi–Weizsäcker (TFW) stability [? ]: Lieb, Loss, and Siedentop proved
 stability with arbitrary magnetic fields for π2 Z + 2.2159 q 1/3 Z 2/3 + 1.0307 q 1/3 ≤ α−1 , giving
 αc ≥ 0.770 for q = 2 (as Z → 0) and Z ≤ 59 at α = 1/137.
 In this paper we sharpen all four benchmarks simultaneously through two new functional-analytic
@@ -239,56 +240,56 @@ mag
 Magnetic kinetic K3,1/2
 (|p + A|)
 
-0.0258 [2]
+0.0258 [? ]
 0.00813913 (1.92792 Lcl ) 3.17× smaller
-1.63 [2]
+1.63 [? ]
 2.348814 (0.80347 K cl )
 +44.1%
 Ball HLT M0 (A = 0)
-4.4827 [14]
+4.4827 [? ]
 0.686248
 6.53× smaller
 Ball HLT MA (arbitrary A)
-8.4411 [6]
+8.4411 [? ]
 0.892408
 9.46× smaller
 Critical Zα = 2/π, arb. A (all q ≥ 1)
-qα ≤ 1/66.5 [6]
+qα ≤ 1/66.5 [? ]
 qα ≤ 1/27
 2.46× larger
 Critical Zα = 2/π, arb. A (q = 2)
-α ≤ 1/133 [6]
+α ≤ 1/133 [? ]
 α ≤ 1/53
 2.51× larger
 Critical Zα = 2/π, A = 0 (all q ≥ 1)
-qα ≤ 1/47 [14]
+qα ≤ 1/47 [? ]
 qα ≤ 1/25
 1.88× larger
 Critical Zα = 2/π, A = 0 (q = 2)
-α ≤ 1/94 [14]
+α ≤ 1/94 [? ]
 α ≤ 1/49
 1.92× larger
 TFW αc (q = 2, arb. A; LLS22)
-0.770 [15]
+0.770 [? ]
 1.182528 > 1 (1.191322† )
 +53.6%
 TFW αc (q = 2, A = 0; FHJN21+LLS22)
-0.770 [15]
+0.770 [? ]
 1.215669 > 1 (1.229978‡ )
 +57.9%
 TFW Zmax at α = 1/137 (q = 2)
-59 [15]
+59 [? ]
 66 (both A ̸= 0 and A = 0) +7 elements
-
 † With companion c
-LO ≤ 1.564862 [4]; classic [12] (1.68) already yields 1.109675 > 1.
-‡ With [1, 4]; combining [1] with published [11] (1.5765) yields 1.220898 > 1.
+
+LO ≤ 1.564862 [? ]; classic [? ] (1.68) already yields 1.109675 > 1.
+‡ With [? ? ]; combining [? ] with published [? ] (1.5765) yields 1.220898 > 1.
 
 inequalities, and an exact SO(3) + logarithmic ground-state Barta–deflation decomposition for
 HBA1 —coupled with a self-contained localization certificate. Crucially, every headline stability
-threshold in Theorems 1.3–1.4 holds using only peer-reviewed published external constants ([8, 11],
-and even [12] for αc > 1), with optional refinements from [1, 4] tabulated separately. Our four main
-results are stated below and summarized in Table 1.
+threshold in Theorems 1.3–1.4 holds using only peer-reviewed published external constants ([? ? ],
+and even [? ] for αc > 1), with optional refinements from [? ? ] tabulated separately. Our four
+main results are stated below and summarized in Table 1.
 Theorem 1.1 (Diamagnetic exponential-majorant fractional Lieb–Thirring inequality).
 Let d ≥ 1,
 R∞
@@ -512,7 +513,8 @@ In the absence of a magnetic field (A = 0), using the peer-reviewed fractional r
 cl
 Thirring bound L1,3,1/2 ≤ (1/0.826)3 Lcl
 1,3,1/2 < 1.7745 L1,3,1/2 of Frank, Hundertmark, Jex, and Nam
-[8, Thm. 2] (explicitly proved for (−∆)σ at d = 3, σ = 1/2, and tightened with wider margin by [1,
+σ
+[? , Thm. 2] (explicitly proved for (−∆) at d = 3, σ = 1/2, and tightened with wider margin by [? ,
 Cor. 1.5], 1.75177 Lcl
 1,3,1/2 ), stability holds for
 qα ≤
@@ -533,9 +535,9 @@ or
 
 (10)
 
-Theorem 1.4 (Subcritical TFW stability breaking αc > 1). Let m ≥ 0, q ∈ N, and Zk ≤ Z for
-all k = 1, . . . , K. Using the published Lewin–Lieb–Seiringer 3D Lieb–Oxford constant cLO ≤ 1.5765
-[11], HN,K (A) ≥ −N m uniformly in N, K, {Rk }, and A ∈ L2loc (R3 ; R3 ) whenever
+Theorem 1.4 (Subcritical TFW stability breaking αc > 1). Let m ≥ 0, q ∈ N, and Zk ≤ Z for all
+k = 1, . . . , K. Using the published Lewin–Lieb–Seiringer 3D Lieb–Oxford constant cLO ≤ 1.5765 [?
+], HN,K (A) ≥ −N m uniformly in N, K, {Rk }, and A ∈ L2loc (R3 ; R3 ) whenever
 π
 1
 Z + 1.538948 q 1/3 Z 2/3 + 0.671190 q 1/3 ≤ .
@@ -546,30 +548,31 @@ Z + 1.538948 q 1/3 Z 2/3 + 0.671190 q 1/3 ≤ .
 
 In particular, for q = 2 electrons in an arbitrary magnetic field, relativistic matter is stable for
 α ≤ 1.182528 (for sufficiently small Z) and for all Z ≤ 66 at α = 1/137 (even with the classical
-1981 Lieb–Oxford constant cLO ≤ 1.68 [12], Theorem 1.1(b) already yields α ≤ 1.109675 > 1 and
-Z ≤ 66). When A = 0, using [8, Thm. 2] and [11] (cLO ≤ 1.5765) tightens (11) to
-1
+1981 Lieb–Oxford constant cLO ≤ 1.68 [? ], Theorem 1.1(b) already yields α ≤ 1.109675 > 1 and
+Z ≤ 66). When A = 0, using [? , Thm. 2] and [? ] (cLO ≤ 1.5765) tightens (11) to
 π
+1
 Z + 1.496993 q 1/3 Z 2/3 + 0.652892 q 1/3 ≤ ,
 2
 α
 
 (12)
 
-yielding α ≤ 1.215669 (as Z → 0) and Z ≤ 66 at α = 1/137 (and α ≤ 1.220898, Z ≤ 66 with [1,
-Cor. 1.5]). Substituting the companion certified bound cLO ≤ 1.564862 [4] further improves the
+yielding α ≤ 1.215669 (as Z → 0) and Z ≤ 66 at α = 1/137 (and α ≤ 1.220898, Z ≤ 66 with [? ,
+Cor. 1.5]). Substituting the companion certified bound cLO ≤ 1.564862 [? ] further improves the
 constant term to 0.666235 q 1/3 (α ≤ 1.191322, arbitrary A) and 0.645297 q 1/3 (α ≤ 1.229978, A = 0
-with [1]), with Z ≤ 66 throughout.
+with [? ]), with Z ≤ 66 throughout.
 
 2
 
 Diamagnetic Exponential-Majorant Lieb–Thirring Bounds
 
 We now prove Theorem 1.1. The key observation is that in the low-momentum averaged Rumin–
-FHJN operator inequality [8, 16], every algebraic step uses only the spectral theorem for a nonnegative
-self-adjoint operator TA = |p + A|2σ ; the Fourier transform enters exclusively at the final step when
-bounding the diagonal of (1 − g(E/TA ))2 . Dominating (1 − g(1/u))2 by a completely monotone
-function Ψ(u) lets us replace the Fourier transform by the semigroup-squaring diamagnetic inequality.
+FHJN operator inequality [? ? ], every algebraic step uses only the spectral theorem for a
+nonnegative self-adjoint operator TA = |p + A|2σ ; the Fourier transform enters exclusively at the
+final step when bounding the diagonal of (1 − g(E/TA ))2 . Dominating (1 − g(1/u))2 by a completely
+monotone function Ψ(u) lets us replace the Fourier transform by the semigroup-squaring diamagnetic
+inequality.
 4
 
 
@@ -578,8 +581,8 @@ Figure 1: Summary of the four certified pillars: (a) Pillar 1 diamagnetic filter
 single-exponential completely monotone majorant Ψ(u) = 166
 125 e
 potential Wh (r) and certified ground-state floor λ1 = 0.5595; (c) Pillar 3 critical-charge Zα = 2/π
-stability thresholds vs. [6, 14]; (d) Pillar 4 subcritical TFW stability domain in (Z, α) crossing
-αc = 1 vs. [15].
+stability thresholds vs. [? ? ]; (d) Pillar 4 subcritical TFW stability domain in (Z, α) crossing
+αc = 1 vs. [? ].
 Lemma 2.1 (Diagonal heat-kernel diamagnetic inequality). Let d ≥ 1, 0 < σ ≤ 1, p = d/(2σ), and
 A ∈ L2loc (Rd ; Rd ). Let TA := ((p + A)2 )σ . Then for every t > 0, the integral kernel of e−tTA satisfies
 for almost every x ∈ Rd :
@@ -603,7 +606,7 @@ where |B1 | = π d/2 /Γ(1 + d/2) is the volume of the unit ball in Rd . In part
 
 2
 
-Proof. By Simon’s diamagnetic inequality [17], |(e−τ (p+A) ψ)(x)| ≤ (e−τ p |ψ|)(x) a.e.
+Proof. By Simon’s diamagnetic inequality [? ], |(e−τ (p+A) ψ)(x)| ≤ (e−τ p |ψ|)(x) a.e.
 for all τ > 0
 R
 σ
@@ -611,7 +614,7 @@ and ψ ∈ L2 (Rd ). For 0 < σ < 1, the Bernstein subordination formula e−tλ
 with a nonnegative Lévy stable probability measure dηt,σ on (0, ∞) (for σ = 1/2, dηt,1/2 (τ ) =
 2
 √ t
-e−t /(4τ ) dτ , cf. [15, Eq. (5.4)]) yields the pointwise kernel domination |e−tTA (x, y)| ≤
+e−t /(4τ ) dτ , cf. [? , Eq. (5.4)]) yields the pointwise kernel domination |e−tTA (x, y)| ≤
 2 πτ 3/2
 2σ
 
@@ -793,7 +796,7 @@ Z ∞
 f (s/TA )γf (s/TA ) ds.
 
 Next, for any ε > 0, the elementary operator inequality γ ≤ (1 + ε)g(E/TA )γg(E/TA ) + (1 + ε−1 )(1 −
-g(E/TA ))2 (using 0 ≤ γ ≤ 1, cf. [8, Eq. (25)]) combined with the majorant hypothesis (2) and the
+g(E/TA ))2 (using 0 ≤ γ ≤ 1, cf. [? , Eq. (25)]) combined with the majorant hypothesis (2) and the
 spectral theorem for TA ≥ 0 yields
 Eγ ≤ (1 + ε)∥φ∥22
 
@@ -1074,22 +1077,22 @@ and hence Lmag
 1,3,1/2 ≤ 0.00813913 and K3,1/2 ≥ 2.34881482 (Figure 1a).
 
 Remark 2.2 (Relation to semigroup Rumin bounds and computer-free benchmark). Semigroup and
-heat-kernel variants of Rumin’s method have been studied for CLR and Lieb–Thirring inequalities
-[5, 10, 16]; however, the sharp step-function cutoff 1[0,1] (u) in the original Rumin bound is not
-completely monotone, so it does not transfer directly through e−t|p+A| . By
-replacing the exact spectral
+heat-kernel variants of Rumin’s method have been studied for CLR and Lieb–Thirring inequalities [?
+? ? ]; however, the sharp step-function cutoff 1[0,1] (u) in the original Rumin bound is not completely
+monotone, so it does not transfer directly through e−t|p+A| . By
+replacing the exact spectral defect
 R ∞ −au
 2
-dµ(a), Theorem 1.1
-defect (1 − g(1/u)) with a completely monotone majorant Ψ(u) = 0 e
-preserves the low-momentum averaging gain of [8] under arbitrary A ∈ L2loc (Rd ; Rd ). In particular,
+dµ(a), Theorem 1.1 preserves
+(1 − g(1/u)) with a completely monotone majorant Ψ(u) = 0 e
+the low-momentum averaging gain of [? ] under arbitrary A ∈ L2loc (Rd ; Rd ). In particular, Part (a)
 7
 
 
-Part (a) is a purely pen-and-paper, four-line proof requiring zero computer assistance that already
+is a purely pen-and-paper, four-line proof requiring zero computer assistance that already yields
 mag
 4
-yields Lmag
+Lmag
 1,3,1/2 ≤ 27π 2 ≈ 0.015011 (K3,1/2 ≥ 1.9153), improving Daubechies’ 1983 magnetic constant
 (0.0258) by a factor of 1.72. Part (b) applies the same mechanism to an explicit piecewise-rational
 filter whose closed-form defect h(u) is monotone on [0, u1 ], reducing the 35-digit interval check to
@@ -1121,7 +1124,7 @@ Angular momentum channels ℓ ≥ 1
 3.1
 
 On each angular momentum sector ℓ ≥ 0, the sharp relativistic Hardy constant of |p| against |x|−1
-in R3 is the Mellin minimum [9, 18]
+in R3 is the Mellin minimum [? ? ]
 2
 Γ ℓ+2
 2
@@ -1143,8 +1146,8 @@ HB1
 (21)
 π
 2|x| B1
-By the Berezin–Li–Yau inequality on B1 [6, Prop. 4.3] and the Berezin–Lieb (Jensen) trace inequality
-for the convex function E 7→ e−tE applied to PB1 (κ⊥ |p|)PB1 , for every Λ ≥ 0 and t > 0,
+By the Berezin–Li–Yau inequality on B1 [? , Prop. 4.3] and the Berezin–Lieb (Jensen) trace
+inequality for the convex function E 7→ e−tE applied to PB1 (κ⊥ |p|)PB1 , for every Λ ≥ 0 and t > 0,
 1
 ⊥
 Λ4 =: CBLY
@@ -1188,7 +1191,7 @@ BLY ≤ 2.01772329.
 Exact radial ground-state representation and closed-form Barta floor
 
 For radial functions u(x) = v(|x|)/|x| supported in B1 , the Frank–Lieb–Seiringer ground-state
-representation [7, Prop. 4.1] states
+representation [? , Prop. 4.1] states
 (ℓ=0)
 
 u, HB1
@@ -1380,7 +1383,7 @@ HB1
 satisfies λ1 ≥ 1119
 2000 = 0.5595.
 
-Proof. Since {0} has zero H 1/2 -capacity in R3 , Cc∞ (0, 1) is a form core for Q0 [7, Lemma 9.1]. Take
+Proof. Since {0} has zero H 1/2 -capacity in R3 , Cc∞ (0, 1) is a form core for Q0 [? , Lemma 9.1]. Take
 v ∈ Cc∞ (0, 1) and set ψ := v/h ∈ Cc∞ (0, 1). For every δ > 0, expanding |h(r)ψ(r) − h(s)ψ(s)|2 =
 h(r)h(s)|ψ(r) − ψ(s)|2 + h(r)(h(r) − h(s))|ψ(r)|2 + h(s)(h(s) − h(r))|ψ(s)|2 on the regularized domain
 {|r − s| > δ}, dropping the nonnegative kinetic term in ψ, and applying (r, s)-symmetry gives
@@ -1868,9 +1871,9 @@ A
 −tHB1
 1 ≤ Tr 2
 TrL2 (B1 ) e
-[6, Lemma 4.1] and the elementary bound (x)− ≤ e−x−1 , for every
+[? , Lemma 4.1] and the elementary bound (x)− ≤ e−x−1 , for
 L (B1 ) e
-Λ > 0 and every t > 0,
+every Λ > 0 and every t > 0,
 etΛ
 TrL2 (B1 ) e−tHB1
 te Λ4
@@ -1894,7 +1897,7 @@ x≥λ2
 (34)
 
 where supx≥λ2 x2 e−tx = λ22 e−tλ2 for t ≥ 2/λ2 and e24t2 for t ≤ 2/λ2 . Notice that for e−tλ1 alone,
-inf t>0 (te)−1 et(Λ−λ1 ) = (Λ − λ1 )+ , completely avoiding the 6(e/4)3 loss of [6, Lemma 4.2] on the
+inf t>0 (te)−1 et(Λ−λ1 ) = (Λ − λ1 )+ , completely avoiding the 6(e/4)3 loss of [? , Lemma 4.2] on the
 dominant radial ground state. We bound (34) over all Λ > 0:
 3
 
@@ -1928,10 +1931,10 @@ across the entire subinterval (certify_cycle6.py, Block 2c). This certifies MA �
 
 Critical-Charge Stability at Zα = 2/π
 
-We now prove Theorem 1.3. By (p + A)2 + m2 ≥ |p + A| and the convexity reduction of [3, 6],
-it suffices to set m = 0 and Z1 = · · · = ZK = z := 2/(πα). Let Dk := 12 minl̸=k |Rk − Rl | be half
-the nearest-neighbor distance of nucleus k, so that the open balls BDk (Rk ) are pairwise disjoint
-and BDk (Rk ) ⊂ Γk := {x ∈ R3 : |x − Rk | < |x − Rl | ∀ l ̸= k}. Fixing λ ∈ (0, 1), define the
+We now prove Theorem 1.3. By (p + A)2 + m2 ≥ |p + A| and the convexity reduction of [? ?
+], it suffices to set m = 0 and Z1 = · · · = ZK = z := 2/(πα). Let Dk := 12 minl̸=k |Rk − Rl |
+be half the nearest-neighbor distance of nucleus k, so that the open balls BDk (Rk ) are pairwise
+disjoint and BDk (Rk ) ⊂ Γk := {x ∈ R3 : |x − Rk | < |x − Rl | ∀ l ̸= k}. Fixing λ ∈ (0, 1), define the
 Lieb–Yau one-body potential W = G + F on each Voronoi cell Γk by G(x) = z |x − Rk |−1 and
 F (x) = Dk−1 F̃ (|x − Rk |/Dk ), where
 p
@@ -1976,7 +1979,7 @@ r
 
 (36)
 
-By the Lieb–Yau pointwise electrostatic inequality [14, Sect. III, Step A] (restated verbatim in [6,
+By the Lieb–Yau pointwise electrostatic inequality [? , Sect. III, Step A] (restated verbatim in [? ,
 Sect. 5, Eq. (5.1)]), for any choice of λ ∈ (0, 1) the many-body Coulomb potential satisfies
 VN,K (x1 , . . . , xN ; R1 , . . . , RK ) ≥ −
 
@@ -1992,7 +1995,7 @@ D−1
 8 k=1 k
 
 pointwise on R3N (our choice λ = 19
-20 = 0.95 ∈ (0, 1) is directly analogous to λ = 0.97 in [6, Sect. 5]).
+20 = 0.95 ∈ (0, 1) is directly analogous to λ = 0.97 in [? , Sect. 5]).
 Consequently, HN,K (A) ≥ 0 follows from the one-body trace inequality
 Tr γ(|p + A| − αW ) ≥ −
 
@@ -2039,13 +2042,13 @@ rout − rin
 
 (38)
 
-Then χ20 +χ21 ≡ 1, supp χ1 ⊂ Brout , supp χ0 ⊂ {|x| ≥ rin }, and the localization kernel in [6, Thm. 3.1]
-simplifies to
+Then χ20 + χ21 ≡ 1, supp χ1 ⊂ Brout , supp χ0 ⊂ {|x| ≥ rin }, and the localization kernel in [? ,
+Thm. 3.1] simplifies to
 2 sin2 12 (ϕ(|x|) − ϕ(|y|))
 (χ0 (x) − χ0 (y))2 + (χ1 (x) − χ1 (y))2
-L(x, y) =
 =
 .
+L(x, y) =
 2π 2 |x − y|4
 π 2 |x − y|4
 
@@ -2060,8 +2063,23 @@ k
 1,k ⊂ Brout Dk (Rk ) ⊂ BDk (Rk ) and
 ε
 k
-∗
-supp Uk,ε ⊂ BDk (Rk ) ⊂ Γk , which are pairwise disjoint across k = 1, . . . , K.
+∗ ⊂B
+(R
+)
+⊂
+Γ
+,
+which
+are
+pairwise
+disjoint
+across
+k
+= 1, . . . , K.
+supp Uk,ε
+Dk
+k
+k
 Proposition 4.1 (Iterated one-center magnetic localization and K-nucleus bookkeeping). Let
 0 < rin < rout < λ < 1, σ = 1 − rout , and ε > 0. Suppose Theorem 1.2 holds with constant Mball
 (MA for arbitrary A, M0 for A = 0) and the relativistic Lieb–Thirring inequality holds with constant
@@ -2132,7 +2150,7 @@ qα Ã + J
 
 Proof. We peel off the K nuclear cores recursively. Set γ0 := γ and, for k = 1, . . . , K, define
 γk := χ0,k γk−1 χ0,k and ηk := χ1,k γk−1 χ1,k . Because 0 ≤ χ0,k , χ1,k ≤ 1, induction gives 0 ≤ γk ≤ q
-and 0 ≤ ηk ≤ q for all k. By the one-center magnetic localization theorem [6, Thm. 3.2]—which
+and 0 ≤ ηk ≤ q for all k. By the one-center magnetic localization theorem [? , Thm. 3.2]—which
 holds for any ε > 0, any σ ∈ (0, 1), any Lipschitz partition χ20 + χ21 ≡ 1 with supp χ1 ⊂ B1−σ , and
 any positive function h on B1 , in particular h ≡ 1—scaled by Dk around Rk , the kinetic energy at
 step k satisfies
@@ -2147,12 +2165,12 @@ qΩ
 
 (43)
 
-Indeed, in [6, Thm. 3.2], the short-range localization error L1k has L1 integral bounded by θk (x) =
-Dk−1 θ((x − Rk )/Dk ) (using h ≡ 1), while the long-range Hilbert–Schmidt error L0k is bounded via
-Cauchy–Schwarz and Young’s inequality by εDk−1 1Brout D (Rk ) + qΩ/(εDk ) (noting that every pair
+Indeed, in [? , Thm. 3.2], the short-range localization error L1k has L1 integral bounded by
+θk (x) = Dk−1 θ((x − Rk )/Dk ) (using h ≡ 1), while the long-range Hilbert–Schmidt error L0k is
+bounded via Cauchy–Schwarz and Young’s inequality by εDk−1 1Brout D (Rk ) + qΩ/(εDk ) (noting that
 k
-(x, y) in the support of L0k has at least one point in Brout Dk (Rk ), since χ0,k and χ1,k are constant
-outside Brout Dk (Rk )).
+every pair (x, y) in the support of L0k has at least one point in Brout Dk (Rk ), since χ0,k and χ1,k are
+constant outside Brout Dk (Rk )).
 ∗ , . . . , U∗
 Next, observe how the potential αW and the accumulated localization errors U1,ε
 k,ε
@@ -2263,7 +2281,7 @@ rout
 !
 
 • Outer residual trace: Applying the relativistic Lieb–Thirring inequality (Theorem 1.1 for
-arbitrary A, or [8, Thm. 2] / [1, Cor. 1.5] for A = 0) with q spin states to the second line of
+arbitrary A, or [? , Thm. 2] / [? , Cor. 1.5] for A = 0) with q spin states to the second line of
 (44) gives
 Tr γ̃(· · · ) ≥ −q Lrel
 1,3,1/2
@@ -2293,7 +2311,7 @@ on (rout , 1], and F̃ switches branches at r = λ = 19
 20 ). On Γk \ BDk (Rk ), we have Uk,ε ≡ 0
 and |x − Rk | > Dk > λDk , so (36) gives αW (x) = cout (α)|x − Rk |−1 . Since Γk lies inside the
 half-space {(x − Rk ) · êk ≤ Dk } defined by the bisector plane to the nearest neighbor, integrating
-|x − Rk |−4 over {|y| > Dk , y · êk ≤ Dk } yields (cf. [15, Eq. (4.6)])
+|x − Rk |−4 over {|y| > Dk , y · êk ≤ Dk } yields (cf. [? , Eq. (4.6)])
 Z
 Γk \BDk (Rk )
 
@@ -2530,9 +2548,9 @@ singularity completely.
 Evaluating Ω (200 exterior + 160 × 160 symmetric interior boxes) and a piecewise-constant
 rigorous upper envelope θi ≥ supIi θ across 200 uniform bins of [0, 1] in 35-digit mpmath.iv
 (certify_cycle6.py, Block 3) certifies Ω ≤ 0.21659268 and supr≤0.70 θ(r) ≤ 0.52672393.
-For the non-magnetic (A = 0) regime, we record explicitly why the peer-reviewed bound [8] (as
-well as the recent preprint [1]) applies to the ultra-relativistic operator |p| = (−∆)1/2 in R3 :
-• Peer-reviewed baseline [8, Thm. 2]: Frank, Hundertmark, Jex, and Nam prove the fractional
+For the non-magnetic (A = 0) regime, we record explicitly why the peer-reviewed bound [? ]
+(as well as the recent preprint [? ]) applies to the ultra-relativistic operator |p| = (−∆)1/2 in R3 :
+• Peer-reviewed baseline [? , Thm. 2]: Frank, Hundertmark, Jex, and Nam prove the fractional
 Lieb–Thirring bound for (−∆)σ + V for all d ≥ 1 and σ > 0, explicitly evaluating d = 3, σ = 1/2
 cl
 3
@@ -2559,10 +2577,10 @@ qα(Ã + J) (ub)
 
 Magnetic, universal (q ≥ 1)
 Magnetic, physical (q = 2)
-A = 0, universal ([8], 1.7745 Lcl )
-A = 0, physical (q = 2, [8])
-A = 0, universal ([1], 1.7518 Lcl )
-A = 0, physical (q = 2, [1])
+A = 0, universal ([? ], 1.7745 Lcl )
+A = 0, physical (q = 2, [? ])
+A = 0, universal ([? ], 1.7518 Lcl )
+A = 0, physical (q = 2, [? ])
 
 1/27 1/(27q) 19/50 0.812066 0.548624 0.05039592 < 0.05066059
 2/53 1/53 19/50 0.794287 0.526249 0.04983151 < 0.05066059
@@ -2573,8 +2591,8 @@ A = 0, physical (q = 2, [1])
 2/49 1/49
 2/5 0.730579 0.491256 0.04987076 < 0.05066059
 
-• Preprint refinement [1, Thm. 1.4 and Cor. 1.5]: Carvalho Corso and Ried reformulate the
-same fractional variational problem of [8, Thm. 2] as a Hadamard three-lines problem for
+• Preprint refinement [? , Thm. 1.4 and Cor. 1.5]: Carvalho Corso and Ried reformulate the
+same fractional variational problem of [? , Thm. 2] as a Hadamard three-lines problem for
 1 (γ+2)/2
 all d ∈ N, σ > 0, obtaining L1,d,σ /Lcl
 (γ − 2)−(γ−4)/2 Mγ with γ = 2 + d/σ; at
@@ -2582,19 +2600,20 @@ all d ∈ N, σ > 0, obtaining L1,d,σ /Lcl
 d = 3, σ = 1/2 (γ = 8), Corollary 1.5 explicitly records L1,3,1/2 /Lcl
 1,3,1/2 ≤ 1.75177 < 1.7518.
 Substituting our certified magnetic constants (Lmag
-1,3,1/2 ≤ 0.00813913, MA ≤ 0.89240720) and the nonmagnetic constants (M0 ≤ 0.68624792 with either [8, Thm. 2] 1.7745 Lcl or [1, Cor. 1.5] 1.7518 Lcl )
-into Proposition 4.1 yields Table 2, proving Theorem 1.3 (Figure 1c; final rational inequalities
-formally checked in Lean Theorems 24–27).
+1,3,1/2 ≤ 0.00813913, MA ≤ 0.89240720) and the
+non-magnetic constants (M0 ≤ 0.68624792 with either [? , Thm. 2] 1.7745 Lcl or [? , Cor. 1.5]
+1.7518 Lcl ) into Proposition 4.1 yields Table 2, proving Theorem 1.3 (Figure 1c; final rational
+inequalities formally checked in Lean Theorems 24–27).
 
 5
 
 Subcritical TFW Stability Breaking αc > 1
 
-In the Lieb–Loss–Siedentop Thomas–Fermi–Weizsäcker theorem [15, Thms. 1–2 and Sect. 5], any
+In the Lieb–Loss–Siedentop Thomas–Fermi–Weizsäcker theorem [? , Thms. 1–2 and Sect. 5], any
 R 4/3
 relativistic fermionic kinetic-energy constant Krel satisfying Tr(|p + A|γ) ≥ q −1/3 Krel ργ dx for
-0 ≤ γ ≤ q (valid with arbitrary A via Theorem 1.1, or at A = 0 via [8, Thm. 2] or [1, Cor. 1.5]) and
-any 3D Lieb–Oxford constant cLO yield stability HN,K (A) ≥ −N m whenever
+0 ≤ γ ≤ q (valid with arbitrary A via Theorem 1.1, or at A = 0 via [? , Thm. 2] or [? , Cor. 1.5])
+and any 3D Lieb–Oxford constant cLO yield stability HN,K (A) ≥ −N m whenever
 π
 3 CTFW 1/3 2/3
 cLO 1/3
@@ -2609,7 +2628,7 @@ q
 Krel
 α
 where CTFW := 2 ( π2 )4 IY + 3π
-function [15, Eq. (3.3)]
+function [? , Eq. (3.3)]
 
 
 Y (r) =
@@ -2638,10 +2657,10 @@ ln r.
 πr(1 + r )
 π(1 + r2 )
 
-For self-containedness, we recall the exact derivation of the 1/Krel dependence in (47) (following [15,
+For self-containedness, we recall the exact derivation of the 1/Krel dependence in (47) (following [? ,
 Sects. 4–5]). Setting m = 0, Zk = Z, and µ := π2 Zα ∈ (0, 1), write |p + A| = µ|p + A| + (1 − µ)|p + A|.
 P
-By the diamagnetic kinetic localization [15, Eq. (3.2) and Sect. 5], µ i |pi + A(xi )| cancels the
+By the diamagnetic kinetic localization [? , Eq. (3.2) and Sect. 5], µ i |pi + A(xi )| cancels the
 nuclear Coulomb singularity
 −αZ|xi − Rk |−1 inside each ball BDk (Rk ), leaving the localized error
  π −1
@@ -2668,7 +2687,7 @@ R
 k
 
 the Lieb–Oxford indirect-energy bound −αcLO ρ4/3 dx and the Lieb–Yau electrostatic inequality
-[15, Eq. (3.11)] yield
+[? , Eq. (3.11)] yield
 R
 
 ⟨ψ, HN,K (A)ψ⟩ ≥
@@ -2718,10 +2737,10 @@ a2 (ub)
 
 αc (q = 2) (lb) LHS at Z = 66 (ub)
 
-Arb. A (Thm. 1.1b) + LLS22 [11]
-Arb. A (Thm. 1.1b) + LO81 [12]
-A = 0 (FHJN21 [8]) + LLS22 [11]
-A = 0 (CCR24 [1]) + LLS22 [11]
+Arb. A (Thm. 1.1b) + LLS22 [? ]
+Arb. A (Thm. 1.1b) + LO81 [? ]
+A = 0 (FHJN21 [? ]) + LLS22 [? ]
+A = 0 (CCR24 [? ]) + LLS22 [? ]
 
 2.348814
 2.348814
@@ -2753,8 +2772,8 @@ A = 0 (CCR24 [1]) + LLS22 [11]
 135.2982 < 137
 135.1627 < 137
 
-Arb. A (Thm. 1.1b) + [4] (ref.)
-A = 0 (CCR24 [1]) + [4] (ref.)
+Arb. A (Thm. 1.1b) + [? ] (ref.)
+A = 0 (CCR24 [? ]) + [? ] (ref.)
 
 2.348814 1.564862 1.538948 0.666235
 2.425027 1.564862 1.490583 0.645297
@@ -2773,12 +2792,12 @@ To separate results depending exclusively on peer-reviewed literature from optio
 mag
 refinements, Table 3 certifies (47) across all combinations of kinetic constant (K3,1/2
 ≥ 2.34881482
-FHJN21 ≥ (1.7745)−1/3 K cl ≥ 2.414645 from [8, Thm. 2], and
+FHJN21 ≥ (1.7745)−1/3 K cl ≥ 2.414645 from [? , Thm. 2], and
 from Theorem 1.1(b), peer-reviewed K3,1/2
-CCR24 ≥ (1.7518)−1/3 K cl ≥ 2.425027 from [1, Cor. 1.5]) and 3D Lieb–Oxford constant
+CCR24 ≥ (1.7518)−1/3 K cl ≥ 2.425027 from [? , Cor. 1.5]) and 3D Lieb–Oxford constant
 preprint K3,1/2
-(peer-reviewed cLO ≤ 1.5765 from [11], classical 1.68 from [12], and companion preprint 1.564862
-from [4]). Notice that breaking αc (q = 2) > 1 and achieving Z ≤ 66 at α = 1/137 is driven
+(peer-reviewed cLO ≤ 1.5765 from [? ], classical 1.68 from [? ], and companion preprint 1.564862
+from [? ]). Notice that breaking αc (q = 2) > 1 and achieving Z ≤ 66 at α = 1/137 is driven
 mag
 overwhelmingly by our 3.17× sharper magnetic Lieb–Thirring constant K3,1/2
 : it already holds
@@ -2938,12 +2957,12 @@ Mag.: ( 27
 4
 4
 
-Certified IY , CTFW , published cLO [11]
+Certified IY , CTFW , published cLO [? ]
 IY ≤ 7.646354, CTFW ≤ 4.819605, cLO ≤ 1.5765
 1
 Subcritical TFW αc (q = 2), Zmax ( 137
 ) (LLS22) Mag.: ≥ 1.182528, A = 0 (FHJN21): ≥ 1.215669 (Z = 66)
-Companion refinement (cLO ≤ 1.564862 [4])
+Companion refinement (cLO ≤ 1.564862 [? ])
 Mag.: ≥ 1.191322, A = 0 (CCR24): ≥ 1.229978 (Z = 66)
 
 1
@@ -2951,50 +2970,4 @@ Mag.: ≥ 1.191322, A = 0 (CCR24): ≥ 1.229978 (Z = 66)
 1
 1
 
-References
-[1] Thiago Carvalho Corso and Tobias Ried. On a variational problem related to the Cwikel–Lieb–
-Rozenblum and Lieb–Thirring inequalities. arXiv preprint arXiv:2403.04347, 2024.
-[2] Ingrid Daubechies. An uncertainty principle for fermions with generalized kinetic energy.
-Communications in Mathematical Physics, 90(4):511–520, 1983.
-[3] Ingrid Daubechies and Elliott H. Lieb. One-electron relativistic molecules with Coulomb
-interaction. Communications in Mathematical Physics, 90(4):497–510, 1983.
-[4] Lluís Eriksson. Signed Debye-screening duality for the Lieb–Oxford inequality: Certified
-continuum bounds in 3D and 2D and analytic suboptimality of the Lewin–Lieb–Seiringer
-exchange envelope. AIRR Science Preprint ARR-2026-6V6MPEZ1JY8AF888, 2026. https:
-//airr.science/papers/ARR-2026-6V6MPEZ1JY8AF888/.
 18
-
-
-[5] Rupert L. Frank. The Lieb–Thirring inequalities: Recent results and open problems. In Nine
-Mathematical Challenges: An Elucidation, volume 104 of Proceedings of Symposia in Pure
-Mathematics, pages 45–86. American Mathematical Society, 2021.
-[6] Rupert L. Frank, Elliott H. Lieb, and Robert Seiringer. Stability of relativistic matter with
-magnetic fields for nuclear charges up to the critical value. Communications in Mathematical
-Physics, 275(2):479–489, 2007.
-[7] Rupert L. Frank, Elliott H. Lieb, and Robert Seiringer. Hardy–Lieb–Thirring inequalities for
-fractional Schrödinger operators. Journal of the American Mathematical Society, 21(4):925–950,
-2008.
-[8] Rupert L. Frank, Dirk Hundertmark, Michal Jex, and Phan Thành Nam. The Lieb–Thirring
-inequality revisited. Journal of the European Mathematical Society, 23(8):2583–2600, 2021.
-[9] Ira W. Herbst. Spectral theory of the operator (p2 + m2 )1/2 − ze2 /r. Communications in
-Mathematical Physics, 53(3):285–294, 1977.
-[10] Dirk Hundertmark, Peer Kunstmann, Tobias Ried, and Semjon Vugalter. Cwikel’s bound
-reloaded. Inventiones Mathematicae, 231(1):111–167, 2023.
-[11] Mathieu Lewin, Elliott H. Lieb, and Robert Seiringer. Improved Lieb–Oxford bound on the
-indirect and exchange energies. Letters in Mathematical Physics, 112(5):92, 2022.
-[12] Elliott H. Lieb and Stephen Oxford. Improved lower bound on the indirect Coulomb energy.
-International Journal of Quantum Chemistry, 19(3):427–439, 1981.
-[13] Elliott H. Lieb and Robert Seiringer. The Stability of Matter in Quantum Mechanics. Cambridge
-University Press, Cambridge, 2010.
-[14] Elliott H. Lieb and Horng-Tzer Yau. The stability and instability of relativistic matter.
-Communications in Mathematical Physics, 118(2):177–213, 1988.
-[15] Elliott H. Lieb, Michael Loss, and Heinz Siedentop. Stability of relativistic matter via Thomas–
-Fermi theory. Helvetica Physica Acta, 69(5–6):974–984, 1996.
-[16] Michel Rumin. Balanced distribution-energy inequalities and related entropy bounds. Duke
-Mathematical Journal, 160(3):567–597, 2011.
-[17] Barry Simon. Kato’s inequality and the comparison of semigroups. Journal of Functional
-Analysis, 32(1):97–101, 1979.
-[18] Dmitri Yafaev. Sharp constants in the Hardy–Rellich inequalities. Journal of Functional
-Analysis, 168(1):121–144, 1999.
-
-19

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Classical Analysis, Inequalities
 - **Keywords:** Carleman inequality, Redheffer weights, Hardy inequality, Copson inequality, Wallis ratio, tridiagonal inverse, Hilbert matrix, Schur test, Cauchy determinant, Opial inequality, Lasota inequality, sum-of-squares deficit
-- **AIRR-RATING-1.4 Screening:** 5.35/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.80/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266mnxqw8yx096q98h.v1](https://n2t.net/ark:/77985/a1arr20266mnxqw8yx096q98h.v1)
 
 ## How to Cite

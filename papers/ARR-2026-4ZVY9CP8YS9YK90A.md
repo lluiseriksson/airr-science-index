@@ -30,6 +30,8 @@ Let S = sum_{i=1}^n a_i eps_i be a Rademacher sum with real weights a in R^n \ {
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4ZVY9CP8YS9YK90A v1 [math.PR] 13 Dec 2026
+
 Sharp Lp–L1 Khintchine Inequalities, Beta–Wallis
 Stability,
 and the Universal Lp–Lq Lattice–Edgeworth Resonance

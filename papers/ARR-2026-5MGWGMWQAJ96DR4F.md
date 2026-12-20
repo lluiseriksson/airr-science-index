@@ -30,6 +30,8 @@ We establish four exact structural theorems and a 15-chain 4D SU(3) quantum Mont
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5MGWGMWQAJ96DR4F v1 [Mathematical physics] 13 Dec 2026
+
 Exact Global Optical–Acoustic Spectral Separation,
 Degree-8 Three-Gluon Coleman–Weinberg Rigidity,
 Unique O(a4F 4) Double-Isotropy at w∗ = 2/3, and

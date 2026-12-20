@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Analysis of PDEs, Functional Analysis, Spectral Theory
 - **Keywords:** discrete Hardy-Rellich inequality, third-order polyharmonic operator, integer lattice Z^d, sharp constants, three-step chain reduction, critical supersolutions, anisotropic harmonic correction, Taylor-Bernstein certificates, zero-float verification, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.20/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 4.40/10 (4★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266neqyfnjn59jdt52.v1](https://n2t.net/ark:/77985/a1arr20266neqyfnjn59jdt52.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 For finitely supported u: Z^d -> R with u(0) = 0, let mu_d be the sharp constant in the third-order lattice Hardy-Rellich inequality sum_{x in Z^d} |grad Delta u(x)|^2 >= mu_d sum_{x != 0} u(x)^2 / |x|^6. The continuum constant is C_d = ((d-6)(d-2)(d+2)/8)^2. The asymptotic growth mu_d / d^3 -> 8 is known (Gupta; Huang-Ye; Lizama), but no exact value of mu_d was known in any dimension and the exact determination was described as wide open for d > 2m (m = 3, so d > 6). We prove mu_7 = C_7 = 2025/64 = 31.640625, mu_8 = C_8 = 225, and strict inequality mu_d < C_d for every d >= 11 (exact Rayleigh-quotient Ritz vectors giving mu_11 < 4953.466 < 5347.2656 and mu_12 < 8162.304 < 11025, and u = delta_{e_1} giving mu_d <= 8d^3 + 12d^2 < C_d for all d >= 13). In the remaining transition dimensions we prove 758 <= mu_9 <= C_9 = 53361/64 and 1450 <= mu_10 <= C_10 = 2304. The lower bounds rest on a lossless three-step lattice chain: a Hardy ground state phi bounding sum |grad v|^2 >= sum W v^2 (v = Delta u, W = -Delta phi / phi), pointwise weighted square completion with a free weight rho, and an Allegretto-Piepenbrink supersolution w for sum_{x != 0} rho u(-Delta u). At kappa = C_d the indicial polynomial has a double root, forcing the critical tail |x|^{-(d-6)/2} together with an explicit harmonic quartic correction c Y(x)(|x|^2+beta)^{-a-3} that cancels the lattice anisotropy. The far field is certified by an exact multivariate expansion in (1/|x|, theta_j, sum theta_j^4) clearing the non-polynomial quotient rho^2 / W with a certified lower bound on -Delta phi, Jensen moment inequalities, and single-box tensor Bernstein certificates (degrees up to (152, 9)); the near field is an exact rational interval-arithmetic computation over all B_d-orbits. All certificates are verified by an AST-audited zero-float verifier (AST=(0,0,0), ALL_PASS), independently cross-checked at 50-digit mpmath precision (HP_ALL_OK), tested by 29/29 pytest -W error checks, and backed by an Init-only Lean 4.36.0 formalization (-DwarningAsError=true, no sorryAx).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-6NEQYFNJN59JDT52 v1 [Mathematics] 12 Dec 2026
 
 Sharp third-order Hardy–Rellich constants on the integer lattice Zd:
 coincidence with the continuum for d = 7, 8, strict inequality for

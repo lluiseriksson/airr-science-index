@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability and Stochastic Processes
 - **Keywords:** Mathematics, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.10/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.53/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264v740jj6f98gabmz.v2](https://n2t.net/ark:/77985/a1arr20264v740jj6f98gabmz.v2)
 
 ## How to Cite

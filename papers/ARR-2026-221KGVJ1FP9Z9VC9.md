@@ -30,6 +30,8 @@ We formulate Non-Commutative Quantum Synaptic Plasticity as an operator-valued O
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-221KGVJ1FP9Z9VC9 v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Synaptic Plasticity:
 Subspace Associative Memory, Order-d Exceptional
 Point Consolidation, Hyperbolic Dulac Global

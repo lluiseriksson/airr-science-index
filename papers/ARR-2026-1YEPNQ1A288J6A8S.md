@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics
 - **Keywords:** Bakry-Emery curvature, Davies semigroups, Cartan-Killing root systems, Chevalley structure constants, simply-laced Lie algebras, F4 root system, G2 root system, D4 lattice gauge theory, Weyl group symmetry, renormalization group blocking, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.75/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.23/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261yepnq1a288j6a8s.v1](https://n2t.net/ark:/77985/a1arr20261yepnq1a288j6a8s.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal conjecture, generalized Fermat equation, signature (7, 7, p), Kraus Frey curve, double-inertia equivalence, Kodaira classification, modular method, Sophie Germain primes, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 4.97/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.55/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202625mt8280nd8ehsgq.v1](https://n2t.net/ark:/77985/a1arr202625mt8280nd8ehsgq.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 We extend our sovereign local-Galois attack on generalized Fermat-Beal equations to the classical degree-7 signature (7, 7, p), namely x^{7r} +- y^{7s} = z^p (r, s >= 1, p >= 5, p != 7 prime). Coupling explicit 2-adic Kodaira types and wild/tame inertia orders (e_2 = 3 vs e_2 = 24) on Kraus's Frey curve E_{77}(a, b) with Dahmen-Siksek's 7-adic inertia classification (e_7 = 6 vs e_7 = 3), backed by 10 standalone sorry-free Lean 4.36.0 theorems (BealCycle15.lean; 139 cumulative) and an AST_AUDIT: 0/0/0 Python suite (verify_beal_paper12.py, Checks 1-6), we prove unconditionally (zero GRH): (1) Exact 2-adic x 7-adic Double-Inertia Equivalence: 7 | z <=> 4 nmid x^r y^s for every prime p >= 5, p != 7 (4 | ab => Kodaira IV, f_2 = 2, e_2 = 3 via universal shift (0, 1, 1) matching 196a1 exclusively; 2 || ab or 4 | (a+b) => Kodaira III, f_2 = 3, e_2 = 24 matching 392c1 exclusively); (2) Universal First Case Modulo 5 (5 | xyz for every prime p >= 5, p != 7), forcing 20 | xy on Branch I (x^7 +- y^7 = z^p) and 456,365 | z on Branch II (p >= 17, p not in {17, 59}), eliminating exactly 8/9 = 88.8889% (257/288 = 89.2361% sharp) of all 13,824 coprime pairs mod 140 for every prime p >= 11 with zero exceptional primes (rising to 94.5647% with 13 H_7-coprimality primes q == 1 mod 7); (3) Complete 7 nmid z collapse on x^{14r} + y^{14s} = z^p (forcing 10 | xy), 9 Sophie Germain extensions on x^{14*ell*r} + y^{14*ell*m} = z^p, and Wave 11 advancing our 128-bit Beal frontier past 6 trillion to 6,012,484,134,858 certified pairs (6.0125 trillion, 0 counterexamples).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-25MT8280ND8EHSGQ v1 [math.NT] 6 Dec 2026
 
 The 2-Adic × 7-Adic Double-Inertia Equivalence
 (7 | z ⇐⇒ 4 ∤ xr y s) and Universal First Case Modulo 5

@@ -30,6 +30,8 @@ We introduce Non-Commutative Quantum Epigenetics, a deterministic trace-preservi
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6MJWMKFRZ5993VD8 v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Epigenetics: Exact
 d-Dimensional Waddington Hysteresis,
 Adler–Bernoulli 3D Zeno Fate-Locking,

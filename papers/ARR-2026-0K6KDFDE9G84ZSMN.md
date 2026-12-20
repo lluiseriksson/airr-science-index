@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0K6KDFDE9G84ZSMN/](https://airr.science/papers/ARR-2026-0K6KDFDE9G84ZSMN/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0K6KDFDE9G84ZSMN/ARR-2026-0K6KDFDE9G84ZSMN-v1.pdf](https://airr.science/papers/ARR-2026-0K6KDFDE9G84ZSMN/ARR-2026-0K6KDFDE9G84ZSMN-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0K6KDFDE9G84ZSMN` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Analysis, math.MG, Optimization and Control
 - **Keywords:** Turan extremal problem, positive definite functions, Poisson summation, finite-group duality, convex bodies, lattice packing, regular octagon, regular octahedron, Pell approximation, Lean 4
 - **AIRR-RATING-1.4 Screening:** 6.30/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Beating the Lattice-Packing Upper Bound for Turan's Extremal Problem on Non-Tiling Convex Bodies via Exact Finite-Group Poisson Duality. AIRR.SCIENCE, ARR-2026-0K6KDFDE9G84ZSMN (v1). https://airr.science/papers/ARR-2026-0K6KDFDE9G84ZSMN/
+> Lluis Eriksson (2026). Beating the Lattice-Packing Upper Bound for Turan's Extremal Problem on Non-Tiling Convex Bodies via Exact Finite-Group Poisson Duality. AIRR.SCIENCE, ARR-2026-0K6KDFDE9G84ZSMN (v1). https://airr.science/papers/ARR-2026-0K6KDFDE9G84ZSMN/
 
 ```bibtex
 @article{arr_2026_0k6kdfde9g84zsmn,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Beating the Lattice-Packing Upper Bound for Turan's Extremal Problem on Non-Tiling Convex Bodies via Exact Finite-Group Poisson Duality}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -30,10 +30,12 @@ For a centrally symmetric open bounded convex body Omega in R^d, Turan's extrema
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0K6KDFDE9G84ZSMN v1 [math.CA] 13 Dec 2026
+
 Beating the Lattice-Packing Upper Bound for Turán’s
 Extremal Problem on Non-Tiling Convex Bodies via
 Exact Finite-Group Poisson Duality
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Eriksson Lab (airr.science)
 lluis@airr.science
 

@@ -30,6 +30,8 @@ We establish an exact supersymmetric (d -> -d) algebraic duality governing the p
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4BE8FD7SB68DC9Q1 v1 [quantum-information] 11 Dec 2026
+
 Boson–Fermion Supersymmetric (d 7→ −d) 4F3 Racah
 Partial-Transpose Duality,
 Exact Compact su(2) Fermionic Entanglement

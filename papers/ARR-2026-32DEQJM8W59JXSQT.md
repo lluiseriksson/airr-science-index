@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, fuzzy sphere, SU(2) conjugacy class, tetrahedral spin echo, finite spherical cubature, link reflection positivity, sinc double scaling, Hilbert-Schmidt nuclear cutoff, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.92/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.85/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202632deqjm8w59jxsqt.v2](https://n2t.net/ark:/77985/a1arr202632deqjm8w59jxsqt.v2)
 
 ## How to Cite

@@ -30,6 +30,8 @@ We introduce Non-Commutative Quantum Epidemiology, formulating a canonical posit
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-00J5KCDCPB8E9BAN v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Epidemiology: Exact
 Determinantal Final-Size Laws, Quantum Braess
 Vaccination Paradox, Spectral Water-Filling Herd

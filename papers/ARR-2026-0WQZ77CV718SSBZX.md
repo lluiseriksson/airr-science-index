@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Z2-parity symmetrization, Neyman-Pearson lemma, Wigner semicircle law, Kantorovich-Rubinstein distance, Wallis-Poincare bracket, Color-0 decimation, SU(N) Hessian ceiling, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.42/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.75/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260wqz77cv718ssbzx.v1](https://n2t.net/ark:/77985/a1arr20260wqz77cv718ssbzx.v1)
 
 ## How to Cite

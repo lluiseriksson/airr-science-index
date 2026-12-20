@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, hypercube statistics, Bose-Burton theorem, Bonferroni-Fourier hierarchy, concavity certificates, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.68/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.50/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266exr6bcv149tarqd.v1](https://n2t.net/ark:/77985/a1arr20266exr6bcv149tarqd.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Mathematical Physics
 - **Keywords:** Combinatorics, Mathematical Physics, Catalan numbers, Narayana numbers, Motzkin numbers, Fuss-Catalan numbers, spanning trees, plane trees, bijective proof, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.41/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.99/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202670yezs0rw882cvnm.v2](https://n2t.net/ark:/77985/a1arr202670yezs0rw882cvnm.v2)
 
 ## How to Cite

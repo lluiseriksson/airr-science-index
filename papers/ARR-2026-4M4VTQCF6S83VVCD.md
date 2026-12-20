@@ -30,6 +30,8 @@ We establish the new unconditional upper bound gr(Av(1324)) <= 13,960,000/1,068,
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4M4VTQCF6S83VVCD v1 [Mathematics] 13 Dec 2026
+
 An Improved Upper Bound of 13.0617 on the
 Stanley–Wilf Limit of 1324-Avoiding Permutations via
 Depth-Monotone External Barriers and Exact Rational

@@ -30,6 +30,8 @@ We resolve several longstanding open questions on the Hilbertian embeddability (
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4RWY43W6XM9Z9BNP v1 [Quantum Information] 13 Dec 2026
+
 Exact Dimensional Dichotomies, Hilbertian Rigidity,
 and Schoenberg Snowflaking Collapse for Quantum
 Jensen–Shannon, Bures–Wasserstein, and α-z

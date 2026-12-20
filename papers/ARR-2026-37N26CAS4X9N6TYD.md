@@ -30,12 +30,14 @@ Let A_{n,m}(A,B):= binom(n+m, m)^{-1} Tr S_{n+m,m}(A,B) denote the average trace
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-37N26CAS4X9N6TYD v1 [Mathematics] 10 Dec 2026
+
 All-Dimension Indefinite-Hermitian Trace Inequalities
 for the Refined Bessis–Moussa–Villani Conjecture:
 Unconditional Resolution of Open Cases E3,4, E4,4, L3,4,
 L4,3, and L4,4 via Weighted Matrix-Trace
 Sum-of-Squares
-Lluís Eriksson
+Lluis Eriksson
 Eriksson Lab — Independent Mathematical Research
 
 December 2026

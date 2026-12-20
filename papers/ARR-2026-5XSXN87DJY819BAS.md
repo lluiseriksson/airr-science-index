@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** K_4 background field shift, exterior-power lattice action, large-field coercivity, 4D hypercube Q_4 propagator, Z_2 mean field, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.25/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.47/10 (3★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731280](https://doi.org/10.5281/zenodo.24731280) · **ARK:** [ark:/77985/a1arr20265xsxn87djy819bas.v1](https://n2t.net/ark:/77985/a1arr20265xsxn87djy819bas.v1)
 
 ## How to Cite

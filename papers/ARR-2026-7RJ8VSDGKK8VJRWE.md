@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Convex Optimization, Operator Theory
 - **Keywords:** quantum channel discrimination, diamond norm, Watrous SDP, amplitude damping, Werner-Holevo channels, imaginarity resource theory, multi-copy channel discrimination, Pauli channels, unambiguous channel discrimination, Tribonacci phase transition, Quantum Chernoff bound, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.37/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.01/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267rj8vsdgkk8vjrwe.v1](https://n2t.net/ark:/77985/a1arr20267rj8vsdgkk8vjrwe.v1)
 
 ## How to Cite

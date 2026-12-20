@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, two-dimensional Yang-Mills theory, SU(2) heat kernel, Weyl integration, Jacobi triple product, Migdal invariance, tree-cotree gauge fixing, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.90/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.73/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261dnf7z9f579x8sqa.v2](https://n2t.net/ark:/77985/a1arr20261dnf7z9f579x8sqa.v2)
 
 ## How to Cite

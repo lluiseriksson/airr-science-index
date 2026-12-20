@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, cubic factorial moment inequality, Bernstein-Secant dual certificates, AG(3, 3) cap-set spectrum, Bose 1947 cap bound, Bose-Burton theorem, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.88/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.15/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260g0vdwmf4h96s9g5.v1](https://n2t.net/ark:/77985/a1arr20260g0vdwmf4h96s9g5.v1)
 
 ## How to Cite

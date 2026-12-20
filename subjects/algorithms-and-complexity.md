@@ -1,6 +1,6 @@
 # Algorithms and complexity — AIRR.SCIENCE Full-Text Catalogue (2 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/algorithms-and-complexity/](https://airr.science/subjects/algorithms-and-complexity/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/algorithms-and-complexity/](https://airr.science/subjects/algorithms-and-complexity/) · Weekly Issue `2026-W51` (2026-12-20)
 
 ### [Log-Tilted Row Conditioning, Unconditional State-Space Barriers, Formal-Language Complexity, and Structural Generating-Function Theory for Higher-Dimensional Partitions](https://airr.science/papers/ARR-2026-3TQC9Z5PMQ9BCVWF/)
 - `ARR-2026-3TQC9Z5PMQ9BCVWF v1` · 2026-11-28 · Lluis Eriksson · **AIRR 4.33/10 (4★)** · [DOI](https://doi.org/10.5281/zenodo.24644574) · [**Full Text (Markdown)**](../papers/ARR-2026-3TQC9Z5PMQ9BCVWF.md) · [PDF](https://airr.science/papers/ARR-2026-3TQC9Z5PMQ9BCVWF/ARR-2026-3TQC9Z5PMQ9BCVWF-v1.pdf)

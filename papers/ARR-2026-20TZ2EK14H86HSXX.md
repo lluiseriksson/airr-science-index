@@ -30,13 +30,15 @@ Motivated by the structural question of what replaces classical differentiation 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-20TZ2EK14H86HSXX v1 [math.NT] 13 Dec 2026
+
 Derivative-Free q-Cartier–Stepanov S-Unit Inequalities
 in Positive
 Characteristic, the Universal Buium–Witt Polynomial
 Slope Barrier over Z,
 and the Arakelov–Covolume Architecture of Absolute
 Shtukas
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 9, 2026
 
 Abstract

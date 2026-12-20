@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences
 - **Keywords:** Generalized Riemann Hypothesis, grh-lean, one-sided prime bounds, Laplace transform, linear window phase transition, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.78/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24642856](https://doi.org/10.5281/zenodo.24642856) · **ARK:** [ark:/77985/a1arr20261wpshpzvx29n9sbd.v1](https://n2t.net/ark:/77985/a1arr20261wpshpzvx29n9sbd.v1)
 
 ## How to Cite

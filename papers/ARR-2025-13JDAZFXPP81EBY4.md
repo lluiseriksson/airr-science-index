@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, open quantum systems, operational coherence maintenance, quantum thermodynamics, battery-assisted thermal operations, secular approximation breakdown, Combes-Thomas Green's function, thermal dephasing floor, rate-proxy diagnostics, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.97/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.12/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202513jdazfxpp81eby4.v2](https://n2t.net/ark:/77985/a1arr202513jdazfxpp81eby4.v2)
 
 ## How to Cite

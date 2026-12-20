@@ -30,6 +30,8 @@ We resolve all three open problems left by Cycle #4 (ARR-2026-4T9SWECMRD8A3TNV) 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5TV4VP84498QKRAJ v1 [math.NT] 13 Dec 2026
+
 Universal Full-Rank Steinberg Cartier Tensor-Power
 Laws, Characteristic-Free An−1 Root-Vanishing Quartic
 Bundles, Unconditional Quadratic S-Unit Sumset

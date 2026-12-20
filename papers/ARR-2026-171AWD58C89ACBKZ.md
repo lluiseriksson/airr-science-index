@@ -30,7 +30,7 @@ We resolve the two remaining single-step small-field analytic boundaries in the 
 
 ## Full Text
 
-AIRR.SCIENCE · ARR-2026-171AWD58C89ACBKZ v1 [Mathematical Physics] 7 Dec 2026
+AIRR.SCIENCE · ARR-2026-171AWD58C89ACBKZ v1 [Mathematical physics] 13 Dec 2026
 
 Exact Quantitative Nonlinear Hard-Blocking Slice
 Reparameterization,
@@ -40,7 +40,7 @@ Infinite-Range (J → ∞) Radon–Nikodym Free-Energy
 Control
 2
 at m = 0 on 4D Z4 and D̃4
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 ARR-2026-171AWD58C89ACBKZ
 
@@ -48,7 +48,7 @@ December 7, 2026
 Abstract
 We resolve the two remaining single-step small-field analytic boundaries in the constructive
 b = 2 Bałaban renormalization group step for four-dimensional SU(N ) lattice Yang–Mills theory
-at bare mass m2 = 0 on both Z4 and D̃4 [8, 7, 6]. First, we prove an exact quantitative implicitlin ∗
+at bare mass m2 = 0 on both Z4 and D̃4 [?, ?, ?]. First, we prove an exact quantitative implicitlin ∗
 function theorem for the nonlinear hard-blocking constraint manifold Qnl
 Λ (a⊥ + (Q ) v) = 0.
 Exploiting the exact Lie-algebraic cancellation adX X = adY Y = 0 inside the Baker–Campbell–
@@ -113,17 +113,17 @@ Lean 4.36.0 combinatorial checks, and 7 independent numerical tests.
 
 Introduction and Preliminaries
 
-In Bałaban’s constructive renormalization group (RG) approach to four-dimensional SU(N ) lattice Yang–Mills theory [1, 2, 3, 5, 12], a single b = 2 blocking step around a small-field curved
+In Bałaban’s constructive renormalization group (RG) approach to four-dimensional SU(N ) lattice Yang–Mills theory [?, ?, ?, ?, ?], a single b = 2 blocking step around a small-field curved
 background U integrates fine-lattice fluctuations a ∈ Ω1 (Λ, su(N )) against the hard-blocking Dirac
 delta δ(Qnl
 Λ (a)), the Haar exponential-coordinate Jacobian JHaar (g0 a), and the curved-background
-Faddeev–Popov determinant det MFP (U, a) [9, 11]. Recent papers [8, 7, 6] established infinitevolume curved-background Bochner–Weitzenböck positivity at m2 = 0 on both Z4 and D̃4 =
-2−1/4 D4 [4], constructed an explicit positive-semidefinite white-noise finite-range decomposition
+Faddeev–Popov determinant det MFP (U, a) [?, ?]. Recent papers [?, ?, ?] established infinitevolume curved-background Bochner–Weitzenböck positivity at m2 = 0 on both Z4 and D̃4 =
+2−1/4 D4 [?], constructed an explicit positive-semidefinite white-noise finite-range decomposition
 (WN-FRD) Cloc,J (U ), bounded JHaar and the nonlinear b = 2 transverse blocking Jacobian JQ,X ,
 and resummed all-order off-block Faddeev–Popov ghost loops into a coupled J = 1 Kotecký–Preiss
-(KP) cluster expansion [13] via Finner’s inequality [10].
-Two explicit single-step analytic boundaries were left open in [6]:
-1. Implicit-function slice shift v = ϕ(a⊥ ): While [6] bounded the exact Fubini transverse
+(KP) cluster expansion [?] via Finner’s inequality [?].
+Two explicit single-step analytic boundaries were left open in [?]:
+1. Implicit-function slice shift v = ϕ(a⊥ ): While [?] bounded the exact Fubini transverse
 lin ∗ −1
 Jacobian JQ,X (a) = | det(DQnl
 X (a)(QX ) )| , the coupled cluster expansion evaluated the
@@ -131,7 +131,7 @@ Wilson action, Jacobians, ghost loops, and cutoff at the flat-hyperplane coordin
 ker Qlin rather than at the exact nonlinear slice point asl (a⊥ ) = a⊥ + (Qlin )∗ ϕ(a⊥ ) solving
 Qnl
 Λ (asl ) = 0.
-2. Exact J → ∞ full-covariance comparison: The coupled KP expansion of [8, 7, 6] acted on
+2. Exact J → ∞ full-covariance comparison: The coupled KP expansion of [?, ?, ?] acted on
 the finite-range J = 1 covariance Cloc,1 (U ), without an explicit uniform-in-volume free-energy
 Λ )−1 at
 comparison between dµCloc,J (U ) and the exact infinite-range covariance C∞ (U ) = (HU
@@ -143,7 +143,7 @@ Here we close both boundaries rigorously across all SU(N ) (N ≥ 2) on both 4D 
 
 Conventions and Hard-Blocked Quadratic Operator
 
-We maintain exact compatibility with [8, 7, 6]:
+We maintain exact compatibility with [?, ?, ?]:
 G
 • Inner products and orientation: Hermitian generators {T α }dα=1
 (dG = N 2 − 1) of su(N )
@@ -205,9 +205,9 @@ norm = 3 2,
 
 (1)
 
-matching [8, 7, 6]. Defining the covariant divergence GU : Ω1 (Λ, su(N )) → Ω0 (Λ, su(N )) by
+matching [?, ?, ?]. Defining the covariant divergence GU : Ω1 (Λ, su(N )) → Ω0 (Λ, su(N )) by
 P
-(GU a)x := e=(x,y) ae (so G∗U GU matches G(U )G(U )∗ of [8]), the Feynman-gauge quadratic
+(GU a)x := e=(x,y) ae (so G∗U GU matches G(U )G(U )∗ of [?]), the Feynman-gauge quadratic
 √
 Λ = ∆Λ
 ∗
@@ -216,7 +216,7 @@ W,U + γΛ GU GU (γZ4 = 1, γD̃4 = 1/(3 2), strictly site-local
 2
 
 
-without block-constant projection as in [8]) acts on the linear hard-blocked subspace ker Qlin
+without block-constant projection as in [?]) acts on the linear hard-blocked subspace ker Qlin
 L
 of per-block dimension nΛ
 hb dG , where
@@ -236,7 +236,7 @@ nZhb := nZown − dZ4 = 64 − 4 = 60,
 lin
 4
 On Z4 , ker Qlin
-L = ker Qcube coincides identically with the 2 -hypercube blocking kernel of [8];
+L = ker Qcube coincides identically with the 2 -hypercube blocking kernel of [?];
 on D̃4 , Lemma 3.1 below proves the curved-background spectral enclosure directly on ker Qlin
 L
 via 12 W (D4 )-isometric 59-edge cells Sr = gr (S0 ) (avoiding any mismatch with ker Qlin
@@ -279,7 +279,7 @@ J-truncated WN-FRD covariance is Cloc,J (U ) = C∞ (U )(I − K̃ 2J ) with C�
 
 Exact Quantitative Nonlinear Hard-Blocking Slice Theorem
 
-By Lemma 3.1 of [6], on both Z4 and D̃4 the fine links of Λ partition globally into pairwise-disjoint
+By Lemma 3.1 of [?], on both Z4 and D̃4 the fine links of Λ partition globally into pairwise-disjoint
 16-link sets LX,r (X ∈ B, r ∈ ΦΛ
 + ), each consisting of 8 disjoint 2-step paths xp → xp + r → xp + 2r.
 Writing (Xp , Yp ) for the two fine fluctuations of pair p ∈ {1, . . . , 8} in LX,r around the backgroundblocked coarse link U (1) (so Qnl
@@ -313,7 +313,7 @@ lin ∗
 with (Qlin
 = 41 (v, . . . , v) ∈ su(N )16 satisfying Qlin
 X,r ) (v)p
-X,r (QX,r ) = IdG . Recall from [6] the spectral
+X,r (QX,r ) = IdG . Recall from [?] the spectral
 defect ψ(x) := x2 + (1 − x cot x)2 on [0, π) and, for 2 sin(t/2) < 1,
 
 t
@@ -405,7 +405,7 @@ y = sg√
 √
 2 . For the first term, by Theorem 3.2(2)
 ∥(e−ig0 s adY − I)X∥F ≤ 2 sin(sg0 R⊥ / 2)R⊥ ≤ 2 s g0 R⊥
-of [6] applied to (sX, sY ), ∥Φ(ig0 adZ(s) ) − I∥op ≤ ψ(θZ (sg0 R⊥ )). Now observe two elementary
+of [?] applied to (sX, sY ), ∥Φ(ig0 adZ(s) ) − I∥op ≤ ψ(θZ (sg0 R⊥ )). Now observe two elementary
 monotonicities:
 
 
@@ -475,7 +475,7 @@ lin ∗
 (2) Define the contraction map T (v) := v − Qnl
 X,r (a⊥ + (QX,r ) v) on B F (0, ρv ). For every
 v ∈ B F (0, ρv ), each fine link of LX,r obeys ∥a⊥,e + 41 v∥F ≤ R⊥ + 14 ρv = Rsl . By Theorem 3.2(2)
-of [6], the differential satisfies
+of [?], the differential satisfies
 
 P
 
@@ -579,7 +579,7 @@ lin
 ym238.py), so ker Qlin
 L = ker Qcube enforces exact zero sum of the 16 Tµ -tree-transported link
 4
-variables and directly inherits the curved floor of [8]. On D̃4 , however, for a fixed root r ∈ ΦD̃
+variables and directly inherits the curved floor of [?]. On D̃4 , however, for a fixed root r ∈ ΦD̃
 +
 lin
 lin
@@ -648,7 +648,7 @@ sin θmax ,
 and substituting λD̃
 max ) into the Bochner–Weitzenböck decomposition of Theorem 3.2
 sc
-of [8] yields directly on ker Qlin
+of [?] yields directly on ker Qlin
 L the unconditional curved gauge floors
 4 ,L
 λD̃
@@ -663,7 +663,7 @@ D̃4 ,L
 4
 Meanwhile, the scalar Faddeev–Popov ghost operator −∆D̃
 sc,U acts on zero-sum scalar gauge
-modes on Vor16 , retaining λ0 (Vor16 ) ≥ 0.874467 and PF(Vor16 ) ≤ 11.350331 from [8].
+modes on Vor16 , retaining λ0 (Vor16 ) ≥ 0.874467 and PF(Vor16 ) ≤ 11.350331 from [?].
 
 Proof. Because W (D4 ) acts linearly on D4 preserving both the sublattice 2D4 and the root system ΦD̃4 , the 16 cosets of D4 /2D4 , the 59 internal D4 -edges of S0 , and the matching-compatible
 spanning tree T0′ are preserved identically by every gr ∈ W (D4 ), proving (1). Direct inspection of
@@ -685,7 +685,7 @@ X,r (a) = 4
 holds identically in Tr′ -tree gauge on arbitrary curved U . Decomposing the covariant link Laplacian
 4
 for each r ∈ ΦD̃
-+ across {2X + Sr }X∈B , dropping PSD inter-cell edges, and applying the treegauge holonomy bound of [8] verbatim to (Sr , Tr′ ) ∼
++ across {2X + Sr }X∈B , dropping PSD inter-cell edges, and applying the treegauge holonomy bound of [?] verbatim to (Sr , Tr′ ) ∼
 = (S0 , T0′ ) yields (11) and certifies (12) via the
 exact Bochner–Weitzenböck formula (c = 0.98, ε = 0.06 at θmax = 0.002; c = 0.95, ε = 0.19 at
 θmax = 0.006).
@@ -1007,7 +1007,7 @@ WXsl := VW,X (asl ) + Vsl,X (a⊥ ) + VLag,X (a⊥ ) − ln JHaar,X (asl ) − l
 sl
 sl )|V |
 ub
-[7, 6], satisfies |Zcomp
+[?, ?], satisfies |Zcomp
 (V )| ≤ (ζtot
 with | ln JHaar,X | ≤ HHaar
 and | ln JQ,X | ≤ dΛ dG ln 1−ε
@@ -1098,7 +1098,7 @@ cov,1,sl (0),
 Λ
 ∗
 HU = ∆W,U + γΛ GU GU has strictly site-local gauge-fixing supports, and Lemma 3.1 certifies
-4 ,L > 0 directly on ker Qlin , the proof of Theorem 4.2 of [6] applies verbatim with R 7→ R
+4 ,L > 0 directly on ker Qlin , the proof of Theorem 4.2 of [?] applies verbatim with R 7→ R
 λD̃
 sl in
 ∞
@@ -1665,7 +1665,7 @@ cell constants with zero hardcoded floors) of all 16 rows of Tables 2–3.
 
 Candid Scope and Outlook
 
-Theorems 2.1–4.1 close both single-step analytic boundaries deferred in [6], subject to three clear
+Theorems 2.1–4.1 close both single-step analytic boundaries deferred in [?], subject to three clear
 scope boundaries:
 11
 
@@ -1680,40 +1680,6 @@ b = 2 → b = 4 → · · · (ultraviolet stability) remains a major constructiv
 3. Large-field regions and infrared mass gap: Large-field fluctuations outside RR⊥ are
 controlled via Gaussian Chernoff tails inside the single-step cluster expansion; full large-field
 stability across scales and non-perturbative infrared mass-gap generation in four-dimensional
-SU(N ) Yang–Mills theory remain open Millennium Prize problems [12].
+SU(N ) Yang–Mills theory remain open Millennium Prize problems [?].
 
-References
-[1] Tadeusz Bałaban. Averaging operations for lattice gauge theories. Communications in Mathematical Physics, 98(1):17–51, 1985.
-[2] Tadeusz Bałaban. Renormalization group approach to lattice gauge field theories. I. Generation
-of effective actions in a small field approximation and a coupling constant renormalization in
-four dimensions. Communications in Mathematical Physics, 109(2):249–301, 1987.
-[3] Tadeusz Bałaban. Large field renormalization. I. The basic step of the R operation. Communications in Mathematical Physics, 122(2):175–202, 1989.
-[4] William Celmaster. Gauge theories on the body-centered hypercubic lattice. Physical Review
-D, 26(10):2955–2960, 1982.
-[5] Jonathan Dimock. The renormalization group according to Bałaban – I. Small fields. Reviews
-in Mathematical Physics, 25(7):1330010, 2013.
-[6] Lluís Eriksson. All-order off-block Faddeev–Popov ghost-loop resummation, exact nonlinear
-b = 2 Bałaban hard-blocking constraint Jacobians, and complete single-step Kotecký–Preiss
-convergence on 4D Z4 and D̃4 . AIRR.SCIENCE Preprint ARR-2026-5S0KGFVZ8Y9KNSBW,
-2026.
-[7] Lluís Eriksson. Exact all-SU(N ) Haar exponential-coordinate Jacobian bounds, Gribov-free
-curved-background Faddeev–Popov ghost positivity at m2 = 0, and full Wilson–Haar–ghost
-coupled Kotecký–Preiss convergence on 4D Z4 and D̃4 . AIRR.SCIENCE Preprint ARR-20261FSA48XWQG8Z2TST, 2026.
-[8] Lluís Eriksson. Exact gauge-invariant non-Abelian curved-background Bochner–Weitzenböck
-dominance on 4D Z4 and D̃4 , explicit PSD white-noise finite-range decomposition of the hardblocking m2 = 0 Bałaban covariance, and coupled finite-range Kotecký–Preiss convergence.
-AIRR.SCIENCE Preprint ARR-2026-4EB1CR1Q828SBTQ5, 2026.
-[9] Ludvig D. Faddeev and Victor N. Popov. Feynman diagrams for the Yang–Mills field. Physics
-Letters B, 25(1):29–30, 1967.
-[10] Helmut Finner. A generalization of Hölder’s inequality and some probability inequalities.
-Annals of Probability, 20(4):1893–1901, 1992.
-[11] Vladimir N. Gribov. Quantization of non-Abelian gauge theories. Nuclear Physics B, 139(1–
-2):1–19, 1978.
 12
-
-
-[12] Arthur Jaffe and Edward Witten. Quantum Yang–Mills theory. In The Millennium Prize
-Problems, pages 129–152. Clay Mathematics Institute and American Mathematical Society,
-2006.
-[13] Roman Kotecký and David Preiss. Cluster expansion for abstract polymer models. Communications in Mathematical Physics, 103(3):491–498, 1986.
-
-13

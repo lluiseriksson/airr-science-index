@@ -30,6 +30,8 @@ We establish new certified lower bounds on the uniqueness and Strong Spatial Mix
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5JPRDT07FR81ETEV v1 [Mathematical Physics] 11 Dec 2026
+
 Certified Hard-Core Lattice Gas Uniqueness and
 Strong Spatial Mixing Bounds via Zero-Grid
 Double-Legendre Contraction and Dynamic Weitz

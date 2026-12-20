@@ -30,6 +30,8 @@ Building on ARR-2026-0182ZZAHR696AVKK, ARR-2026-1Y5Y150A8M8Q9A9K, and ARR-2026-6
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-65RCNNHK5H9VY9J3 v1 [math.NT] 13 Dec 2026
+
 Universal Two-Parameter 3 ∤ y Elimination for
 x3 + y 2k = z p, the Unified 1 + 3x + 2A ≡ 0 (mod 9) Collapse
 Law, Exact 5/6 Mod-36 Cornering of x3 + y 4m = z p, and a

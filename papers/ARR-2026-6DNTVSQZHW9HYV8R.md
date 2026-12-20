@@ -30,6 +30,8 @@ Let m_Delta(R^2) (Constant C_100 in the Erdos-Graham-Montgomery-Rothschild-Spenc
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6DNTVSQZHW9HYV8R v1 [Mathematics] 13 Dec 2026
+
 An Improved Upper Bound on the Density of Planar
 Sets
 Avoiding a Unit Equilateral Triangle via Short-Distance

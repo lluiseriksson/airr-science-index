@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, non-Gaussian quantum states, clustering-recovery bridge, conditional mutual information, Petz recovery map, rotated Petz map, Lieb triple-matrix inequality, quantum data hiding, matrix-product states, AKLT chain, Dobrushin uniqueness, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.40/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.62/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20256nr077zrz19nj8rg.v2](https://n2t.net/ark:/77985/a1arr20256nr077zrz19nj8rg.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** anisotropic lattice Yang-Mills theory, string tension hierarchy, Kogut-Susskind Hamiltonian limit, Weighted-Kraft queue closure, Bakry-Emery Ricci curvature, reflection positivity, interval arithmetic, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.90/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24656963](https://doi.org/10.5281/zenodo.24656963) · **ARK:** [ark:/77985/a1arr20261sptcn1pyx9t9rwk.v1](https://n2t.net/ark:/77985/a1arr20261sptcn1pyx9t9rwk.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, quantum thermodynamics, endpoint restoration, bounded-latency maintenance, continuous holding, trajectory relative entropy, dual-rail SSH chain, Davies generator, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.55/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202677mr0bb1e487cayr.v2](https://n2t.net/ark:/77985/a1arr202677mr0bb1e487cayr.v2)
 
 ## How to Cite

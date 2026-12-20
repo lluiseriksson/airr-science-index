@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Arithmetic Geometry, Computational Number Theory, Formal Mathematics
 - **Keywords:** Beal conjecture, Frey-Hellegouarch curves, modular symbols, Atkin-Lehner involutions, Montgomery CRT, Sturm bound reducibility, exact depletion level, Eisenstein ideal, Lean 4 formal verification, Diophantine equations
-- **AIRR-RATING-1.4 Screening:** 6.60/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 4.78/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202601k79a5qkh8qjvbc.v1](https://n2t.net/ark:/77985/a1arr202601k79a5qkh8qjvbc.v1)
 
 ## How to Cite

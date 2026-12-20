@@ -30,6 +30,8 @@ We resolve two main open problems and substantially advance a third posed in ARR
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6M19GR06KF9E1BMR v1 [Mathematics] 10 Dec 2026
+
 Exact Second-Order Euler Generating Functions,
 Universal All-k Parity Inversion, Prime-{2, 3, 5}
 Quartic Exterior QFT Arithmetic, and Sharp 6D

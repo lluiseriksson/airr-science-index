@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills theory, mass gap, logarithmic Sobolev inequality, Wilson action, SU(N) gauge theory, large-N limit, temporal gauge, Osterwalder-Schrader reflection positivity, Dobrushin uniqueness, Stein's method, interval arithmetic
-- **AIRR-RATING-1.4 Screening:** 3.90/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.92/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267ammr2rjt19nsb7n.v1](https://n2t.net/ark:/77985/a1arr20267ammr2rjt19nsb7n.v1)
 
 ## How to Cite

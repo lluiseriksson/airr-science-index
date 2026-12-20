@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** hypercube inducibility, W_5 cherry, exact zero-gap flag algebra, Q_5 three-way partition, Sylvester LDL^T certificate, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.78/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.12/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202611qvzc45vd9vwbw5.v1](https://n2t.net/ark:/77985/a1arr202611qvzc45vd9vwbw5.v1)
 
 ## How to Cite

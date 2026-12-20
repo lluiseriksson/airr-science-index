@@ -30,6 +30,8 @@ Noncommutative Bohnenblust-Hille (NCBH) inequalities bound the l_{2d/(d+1)}-norm
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-7H5KBGJAM59AC8ET v1 [Quantum Information] 13 Dec 2026
+
 Exact Sharp Constants, Matrix-Class Trichotomies,
 Qudit Parity Jumps and Basis Separations, and
 Noncommuting Quantum Boolean Extremizers for

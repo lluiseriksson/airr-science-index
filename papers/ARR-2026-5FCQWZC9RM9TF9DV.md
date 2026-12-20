@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Balaban-Dimock renormalization, lattice Yang-Mills theory, polymer representation, connected-component factorization, axial-gauge spanning tree, non-abelian holonomy coercivity, discrete Poincare inequality, lattice animals, Peierls suppression, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.85/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.27/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265fcqwzc9rm9tf9dv.v2](https://n2t.net/ark:/77985/a1arr20265fcqwzc9rm9tf9dv.v2)
 
 ## How to Cite

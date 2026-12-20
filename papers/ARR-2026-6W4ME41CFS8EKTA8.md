@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Convex Geometry, Linear Algebra
 - **Keywords:** Birkhoff polytope, permanental star, van der Waerden permanent theorem, Gurvits Bethe inequality, doubly stochastic matrix, KKT criticality, sum-of-squares, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.65/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.22/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266w4me41cfs8ekta8.v1](https://n2t.net/ark:/77985/a1arr20266w4me41cfs8ekta8.v1)
 
 ## How to Cite

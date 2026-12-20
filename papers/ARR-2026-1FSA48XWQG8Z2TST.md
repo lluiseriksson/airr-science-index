@@ -30,21 +30,21 @@ In single-step b=2 Balaban renormalization-group (RG) control of four-dimensiona
 
 ## Full Text
 
-AIRR.SCIENCE · ARR-2026-1FSA48XWQG8Z2TST v1 [Mathematical Physics] 6 Dec 2026
+AIRR.SCIENCE · ARR-2026-1FSA48XWQG8Z2TST v1 [Mathematical physics] 6 Dec 2026
 
 Exact All-SU(N ) Haar Exponential-Coordinate Jacobian
 Bounds, Gribov-Free Curved-Background
 Faddeev–Popov Ghost Positivity at m2 = 0, and Full
 Wilson–Haar–Ghost Coupled Kotecký–Preiss
 Convergence on 4D Z4 and D̃4
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 6, 2026
 
 Abstract
 In single-step b = 2 Bałaban renormalization-group (RG) control of four-dimensional SU(N )
 lattice Yang–Mills theory around curved non-Abelian small-field backgrounds U = {Ue ∈ SU(N )}
 at zero infrared mass (m2 = 0) and infinite volume (|V | = ∞), previous coupled Kotecký–Preiss
-(KP) bounds [7] treated only the non-Gaussian Wilson remainder VX (a), leaving open the two
+(KP) bounds [?] treated only the non-Gaussian Wilson remainder VX (a), leaving open the two
 non-Abelian measure factors essential to the path integral: (i) the SU(N ) Haar exponentialcoordinate Jacobian JHaar (g0 ae ); and (ii) the curved-background Faddeev–Popov (FP) gaugeΛ
 fixing ghost determinant det MFP
 (U, a) and its potential Gribov copies at m2 = 0. We resolve
@@ -103,7 +103,7 @@ on the off-block coupled measure dµCloc,1 (U ) at m2 = 0 across SU(2), SU(3), a
 Introduction
 
 In Bałaban’s constructive renormalization-group (RG) framework for four-dimensional SU(N ) lattice
-Yang–Mills theory [1, 2, 3, 5, 11], expanding the compact-group link variables Ue (a) = Ue eig0 ae
+Yang–Mills theory [?, ?, ?, ?, ?], expanding the compact-group link variables Ue (a) = Ue eig0 ae
 (ae ∈ su(N )) around a curved non-Abelian small-field background U under a b = 2 blocking
 ∗
 
@@ -114,15 +114,15 @@ Independent Researcher, Östersund, Sweden. Record ARR-2026-1FSA48XWQG8Z2TST (ai
 
 constraint introduces two non-Gaussian measure factors beyond the Wilson plaquette remainder
 Q
-VX (a): the SU(N ) Haar exponential-coordinate Jacobian e JHaar (g0 ae ) and the Faddeev–Popov [8]
+VX (a): the SU(N ) Haar exponential-coordinate Jacobian e JHaar (g0 ae ) and the Faddeev–Popov [?]
 Λ (U, a), which in non-Abelian theories faces
 background-field gauge-fixing determinant det MFP
-potential zero-eigenvalue Gribov copies [10] especially at zero infrared mass (m2 = 0).
-In our companion paper [7], we established unconditional infinite-volume (|V | = ∞, all N ≥ 2,
+potential zero-eigenvalue Gribov copies [?] especially at zero infrared mass (m2 = 0).
+In our companion paper [?], we established unconditional infinite-volume (|V | = ∞, all N ≥ 2,
 all κ ∈ [10, ∞]) curved non-Abelian Bochner–Weitzenböck positivity on both 4D Z4 (θmax ≤ 0.06)
-and the unit-volume D4 root lattice D̃4 = 2−1/4 D4 [4] (θmax ≤ 0.010), constructed an explicit
+and the unit-volume D4 root lattice D̃4 = 2−1/4 D4 [?] (θmax ≤ 0.010), constructed an explicit
 positive-semidefinite White-Noise Finite-Range Decomposition (WN-FRD) of the hard-blocking
-m2 = 0 covariance CΛ (U ; ∞), and proved coupled J = 1 multi-block Kotecký–Preiss [12] convergence
+m2 = 0 covariance CΛ (U ; ∞), and proved coupled J = 1 multi-block Kotecký–Preiss [?] convergence
 for the Wilson remainder VX (a) alone. Three natural questions remained open:
 1. All-SU(N ) Haar Jacobian bounds: What exact, closed-form, sharp all-SU(N ) nonsingularity and log-expansion bounds control − ln JHaar (g0 ae ) on the small-field ball ΩR :=
 {∥ae ∥F ≤ R}?
@@ -153,11 +153,16 @@ Exact All-SU(N ) Haar Exponential-Coordinate Jacobian Bounds
 
 2
 
+dG
+α ∈ su(N ) (d
+2
+Following [?], write each fluctuation variable as ae =
+G = N − 1,
+α=1 ae,α T
+P
 G
-Following [7], write each fluctuation variable as ae = dα=1
-ae,α T α ∈ su(N ) (dG = N 2 − 1, HerP G 2
-mitian generators Tr(T α T β ) = 12 δ αβ ), so ∥ae ∥2F = Tr(a2e ) = 12 dα=1
-ae,α , with real coordinate
+Hermitian generators Tr(T α T β ) = 12 δ αβ ), so ∥ae ∥2F = Tr(a2e ) = 12 dα=1
+a2e,α , with real coordinate
 P
 P
 Λ (U ) =
@@ -385,9 +390,10 @@ Let U = {Ue ∈ SU(N )} satisfy the gauge-invariant curved small-field bound sup
 ). Let QΛ
 sc (U ) be the b = 2 scalar block-averaging map parallel-transporting
 2
+
 each 16-site block (24 hypercube on Z4 ; 16-site Voronoi cell on D̃4 ) along its spanning tree
 L
-TΛ [7], and let Πsc,0 (U ) = X∈BΛ Πsc,0,X (U ) be the block-diagonal orthogonal projection onto
+TΛ [?], and let Πsc,0 (U ) = X∈BΛ Πsc,0,X (U ) be the block-diagonal orthogonal projection onto
 Hsc,0 (U ) := ker QΛ
 sc (U ) (15dG real scalar fluctuation modes per coarse block).
 Theorem 3.1 (Exact Maurer–Cartan Ghost Perturbation, Zero Gribov Copies at m2 = 0, and
@@ -831,7 +837,7 @@ Part 3. Each covariant scalar edge Laplacian obeys Le (U ) ⪯ 21e , so summing 
 Λ (U ) ⪯ (2γ z )I
 incident edges per site gives MFP,0
 Λ Λ Hsc,0 with 2γZ4 zZ4 = 16 and 2γD̃4 zD̃4 = 3√2 = 8 2,
-independent of U . Applying Theorem 3.1 of [7] gives the PSD WN-FRD and Table 2.
+independent of U . Applying Theorem 3.1 of [?] gives the PSD WN-FRD and Table 2.
 
 4
 
@@ -867,7 +873,7 @@ where χ̃R,X (a) = e∈Etot (X) 1{∥ae ∥F ≤R} enforces ∥ae ∥F ≤ R on
 
 Theorem 4.1 (Overlap Preservation and Full Wilson–Haar–Ghost Coupled Multi-Block KP
 Convergence at m2 = 0). Under right-endpoint link ownership and the off-block coupled J = 1
-WN-FRD gauge measure dµCloc,1 (U ) supported on H0 (U ) [7]:
+WN-FRD gauge measure dµCloc,1 (U ) supported on H0 (U ) [?]:
 1. Exact coarse-block neighborhood preservation. Let Etot (X) = EW (X) ∪ Eown (X) ∪
 EFP (X) be the union of links appearing in WX (a), and let N0,tot (X) ⊂ BΛ be the set of coarse
 blocks owning links in Etot (X). Exhaustive integer enumeration proves
@@ -901,7 +907,7 @@ D̃4
 2. Combined small-field action bound and Finner–Chernoff KP convergence. On
 ΩR,X = {∥ae ∥F ≤ R ∀e ∈ Etot (X)} with g0 R < rΛ
 Gribov (θmax ), Theorems 2.1 and 3.1 together
-with the all-SU(N ) Wilson remainder bound [6, 7] give
+with the all-SU(N ) Wilson remainder bound [?, ?] give
 sup |WX (a)| ≤
 
 a∈ΩR,X
@@ -977,7 +983,7 @@ and which is therefore owned by block 0 ∈ N0,W (0)! Consequently N0,tot (0) = 
 Λ
 on both Z4 and D̃4 , so the J = 1 white-noise overlap multiplicities q1Λ and polymer degrees Dcov,1
 4
-of [7] are completely unchanged, while exhaustive link enumeration gives |Etot (0)| = 192 (Z ) and
+of [?] are completely unchanged, while exhaustive link enumeration gives |Etot (0)| = 192 (Z ) and
 566 (D̃4 ).
 Part 2. Combining Theorem 2.1, Theorem 3.1, and |VX (a)| ≤ MVΛ (N )g0 R3 yields (8). Since
 −1
@@ -990,7 +996,7 @@ dµCloc,1 (U ) is coordinate-normalized on H0 (U ) with Cloc,1 (U ) ⪯ λΛ
 G
 ∞ ∥ae ∥F ⪯st χdG and hence PCloc,1 (∥ae ∥F > R) ≤ (ue
 ∞
-Finner’s generalized Hölder inequality [9] on the exact J = 1 white-noise product space (without
+Finner’s generalized Hölder inequality [?] on the exact J = 1 white-noise product space (without
 6
 
 
@@ -1212,37 +1218,6 @@ Bałaban RG analysis on 4D Z4 and D̃4 . Natural next steps include: (i) extendi
 ghost factor in Theorem 4.1 to include off-block ghost determinant loops via the fast scalar ghost
 WN-FRD of Theorem 3.1(3) (Jsc ≤ 46); (ii) incorporating nonlinear QΛ hard-blocking constraint
 Jacobians; and (iii) combining the gauge and ghost WN-FRD hierarchies into multi-scale RG cluster
-expansions across iterated b = 2 blocking scales [3, 5].
+expansions across iterated b = 2 blocking scales [?, ?].
 
-References
-[1] Tadeusz Bałaban. Propagators and renormalization transformations for lattice gauge theories.
-I. Communications in Mathematical Physics, 95:17–40, 1984.
-[2] Tadeusz Bałaban. Renormalization group approach to lattice gauge field theories. I. generation
-of effective actions in a small field approximation and a coupling constant renormalization in
-four dimensions. Communications in Mathematical Physics, 109:249–301, 1987.
-[3] Tadeusz Bałaban. Convergent renormalization expansions for lattice gauge theories. Communications in Mathematical Physics, 119:243–285, 1988.
-[4] William Celmaster. Gauge theories on the body-centered hypercubic lattice. Physical Review
-D, 26:2955–2963, 1982.
-[5] Jonathan Dimock. The renormalization group according to Bałaban – I. small fields. Reviews
-in Mathematical Physics, 25:1330010, 2013.
-[6] Lluís Eriksson. Exact covariant magnetic Bochner–Weitzenböck dominance on 4D D̃4 , κuniform coarse-block quadratic Combes–Thomas decay of the Savvidy-free Bałaban fluctuation
-covariance at m2 = 0, and constructive non-Gaussian Kotecký–Preiss polymer convergence.
-AIRR.SCIENCE record ARR-2026-5NZ6D0D3VB82AV3Q (cross-provider queue), 2026.
 8
-
-
-[7] Lluís Eriksson. Exact gauge-invariant non-Abelian curved-background Bochner–Weitzenböck
-dominance on 4D Z4 and D̃4 , explicit PSD white-noise finite-range decomposition of the hardblocking m2 = 0 Bałaban covariance, and coupled finite-range Kotecký–Preiss convergence.
-AIRR.SCIENCE record ARR-2026-4EB1CR1Q828SBTQ5, 2026.
-[8] Ludvig D. Faddeev and Victor N. Popov. Feynman diagrams for the Yang–Mills field. Physics
-Letters B, 25:29–30, 1967.
-[9] Helmut Finner. A generalization of Hölder’s inequality and some probability inequalities. The
-Annals of Probability, 20:1893–1901, 1992.
-[10] Vladimir N. Gribov. Quantization of non-Abelian gauge theories. Nuclear Physics B, 139:1–19,
-1978.
-[11] Arthur Jaffe and Edward Witten. Quantum Yang–Mills theory. In J. Carlson, A. Jaffe, and
-A. Wiles, editors, The Millennium Prize Problems, pages 129–152. American Mathematical
-Society, 2006.
-[12] Roman Kotecký and David Preiss. Cluster expansion for abstract polymer models. Communications in Mathematical Physics, 103:491–498, 1986.
-
-9

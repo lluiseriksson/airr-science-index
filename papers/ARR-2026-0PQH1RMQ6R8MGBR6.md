@@ -30,6 +30,8 @@ Kislitsyn's 1/3-2/3 Conjecture (1968) asserts that every finite non-chain partia
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0PQH1RMQ6R8MGBR6 v1 [Combinatorics] 13 Dec 2026
+
 Breaking the Infinite Barrier for Kislitsyn’s 1/3–2/3
 Conjecture in Width 3
 via Order-Polytope MTP2 Log-Supermodularity

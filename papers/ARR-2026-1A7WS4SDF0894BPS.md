@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, transfer matrix, spectral gap, Perron-Frobenius theory, correlation decay, Walsh-Hadamard transform, Ostrowski congruence bound, 2D Ising model, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.00/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.95/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261a7ws4sdf0894bps.v2](https://n2t.net/ark:/77985/a1arr20261a7ws4sdf0894bps.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, SU(2), Ward identity, Makeenko-Migdal equation, Fierz identity, trace-skein closure, Haar integration by parts, heat kernel, 2D Yang-Mills theory, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 3.90/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263b7mwnsjs18tyaa4.v2](https://n2t.net/ark:/77985/a1arr20263b7mwnsjs18tyaa4.v2)
 
 ## How to Cite

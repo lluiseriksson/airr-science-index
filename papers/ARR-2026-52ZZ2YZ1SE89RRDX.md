@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Mathematics
-- **AIRR-RATING-1.4 Screening:** 6.70/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202652zz2yz1se89rrdx.v2](https://n2t.net/ark:/77985/a1arr202652zz2yz1se89rrdx.v2)
 
 ## How to Cite

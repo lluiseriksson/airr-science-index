@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics
 - **Keywords:** quantum metrology, Holevo Cramer-Rao bound, Gill-Massar bound, Nagaoka-Hayashi bound, Fujiwara-Imai channel extension, depolarizing channel, amplitude damping, Wigner-Yanase skew information, Mandelstam-Tamm speed limit, Householder POVM, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.28/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.95/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263psd38ybaw8brt3q.v1](https://n2t.net/ark:/77985/a1arr20263psd38ybaw8brt3q.v1)
 
 ## How to Cite

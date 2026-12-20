@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Ramsey multiplicity, monochromatic cliques, Erdos conjecture, orthogonal graphons, hyperbolic quadratic form, first-moment method, Lean 4, Mathlib
-- **AIRR-RATING-1.4 Screening:** 5.90/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.17/10 (5★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731667](https://doi.org/10.5281/zenodo.24731667) · **ARK:** [ark:/77985/a1arr20262c4qwmjxck971vnz.v2](https://n2t.net/ark:/77985/a1arr20262c4qwmjxck971vnz.v2)
 
 ## How to Cite

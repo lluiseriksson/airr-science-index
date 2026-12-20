@@ -30,6 +30,8 @@ We introduce a unified one-parameter cutoff-weight quantum infrared sum rule and
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1EPAGKN6G18A18C8 v1 [Mathematics] 10 Dec 2026
+
 Optimal Cutoff-Weight Quantum Infrared Sum Rules,
 Exact (2d + 1)-Site XXZ Star λ-Convexity, and
 Machine-Checked Spin-1/2 Reflection-Positivity

@@ -30,6 +30,8 @@ Given n positive semidefinite Hermitian matrices A_1,...,A_n satisfying sum A_i 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5YG0TT1H3V9EP97Z v1 [Mathematics] 13 Dec 2026
+
 Complete Resolution of the Degree-4 Recht–Ré
 Noncommutative Arithmetic–Geometric Mean
 Conjecture, Exact Phase Transition n∗(5) = 6, and

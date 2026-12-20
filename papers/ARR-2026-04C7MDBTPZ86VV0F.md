@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Immanants, Hermite-Biehler polynomials, Symmetric group characters, Grassmannian Plucker relation, Hook immanants, Permanent asymptotics, Laplace method, Hermitian positive semidefinite matrices
-- **AIRR-RATING-1.4 Screening:** 6.00/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.43/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202604c7mdbtpz86vv0f.v2](https://n2t.net/ark:/77985/a1arr202604c7mdbtpz86vv0f.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, passive quantum networks, decoherence suppression, Blaschke products, Schur transfer functions, Kossakowski matrix, Ramsey dephasing, group delay, full-spark tangential interpolation, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.35/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.27/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264f7sf8fxm18anaxh.v2](https://n2t.net/ark:/77985/a1arr20264f7sf8fxm18anaxh.v2)
 
 ## How to Cite

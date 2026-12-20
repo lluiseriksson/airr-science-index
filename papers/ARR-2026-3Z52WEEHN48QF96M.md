@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences
 - **Keywords:** cooling codes, constant-power error-correcting codes, resolvable BIBD, group divisible designs, affine planes, hypergraph packing, Lean 4, zero-float certificates
-- **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24641982](https://doi.org/10.5281/zenodo.24641982) · **ARK:** [ark:/77985/a1arr20263z52weehn48qf96m.v1](https://n2t.net/ark:/77985/a1arr20263z52weehn48qf96m.v1)
 
 ## How to Cite

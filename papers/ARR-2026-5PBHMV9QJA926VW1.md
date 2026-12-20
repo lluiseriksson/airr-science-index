@@ -30,6 +30,8 @@ Minimizing the entrywise l4 norm of Plucker coordinates ||u_1 ^... ^ u_k||_4^4 o
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5PBHMV9QJA926VW1 v1 [Mathematics] 9 Dec 2026
+
 John–Barthe Whitening, Unconditional Schur–Welch
 Extremality of Spherical 4-Designs on Real
 Grassmannians, and Divergent Non-Hadamard

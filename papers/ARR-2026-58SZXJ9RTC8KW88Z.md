@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, D4 root lattice, tetrahedral Petrie 4-cycles, Symanzik improvement, Osterwalder-Schrader reflection positivity, spherical Bianchi defect, optical modes, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 5.80/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 5.05/10 (5★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202658szxj9rtc8kw88z.v1](https://n2t.net/ark:/77985/a1arr202658szxj9rtc8kw88z.v1)
 
 ## How to Cite

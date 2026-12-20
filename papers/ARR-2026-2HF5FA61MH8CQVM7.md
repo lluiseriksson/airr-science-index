@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Erdos Problem 170, sparse rulers, restricted difference bases, additive combinatorics, hyperplane cover, linear programming certificate, Lean 4, Mathlib
-- **AIRR-RATING-1.4 Screening:** 6.40/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.63/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262hf5fa61mh8cqvm7.v2](https://n2t.net/ark:/77985/a1arr20262hf5fa61mh8cqvm7.v2)
 
 ## How to Cite

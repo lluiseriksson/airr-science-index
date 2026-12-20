@@ -30,6 +30,8 @@ We establish a fully non-perturbative, Monte-Carlo-free framework of certified t
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-70PXF1E9VQ9S49KY v1 [Mathematical physics] 13 Dec 2026
+
 Exact Linear Single-Trace Bootstrap, Gribov-Free
 Correlated-Gaussian
 Free-Energy Bounds, and Certified Two-Sided

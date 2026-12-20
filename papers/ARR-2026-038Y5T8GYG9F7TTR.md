@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences, Mathematics, Computer and information sciences
 - **Keywords:** ultrastrong coupling, dressed quantum thermodynamics, virtual photons, passivity, Power-Zienau-Woolley gauge, zero-point energy, mito-polariton, Lean 4, zero-float certificates
-- **AIRR-RATING-1.4 Screening:** 3.40/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.30/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24644584](https://doi.org/10.5281/zenodo.24644584) · **ARK:** [ark:/77985/a1arr2026038y5t8gyg9f7ttr.v1](https://n2t.net/ark:/77985/a1arr2026038y5t8gyg9f7ttr.v1)
 
 ## How to Cite

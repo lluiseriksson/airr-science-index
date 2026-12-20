@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Efron-Stein inequality, approximate tensorization of variance, polymer cluster expansion, Dobrushin-Scott-Sokal condition, lattice gauge theory, Wilson plaquette, axial gauge fixing, heat-bath Glauber dynamics, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 6.40/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.39/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266tnwjandfs91097e.v2](https://n2t.net/ark:/77985/a1arr20266tnwjandfs91097e.v2)
 
 ## How to Cite

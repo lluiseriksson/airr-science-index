@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, SU(2), Haar measure, integration by parts, Makeenko-Migdal equation, two-dimensional Yang-Mills, Pauli flows, Casimir operator, Chebyshev characters, Fierz identity, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.55/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262fkpj10yes8a0twe.v2](https://n2t.net/ark:/77985/a1arr20262fkpj10yes8a0twe.v2)
 
 ## How to Cite

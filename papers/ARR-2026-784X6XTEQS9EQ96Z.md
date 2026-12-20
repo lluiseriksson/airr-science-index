@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills theory, free energy bounds, Gibbs-Bogoliubov inequality, axial gauge, Holder inequality, plaquette expectation, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.30/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24653413](https://doi.org/10.5281/zenodo.24653413) · **ARK:** [ark:/77985/a1arr2026784x6xteqs9eq96z.v1](https://n2t.net/ark:/77985/a1arr2026784x6xteqs9eq96z.v1)
 
 ## How to Cite

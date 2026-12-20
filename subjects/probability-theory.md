@@ -1,6 +1,6 @@
-# Probability Theory — AIRR.SCIENCE Full-Text Catalogue (29 Papers)
+# Probability Theory — AIRR.SCIENCE Full-Text Catalogue (30 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/probability-theory/](https://airr.science/subjects/probability-theory/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/probability-theory/](https://airr.science/subjects/probability-theory/) · Weekly Issue `2026-W51` (2026-12-20)
 
 ### [Sharp Lp-L1 Khintchine Inequalities, Beta-Wallis Stability, and the Universal Lp-Lq Lattice-Edgeworth Resonance](https://airr.science/papers/ARR-2026-4ZVY9CP8YS9YK90A/)
 - `ARR-2026-4ZVY9CP8YS9YK90A v1` · 2026-12-09 · Lluis Eriksson · **AIRR 7.88/10 (7★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4ZVY9CP8YS9YK90A.md) · [PDF](https://airr.science/papers/ARR-2026-4ZVY9CP8YS9YK90A/ARR-2026-4ZVY9CP8YS9YK90A-v1.pdf)
@@ -10,6 +10,10 @@
 - `ARR-2026-6JH1PBJ008938A7P v1` · 2026-12-09 · Lluis Eriksson · **AIRR 7.83/10 (8★)** · [**Full Text (Markdown)**](../papers/ARR-2026-6JH1PBJ008938A7P.md) · [PDF](https://airr.science/papers/ARR-2026-6JH1PBJ008938A7P/ARR-2026-6JH1PBJ008938A7P-v1.pdf)
 - We establish the foundations of finite free information theory on the unit circle T = {z in C: |z| = 1}, governed by Szego's circular multiplicative convolution boxtimes_n^T on the space P_n(T) of monic degree-n polynomials with n simple roots on T. Five main …
 
+### [Asymmetric Bernoulli Khintchine and Khinchine-Kahane Inequalities: Exact Constants, Sub-Critical Gaussian Extinction, and Finite-Dimensional Symmetry Breaking](https://airr.science/papers/ARR-2026-7385FXSEX38R2S6D/)
+- `ARR-2026-7385FXSEX38R2S6D v1` · 2026-12-13 · Lluis Eriksson · **AIRR 7.75/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-7385FXSEX38R2S6D.md) · [PDF](https://airr.science/papers/ARR-2026-7385FXSEX38R2S6D/ARR-2026-7385FXSEX38R2S6D-v1.pdf)
+- We establish exact sharp constants, extremizer classifications, and phase transitions in four regimes of the asymmetric (biased) Bernoulli Khintchine and Khinchine-Kahane inequalities, extending the classical symmetric Rademacher theory of Szarek (1976), Haage…
+
 ### [Optimal O(n log n) Glauber Dynamics Mixing up to Tree Uniqueness and Complete Multi-Species Phase-Transition Trichotomy for the Lattice Widom-Rowlinson Model](https://airr.science/papers/ARR-2026-4JKXARRZ5Y9RS89N/)
 - `ARR-2026-4JKXARRZ5Y9RS89N v1` · 2026-12-11 · Lluis Eriksson · **AIRR 7.50/10 (8★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4JKXARRZ5Y9RS89N.md) · [PDF](https://airr.science/papers/ARR-2026-4JKXARRZ5Y9RS89N/ARR-2026-4JKXARRZ5Y9RS89N-v1.pdf)
 - We establish sharp spatial mixing, spectral independence, and optimal O(n log n) Glauber dynamics mixing for the binary (q=2) lattice Widom-Rowlinson model on arbitrary graphs of maximum degree Delta = d+1 >= 3 throughout the entire tree uniqueness regime 0 < …
@@ -18,33 +22,25 @@
 - `ARR-2026-3KFCQQW5KS9T48TP v1` · 2026-12-11 · Lluis Eriksson · **AIRR 7.30/10 (7★)** · [**Full Text (Markdown)**](../papers/ARR-2026-3KFCQQW5KS9T48TP.md) · [PDF](https://airr.science/papers/ARR-2026-3KFCQQW5KS9T48TP/ARR-2026-3KFCQQW5KS9T48TP-v1.pdf)
 - We establish new deterministic, zero-float rational lower and upper bounds on Bernoulli bond and site critical percolation thresholds in dimensions d >= 3, accompanied by a pure-Init Lean 4.36.0 formalization (17 audited theorems, zero sorry, zero Classical.ch…
 
-### [The Sharp Fourth-Moment Gaussian Stability Constant for Rademacher Sums on (2, 4)](https://airr.science/papers/ARR-2026-598M5HF45289R8N5/)
-- `ARR-2026-598M5HF45289R8N5 v1` · 2026-12-12 · Lluis Eriksson · **AIRR 7.20/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-598M5HF45289R8N5.md) · [PDF](https://airr.science/papers/ARR-2026-598M5HF45289R8N5/ARR-2026-598M5HF45289R8N5-v1.pdf)
-- Let S_a = sum_{i=1}^n a_i eps_i be a normalized Rademacher sum with independent uniform signs eps_i in {-1, +1} and weight vector a in R^n satisfying sum_{i=1}^n a_i^2 = 1, and let G ~ N(0, 1) with mu_p = E|G|^p = 2^{p/2} Gamma((p+1)/2) / sqrt(pi). Resolving t…
-
-### [Complete Resolution of Bartczak-Nayar-Zwara Question 6: Sharp Lp-L2 Moment Inequalities for Centered Gamma Sums and Degree-2 Gaussian Chaos for All p > 2](https://airr.science/papers/ARR-2026-19R9ENGD2X81HR2E/)
-- `ARR-2026-19R9ENGD2X81HR2E v1` · 2026-12-11 · Lluis Eriksson · **AIRR 7.20/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-19R9ENGD2X81HR2E.md) · [PDF](https://airr.science/papers/ARR-2026-19R9ENGD2X81HR2E/ARR-2026-19R9ENGD2X81HR2E-v1.pdf)
-- Let X_{alpha,1},..., X_{alpha,n} be independent copies of the standardized centered Gamma random variable X_alpha = (G_alpha - alpha)/sqrt(alpha), where G_alpha ~ Gamma(alpha, 1) has shape parameter alpha > 0, and set S_alpha(a) = sum_{i=1}^n a_i X_{alpha,i} f…
-
 ### [Exact Gauss-Pearson Spectral Decomposition of Finite Free Convolutions: Resolution of Hashemi's Conjecture, Sharp Stam-EPI Stability, and Multiplicative Finite Free Information Theory](https://airr.science/papers/ARR-2026-13A2CEA6DA8C7R6J/)
 - `ARR-2026-13A2CEA6DA8C7R6J v1` · 2026-12-09 · Lluis Eriksson · **AIRR 6.97/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-13A2CEA6DA8C7R6J.md) · [PDF](https://airr.science/papers/ARR-2026-13A2CEA6DA8C7R6J/ARR-2026-13A2CEA6DA8C7R6J-v1.pdf)
 - We establish an exact orthogonal-polynomial spectral theory for the linearized root-coupling matrices of finite free additive and multiplicative convolutions across the three classical Pearson convolution semigroups (Hermite, Laguerre, and Jacobi) and derive i…
-
-### [Exact Entropic Ricci Curvature Scaling Order Theta(1/(n log n)) for Random Transpositions on S_n and Negative-Curvature Collapse of Star Transpositions](https://airr.science/papers/ARR-2026-7CSENQWT9N8GMTYS/)
-- `ARR-2026-7CSENQWT9N8GMTYS v1` · 2026-12-10 · Lluis Eriksson · **AIRR 6.95/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-7CSENQWT9N8GMTYS.md) · [PDF](https://airr.science/papers/ARR-2026-7CSENQWT9N8GMTYS/ARR-2026-7CSENQWT9N8GMTYS-v1.pdf)
-- We determine the exact asymptotic order of the Erbar-Maas entropic Ricci curvature kappa_EM(S_n) for the random transposition Markov chain on the symmetric group S_n (transition rate 1/binom(n,2) per transposition). Previously, the sharpest known bounds 4/(n(n…
 
 ### [The Spherical Tomaszewski Theorem in Dimensions 2, 3, 4, and 5](https://airr.science/papers/ARR-2026-3G35ZE5R679T3SF7/)
 - `ARR-2026-3G35ZE5R679T3SF7 v1` · 2026-12-08 · Lluis Eriksson · **AIRR 6.78/10 (7★)** · [**Full Text (Markdown)**](../papers/ARR-2026-3G35ZE5R679T3SF7.md) · [PDF](https://airr.science/papers/ARR-2026-3G35ZE5R679T3SF7/ARR-2026-3G35ZE5R679T3SF7-v1.pdf)
 - Let u_1,...,u_n be independent random vectors uniformly distributed on the Euclidean unit sphere S^{d-1} in R^d, and let a = (a_1,...,a_n) in S^{n-1} be any unit weight vector. Extending Tomaszewski's 1986 conjecture (proved for d = 1 Rademacher variables by K…
 
-### [Exact Entropic Ricci Curvature of Complete Graphs, Weighted Independent-Update Chains, and Potts Semigroups](https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/)
-- `ARR-2026-6JAJ26C2XC8WYRZZ v1` · 2026-12-10 · Lluís Eriksson · **AIRR 6.50/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-6JAJ26C2XC8WYRZZ.md) · [PDF](https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/ARR-2026-6JAJ26C2XC8WYRZZ-v1.pdf)
-- We determine the exact Erbar-Maas entropic Ricci curvature kappa_EM(K_n, pi) of finite weighted complete graphs (K_n, pi) with independent-update transition rates Q(i,j) = pi_j (i != j, spectral gap lambda_1 = 1) and their tensor-product Potts semigroups (K_n^…
+### [Exact Entropic Ricci Curvature Scaling Order Theta(1/(n log n)) for Random Transpositions on S_n and Negative-Curvature Collapse of Star Transpositions](https://airr.science/papers/ARR-2026-7CSENQWT9N8GMTYS/)
+- `ARR-2026-7CSENQWT9N8GMTYS v1` · 2026-12-10 · Lluis Eriksson · **AIRR 6.72/10 (7★)** · [**Full Text (Markdown)**](../papers/ARR-2026-7CSENQWT9N8GMTYS.md) · [PDF](https://airr.science/papers/ARR-2026-7CSENQWT9N8GMTYS/ARR-2026-7CSENQWT9N8GMTYS-v1.pdf)
+- We determine the exact asymptotic order of the Erbar-Maas entropic Ricci curvature kappa_EM(S_n) for the random transposition Markov chain on the symmetric group S_n (transition rate 1/binom(n,2) per transposition). Previously, the sharpest known bounds 4/(n(n…
 
-### [Universal Fractional Triangle-Square Bochner-Bregman Decomposition and Sharp Entropic Ricci Curvature of Complete, Johnson, Grassmann, Halved-Cube, Multipartite, and Bilinear Forms Graphs](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/)
-- `ARR-2026-4NP808DGZP9JFS3C v1` · 2026-12-10 · Lluís Eriksson · **AIRR 6.50/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4NP808DGZP9JFS3C.md) · [PDF](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/ARR-2026-4NP808DGZP9JFS3C-v1.pdf)
-- We establish a universal algebraic decomposition of the Erbar-Maas entropic Bochner functional B_G for any finite simple graph G=(V,E) whose induced 2-paths (non-adjacent wedges) admit a nonnegative fractional cover w: C_4^ind(G) -> R_{>=0} by induced 4-cycles…
+### [Complete Resolution of Bartczak-Nayar-Zwara Question 6: Sharp Lp-L2 Moment Inequalities for Centered Gamma Sums and Degree-2 Gaussian Chaos for All p > 2](https://airr.science/papers/ARR-2026-19R9ENGD2X81HR2E/)
+- `ARR-2026-19R9ENGD2X81HR2E v1` · 2026-12-11 · Lluis Eriksson · **AIRR 6.68/10 (7★)** · [**Full Text (Markdown)**](../papers/ARR-2026-19R9ENGD2X81HR2E.md) · [PDF](https://airr.science/papers/ARR-2026-19R9ENGD2X81HR2E/ARR-2026-19R9ENGD2X81HR2E-v1.pdf)
+- Let X_{alpha,1},..., X_{alpha,n} be independent copies of the standardized centered Gamma random variable X_alpha = (G_alpha - alpha)/sqrt(alpha), where G_alpha ~ Gamma(alpha, 1) has shape parameter alpha > 0, and set S_alpha(a) = sum_{i=1}^n a_i X_{alpha,i} f…
+
+### [Exact Entropic Ricci Curvature of Complete Graphs, Weighted Independent-Update Chains, and Potts Semigroups](https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/)
+- `ARR-2026-6JAJ26C2XC8WYRZZ v1` · 2026-12-10 · Lluis Eriksson · **AIRR 6.45/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-6JAJ26C2XC8WYRZZ.md) · [PDF](https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/ARR-2026-6JAJ26C2XC8WYRZZ-v1.pdf)
+- We determine the exact Erbar-Maas entropic Ricci curvature kappa_EM(K_n, pi) of finite weighted complete graphs (K_n, pi) with independent-update transition rates Q(i,j) = pi_j (i != j, spectral gap lambda_1 = 1) and their tensor-product Potts semigroups (K_n^…
 
 ### [Sharp Lp-L2 Khintchine Inequalities for Degree-2 Gaussian Chaos and Centered Gamma Sums Across Dyson's Three-Fold Way](https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/)
 - `ARR-2026-3YM4JP3EP89N6A78 v1` · 2026-12-11 · Lluis Eriksson · **AIRR 6.40/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-3YM4JP3EP89N6A78.md) · [PDF](https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/ARR-2026-3YM4JP3EP89N6A78-v1.pdf)
@@ -58,9 +54,17 @@
 - `ARR-2026-4K19KQHDYR8XG9EW v1` · 2026-12-10 · Lluis Eriksson · **AIRR 6.35/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4K19KQHDYR8XG9EW.md) · [PDF](https://airr.science/papers/ARR-2026-4K19KQHDYR8XG9EW/ARR-2026-4K19KQHDYR8XG9EW-v1.pdf)
 - We determine the exact asymptotic order of the Erbar-Maas entropic Ricci curvature kappa_EM(C_n) of the discrete n-cycle C_n, resolving the (log n)^2 gap left open by Kamtue, Liu, Munch, and Peyerimhoff (2024), who established 1/(100 n^4) <= kappa_EM(C_n) <= 6…
 
+### [The Sharp Fourth-Moment Gaussian Stability Constant for Rademacher Sums on (2, 4)](https://airr.science/papers/ARR-2026-598M5HF45289R8N5/)
+- `ARR-2026-598M5HF45289R8N5 v1` · 2026-12-12 · Lluis Eriksson · **AIRR 6.30/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-598M5HF45289R8N5.md) · [PDF](https://airr.science/papers/ARR-2026-598M5HF45289R8N5/ARR-2026-598M5HF45289R8N5-v1.pdf)
+- Let S_a = sum_{i=1}^n a_i eps_i be a normalized Rademacher sum with independent uniform signs eps_i in {-1, +1} and weight vector a in R^n satisfying sum_{i=1}^n a_i^2 = 1, and let G ~ N(0, 1) with mu_p = E|G|^p = 2^{p/2} Gamma((p+1)/2) / sqrt(pi). Resolving t…
+
 ### [Exact Sharp Logarithmic Sobolev Laws, Discontinuous Integrated-Gamma_2 Phase Transition at p_c = 1/8, and All-Dimension chi^2-to-KL Limits for Classical Jacobi and Wright-Fisher Diffusions](https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/)
-- `ARR-2026-4FD5K9V7EH9JSSJJ v1` · 2026-12-10 · Lluís Eriksson · **AIRR 6.30/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4FD5K9V7EH9JSSJJ.md) · [PDF](https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/ARR-2026-4FD5K9V7EH9JSSJJ-v1.pdf)
+- `ARR-2026-4FD5K9V7EH9JSSJJ v1` · 2026-12-10 · Lluis Eriksson · **AIRR 6.30/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4FD5K9V7EH9JSSJJ.md) · [PDF](https://airr.science/papers/ARR-2026-4FD5K9V7EH9JSSJJ/ARR-2026-4FD5K9V7EH9JSSJJ-v1.pdf)
 - We establish four quantitative results on the sharp logarithmic Sobolev constant rho_LS(p,q) of the classical Jacobi diffusion L_{p,q} f(x) = x(1-x) f''(x) + (p - (p+q)x) f'(x) on (0,1) with invariant measure Beta(p,q) (p,q > 0) and its multivariate Wright-Fis…
+
+### [Universal Fractional Triangle-Square Bochner-Bregman Decomposition and Sharp Entropic Ricci Curvature of Complete, Johnson, Grassmann, Halved-Cube, Multipartite, and Bilinear Forms Graphs](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/)
+- `ARR-2026-4NP808DGZP9JFS3C v1` · 2026-12-10 · Lluis Eriksson · **AIRR 6.28/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4NP808DGZP9JFS3C.md) · [PDF](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/ARR-2026-4NP808DGZP9JFS3C-v1.pdf)
+- We establish a universal algebraic decomposition of the Erbar-Maas entropic Bochner functional B_G for any finite simple graph G=(V,E) whose induced 2-paths (non-adjacent wedges) admit a nonnegative fractional cover w: C_4^ind(G) -> R_{>=0} by induced 4-cycles…
 
 ### [Uniform-in-Field Riemannian Log-Sobolev Inequalities for von Mises-Fisher Measures and High-Temperature Lattice O(N) Spin Models Beyond N/(2 Delta)](https://airr.science/papers/ARR-2026-7KD2K4ZNQT85E84P/)
 - `ARR-2026-7KD2K4ZNQT85E84P v1` · 2026-12-11 · Lluis Eriksson · **AIRR 6.10/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-7KD2K4ZNQT85E84P.md) · [PDF](https://airr.science/papers/ARR-2026-7KD2K4ZNQT85E84P/ARR-2026-7KD2K4ZNQT85E84P-v1.pdf)
@@ -71,16 +75,16 @@
 - We completely classify finite Coxeter systems (W, S) having nonnegative Erbar-Maas entropic Ricci curvature kappa_EM(W, S) >= 0, and establish a sharp general negative-curvature mechanism for Cayley graphs of reflection and transposition groups. Our central to…
 
 ### [The Square-Root-Logarithmic Universality Class of Entropic Ricci Curvature: Weighted Stars, Complete Bipartite Graphs, and the Exact Aspect-Ratio Negativity Collapse](https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/)
-- `ARR-2026-0GP95AWAMR9YP9G4 v1` · 2026-12-10 · Lluís Eriksson · **AIRR 5.95/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-0GP95AWAMR9YP9G4.md) · [PDF](https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/ARR-2026-0GP95AWAMR9YP9G4-v1.pdf)
+- `ARR-2026-0GP95AWAMR9YP9G4 v1` · 2026-12-10 · Lluis Eriksson · **AIRR 5.95/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-0GP95AWAMR9YP9G4.md) · [PDF](https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/ARR-2026-0GP95AWAMR9YP9G4-v1.pdf)
 - We determine the exact asymptotic scaling of the Erbar-Maas entropic Ricci curvature kappa_EM on weighted star graphs (K_{1,n}, p), establish the exact positivity-to-negativity phase transition for generalized degree-ratio stars S_{gamma,p}, and uncover a shar…
-
-### [Schur-Averaged Fibration Log-Sobolev Inequalities for Classical Compact Lie Groups, Stiefel Manifolds, and Strong-Coupling Lattice Yang-Mills Theory](https://airr.science/papers/ARR-2026-4D8YXHRCYM8TXBW4/)
-- `ARR-2026-4D8YXHRCYM8TXBW4 v1` · 2026-12-11 · Lluis Eriksson · **AIRR 5.70/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4D8YXHRCYM8TXBW4.md) · [PDF](https://airr.science/papers/ARR-2026-4D8YXHRCYM8TXBW4/ARR-2026-4D8YXHRCYM8TXBW4-v1.pdf)
-- We introduce a dimension-weighted Schur-averaged Riemannian fibration principle that strictly improves both the classical and dimensional Bakry-Emery (CD(K,n)) and Meckes logarithmic Sobolev inequality (LSI) lower bounds across all four families of classical c…
 
 ### [Vector Tomaszewski Inequalities, Exact Small-n Extremals, and Moment Geometry of Rademacher Quadratic Chaos](https://airr.science/papers/ARR-2026-13BSDJ3CF78W0926/)
 - `ARR-2026-13BSDJ3CF78W0926 v1` · 2026-12-10 · Lluis Eriksson · **AIRR 5.60/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-13BSDJ3CF78W0926.md) · [PDF](https://airr.science/papers/ARR-2026-13BSDJ3CF78W0926/ARR-2026-13BSDJ3CF78W0926-v1.pdf)
 - We investigate the vector and Hilbert-space extensions of Tomaszewski's problem and the complementary Hitczenko-Kwapien anti-concentration problem for Rademacher sums of deterministic vectors v_1,...,v_n in R^d normalized by sum ||v_i||_2^2 = 1, or equivalentl…
+
+### [Schur-Averaged Fibration Log-Sobolev Inequalities for Classical Compact Lie Groups, Stiefel Manifolds, and Strong-Coupling Lattice Yang-Mills Theory](https://airr.science/papers/ARR-2026-4D8YXHRCYM8TXBW4/)
+- `ARR-2026-4D8YXHRCYM8TXBW4 v1` · 2026-12-11 · Lluis Eriksson · **AIRR 5.40/10 (5★)** · [**Full Text (Markdown)**](../papers/ARR-2026-4D8YXHRCYM8TXBW4.md) · [PDF](https://airr.science/papers/ARR-2026-4D8YXHRCYM8TXBW4/ARR-2026-4D8YXHRCYM8TXBW4-v1.pdf)
+- We introduce a dimension-weighted Schur-averaged Riemannian fibration principle that strictly improves both the classical and dimensional Bakry-Emery (CD(K,n)) and Meckes logarithmic Sobolev inequality (LSI) lower bounds across all four families of classical c…
 
 ### [Exact Spectral, Entropic, and Linear-Code Tensorization Theory for Parity-Perturbed Boolean Laws: Strict Entropy-LSI Separation and Marginal Obstructions](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/)
 - `ARR-2026-5HRC3PS9HZ9WDAA5 v3` · 2026-12-04 · Lluis Eriksson · **AIRR 5.33/10 (5★)** · [DOI](https://doi.org/10.5281/zenodo.24659604) · [**Full Text (Markdown)**](../papers/ARR-2026-5HRC3PS9HZ9WDAA5.md) · [PDF](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/ARR-2026-5HRC3PS9HZ9WDAA5-v3.pdf)

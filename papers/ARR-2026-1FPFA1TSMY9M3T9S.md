@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, modified Bessel functions, ratio monotonicity, killed von Mises bridge, total positivity, lattice gauge theory, Amos-Segura bound, Neumann addition theorem, outward-rounded interval arithmetic, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.80/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.57/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261fpfa1tsmy9m3t9s.v2](https://n2t.net/ark:/77985/a1arr20261fpfa1tsmy9m3t9s.v2)
 
 ## How to Cite

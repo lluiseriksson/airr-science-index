@@ -31,6 +31,8 @@ We determine the exact sharp constant C3* and classify all extremizers of the th
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1SQ7QGZEHW9VC8EY v1 [math.CA] 13 Dec 2026
+
 Exact Resolution of Barnard–Steinerberger’s L1–L2
 Autocorrelation Inequality: Coupled Delay-Differential
 Extremizer, Global Optimality, and Uniqueness

@@ -30,11 +30,13 @@ In 2004, Hiai, Petz, and Ueda proved the free logarithmic Sobolev inequality on 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0M00WK9HAM9TSVS3 v1 [Mathematics] 9 Dec 2026
+
 Sharp Two-Sided Enclosure, Single-Gap Extremizer
 Structure, and Hierarchical Fenchel Duality for the
 Free Logarithmic Sobolev Inequality on the Unit
 Circle S 1
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 9, 2026
 
 Abstract
@@ -123,26 +125,26 @@ arithmetic; Lean 4.
 
 Introduction, Normalization Dictionary, and Main Results
 
-In free probability theory, Voiculescu [14, 15] introduced the non-commutative analogues of
-Shannon entropy and Fisher information for probability measures on R and on the unit circle
-S 1 = R/(2πZ). On the real line R with quadratic potential V (x) = x2 /2, Biane and Voiculescu
-[5] proved the free Talagrand transportation inequality, Biane [4] established the sharp free
-logarithmic Sobolev inequality (free LSI) with optimal constant cfree (R) = 1 via Gaussian matrix
-approximations, and Ledoux and Popescu [11] gave direct mass-transportation proofs of free
-functional inequalities on R (including free LSI
-p and free Poincaré inequalities) for convex potentials.
+In free probability theory, Voiculescu [?, ?] introduced the non-commutative analogues of Shannon
+entropy and Fisher information for probability measures on R and on the unit circle S 1 = R/(2πZ).
+On the real line R with quadratic potential V (x) = x2 /2, Biane and Voiculescu [?] proved the
+free Talagrand transportation inequality, Biane [?] established the sharp free logarithmic Sobolev
+inequality (free LSI) with optimal constant cfree (R) = 1 via Gaussian matrix approximations, and
+Ledoux and Popescu [?] gave direct mass-transportation proofs of free functional inequalities on R
+(including free LSI
+p and free Poincaré inequalities) for convex potentials. On R, Wigner’s semicircle
 1
-On R, Wigner’s semicircle law ρsc (x) = 2π
-(4 − x2 )+ uniquely saturates cfree (R) = 1, matching
-the Gross Gaussian LSI and Bakry–Émery curvature 1 of Rn .
+law ρsc (x) = 2π
+(4 − x2 )+ uniquely saturates cfree (R) = 1, matching the Gross Gaussian LSI and
+Bakry–Émery curvature 1 of Rn .
 On the unit circle S 1 —the natural setting for Haar-distributed random unitary matrices on
-SU(N ), U(N ) and compact gauge groups [8, 9, 12]—the situation is substantially more intricate.
+SU(N ), U(N ) and compact gauge groups [?, ?, ?]—the situation is substantially more intricate.
 Direct mass-transport arguments of Ledoux–Popescu type do not immediately yield the sharp
-constant on the compact circle S 1 , because the periodic logarithmic kernel has no uniformly convex
-Euclidean background potential and, as we prove below, global minimizers break full support
-and develop a free-boundary gap. Hiai, Petz, and Ueda [10] obtained the foundational lower
-bound cfree (S 1 ) ≥ 1/2 by large-N random-matrix transfer from the Bakry–Émery inequality on
-SU(N ), leaving the sharp constant in [1/2, 1] and the qualitative geometry of extremizers open.
+constant on the compact circle S 1 , because the periodic logarithmic kernel has no uniformly
+convex Euclidean background potential and, as we prove below, global minimizers break full
+support and develop a free-boundary gap. Hiai, Petz, and Ueda [?] obtained the foundational
+lower bound cfree (S 1 ) ≥ 1/2 by large-N random-matrix transfer from the Bakry–Émery inequality
+on SU(N ), leaving the sharp constant in [1/2, 1] and the qualitative geometry of extremizers open.
 Let P(S 1 ) denote the space of Borel probability measures
 on S 1 admitting a density ρ(θ) dθ with
 R 2π
@@ -204,13 +206,14 @@ cot
 By the circle L3 identity—the unitary analogue of Voiculescu’s real-line cubic formula Φ∗ (µ) =
 4π 2 R
 3
-R ρ dx [14, 10]—applying Cauchy’s mean-value theorem to the cubed Herglotz function
+3
+R ρ dx [?, ?]—applying Cauchy’s mean-value theorem to the cubed Herglotz function F (z) =
 3
 
 2
 
 
-F (z)3 = 1 + 2
+1+2
 
 P∞
 
@@ -288,17 +291,15 @@ SU(N )
 RR
 iθ
 iφ
-and the unitary relative free Fisher information
-S 1 ×S 1 log |e − e | dµ(θ) dµ(φ) = −I(ρ),
-R
-of Hiai–Petz–Ueda [10] is Φ∗rel (µ) := S 1 ((Hρ)(θ))2 dµ(θ) = 2Φ(ρ) = 13 (E[v 3 ] − 1).
+S 1 ×S 1 log |e − e | dµ(θ) dµ(φ) = R−I(ρ), and the unitary relative free Fisher information
+of Hiai–Petz–Ueda [?] is Φ∗rel (µ) := S 1 ((Hρ)(θ))2 dµ(θ) = 2Φ(ρ) = 13 (E[v 3 ] − 1).
 (b) Curvature–dimension floor and spectral gap on SU(N ): On (SU(N ), gHS ) of dimension
 d = N 2 − 1, the Killing form is B(X, Y ) = −2N gHS (X, Y ), hence RicHS = N2 gHS , while
 the first positive Laplacian eigenvalue (attained on matrix entries of the fundamental repreN 2 −1
 sentation) is λHS
 1 (SU(N )) = N . By the dimensional Bakry–Émery / Rothaus inequality
 2 −1
-under CD(κ, d) [3, Corollary 5.7.2], ρLSI (SU(N )) ≥ dκ/(d − 1) = N
+under CD(κ, d) [?, Corollary 5.7.2], ρLSI (SU(N )) ≥ dκ/(d − 1) = N
 · N (which is exact
 N 2 −2 2
 3
@@ -350,7 +351,7 @@ P
 − j̸=k (hj − hk )2 = −2N j h2j , so RicHS (X, X) = − 14 Tr(ad2X ) = N2 ⟨X, X⟩HS ; the dimensional
 d N
 bound ρLSI ≥ d−1
-2 then follows from [3, Corollary 5.7.2], giving the left inequality in (5).
+2 then follows from [?, Corollary 5.7.2], giving the left inequality in (5).
 For the Rupper transfer in (c), let ρ ∈ P(S 1 ) be any smooth strictly
 positive density, set
 R
@@ -389,7 +390,7 @@ the pushforward of µU(N ) to V is µSU(N ) , and |N F (U ) − N F (V )| ≤ π
 SU obeys the same speed-N 2 large deviation principle as the circular unitary
 uniformly in U . Hence νN
 R
-Gibbs ensemble on U(N ) [8, 9] with strictly convex rate functional E(σ) = I(σ) − Vρ dσ. Because
+Gibbs ensemble on U(N ) [?, ?] with strictly convex rate functional E(σ) = I(σ) − Vρ dσ. Because
 δE
 1
 SU
@@ -475,7 +476,7 @@ k≥1 r |ρ̂k | /k → I(ρ), proving
 1
 lim supN →∞ ρLSI (SU(N ))/N ≤ cfree (S ). Finally, linearizing vε (θ) = 1+ε cos θ gives I = ε2 /4 = Φ,
 proving cfree (S 1 ) ≤ 1.
-In our recent companion paper [7], we proved that cfree (S 1 ) is strictly smaller than 1 (constructing rational trigonometric witnesses down to 0.92826, and demonstrating numerically at
+In our recent companion paper [?], we proved that cfree (S 1 ) is strictly smaller than 1 (constructing rational trigonometric witnesses down to 0.92826, and demonstrating numerically at
 degree 96 a descent to 0.9149) and improved the lower bound from 1/2 to 4/5 via a first-mode
 split and an integer sum-of-squares certificate, leaving the gap [0.8000, 0.92826] and the nature of
 extremizers open.
@@ -1086,7 +1087,7 @@ I(ρ) + log 2 = S 1 ×S 1 K+ (θ − φ) ρ(θ)ρ(φ) dθ dφ, where K+ (t) := �
 cake representation K+ (t) = 0∞ 1{|t|<2 arcsin(e−s )} ds decomposes K+ into centered open arcs of
 every radius r ∈ (0, π) with strictly positive density 12 cot(r/2) dr > 0. By the Riesz–Sobolev
 / Baernstein–Taylor rearrangement inequality on S 1 and its strict-equality theorem for strictly
-decreasing kernels [2, 6, 1],
+decreasing kernels [?, ?, ?],
 I(ρ#
 ∗ )=
 
@@ -1196,7 +1197,7 @@ p
 
 (φ ∈ [0, α∗ ]).
 
-5. By Privalov’s theorem on the periodic Hilbert transform [16, Ch. III, Thm. 13.29], H maps
+5. By Privalov’s theorem on the periodic Hilbert transform [?, Ch. III, Thm. 13.29], H maps
 C 0,3/8 (S 1 ) boundedly into C 0,3/8 (S 1 ). Hence V∗′ = −(Hρ∗ ) ∈ C 0,3/8 (S 1 ) globally on S 1 , so
 V∗ ∈ C 1,3/8 (S 1 ) and V∗′ is Hölder continuous at α∗ from both sides.
 Now apply the exact trigonometric identity (for θ ∈ [α∗ , π) and φ ∈ [0, α∗ ))
@@ -1655,7 +1656,7 @@ For I(ρ), observe that for even ρ supported on [−α, α],
 − log |eiθ − eiφ | − log |eiθ − e−iφ | = − log |2(cos θ − cos φ)| = − log(2h) − log |x − y|.
 1
 Using the classical Chebyshev expansion − log |x − y| = log 2 + 2 ∞
-n=1 n Tn (x)Tn (y) [13] and
+n=1 n Tn (x)Tn (y) [?] and
 R
 1
 Tm (y)Tn (y) √ dy 2 = 12 δmn (m, n ≥ 1), the logarithmic potential
@@ -2276,41 +2277,3 @@ tion 1.1 and Theorem 1.4 that lim supN →∞ ρLSI (SU(N ))/λHS
 drops strictly lower via non-class test functions toward the Bakry–Émery curvature floor 1/2.
 
 16
-
-
-References
-[1] II Albert Baernstein. Symmetrization in Analysis, volume 36 of New Mathematical Monographs.
-Cambridge University Press, 2019.
-[2] II Albert Baernstein and B. A. Taylor. Spherical rearrangements, subharmonic functions,
-and ∗-functions in n-space. Duke Mathematical Journal, 43(2):245–268, 1976.
-[3] Dominique Bakry, Ivan Gentil, and Michel Ledoux. Analysis and Geometry of Markov
-Diffusion Operators, volume 348 of Grundlehren der mathematischen Wissenschaften. Springer,
-2014.
-[4] Philippe Biane. Logarithmic Sobolev inequalities, matrix models and free entropy. Acta
-Mathematica Sinica, English Series, 19(3):497–506, 2003.
-[5] Philippe Biane and Dan Voiculescu. A free probability analogue of the Wasserstein metric
-on the trace-state space. Geometric and Functional Analysis, 11(6):1125–1138, 2001.
-[6] Almut Burchard and Hichem Hajaiej. Rearrangement inequalities for functionals with
-monotone integrands. Journal of Functional Analysis, 233(2):561–582, 2006.
-[7] Lluís Eriksson. Complete Killing–Cartan rigidity of log-Sobolev spectral-gap equality on
-compact simple Lie groups, exact asymptotics of projective spaces, and two-sided free logSobolev bounds on S 1 . AIRR Preprint ARR-2026-3KR3HH5HFS904BYJ (v1), 2026.
-[8] Fumio Hiai and Dénes Petz. A large deviation theorem for the empirical eigenvalue distribution
-of random unitary matrices. Annals of Probability, 28(1):481–507, 2000.
-[9] Fumio Hiai and Dénes Petz. The Semicircle Law, Free Random Variables and Entropy,
-volume 77 of Mathematical Surveys and Monographs. American Mathematical Society, 2000.
-[10] Fumio Hiai, Dénes Petz, and Yoshimichi Ueda. Free transportation cost inequalities via
-random matrix approximation. Probability Theory and Related Fields, 130(2):199–221, 2004.
-[11] Michel Ledoux and Ionel Popescu. Mass transportation proofs of free functional inequalities,
-and free Poincaré inequalities. Journal of Functional Analysis, 257(4):1175–1221, 2009.
-[12] Elizabeth S. Meckes. The Random Matrix Theory of the Classical Compact Groups, volume
-218 of Cambridge Tracts in Mathematics. Cambridge University Press, 2019.
-[13] Edward B. Saff and Vilmos Totik. Logarithmic Potentials with External Fields, volume 316
-of Grundlehren der mathematischen Wissenschaften. Springer, 1997.
-[14] Dan Voiculescu. The analogues of entropy and of Fisher’s information measure in free
-probability theory, I. Communications in Mathematical Physics, 155(1):71–92, 1993.
-[15] Dan Voiculescu. The analogues of entropy and of Fisher’s information measure in free probability theory V: Noncommutative Hilbert transforms. Inventiones Mathematicae, 132(1):189–227,
-1998.
-[16] Antoni Zygmund. Trigonometric Series, volume I. Cambridge University Press, 3rd edition,
-2002.
-
-17

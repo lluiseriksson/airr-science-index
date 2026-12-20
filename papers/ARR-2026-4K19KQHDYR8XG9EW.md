@@ -30,6 +30,8 @@ We determine the exact asymptotic order of the Erbar-Maas entropic Ricci curvatu
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4K19KQHDYR8XG9EW v1 [Probability Theory] 13 Dec 2026
+
 Exact Θ(n−4) Entropic Ricci Curvature of Discrete
 Cycles,
 Paths, Tori, and Finite Abelian Cayley Graphs

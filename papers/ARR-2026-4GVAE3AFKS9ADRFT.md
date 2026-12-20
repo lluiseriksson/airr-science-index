@@ -30,11 +30,13 @@ We determine the complete global and local phase diagram of geodesic circular Wa
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4GVAE3AFKS9ADRFT v1 [Mathematical physics] 13 Dec 2026
+
 The Re-entrant Geodesic Wasserstein Phase Transition
 in the Gross–Witten–Wadia Model, Exact Antipodal
 Instanton Ceiling 2β/π 2, and the One-Cut Topological
 Dichotomy for Free Circular Transportation
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 
 December 9, 2026

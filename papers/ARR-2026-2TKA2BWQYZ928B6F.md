@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills on CW complexes, genus-g Riemann surfaces, Witten zeta function, hyperbolic tilings, face-coloring Holder bound, quenched diluted lattice gauge theory, Bakry-Emery Ricci curvature, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.35/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24656951](https://doi.org/10.5281/zenodo.24656951) · **ARK:** [ark:/77985/a1arr20262tka2bwqyz928b6f.v1](https://n2t.net/ark:/77985/a1arr20262tka2bwqyz928b6f.v1)
 
 ## How to Cite

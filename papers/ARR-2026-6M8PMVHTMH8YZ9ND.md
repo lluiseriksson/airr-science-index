@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Birkhoff contraction, Hilbert projective metric, cross-ratio gauge invariance, transfer matrix, 2D Ising model, strong-coupling saturation, Collatz-Wielandt theorem, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.10/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.63/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266m8pmvhtmh8yz9nd.v2](https://n2t.net/ark:/77985/a1arr20266m8pmvhtmh8yz9nd.v2)
 
 ## How to Cite

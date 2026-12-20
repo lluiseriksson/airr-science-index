@@ -30,6 +30,8 @@ For forty-four years, the sharpest universal rigorous upper bound on the inverse
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-7QXF52VMVG9TN8XC v1 [Mathematical physics] 10 Dec 2026
+
 Spectral Reflection-Positivity Trace-Ratio Bounds,
 Exact Kummer–Turán Decomposition, and Breaking the
 Θ(N 2) Fröhlich–Simon–Spencer Barrier to Linear O(αN )

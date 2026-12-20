@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Linear Algebra and Optimization
 - **Keywords:** inverse self-commutator, Hilbert--Schmidt norm, minimum rank, Horn inequalities, hive polytope, rank transition, Farkas certificate, half-integral optimum
-- **AIRR-RATING-1.4 Screening:** 6.00/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.37/10 (5★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24652427](https://doi.org/10.5281/zenodo.24652427) · **ARK:** [ark:/77985/a1arr202612w84g9bvc8bqaeq.v2](https://n2t.net/ark:/77985/a1arr202612w84g9bvc8bqaeq.v2)
 
 ## How to Cite

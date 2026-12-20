@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal conjecture, generalized Fermat equations, signature (p,p,3), Manin M-symbols, Chinese Remainder Theorem, Hecke operators, Ribet level lowering, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.22/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.85/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265tykbs0p269yxbxe.v1](https://n2t.net/ark:/77985/a1arr20265tykbs0p269yxbxe.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 We scale our first-principles multi-prime CRT Manin M-symbol resultant engine to the 361-dimensional space S_2(Gamma_0(3267))^+ and the 505-dimensional space S_2(Gamma_0(4563))^+, delivering completely self-contained, zero-CAS, Lean-4-audited all-prime resolutions for x^{ell*r} + y^{ell*s} = 11^k z^3 and 13^k z^3 (2 | xy) that strictly extend Bennett-Vatsal-Yazdani (2004, Theorem 1.5) across three genuinely open small primes (ell = 7 < 11 for 11^k, and both ell = 7, 11 < 13 for 13^k). Backed by 8 standalone sorry-free Lean 4.36.0 theorems (BealCycle21.lean; 187 cumulative), an AST_AUDIT 0/0/0 zero-float Python suite (verify_beal_paper18.py, Checks 1-6), and a warning-free exact 128-bit C99 modular linear-algebra kernel (det_rref_128.c), we prove unconditionally: (1) 19-prime 16-digit CRT reconstruction (M_19 > 2*6^361) recovers the exact 135- and 134-digit determinants det(T_2 -+ 3I) on 361D S_2(Gamma_0(3267))^+, isolating {7, 13, 19, 23, 29, 79, 83, 109, 7129}, all 9 killed over F_ellbar via restricted charpoly non-vanishing at unramified q in {5, 13} (plus v_11(j) separation from X_0(21)(Q) at ell = 7), resolving x^{ell*r} + y^{ell*s} = 11^k z^3 (2 | xy) for every prime ell >= 7 (ell != 11); (2) 27-prime 16-digit CRT reconstruction (M_27 > 2*6^505) recovers the exact 187-digit determinants on 505D S_2(Gamma_0(4563))^+, isolating {7, 11, 19, 23, 29, 41, 73, 167, 211, 239, 1009}; killing all 10 primes ell >= 11 (ell != 13) at unramified q in {5, 7, 11} and joining Paper #17's Sturm-bound Eisenstein closure at ell = 7 resolves x^{ell*r} + y^{ell*s} = 13^k z^3 (2 | xy) for every prime ell >= 7 (ell != 13) and yields the unconditional even-exponent corollary x^{2*ell*r} + y^{2*ell*s} = 13^k z^3 (automatic 2 | xy); (3) Everywhere local solvability (95/95 primes p < 500 + Hasse-Weil) is proved for the beyond-BVY cases, alongside complete Wave 14 + Wave 15A reaching 11,852,421,074,491 certified 128-bit pairs (11.8524T, 0 hits).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-5TYKBS0P269YXBXE v1 [math.NT] 7 Dec 2026
 
 361- and 505-Dimensional Multi-Prime CRT
 Resultants on S2(Γ0(3267))+ and S2(Γ0(4563))+,

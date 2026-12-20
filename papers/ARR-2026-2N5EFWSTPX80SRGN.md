@@ -30,6 +30,8 @@ Lieb's 1966 permanental dominance conjecture asserts that the normalized immanan
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2N5EFWSTPX80SRGN v1 [Mathematics] 13 Dec 2026
+
 The Universal Dual Hahn 3F2 Eigenvalue Law, the
 Ramanujan–Krawtchouk Contraction Identity, and All-n
 Resolution of Lieb’s 1966 Permanental Dominance

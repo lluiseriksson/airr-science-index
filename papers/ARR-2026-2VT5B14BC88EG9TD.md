@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, Petz recovery map, rotated Petz recovery, conditional mutual information, transverse-field Ising model, quantum criticality, fermionic Gaussian states, exact diagonalization, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.62/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.98/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262vt5b14bc88eg9td.v2](https://n2t.net/ark:/77985/a1arr20262vt5b14bc88eg9td.v2)
 
 ## How to Cite

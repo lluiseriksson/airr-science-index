@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Combinatorics, Mathematical Physics, Convex Optimization
 - **Keywords:** stabilizer extent, stabilizer fidelity, magic states, qudit stabilizer states, Dicke states, discrete Wigner function, Strange state, Norrell state, mana, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.87/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.81/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261qcydhc8hd83jb5a.v1](https://n2t.net/ark:/77985/a1arr20261qcydhc8hd83jb5a.v1)
 
 ## How to Cite

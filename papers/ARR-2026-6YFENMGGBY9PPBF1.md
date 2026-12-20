@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, Su-Schrieffer-Heeger model, many-body filling, Davies generator, soft spectral filtering, quantum memory maintenance, spectral flow
-- **AIRR-RATING-1.4 Screening:** 3.95/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.07/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266yfenmggby9ppbf1.v2](https://n2t.net/ark:/77985/a1arr20266yfenmggby9ppbf1.v2)
 
 ## How to Cite

@@ -30,6 +30,8 @@ Let k be any field of characteristic p > 0, K = k(t), and S subset P^1(k) any fi
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5CEE5JW3P68KZV7B v1 [math.NT] 13 Dec 2026
+
 Unconditional All-|S| Positive-Characteristic
 Quadratic S-Unit Sumset Expansion with
 p-Independent Constants, Sharp p > |S| − 2 Threshold,

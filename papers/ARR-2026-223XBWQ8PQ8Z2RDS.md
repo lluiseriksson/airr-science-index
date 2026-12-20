@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, reflection positivity, Osterwalder-Schrader reconstruction, Ising transfer matrix, Walsh-Hadamard transform, lattice statistical mechanics, fibred product, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.55/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.27/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026223xbwq8pq8z2rds.v2](https://n2t.net/ark:/77985/a1arr2026223xbwq8pq8z2rds.v2)
 
 ## How to Cite

@@ -30,7 +30,7 @@ Two core constructive bottlenecks remained open in single-step b=2 Balaban renor
 
 ## Full Text
 
-AIRR.SCIENCE · ARR-2026-4EB1CR1Q828SBTQ5 v1 [Mathematical Physics] 6 Dec 2026
+AIRR.SCIENCE · ARR-2026-4EB1CR1Q828SBTQ5 v1 [Mathematical physics] 6 Dec 2026
 
 Exact Gauge-Invariant Non-Abelian
 Curved-Background Bochner–Weitzenböck Dominance
@@ -39,16 +39,16 @@ Finite-Range Decomposition of the Hard-Blocking
 2
 m = 0 Bałaban Covariance, and Coupled Finite-Range
 Kotecký–Preiss Convergence
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 6, 2026
 
 Abstract
 Two core constructive bottlenecks remained open in single-step b = 2 Bałaban renormalizationgroup (RG) control of four-dimensional SU(N ) lattice Yang–Mills theory at zero infrared mass
 (m2 = 0) and infinite volume (|V | = ∞): (i) extending unconditional background-field gauge
-(BFG) fluctuation positivity from constant Abelian chromomagnetic backgrounds [8, 9] to
+(BFG) fluctuation positivity from constant Abelian chromomagnetic backgrounds [?, ?] to
 arbitrary non-uniform, non-Abelian curved small-field backgrounds U = {Ue ∈ SU(N )} with
 purely gauge-invariant curvature bounds; and (ii) promoting m2 = 0 multi-block Kotecký–Preiss
-(KP) polymer convergence from the block-diagonal reference measure dµCdiag [9] to off-block
+(KP) polymer convergence from the block-diagonal reference measure dµCdiag [?] to off-block
 coupled covariances without differentiating the sharp small-field indicator χR,X . We resolve both
 problems via three constructive theorems, backed by 24 outward-rounded rows across Tables 1–3
 from a strict zero-float 35-digit interval certifier, a 7-test independent verification suite (including
@@ -119,12 +119,12 @@ Independent Researcher, Östersund, Sweden. Record ARR-2026-4EB1CR1Q828SBTQ5 (ai
 Introduction
 
 In Bałaban’s constructive renormalization-group (RG) program for four-dimensional SU(N ) lattice
-Yang–Mills theory [1, 2, 3, 7, 11], each b = 2 blocking step expands fluctuations Ue (a) = Ue eig0 ae
+Yang–Mills theory [?, ?, ?, ?, ?], each b = 2 blocking step expands fluctuations Ue (a) = Ue eig0 ae
 around a non-uniform, non-Abelian small-field background U = {Ue ∈ SU(N )} constrained by a
-hard block-averaging map QΛ (U ) (κ = ∞). In companion works [8, 9], we established unconditional
+hard block-averaging map QΛ (U ) (κ = ∞). In companion works [?, ?], we established unconditional
 infinite-volume (|V | = ∞) fluctuation positivity, κ-uniform coarse-block Combes–Thomas decay, and
-m2 = 0 Kotecký–Preiss [12] polymer bounds around constant Abelian chromomagnetic backgrounds
-on 4D Z4 and the unit-volume D4 root lattice D̃4 = 2−1/4 D4 [6].
+m2 = 0 Kotecký–Preiss [?] polymer bounds around constant Abelian chromomagnetic backgrounds
+on 4D Z4 and the unit-volume D4 root lattice D̃4 = 2−1/4 D4 [?].
 Two major obstacles stood between those constant-background estimates and genuine curved
 non-Abelian single-step control:
 1. Curved non-Abelian backgrounds without translation invariance: In a realistic
@@ -133,11 +133,11 @@ Bloch momentum decomposition. Can covariant Bochner–Weitzenböck dominance cer
 unconditional infinite-volume (|V | = ∞, all N ≥ 2, all κ ∈ [10, ∞]) fluctuation positivity on
 both 4D Z4 and 4D D̃4 purely in terms of the gauge-invariant elementary plaquette spectral
 angle θmax := supp maxr | arg λr (Up )|?
-2. Coupled off-block covariances without differentiating χR,X : In [9], multi-block KP
+2. Coupled off-block covariances without differentiating χR,X : In [?], multi-block KP
 convergence at m2 = 0 was proved on the block-diagonal reference measure dµCdiag . Direct
-Brydges–Kennedy–Abdesselam–Rivasseau (BKAR) forest interpolation [5] on the full covariance CΛ (U ; ∞) would differentiate the sharp small-field indicator χR,X (or suffer Gevrey-s
+Brydges–Kennedy–Abdesselam–Rivasseau (BKAR) forest interpolation [?] on the full covariance CΛ (U ; ∞) would differentiate the sharp small-field indicator χR,X (or suffer Gevrey-s
 factorial blowup on C ∞ bumps at unbounded tree vertex degree). Can one construct an
-explicit, positive-semidefinite, zero-translation-invariance finite-range decomposition [4] of
+explicit, positive-semidefinite, zero-translation-invariance finite-range decomposition [?] of
 CΛ (U ; ∞) whose finite-range truncations Cloc,J (U ) admit an exact independent white-noise
 product-space representation, enabling coupled off-block multi-block KP convergence with
 zero differentiation of χR,X ?
@@ -286,7 +286,7 @@ a2
 square (m = 4) and triangle (m = 3, using the 3 × 3 Schur bound λZ,3 (2θt ; c) := 12 d33 +
 q
 
-√θt from [9]) obeys
+√θt from [?]) obeys
 (a23 /d3 )2 + 4b23 with d3 = 23 (1 − c) cos θt , a23 = 23 sin2 θt , b3 = sin
 2 3
 
@@ -1091,7 +1091,7 @@ P(2λΛ
 G
 ∞ ∥ae ∥F > udG ) ≤ (ue
 ∞
-generalized Hölder inequality [10] on the exact white-noise product space (12), every Gcov,1 connected multi-block polymer Γ of arbitrary size |Γ| ≥ 1 obeys
+generalized Hölder inequality [?] on the exact white-noise product space (12), every Gcov,1 connected multi-block polymer Γ of arbitrary size |Γ| ≥ 1 obeys
 
 P
 
@@ -1296,7 +1296,7 @@ N −1 3
 3
 norm
 |Rp,≥3 (g0 a)| ≤ 6
-N m g0 R verbatim around any Up ∈ SU(N ) [9], and 0 ⪯ Cloc,1 (U ) ⪯
+N m g0 R verbatim around any Up ∈ SU(N ) [?], and 0 ⪯ Cloc,1 (U ) ⪯
 −1
 the identical single-link Chernoff–χ2dG tail bound. Under the white-noise
 λΛ
@@ -1306,7 +1306,7 @@ N
 product measure Y dµξ(0) ⊗ α dµη(0,α) , Gcov,1 -disjoint polymers depend on disjoint sets of inY
 
 dependent Gaussian coordinates and factorize identically, while every coordinate belongs to at
-most q1Λ sets W1 (X). Applying Finner’s generalized Hölder inequality [10] (inductively integrating
+most q1Λ sets W1 (X). Applying Finner’s generalized Hölder inequality [?] (inductively integrating
 Q
 |Γ|
 one independent white-noise coordinate at a time) yields |z1 (Γ)| ≤ X∈Γ ∥fX ∥ qΛ ≤ ζ1 , provL 1
@@ -1396,42 +1396,10 @@ non-Abelian curved small-field backgrounds and off-block coupled finite-range co
 truncation orders J by an order of magnitude);
 ub via edge-Laplacian splitting (reducing ρ̃ and
 P
-(j) with multi-scale cluster expansions [4, 7]
+(j) with multi-scale cluster expansions [?, ?]
 (ii) combining the exact WN-FRD hierarchy a = ∞
 j=0 ζ
 to remove the fixed-J restriction; and (iii) propagating curved small-field effective actions across
-iterated b = 2 RG scales k = 1, 2, . . . [3].
+iterated b = 2 RG scales k = 1, 2, . . . [?].
 
 10
-
-
-References
-[1] Tadeusz Bałaban. Propagators and renormalization transformations for lattice gauge theories.
-I. Communications in Mathematical Physics, 95:17–40, 1984.
-[2] Tadeusz Bałaban. Renormalization group approach to lattice gauge field theories. I. generation
-of effective actions in a small field approximation and a coupling constant renormalization in
-four dimensions. Communications in Mathematical Physics, 109:249–301, 1987.
-[3] Tadeusz Bałaban. Convergent renormalization expansions for lattice gauge theories. Communications in Mathematical Physics, 119:243–285, 1988.
-[4] Roland Bauerschmidt. A simple method for finite range decomposition of quadratic forms and
-Gaussian fields. Probability Theory and Related Fields, 157:817–845, 2013.
-[5] David C. Brydges. A short course on cluster expansions. In K. Osterwalder and R. Stora,
-editors, Phénomènes critiques, systèmes aléatoires, théories de jauge (Les Houches 1984), pages
-129–183. North-Holland, 1986.
-[6] William Celmaster. Gauge theories on the body-centered hypercubic lattice. Physical Review
-D, 26:2955–2963, 1982.
-[7] Jonathan Dimock. The renormalization group according to Bałaban – I. small fields. Reviews
-in Mathematical Physics, 25:1330010, 2013.
-[8] Lluís Eriksson. Exact 16-cell Bochner–Weitzenböck dominance, infinite-volume 1D Landauslab IMS eradication of the Savvidy tachyon under b = 2 Bałaban blocking, and
-m2 = 0 IR-finite all-SU(n) one-loop RG flow on 4D D̃4 vs. Z4 . AIRR.SCIENCE record
-ARR-2026-1FQBY2MRF589YTN6, 2026.
-[9] Lluís Eriksson. Exact covariant magnetic Bochner–Weitzenböck dominance on 4D D̃4 , κuniform coarse-block quadratic Combes–Thomas decay of the Savvidy-free Bałaban fluctuation
-covariance at m2 = 0, and constructive non-Gaussian Kotecký–Preiss polymer convergence.
-AIRR.SCIENCE record ARR-2026-5NZ6D0D3VB82AV3Q (cross-provider queue), 2026.
-[10] Helmut Finner. A generalization of Hölder’s inequality and some probability inequalities. The
-Annals of Probability, 20:1893–1901, 1992.
-[11] Arthur Jaffe and Edward Witten. Quantum Yang–Mills theory. In J. Carlson, A. Jaffe, and
-A. Wiles, editors, The Millennium Prize Problems, pages 129–152. American Mathematical
-Society, 2006.
-[12] Roman Kotecký and David Preiss. Cluster expansion for abstract polymer models. Communications in Mathematical Physics, 103:491–498, 1986.
-
-11

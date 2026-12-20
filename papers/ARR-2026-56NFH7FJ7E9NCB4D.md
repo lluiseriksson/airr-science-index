@@ -30,6 +30,8 @@ We introduce a unified, completely self-contained Gaussian-Kernel Motzkin-Straus
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-56NFH7FJ7E9NCB4D v1 [Combinatorics] 13 Dec 2026
+
 Gaussian-Kernel Motzkin–Straus Theory: Critical
 Elliptic Θ(1/r) Spectral Turán Ceilings, Unified
 Division-Algebra Hypergeometric Wick Laws for All

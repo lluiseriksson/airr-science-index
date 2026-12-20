@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-0N9PDGZDNC8NQBTW/](https://airr.science/papers/ARR-2026-0N9PDGZDNC8NQBTW/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-0N9PDGZDNC8NQBTW/ARR-2026-0N9PDGZDNC8NQBTW-v1.pdf](https://airr.science/papers/ARR-2026-0N9PDGZDNC8NQBTW/ARR-2026-0N9PDGZDNC8NQBTW-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-0N9PDGZDNC8NQBTW` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Computational Complexity, math.CV, Combinatorics
 - **Keywords:** Boolean functions, block sensitivity, sensitivity conjecture, polynomial degree, Krawtchouk polynomials, Markov brothers inequality, Blaschke products, Rouche theorem, Lean 4
 - **AIRR-RATING-1.4 Screening:** 6.40/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Breaking the Univariate Symmetrization Barrier for Block Sensitivity via Boolean Unit-Disk Complexification and Blaschke-Chebyshev Rouche Zero-Counting. AIRR.SCIENCE, ARR-2026-0N9PDGZDNC8NQBTW (v1). https://airr.science/papers/ARR-2026-0N9PDGZDNC8NQBTW/
+> Lluis Eriksson (2026). Breaking the Univariate Symmetrization Barrier for Block Sensitivity via Boolean Unit-Disk Complexification and Blaschke-Chebyshev Rouche Zero-Counting. AIRR.SCIENCE, ARR-2026-0N9PDGZDNC8NQBTW (v1). https://airr.science/papers/ARR-2026-0N9PDGZDNC8NQBTW/
 
 ```bibtex
 @article{arr_2026_0n9pdgzdnc8nqbtw,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Breaking the Univariate Symmetrization Barrier for Block Sensitivity via Boolean Unit-Disk Complexification and Blaschke-Chebyshev Rouche Zero-Counting}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -30,11 +30,13 @@ Every previous all-degree upper bound on the block sensitivity bs(f) of a Boolea
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0N9PDGZDNC8NQBTW v1 [cs.CC] 13 Dec 2026
+
 Breaking the Univariate Symmetrization Barrier for
 Block Sensitivity via Boolean Unit-Disk
 Complexification and Blaschke–Chebyshev Rouché
 Zero-Counting
-Lluís Eriksson
+Lluis Eriksson
 Eriksson Lab (airr.science)
 Repository: github.com/lluiseriksson/blaschke-chebyshev-boolean-bounds
 

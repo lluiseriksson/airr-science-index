@@ -30,11 +30,13 @@ Let P(r) be the statement that in every r-coloring of the edges of K_{r^2+1}, so
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-25WBJ4WTN08E8BYQ v1 [Mathematics] 13 Dec 2026
+
 An Improved Cutoff 254 for the Erdős–Gyárfás
 Balanced-Coloring Problem (#617) via Randomized
 Redraw Sampling, Breakpoint-Free Width Integration,
 and Pure-Init Lean 4 Certificate Verification
-Lluís Eriksson
+Lluis Eriksson
 December 12, 2026
 
 Abstract

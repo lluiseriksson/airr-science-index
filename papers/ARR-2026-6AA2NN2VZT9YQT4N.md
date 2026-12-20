@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** D_4 lattice Yang-Mills, Color-0 decimation, chromatic number, Bianchi defect energy, K_4 star bound, Fuss-Catalan polymer entropy, Hodge-1 Laplacian, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.40/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.45/10 (3★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266aa2nn2vzt9yqt4n.v1](https://n2t.net/ark:/77985/a1arr20266aa2nn2vzt9yqt4n.v1)
 
 ## How to Cite

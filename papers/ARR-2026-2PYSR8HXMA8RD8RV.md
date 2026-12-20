@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, quantum thermodynamics, GKLS master equation, support leakage, von Neumann entropy, Su-Schrieffer-Heeger chain, Davies generator, spectral filtering, exponent transmutation, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.35/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.35/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262pysr8hxma8rd8rv.v2](https://n2t.net/ark:/77985/a1arr20262pysr8hxma8rd8rv.v2)
 
 ## How to Cite

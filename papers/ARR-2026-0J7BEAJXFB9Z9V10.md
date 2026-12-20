@@ -30,6 +30,8 @@ In characteristic 0, the Subspace Theorem implies that every finite subset A of 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0J7BEAJXFB9Z9V10 v1 [math.NT] 13 Dec 2026
+
 Exact Base-p Carry-Graph Edge-Isoperimetric
 Trichotomy, Sharp O(|A|) vs. Θ(|A| log |A|) Three-Term
 S-Unit Phase Transition, and Genus- and

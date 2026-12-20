@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal conjecture, generalized Fermat equations, Sturm bound, Eisenstein congruences, Manin M-symbols, Ribet level lowering, signature (7,7,3), Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.25/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.77/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261w1xe3krcy8648py.v1](https://n2t.net/ark:/77985/a1arr20261w1xe3krcy8648py.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 We resolve the primary Eisenstein-congruence obstruction left open by Papers #15-#16 and push strictly beyond Bennett-Vatsal-Yazdani (Theorem 1.5) by scaling our first-principles Manin M-symbol engine 3.5x to the 505-dimensional cuspidal space S_2(Gamma_0(4563))^+ mod 7 and introducing a constructive (3, 13)-depleted Sturm-bound Eisenstein reducibility certifier. Backed by 8 standalone sorry-free Lean 4.36.0 theorems (BealCycle20.lean; 179 cumulative), an AST_AUDIT 0/0/0 zero-float Python suite (verify_beal_paper17.py, Checks 1-6), and a warning-free C99/OpenMP Sturm certifier (sturm_4563_cert.c), we prove unconditionally: (1) S_2(Gamma_0(4563))^+ mod 7 has exact dimension 505 = g(X_0(4563)) (torsion-free), and ker(T_2 - 3I) (14D) and ker(T_2 + 3I) (13D) decompose completely into 10 joint Hecke blocks: 4 blocks violate q = 5 rational 3-torsion/Hasse, 2 blocks have irreducible T_17 characteristic polynomial X^2 + 4 over F_7 (eigenvalues in F_49 \ F_7), and all 17 basis vectors of the 4 remaining blocks (dims 7, 2, 4, 4) satisfy T_q v = chi(q)(q + 1)v (mod 7) across all 180 primes q <= B_Sturm(4563, 2) = 1092 (q != 3, 13), forcing reducibility via Sturm's Theorem on (3, 13)-depleted forms f^{(39)} and E_2^{(39)} otimes chi; (2) Separating E_{BVY,13/169} (v_13(j) >= 1) from all four points of X_0(21)(Q) (v_13(j) = 0) yields unconditional irreducibility, resolving x^{7r} + y^{7s} = 13^k z^3 (2 | xy) for every k, r, s >= 1 (an exponent ell = 7 < 13 excluded by Bennett-Vatsal-Yazdani Theorem 1.5) and giving the complete 4-parameter all-exponent resolution of x^{14r} + y^{14s} = 13^k z^n for every k, r, s >= 1 and every n >= 2; (3) Everywhere local solvability (with 2 | xy) is proved across all 139/139 primes p < 800 + Hasse-Weil (g=6, p>=163; g=13, p>=709), alongside exact diagnosis of S_2(Gamma_0(1323))^+ mod 5 and Wave 14B reaching 11,291,683,175,067 certified 128-bit pairs (11.2917T, 0 hits).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-1W1XE3KRCY8648PY v1 [math.NT] 7 Dec 2026
 
 505-Dimensional Sturm-Bound Eisenstein
 Reducibility on S2(Γ0(4563))+ ⊗ F7, Resolution of

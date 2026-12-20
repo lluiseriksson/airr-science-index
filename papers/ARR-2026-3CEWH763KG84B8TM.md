@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, modified Bessel functions, ratio monotonicity, killed von Mises bridge, Wronskian, Neumann addition theorem, three-block cluster relay, interval arithmetic, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.05/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.68/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263cewh763kg84b8tm.v2](https://n2t.net/ark:/77985/a1arr20263cewh763kg84b8tm.v2)
 
 ## How to Cite

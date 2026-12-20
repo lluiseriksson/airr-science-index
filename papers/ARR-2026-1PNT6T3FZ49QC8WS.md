@@ -30,12 +30,14 @@ We prove a non-commutative, exterior-power generalization of Gurvits's single-st
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1PNT6T3FZ49QC8WS v1 [Mathematics] 13 Dec 2026
+
 Exterior-Power Operator-Jensen Capacity Reduction,
 Quantitative Schur–Ostrowski Stability of Conditional
 Bernoulli
 KL Divergence, and Quantitative Bapat–Gurvits
 Mixed Discriminant Inequalities
-Lluís Eriksson
+Lluis Eriksson
 December 8, 2026
 
 Abstract
@@ -120,16 +122,16 @@ Contents
 
 2 Proof of Theorem 1.1: Exterior-Power Operator-Jensen Reduction
 
-6
+5
 
 3 Proof of Theorem 1.2: Quantitative Schur–Ostrowski Stability and Spectral
 Geometry
-8
+7
 4 Proof of Theorem 1.3: Quantitative Bapat–Gurvits and Repeated-Block Stability
 9
 5 Proof of Theorem 1.5: Multi-Step Block Operator-Jensen Duality
 
-11
+10
 
 6 Proof of Theorem 1.6: Exact Q3 (C) Benchmark and Block-Blowup Law
 
@@ -137,7 +139,7 @@ Geometry
 
 7 Companion Symbolic and Formal Algebraic Verification
 
-15
+14
 
 8 Open Problems
 
@@ -147,10 +149,10 @@ Geometry
 
 Introduction and Main Results
 
-The lower-bound theory of permanents and mixed discriminants, initiated by van der Waerden [16]
-and resolved qualitatively by Egorychev [7] and Falikman [8], sits at the crossroads of hyperbolic
-and Lorentzian polynomials, operator scaling, convex duality, and negative dependence [2, 9, 10,
-11, 4, 5, 1]. For an n-tuple A = (A1 , . . . , An ) of n × n complex Hermitian positive semidefinite
+The lower-bound theory of permanents and mixed discriminants, initiated by van der Waerden [?]
+and resolved qualitatively by Egorychev [?] and Falikman [?], sits at the crossroads of hyperbolic
+and Lorentzian polynomials, operator scaling, convex duality, and negative dependence [?, ?, ?,
+?, ?, ?, ?]. For an n-tuple A = (A1 , . . . , An ) of n × n complex Hermitian positive semidefinite
 matrices (Ak ∈ H+
 n ), the mixed discriminant is defined by
 n
@@ -188,7 +190,7 @@ Ak = I n ,
 k=1
 
 whose commutative slice of jointly diagonal tuples is the classical Birkhoff polytope Bn .
-Bapat [2] conjectured and Gurvits [9, 10] proved the non-commutative van der Waerden
+Bapat [?] conjectured and Gurvits [?, ?] proved the non-commutative van der Waerden
 inequality: for every A ∈ Qn (C),
 Dn (A1 , . . . , An ) ≥
 
@@ -220,13 +222,13 @@ n
 
 !
 
-On the classical Birkhoff polytope Bn , Gurvits’s column-wise Bethe–Schrijver bound [11] gives
+On the classical Birkhoff polytope Bn , Gurvits’s column-wise Bethe–Schrijver bound [?] gives
 Q
 Q
 Cap(∂xk pA |xk =0 ) ≥ Ψn (a·,k ) := ni=1 (1 − aik )1−aik and the full-matrix bound per(A) ≥ ni,j=1 (1 −
-aij )1−aij ; combined with Gurvits’s capacity inequality [10], the single-column bound already yields
-per(A) ≥ nn!n maxk Ψn (a·,k )/g(n) on Bn . However, Gurvits’s proof of [11] relies on Schrijver’s
-combinatorial matching bound [15], which has no known non-commutative analogue for mixed
+aij )1−aij ; combined with Gurvits’s capacity inequality [?], the single-column bound already yields
+per(A) ≥ nn!n maxk Ψn (a·,k )/g(n) on Bn . However, Gurvits’s proof of [?] relies on Schrijver’s
+combinatorial matching bound [?], which has no known non-commutative analogue for mixed
 discriminants. Moreover, naive diagonal pinching in the eigenbasis of An replaces principal minors
 2
 
@@ -559,7 +561,7 @@ n
 4
 Remark 1.4 (Comparison with Gurvits’s classical bounds and the O(1/n) gap). On classical Bn ,
 the first inequality of (7) already follows by combining Gurvits’s column-wise Bethe–Schrijver
-reduction [11] with his capacity bound [10], and Part (c) follows from the full-matrix Bethe–
+reduction [?] with his capacity bound [?], and Part (c) follows from the full-matrix Bethe–
 Q
 Schrijver bound per(A) ≥ i,j (1 − aij )1−aij together with Stirling’s inequality. The new content
 of Theorems 1.1 and 1.3(a,b) is the non-commutative lifting to arbitrary PSD tuples in Qn (C) and
@@ -697,7 +699,7 @@ D3 (A1 , A2 , A3 ) ≥
 (11)
 
 (with equality for A ̸= ( 13 I3 )3 if and only if A is unitarily equivalent to the classical 3 × 3
-derangement D3 = 12 (11T − I3 )), and global non-commutative Lih–Wang monotonicity [13]:
+derangement D3 = 12 (11T − I3 )), and global non-commutative Lih–Wang monotonicity [?]:
 for every A ∈ Q3 (C), the segment t 7→ D3 ((1 − t) 13 I3 + tA) is nondecreasing on [0, 1], with
 derivative vanishing at t = 1 at D3 .
 (b) All-k block-blowup spectral determinant law: Let k ≥ 2 and let B ∈ Bk be any fully
@@ -1023,7 +1025,7 @@ k=1 Md (C) → Md (C) defined by
 Pm−1 1/2
 1/2
 Φ(Z1 , . . . , Zm−1 ) = k=1 Xk Zk Xk . By the Davis–Choi–Hansen–Pedersen operator concavity
-of log [6, 12],
+of log [?, ?],
 
 L
 
@@ -1337,7 +1339,7 @@ Y = er (w) er−1 (u) − wi ∆.
 
 (22)
 
-By Newton’s inequality for elementary symmetric polynomials in m = d − 2 positive variables [14],
+By Newton’s inequality for elementary symmetric polynomials in m = d − 2 positive variables [?],
 er−2 (u) er (u) ≤
 
 d−2 d−2
@@ -1394,7 +1396,7 @@ r(d − r)
 
 
 Part (c). Strict positivity of (ai − aj )(∂ai − ∂aj ) log Ψd,r (a) for ai ̸= aj is the Schur–Ostrowski
-criterion [14], proving strict Schur-convexity on ∆d,r . For any a ∈ int(∆d,r ), let a(t) := (1−t) dr 1+ta
+criterion [?], proving strict Schur-convexity on ∆d,r . For any a ∈ int(∆d,r ), let a(t) := (1−t) dr 1+ta
 and F (t) := log Ψd,r (a(t)). Since ai (t) − aj (t) = t(ai − aj ), Part (b) gives
 d
 ∂
@@ -1514,9 +1516,9 @@ Proof of Theorem 1.3: Quantitative Bapat–Gurvits and
 Repeated-Block Stability
 
 Proof of Theorem 1.3. Part (a). Let (A1 , . . . , An ) ∈ Qn (C) and fix k ∈ {1, . . . , n}. The polynoP
-mial pA (x) = det( nj=1 xj Aj ) is n-homogeneous and real-stable with nonnegative coefficients [9, 4],
+mial pA (x) = det( nj=1 xj Aj ) is n-homogeneous and real-stable with nonnegative coefficients [?, ?],
 and differentiating with respect to xk at xk = 0 preserves real-stability. By Gurvits’s capacity
-bound [10] and Theorem 1.1 (equation (5)),
+bound [?] and Theorem 1.1 (equation (5)),
 Dn (A1 , . . . , An ) ≥
 
 
@@ -1617,7 +1619,7 @@ n−1 g(n) = nn . Maximizing over k ∈ {1, . . . , n}, applying Theorem 1.2(c) 
 proves (7).
 n
 For a general PSD tuple (A1 , . . . , An ) ∈ (H+
-n ) with Cap(pA ) > 0, operator Sinkhorn scaling [9]
+n ) with Cap(pA ) > 0, operator Sinkhorn scaling [?]
 (ℓ)
 (ℓ)
 (ℓ)
@@ -1654,7 +1656,7 @@ P
 
 r
 
-Applying Gurvits’s capacity theorem [10] to the (d − r)-homogeneous real-stable polynomial q (r)
+Applying Gurvits’s capacity theorem [?] to the (d − r)-homogeneous real-stable polynomial q (r)
 together with Theorem 1.1 (with m = d − r + 1 and r1 = · · · = rd−r = 1) gives
 Dd (A∗ /r, . . . , A∗ /r, A1 , . . . , Ad−r ) ≥
 |
@@ -1685,7 +1687,7 @@ r (d − r)
 
 = dd!d , applying Theorem 1.2(c) yields (8).
 
-Part (c). On Bn , Gurvits’s Bethe–Schrijver bound [11] per(A) ≥
+Part (c). On Bn , Gurvits’s Bethe–Schrijver bound [?] per(A) ≥
 Theorem 1.2(c) at r = 1 gives
 1
 log per(A) ≥ n(n − 1) log 1 −
@@ -2194,7 +2196,7 @@ Ik B
 Σ(B) =
 .
 B T Ik
-We check the two hypotheses of the multivariate lattice Local Central Limit Theorem [3]:
+We check the two hypotheses of the multivariate lattice Local Central Limit Theorem [?]:
 • Minimal lattice Z2k−1 : For every edge (r, s) ∈ E, P[W (1) = 0] > 0 and P[W (1) = π(er ⊕fs )] >
 0, where π : Z2k → Z2k−1 drops the last coordinate. Because E is a connected bipartite
 graph on 2k vertices, any spanning tree T ⊆ E has 2k − 1 edges whose reduced vertex-edge
@@ -2298,7 +2300,7 @@ det Σ2k−1 (B) =
 k V0
 i=2
 
-Applying the multivariate lattice LCLT [3] to S(Z) at its exact mean m12k−1 gives
+Applying the multivariate lattice LCLT [?] to S(Z) at its exact mean m12k−1 gives
 1 + o(1)
 p
 (m → ∞).
@@ -2340,12 +2342,12 @@ i=2 (1 − σi (B) )
 Qk
 
 Remark 6.1 (Contrast with finite-graph-cover Bethe permanent asymptotics). In Vontobel’s
-graph-cover interpretation of the Bethe permanent [17], averaging per(B ↑m )1/m over random
-m-lifts of B extracts the exponential growth rate Bethe(B) (which at B ∈ Bk lies below 1 by
-∼ e−k ). By contrast, the deterministic complete-bipartite blowup B ⊗ Jm normalizes edge weights
-by 1/m, so the leading exponential scale is universally e−km ∼ (km)!/(km)km for every B ∈ Bk ,
-and the ratio per(B ⊗ Jm )/((km)!/(km)km ) converges to the exact sub-exponential Gaussian
-determinant detV0 (Ik − B T B)−1/2 governed purely by the nontrivial singular values of B.
+graph-cover interpretation of the Bethe permanent [?], averaging per(B ↑m )1/m over random m-lifts
+of B extracts the exponential growth rate Bethe(B) (which at B ∈ Bk lies below 1 by ∼ e−k ). By
+contrast, the deterministic complete-bipartite blowup B ⊗ Jm normalizes edge weights by 1/m,
+so the leading exponential scale is universally e−km ∼ (km)!/(km)km for every B ∈ Bk , and the
+ratio per(B ⊗ Jm )/((km)!/(km)km ) converges to the exact sub-exponential Gaussian determinant
+detV0 (Ik − B T B)−1/2 governed purely by the nontrivial singular values of B.
 
 14
 
@@ -2426,45 +2428,4 @@ d
 monotonicity dt
 Dn ((1 − t) n1 In + tA) ≥ 0 hold on Qn (C) for n ≥ 4?
 
-References
-[1] Nima Anari and Alireza Rezaei. A tight analysis of Bethe approximation for permanent.
-SIAM Journal on Computing, 54(2):315–342, 2025.
-
 15
-
-
-[2] Ravindra B. Bapat. Mixed discriminants of positive semidefinite matrices. Linear Algebra
-and its Applications, 126:107–124, 1989.
-[3] Rabi N. Bhattacharya and R. Ranga Rao. Normal Approximation and Asymptotic Expansions.
-John Wiley & Sons, 1976.
-[4] Julius Borcea, Petter Brändén, and Thomas M. Liggett. Negative dependence and the
-geometry of polynomials. Journal of the American Mathematical Society, 22(2):521–567,
-2009.
-[5] Petter Brändén and June Huh. Lorentzian polynomials. Annals of Mathematics, 192(3):821–
-891, 2020.
-[6] Man-Duen Choi. A Schwarz inequality for positive linear maps on C ∗ -algebras. Illinois
-Journal of Mathematics, 18(4):565–574, 1974.
-[7] Georgy P. Egorychev. The solution of van der Waerden’s problem for permanents. Advances
-in Mathematics, 42(3):299–305, 1981.
-[8] Dmitry I. Falikman. Proof of the van der Waerden conjecture regarding the permanent of
-a doubly stochastic matrix. Mathematical Notes of the Academy of Sciences of the USSR,
-29(6):475–479, 1981.
-[9] Leonid Gurvits. The van der Waerden conjecture for mixed discriminants. Advances in
-Mathematics, 200(2):435–454, 2006.
-[10] Leonid Gurvits. Van der Waerden/Schrijver–Valiant like conjectures and stable (aka hyperbolic) homogeneous polynomials: one theorem for all. Electronic Journal of Combinatorics,
-15(1):R66, 2008.
-[11] Leonid Gurvits. Unleashing the power of Schrijver’s permanental inequality with the help of
-the Bethe approximation. arXiv preprint arXiv:1106.2844, 2011.
-[12] Frank Hansen and Gert K. Pedersen. Jensen’s operator inequality. Bulletin of the London
-Mathematical Society, 35(4):553–564, 2003.
-[13] Ko-Wei Lih and Edward T. H. Wang. Permanental affine subspaces of generalized doubly
-stochastic matrices. Bulletin of the Institute of Mathematics, Academia Sinica, 9:69–74, 1981.
-[14] Albert W. Marshall, Ingram Olkin, and Barry C. Arnold. Inequalities: Theory of Majorization
-and Its Applications. Springer, 2nd edition, 2011.
-[15] Alexander Schrijver. Counting 1-factors in regular bipartite graphs. Journal of Combinatorial
-Theory, Series B, 72(1):122–135, 1998.
-[16] Bartel Leendert van der Waerden. Aufgabe 45. Jahresbericht der Deutschen MathematikerVereinigung, 35:117, 1926.
-[17] Pascal O. Vontobel. The Bethe permanent of a nonnegative matrix. IEEE Transactions on
-Information Theory, 59(3):1866–1901, 2013.
-
-16

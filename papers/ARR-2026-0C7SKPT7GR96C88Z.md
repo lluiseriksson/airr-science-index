@@ -30,10 +30,12 @@ Formalizing fast matrix multiplication value bounds requires pinning down the ex
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0C7SKPT7GR96C88Z v1 [Computational Compl...] 13 Dec 2026
+
 Single-Shot Obstructions, Rational Dual Certificates,
 and Kronecker-Power Thresholds for the
 Duan–Wu–Zhou Fourth-Power Surplus Witness
-Lluís Eriksson
+Lluis Eriksson
 December 2026
 
 Abstract

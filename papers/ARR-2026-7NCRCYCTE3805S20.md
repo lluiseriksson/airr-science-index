@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Twisted Eguchi-Kawai model, twisted torus lattice Yang-Mills, 't Hooft center twist, twist-eater matrices, graph-matching Holder bound, Bakry-Emery Ricci curvature, large-N factorization, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.50/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.57/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24656957](https://doi.org/10.5281/zenodo.24656957) · **ARK:** [ark:/77985/a1arr20267ncrcycte3805s20.v1](https://n2t.net/ark:/77985/a1arr20267ncrcycte3805s20.v1)
 
 ## How to Cite

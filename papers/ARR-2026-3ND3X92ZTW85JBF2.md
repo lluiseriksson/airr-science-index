@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** t-design curves, Grassmannian Gr(2,4), SO(3), Agmon inequality, resolvent spectral weights, antipodal quotient, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.10/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.47/10 (5★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731837](https://doi.org/10.5281/zenodo.24731837) · **ARK:** [ark:/77985/a1arr20263nd3x92ztw85jbf2.v2](https://n2t.net/ark:/77985/a1arr20263nd3x92ztw85jbf2.v2)
 
 ## How to Cite

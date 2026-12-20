@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Physical sciences, Mathematics, Computer and information sciences
 - **Keywords:** ATP synthesis, mitochondrial bioenergetics, polaritonic catalysis, photothermal heating, thermodynamic uncertainty relation, mito-polariton, 71 THz, Lean 4, zero-float certificates
-- **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.45/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24646488](https://doi.org/10.5281/zenodo.24646488) · **ARK:** [ark:/77985/a1arr20260cxej0mrt995cak8.v1](https://n2t.net/ark:/77985/a1arr20260cxej0mrt995cak8.v1)
 
 ## How to Cite

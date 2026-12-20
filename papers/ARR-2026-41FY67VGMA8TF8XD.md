@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal Conjecture, Generalized Fermat equations, Bennett-Vatsal-Yazdani theorem, Atkin-Lehner quartering, Manin modular symbols, Montgomery multi-prime CRT, Hecke-pencil resultants, Ribet level lowering, Lean 4 formal verification, 128-bit Diophantine search
-- **AIRR-RATING-1.4 Screening:** 5.70/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.17/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202641fy67vgma8tf8xd.v1](https://n2t.net/ark:/77985/a1arr202641fy67vgma8tf8xd.v1)
 
 ## How to Cite

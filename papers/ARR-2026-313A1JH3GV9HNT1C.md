@@ -30,6 +30,8 @@ We establish the exact Hilbert-Schmidt geometry of positive-partial-transpose (P
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-313A1JH3GV9HNT1C v1 [Mathematics] 10 Dec 2026
+
 Multipartite Bosonic PPT Balls in D(Symk (Cd)): The
 Exact su(1, 1) Pascal–Pieri
 √ Partial-Transpose Spectrum,

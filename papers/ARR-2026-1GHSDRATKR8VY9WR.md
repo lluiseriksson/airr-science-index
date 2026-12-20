@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Matrix Analysis, Numerical Linear Algebra
 - **Keywords:** Kantorovich inequality, Schweitzer inequality, reverse Cauchy-Schwarz inequality, Diaz-Metcalf inequality, Greub-Rheinboldt inequality, Wielandt angle inequality, Kac-Murdock-Szego Toeplitz matrix, spectral condition number, Heinz mean, Heron mean, Specht ratio, logarithmic mean
-- **AIRR-RATING-1.4 Screening:** 5.37/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.64/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261ghsdratkr8vy9wr.v1](https://n2t.net/ark:/77985/a1arr20261ghsdratkr8vy9wr.v1)
 
 ## How to Cite

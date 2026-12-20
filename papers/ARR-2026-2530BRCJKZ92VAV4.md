@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Erdos minimum overlap problem, Erdos Problem 36, Fourier duality, Neyman-Pearson bathtub principle, Fenchel linearization, extremizer localization, zero-float interval arithmetic, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 7.20/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.68/10 (7★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262530brcjkz92vav4.v1](https://n2t.net/ark:/77985/a1arr20262530brcjkz92vav4.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Let M(n) denote the minimum, over all partitions A U B = {1,...,2n} with |A| = |B| = n, of max_k |{(a,b) in A x B: a - b = k}|. Determining the asymptotic minimum overlap constant mu:= lim_{n->inf} M(n)/n is a 71-year-old problem of Erdos (1955; Erdos Problem #36). Following Moser's 1959 bound mu >= 0.356394, Ethan White (Acta Arithmetica, 2023) established mu >= 0.379005 using a 25,000-bin discretization and 7,000 Fourier modes, remarking that his approach appeared limited below 0.3793. Against the best known upper bound mu <= 0.380876 (TTT-Discover, 2026), the standing open gap has width 0.001871. We introduce an exact Continuous Double-Bathtub Fourier Dual that eliminates spatial discretization bins and Fourier tail truncation entirely by combining Fenchel quadratic linearization of higher Fourier modes, the Neyman-Pearson bathtub principle pointwise on [-1,1], and an exact pointwise paired-cap kernel enforcing M(x) + M(-x) <= 2 - |x| alongside 0 <= M(+-x) <= Omega. Using an adaptive 45-leaf exact rational KD-tree covering of the fundamental domain, certified by an AST-audited zero-float scaled-integer interval verifier at scale S = 10^48 (pure Python standard library, zero floating-point operations; 40/40 adversarial pytest checks) and backed by a standalone Init-only Lean 4.36.0 formalization of all algebraic, symmetry, duality, quadratic minimization, and KD-tree exhaustion pillars (-DwarningAsError=true, 0 sorry, 0 native_decide), we prove unconditionally that mu >= 761/2000 = 0.3805, surpassing White's bound by +0.001495 and his conjectured 0.3793 ceiling by +0.0012 while eliminating 79.90% of the standing open gap (relative uncertainty < 0.1%). By the same certified framework over a 5-slab (29-leaf) outer covering at Haugland's upper bound 380927/1000000, we prove that every near-extremizer achieving ||M||_inf <= 380927/1000000 (up to Klein four-group symmetries) satisfies 0 <= h <= 3/200, 37/100 <= p <= 41/100, and -1/40 <= q <= 1/40 (4x tighter in h, 2.5x tighter in p, 10x smaller (h,p)-area, 8x smaller 3D volume).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-2530BRCJKZ92VAV4 v1 [Mathematics] 10 Dec 2026
 
 Certified Sharp Lower Bound µ ≥ 761/2000 and
 Quantitative Extremizer Localization for Erdős’s

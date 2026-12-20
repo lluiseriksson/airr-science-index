@@ -30,6 +30,8 @@ Given n positive semidefinite Hermitian matrices A_1,...,A_n with sum A_i <= nI,
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-00KMYD0W1K9MWAVD v1 [Mathematics] 13 Dec 2026
+
 The Sharp Boolean-Harmonic Threshold
 n ≥ csc2(π/(2m)), Chebyshev Measure Rigidity, and
 Neumann-Laplacian Poincaré Bounds for the

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal conjecture, generalized Fermat equations, signature (p, p, 3), Manin M-symbols, Chinese Remainder Theorem determinants, Bennett-Vatsal-Yazdani Frey curves, all-exponent Diophantine equations, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 5.17/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.68/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260vg76z7hn590gtfn.v1](https://n2t.net/ark:/77985/a1arr20260vg76z7hn590gtfn.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 We resolve the primary all-exponent open problem left by Paper #14 and elevate it simultaneously across all primes ell >= 7 via a first-principles Manin M-symbol determinant computation on the 73-dimensional cuspidal space S_2(Gamma_0(675))^+. Assuming strong primitivity gcd(x, y) = 1, backed by 8 standalone sorry-free Lean 4.36.0 theorems (BealCycle18.lean; 163 cumulative) and an AST_AUDIT 0/0/0 zero-float Python suite (verify_beal_paper15.py, Checks 1-5), we prove unconditionally: (1) Exact 7-prime CRT integer determinants det(T_2 -+ 3I) on S_2(Gamma_0(N))^+ for N in {25, 75, 225, 675}, showing the only prime factors ell >= 7 across all 12 divisors M | 675 are ell in {7, 19}; (2) Attaching Bennett-Vatsal-Yazdani Frey curves E_{BVY,5} and E_{BVY,25} and killing ell = 7 via T_13 and ell = 19 via T_7 = 0 (vs rational 3-torsion), x^{2*ell*r} + y^{2*ell*s} = 5^k z^3 has no non-trivial strongly primitive solutions for every prime ell >= 7, every k >= 1, and all r, s >= 1 (and x^{ell*r} + y^{ell*s} = 5^k z^3 with 2 | xy has none for every ell >= 11); (3) Complete 4-parameter all-exponent n >= 2 resolution of x^{14r} + y^{14s} = 5^k z^n for every k >= 1, r, s >= 1, n >= 2 (with everywhere local solvability at n = 3 proved via Hensel lifting for p < 750 and Riemann-Hurwitz/Hasse-Weil g = 13 for p >= 709), plus complete Wave 13 advancing our overflow-free 128-bit frontier to 9,215,680,557,101 pairs (9.2157 trillion, 0 hits).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-0VG76Z7HN590GTFN v1 [math.NT] 7 Dec 2026
 
 Exact 7-Prime CRT Resultants of T2 ∓ 3I on
 S2(Γ0(675))+, All-Prime ℓ ≥ 7 Resolution of

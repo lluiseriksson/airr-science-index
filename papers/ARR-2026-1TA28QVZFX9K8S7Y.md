@@ -30,6 +30,8 @@ Let P be a finite partially ordered set that is not a chain, and let delta(P):= 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1TA28QVZFX9K8S7Y v1 [Combinatorics] 13 Dec 2026
+
 Breaking the 85% Barrier for Kislitsyn’s 1/3–2/3
 Conjecture in Width 3: Supernova MTP2 Collapse,
 Double-Vise Elimination, Complete S5-1 Br1 Exact-1/3

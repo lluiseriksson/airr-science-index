@@ -30,6 +30,8 @@ We resolve exact algebraic formulas, asymptotic transitions, and primal parity l
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1Y7C9E1ME99Q3TVW v1 [Combinatorics] 13 Dec 2026
+
 Exact Algebraic Laws, Exponential Layer Decay, and
 Primal Even-Layer Collapse in Generalized
 Mycielski–Lovász Theta Duality

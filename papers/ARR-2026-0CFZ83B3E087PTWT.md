@@ -30,6 +30,8 @@ Woodall's Conjecture (1976) asserts that in every finite digraph D, the maximum 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0CFZ83B3E087PTWT v1 [Combinatorics] 13 Dec 2026
+
 The Exact GCD Integral Chain Floor, Constant-Cycle
 Sturmian Sharpness, and {0, 1}3V Binary Tropical
 Farkas Dissection for Woodall’s Conjecture

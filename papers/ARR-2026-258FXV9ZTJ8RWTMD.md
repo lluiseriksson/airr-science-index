@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, exterior-power action, Baker-Campbell-Hausdorff, two-loop free energy, K4 tetrahedron, Fricke-Vogt character variety, 4D 16-cell Steiner partition, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.82/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026258fxv9ztj8rwtmd.v1](https://n2t.net/ark:/77985/a1arr2026258fxv9ztj8rwtmd.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Information Theory, Formal Mathematics
 - **Keywords:** Frankl's union-closed sets conjecture, entropic method, coupled randomized protocols, information-theoretic impossibility barrier, comonotonic coupling, phase transition, Lean 4 formalization, exact rational interval arithmetic
-- **AIRR-RATING-1.4 Screening:** 5.72/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.30/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262bgygxv08q9ww940.v1](https://n2t.net/ark:/77985/a1arr20262bgygxv08q9ww940.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Following Gilmer's entropic breakthrough on Frankl's Union-Closed Sets Conjecture (1979), Costa and Sadhu (arXiv:2610.02295, 2026) recently proved an abundance lower bound of 0.382885254967 via a two-copy randomized protocol mixture over the coupling class C_3(P), together with a rank-1 product-kernel ceiling of 0.400361172398. We determine the exact sharp information-theoretic walls governing the entire symmetric-marginal one-coordinate paradigm and establish four main theorems. First (Universal C_3(P) Barrier), removing all rank-1 and kernel assumptions, every finite or countable mixture combining the independent two-copy protocol Pi^(0) with arbitrary conditionally i.i.d. protocols over C_3(P) and arbitrary k-copy independent protocols (k >= 3) is unconditionally bounded by c <= c_hat = 1 - max_{x in (0,1)} (x H_2(x) + (1 - H_2(x^2))/2) = 0.382885259966..., collapsing Costa and Sadhu's general ceiling by more than 0.017475912431 and proving their bound sits within 5.00e-9 of the absolute C_3(P) wall. Second (All-k-Copy Wall), even at zero coupling loss (rho = P^{otimes k}) for arbitrary mixed-arity zero-preserving maps (k >= 2), the achievable threshold is bounded above by c_max^{2-copy} = 1 - max x H_2(x) = 0.383051356586..., while pure k-copy walls decay strictly monotonically (k=3: 0.319719, k=4: 0.278123, k=5: 0.248067, k=6: 0.225045), proving k=2 is uniquely optimal. Third (Escape Phase Transition & Comonotonic Witness), over K_delta(P) = {(1-delta)rho + delta P^{x2}}, the exact upper barrier c_hat(delta) climbs strictly from c_hat(0) = 0.38288526 to a sharp critical kink at delta_c = 1/(2 m_2) = 0.810440229244... and plateaus at c_max^{2-copy}; constructively, we prove over the entire continuum [0,1]^2 (combining closed-form analytic boundary lemmas with a zero-float exact-Q 2D branch-and-bound cover of 6,614 certified rectangles) that the state-dependent comonotonic protocol Pi^(eta*) achieves exact diagonal optimality and strictly breaks c_hat in the product regime at c_1* = 0.382962 > c_hat. Fourth (Rank-K Additive + PSD No-Go), for every finite rank K in N, no additive plus PSD kernel lower bound vanishing at (0,0), (1,1), (0,1) can be positive anywhere along y = 1. All core reductions, identities, and rational interval bounds are formalized in 37 constructive Lean 4.36.0 theorems (0 sorryAx, 0 Classical.choice, 11 axiom-free), backed by an AST-audited zero-float exact-Q verifier producing 17 SHA-256 certificates (C01-C17) and 87/87 adversarial pytest checks.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-2BGYGXV08Q9WW940 v1 [Combinatorics] 13 Dec 2026
 
 The Exact Universal C3 Barrier, All-k-Copy
 Symmetric-Marginal Wall,

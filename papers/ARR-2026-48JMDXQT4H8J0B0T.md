@@ -30,6 +30,8 @@ We establish an exact graph-Laplacian duality for the hook irreducible represent
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-48JMDXQT4H8J0B0T v1 [Quantum Information] 10 Dec 2026
+
 Hook-Irrep Graph-Laplacian Duality for Quantum
 Max-d-Cut:
 Breaking 2/3 for Qutrits, Universal All-d ≥ 3 Improvements,

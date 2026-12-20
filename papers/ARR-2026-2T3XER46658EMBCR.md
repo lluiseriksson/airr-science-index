@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Harmonic Analysis, Discrete Mathematics, Mathematical Analysis
 - **Keywords:** Hardy-Littlewood maximal operator, discrete p-variation, finite graphs, complete bipartite graphs, star graphs, Farkas duality, exact rational linear programming, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.10/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 4.30/10 (4★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262t3xer46658embcr.v1](https://n2t.net/ark:/77985/a1arr20262t3xer46658embcr.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Let G=(V,E) be a finite connected undirected graph, let M_G denote the centered Hardy-Littlewood maximal operator on G, and let C_{G,p} = sup_{f non-constant} Var_p(M_G f)/Var_p(f) be the sharp p-variation constant for p in (0, infinity), with C_G:= C_{G,1}. We establish four main results advancing the sharp variational program of Liu-Xue (2021), Gonzalez-Riquelme-Madrid (2021, 2022), and Gonzalez-Riquelme-Kovac-Madrid (2026). First, on complete bipartite graphs K_{a,b} (diameter 2), we prove exact closed-form single-vertex Dirac-spike identities governed by the discriminant Delta(a,b) = (a-2)(b-2)-3, yielding an exact side-flip and contractivity threshold for single-vertex spikes at K_{3,5} (Delta=0), explicit diameter-2 super-contractivity failure already on 8 vertices via C_{K_{4,4}} >= 41/40 > 1 and C_{K_{3,6}} >= 37/36 > 1 (with sup_{a,b} C_{K_{a,b}} >= 2), a sharp phase transition at p=2 for single-vertex spikes on K_{a,b}, and an elementary diameter-2 proof of unbounded p-variation divergence sup_m C_{K_{m,m},p} = infinity for every p in (0,1). Second, we provide independent exact-Q Farkas-dual polyhedral LP certificates confirming all 6 connected 4-vertex graphs (C_G = 3/4, matching Theorem 2 of arXiv:2603.12462), upgrading Observation 3 of arXiv:2603.12462 across all 21 connected 5-vertex graphs to an unconditional theorem (C_G in {4/5, 49/60, 33/40, 5/6, 17/20} with exact multiplicities 10, 1, 4, 1, 5), and certifying the 6-vertex benchmarks C_{K_{3,3}} = 11/12, C_{K_{2,4}} = 9/10, and C_{C_6} = 5/6; every certified constant is attained by a single-vertex Dirac spike. Third, we prove that binary {0,1}^7 and equally spaced ternary {0,1,2}^7 extremizer sufficiency both fail at n=7 via explicit 7-vertex graphs H_1 (f_1=(0,1,0,1,2,0,0) giving 17/21 > 45/56 over all non-constant {0,1}^7 inputs) and H_2 (non-equally-spaced three-valued f_2=(1,1,0,1,1,0,3) in {0,1,3}^7 giving 29/30 > 20/21 over all non-constant {0,1,2}^7 inputs). Fourth, for star graphs S_n (n >= 3, p in (0,1])--where the Liu-Xue conjecture and real-valued extremizer classification were resolved in November 2026 by Liu-Lian-Wang (arXiv:2611.15377) and Lu-Zhao (arXiv:2611.24180)--we contribute a short, self-contained independent proof reducing directly to Lemma 7 of arXiv:2603.12462, together with a standalone pure-Init Lean 4.36.0 formalization of the universal integer p=1 star inequality and discrete algebraic cores. All 30 exact-Q Farkas certificates and both 7-vertex counterexamples are verified by an AST-audited zero-float Python verifier (11/11 pytest -W error tests), and 35 audited declarations pass Lean 4.36.0 (-DwarningAsError=true, 0 sorryAx, 0 Classical.choice, 0 native_decide).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-2T3XER46658EMBCR v1 [Harmonic Analysis] 13 Dec 2026
 
 Diameter-2 Super-Contractivity Failure on Complete Bipartite
 Graphs, Certified Exact Variational Constants, Breakdown of

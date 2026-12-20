@@ -3,19 +3,19 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/ARR-2026-4NP808DGZP9JFS3C-v1.pdf](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/ARR-2026-4NP808DGZP9JFS3C-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-4NP808DGZP9JFS3C` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Probability Theory, Combinatorics, Functional Analysis, Mathematical Physics
 - **Keywords:** entropic Ricci curvature, Erbar-Maas curvature, Bernoulli-Laplace model, Johnson graphs, Grassmann graphs, complete graphs, Bochner-Bregman decomposition, modified log-Sobolev inequality, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.50/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.28/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264np808dgzp9jfs3c.v1](https://n2t.net/ark:/77985/a1arr20264np808dgzp9jfs3c.v1)
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Universal Fractional Triangle-Square Bochner-Bregman Decomposition and Sharp Entropic Ricci Curvature of Complete, Johnson, Grassmann, Halved-Cube, Multipartite, and Bilinear Forms Graphs. AIRR.SCIENCE, ARR-2026-4NP808DGZP9JFS3C (v1). https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/
+> Lluis Eriksson (2026). Universal Fractional Triangle-Square Bochner-Bregman Decomposition and Sharp Entropic Ricci Curvature of Complete, Johnson, Grassmann, Halved-Cube, Multipartite, and Bilinear Forms Graphs. AIRR.SCIENCE, ARR-2026-4NP808DGZP9JFS3C (v1). https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/
 
 ```bibtex
 @article{arr_2026_4np808dgzp9jfs3c,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Universal Fractional Triangle-Square Bochner-Bregman Decomposition and Sharp Entropic Ricci Curvature of Complete, Johnson, Grassmann, Halved-Cube, Multipartite, and Bilinear Forms Graphs}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -29,6 +29,8 @@
 We establish a universal algebraic decomposition of the Erbar-Maas entropic Bochner functional B_G for any finite simple graph G=(V,E) whose induced 2-paths (non-adjacent wedges) admit a nonnegative fractional cover w: C_4^ind(G) -> R_{>=0} by induced 4-cycles: B_G(rho,psi) = sum_{e in E(G)} B_{K_2}(e) + sum_{tri in T(G)} B_tri(tri) + sum_{sq in C_4^ind(G)} w(sq) T_sq(rho,psi). Here each triangle excess B_tri(tri) is purely diagonal in edge gradients (psi_b - psi_a)^2, and each 4-cycle excess T_sq(rho,psi) >= 0 is an explicit sum of five nonnegative terms: one squared 4-cycle curl and four logarithmic-mean Bregman divergences D_theta(e_bar || e) (Delta psi_e)^2. Combining this identity with a complete resolution of the associated 3-vertex weighted triangle curvature problem -- proving lambda_tri(M) = lambda_Ber(1/(M+2)) exactly for every real M >= 5 (above the globally unique supercritical pitchfork threshold M_* = 4.8893091238...), together with exact symmetric-dipole evaluations for M in {1,2,3,4} -- we obtain a universal curvature law kappa_EM(G) >= (M+2) kappa_Ber(1/(M+2)) whenever every edge lies in M >= 5 triangles. This yields seven concrete consequences: (1) a self-contained proof of exact curvature kappa_EM(K_n)/lambda_1 = kappa_Ber(1/n) for every integer n >= 7 and exact kappa_EM(K_3)/lambda_1 = kappa_dip(3) = 0.9627109899...; (2) uniform improvement over the Erbar-Maas-Tetali (2015) bound on every Bernoulli-Laplace / Johnson graph J(n,k), proving kappa_EM(J(n,k))/lambda_1 >= kappa_Ber(1/n) = 1/2 + 1/(2 log n) + (log log n + 1)/(2 (log n)^2) + O((log log n)^2 / (log n)^3) for all n >= 7 (with exact improvements also for n in {4,5,6}), strictly beating 1/2 + 1/n with an unbounded Theta(n/log n) gain in excess above 1/2; and (3) explicit logarithmic entropic Ricci curvature bounds across five further classical graph families: Grassmann graphs J_q(n,k) (c_ind = q^2), halved d-cubes (1/2)Q_d (c_ind = 1), complete multipartite (Turan) graphs K_{r x m} (c_ind = m-1), bilinear forms graphs Bil_q(d,e) (c_ind = q^2 - q + 1), and a direct reproof of sharp Hamming tensorization kappa_EM(H(d,q)) = q kappa_Ber(1/q) for q >= 7 (with closure under Cartesian products). We complement these lower bounds with exact Markov-lumping upper ceilings, an antipodal-dipole witness showing kappa_EM(J(4,2))/lambda_1 <= 0.967782 < 1, and an exact zero-overcounting 6-vertex octahedron decomposition of J(n,k) with an algebraic ablation of the Bregman and curl terms. All 56 finite algebraic identities, combinatorial invariants, and rational witnesses are verified in standalone Init-only Lean 4.36.0 (zero sorry, zero forbidden axioms); real-analytic properties and infinite tails are proved analytically in the text, while compact 2D/3D analytic inequalities are certified by an AST-audited zero-float 160-digit mpmath.iv interval certifier.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-4NP808DGZP9JFS3C v1 [math.PR] 13 Dec 2026
 
 Universal Fractional Triangle–Square
 Bochner–Bregman Decomposition

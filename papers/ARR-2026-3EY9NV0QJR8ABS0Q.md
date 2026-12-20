@@ -30,10 +30,12 @@ We establish a unified family of exact all-degree (n >= 2) algebraic identities 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3EY9NV0QJR8ABS0Q v1 [Mathematics] 13 Dec 2026
+
 Divided-Difference Sum-of-Squares Laws,
 Critical-Dimension Phase Transitions, and
 Inverse-Laplacian Contraction in Finite Free Heat Flows
-Lluís Eriksson
+Lluis Eriksson
 December 2026
 
 Abstract
@@ -135,16 +137,16 @@ Contents
 
 2
 3
-4
-7
+3
+6
 
 2 Tri-Geometry Finite Free Heat Flows and Variational Calculus
 
-7
+6
 
 3 Proof of Theorem 1.1: Universal Divided-Difference Identities
 
-10
+9
 
 4 Proof of Theorems 1.2 and 1.3: SOS Laws, Phase Transitions, and Rigidity
 13
@@ -156,24 +158,24 @@ Contents
 
 6 Proof of Theorem 1.5: General n = 3 Unitary Gram Contraction and Operator
 Interpolation
-19
-6.1 Proof of Theorem 1.5(a): Steiner Deltoid Pushforward Metric . . . . . . . . . . . . . 19
-6.2 Proof of Theorem 1.5(b): Operator-Monotone Power Interpolation . . . . . . . . . . 21
+18
+6.1 Proof of Theorem 1.5(a): Steiner Deltoid Pushforward Metric . . . . . . . . . . . . . 18
+6.2 Proof of Theorem 1.5(b): Operator-Monotone Power Interpolation . . . . . . . . . . 20
 7 Constructive Lean 4.36.0 Formalization and Zero-Float Exact-Q Verification
 
 21
 
 8 Discussion and Open Problems
 
-23
+22
 
 1
 
 Introduction and Main Results
 
-Finite free probability, initiated by Marcus, Spielman, and Srivastava [10] and developed further
-in [9, 4, 3, 11, 12, 8], equips spaces of degree-n polynomials with deterministic convolutions mirroring
-Voiculescu’s free probability theory [13, 14, 5]. Three canonical geometries play a central role:
+Finite free probability, initiated by Marcus, Spielman, and Srivastava [?] and developed further
+in [?, ?, ?, ?, ?, ?], equips spaces of degree-n polynomials with deterministic convolutions mirroring
+Voiculescu’s free probability theory [?, ?, ?]. Three canonical geometries play a central role:
 1. Additive real geometry (R, κ = 0): monic polynomials P ∈ Pn (R) with n distinct real
 roots x1 < · · · < xn , endowed with finite free additive convolution ⊞n .
 2. Multiplicative unitary geometry (T, κ = +1): monic polynomials P ∈ Pn (T) with n
@@ -182,10 +184,10 @@ multiplicative convolution ⊠n .
 3. Multiplicative positive geometry (R+ , κ = −1): monic polynomials P ∈ Pn (R+ ) with n
 distinct positive real roots λa = exa > 0, also endowed with ⊠n .
 A central theme in finite free probability is understanding the information-theoretic and
-differential-geometric monotonicity properties of finite free convolutions and their heat semigroups [10, 11, 8, 6]. Recently, Garza-Vargas, Srivastava, and Stier [6] proved the finite free
-Stam inequality and finite free entropy power inequality for ⊞n on R via root-Jacobian contractions
-along additive convolution, raising natural questions about the exact second-order operator calculus
-of the root-repulsion Laplacian Lκ (Pt ), the convexity of finite free Fisher information Φκn (Pt ) along
+differential-geometric monotonicity properties of finite free convolutions and their heat semigroups [?, ?, ?, ?]. Recently, Garza-Vargas, Srivastava, and Stier [?] proved the finite free Stam
+inequality and finite free entropy power inequality for ⊞n on R via root-Jacobian contractions along
+additive convolution, raising natural questions about the exact second-order operator calculus of
+the root-repulsion Laplacian Lκ (Pt ), the convexity of finite free Fisher information Φκn (Pt ) along
 all three heat flows, and matrix-valued extensions of root-Jacobian contraction to multiplicative
 convolutions on T and R+ . In particular, letting R = P ⋆n Q (⋆n = ⊞n on R, ⊠n on T or R+ ),
 ∂q(R)
@@ -196,7 +198,7 @@ qa = xa on R, angular coordinates qa = αa on T, and logarithmic coordinates qa 
 R+ ), and letting Lκ (P ) be the weighted complete-graph root-repulsion Laplacian (Section 1.1),
 the operator-valued Gram and inverse-Laplacian contraction inequalities (also highlighted in the
 P
-preprint [2]) ask whether on 1⊥ = {u ∈ Rn : a ua = 0}:
+preprint [?]) ask whether on 1⊥ = {u ∈ Rn : a ua = 0}:
 2
 
 
@@ -220,7 +222,7 @@ The main discovery of this work is that the second-order variational geometry of
 family of all-n divided-difference and triangle-circulation sum-of-squares identities. These identities
 yield sharp critical-dimension phase transitions for operator monotonicity of Lκ (Pt ) (n∗ = 6 → 7
 on R and R+ ; n∗ = 2 → 3 on T), exact cubic spectral rigidity, a four-line heat-flow linearization
-proof of the classical Calogero–Moser/Hermite spectrum [1], unconditional all-n strict second-order
+proof of the classical Calogero–Moser/Hermite spectrum [?], unconditional all-n strict second-order
 convexity of finite free Fisher information across all three geometries, and unconditional all-n finite-t
 single-factor inverse-Laplacian contraction (plus small-time two-sided (2)). Complementing the
 heat-flow analysis, parametrizing rotation-normalized unitary cubics via the Steiner deltoid linearizes
@@ -951,7 +953,7 @@ t
 
 2
 
-so differentiating commutes with ⊞n and e− 2 ∂x P0 = P0 ⊞n Ht since Ht (x) = e− 2 ∂x (xn ) [10]. On T
+so differentiating commutes with ⊞n and e− 2 ∂x P0 = P0 ⊞n Ht since Ht (x) = e− 2 ∂x (xn ) [?]. On T
 and R+ , the Euler operator D = z∂z acts on z n−k with eigenvalue n − k, so
 n−k
 1 2
@@ -2223,7 +2225,7 @@ d
 LR (Hn,t )+ |t=0 = −L+
 R (−LR )LR = LR (Hn ) , whose eigenvalues on 1 are {2/k :
 k = 1, . . . , n − 1}. (This recovers the classical Ahmed–Bruschi–Calogero–Olshanetsky–Perelomov
-spectrum [1] in four elementary lines.)
+spectrum [?] in four elementary lines.)
 Analogously, on T at the uniform equilibrium Un (z) = z n − 1, note that k(n − k) is symmetric
 under k ↔ n − k. Hence for each 1 ≤ k ≤ n − 1 and real phase ϕ, the self-inversive perturbation
 1
@@ -2521,19 +2523,19 @@ unique critical point modulo rotation, namely the equally spaced configuration P
 Remark 5.1 (Formal Continuum Scaling Heuristic (n → ∞)). Under the standard free-probability
 time rescaling τ = t/n (where empirical root measures µn (Pnτ ) converge to free Brownian motion
 n−2
-µτ [5, 11]), the finite-n curvature constants in Theorems 1.2 and 1.4 behave as 6−n
-n → −1, − n →
+µτ [?, ?]), the finite-n curvature constants in Theorems 1.2 and 1.4 behave as 6−n
+n → −1, − n → −1,
 n+cκ
-−1, and n → 1 universally across all three geometries (Figure 1). Formally passing to the
-continuum limit suggests that the continuum free-probability flow exhibits no global Laplacian
-monotonicity (L̇free ̸⪯ 0), while retaining a positive second-order Fisher convexity bound with
+and n → 1 universally across all three geometries (Figure 1). Formally passing to the continuum
+limit suggests that the continuum free-probability flow exhibits no global Laplacian monotonicity
+(L̇free ̸⪯ 0), while retaining a positive second-order Fisher convexity bound with coefficient 2.
 18
 
 
-coefficient 2. Establishing rigorous n → ∞ convergence of the operator bounds in (19)–(21) to the
-continuum free Hilbert transform is an interesting open analytic problem; our finite-n theorems
-prove that the sharp thresholds n∗ = 6 → 7 (R, R+ ) and n∗ = 2 → 3 (T) arise strictly from the
-+6/n and +2/n discrete-curvature shifts.
+Establishing rigorous n → ∞ convergence of the operator bounds in (19)–(21) to the continuum
+free Hilbert transform is an interesting open analytic problem; our finite-n theorems prove that the
+sharp thresholds n∗ = 6 → 7 (R, R+ ) and n∗ = 2 → 3 (T) arise strictly from the +6/n and +2/n
+discrete-curvature shifts.
 
 6
 
@@ -2887,8 +2889,8 @@ T
 KP AP KPT + KQ AQ KQ
 ⪯ AR .
 
-For every α ∈ [0, 1], the function fα (s) = sα is operator concave and operator monotone on (0, ∞) [7].
-By the Hansen–Pedersen operator Jensen inequality [7, Theorem 2.1] applied to the contractive
+For every α ∈ [0, 1], the function fα (s) = sα is operator concave and operator monotone on (0, ∞) [?].
+By the Hansen–Pedersen operator Jensen inequality [?, Theorem 2.1] applied to the contractive
 T ) (satisfying K K T + K K T ⪯ I ) and the positive operators (A , A ),
 pair (KPT , KQ
 P P
@@ -2926,7 +2928,7 @@ a +b
 
 For every α < 0, the exponent p = α + 1 < 1 is strictly subadditive, so a2p + b2p > (a2 + b2 )p for
 all a, b > 0. Above α = 1, the Hansen–Pedersen–Jensen interpolation mechanism ceases to apply
-because s 7→ sα is neither operator concave nor operator monotone on (0, ∞) for any α > 1 [7].
+because s 7→ sα is neither operator concave nor operator monotone on (0, ∞) for any α > 1 [?].
 
 7
 
@@ -3114,7 +3116,7 @@ Discussion and Open Problems
 Our results expose a tight algebraic hierarchy governing finite free heat flows across R, T, and R+ ,
 while clarifying where new geometric ideas are needed to resolve the remaining finite free operator
 conjectures:
-1. Unitary Gram Contraction for n ≥ 4 (Conjecture 1.10 of [2]): Our Steiner deltoid
+1. Unitary Gram Contraction for n ≥ 4 (Conjecture 1.10 of [?]): Our Steiner deltoid
 proof of Theorem 1.5(a) relies on the exact pushforward metric G⊥ (w) being quadratic in the
 single complex coordinate w = e1 /3 at n = 3. For n ≥ 4, the rotation-normalized unitary
 polynomial space Pn (T)/T has real dimension n − 1 parametrized by (e1 , . . . , e⌊n/2⌋ ), and the
@@ -3124,11 +3126,10 @@ k k
 the deltoid Schur-complement factorization to n ≥ 4 remains open (notably, naive Haar-unitary
 expectation Jensen already fails slightly at tight symmetric n = 3 configurations, confirming
 that the polynomial pushforward structure is sharper than Haar-averaging).
-2. Global Finite-t Two-Sided Inverse-Laplacian Contraction (Conjecture 1.11 of [2]):
+2. Global Finite-t Two-Sided Inverse-Laplacian Contraction (Conjecture 1.11 of [?]):
 Theorem
 1.4(b)–(c) proves the single-factor finite-t contraction Lκ (Pt )+ − Kt Lκ (P )+ KtT ⪰
-R
-n+cκ t
+n+cκ R t
 T
 0 Ks→t Ks→t ds unconditionally for all n ≥ 2 and all t > 0, as well as the full two-sided
 n
@@ -3138,10 +3139,8 @@ n
 κ
 inequality for Q = Eε at small ε > 0. Upgrading the worst-case floor n+c
 n Lκ to retain the
-n+6 2
-2
-2
-sharp v-mode factor (where 2LR − L̇R achieves eigenvalue 4LR rather than n LR ) appears
+n+6
+sharp v-mode factor (where 2L2R − L̇R achieves eigenvalue 4L2R rather than n L2R ) appears
 essential to dominate the finite-t second-factor term KEt Lκ (Et )+ KET t globally for all t > 0.
 
 3. Higher-Order Discrete Bakry–Émery Calculus: Theorem 1.1 and Theorem 1.2 provide
@@ -3150,39 +3149,4 @@ of Φκn (Pt ) admit analogous four-body divided-difference sum-of-squares laws,
 monotonicity of finite free Fisher information or sharper quantitative finite free entropy power
 inequalities?
 
-References
-[1] S. Ahmed, M. Bruschi, F. Calogero, M. A. Olshanetsky, and A. M. Perelomov. Properties
-of the zeros of the classical polynomials and of the Bessel functions. Il Nuovo Cimento B,
-49:173–199, 1979.
-[2] AI Research Repository.
-Unitary finite free information theory on the circle,
-2026.
-AIRR Record ARR-2026-6JH1PBJ008938A7P, https://airr.science/papers/
-ARR-2026-6JH1PBJ008938A7P/.
-[3] Octavio Arizmendi, Jorge Garza-Vargas, and Daniel Perales. Finite free cumulants: multiplicative convolutions, genus expansion and infinitesimal distributions. Transactions of the
-American Mathematical Society, 376:4383–4420, 2023.
-[4] Octavio Arizmendi and Daniel Perales. Cumulants for finite free convolution. Journal of
-Combinatorial Theory, Series A, 155:244–266, 2018.
-[5] Philippe Biane. Free Brownian motion, free stochastic calculus and random matrices. In
-Free Probability Theory, volume 12 of Fields Institute Communications, pages 1–19. American
-Mathematical Society, 1997.
-[6] Jorge Garza-Vargas, Nikhil Srivastava, and Zack Stier. Finite free Stam inequality and finite
-free entropy power inequality, 2026.
-[7] Frank Hansen and Gert K. Pedersen. Jensen’s operator inequality. Bulletin of the London
-Mathematical Society, 35(4):553–564, 2003.
-[8] Zakhar Kabluchko. Repeated differentiation and free unitary Poisson process, 2022.
 23
-
-
-[9] Adam W. Marcus. Polynomial convolutions and (finite) free probability, 2021.
-[10] Adam W. Marcus, Daniel A. Spielman, and Nikhil Srivastava. Finite free convolutions of
-polynomials. Probability Theory and Related Fields, 182:807–848, 2022.
-[11] Dimitri Shlyakhtenko and Terence Tao. Fractional free convolution powers. Indiana University
-Mathematics Journal, 71(6):2551–2594, 2022.
-[12] Stefan Steinerberger. Free convolution powers via roots of polynomials. Experimental Mathematics, 32(4):567–572, 2023.
-[13] Dan Voiculescu. The analogues of entropy and of Fisher’s information measure in free probability
-theory, I. Communications in Mathematical Physics, 155(1):71–92, 1993.
-[14] Dan Voiculescu. The analogues of entropy and of Fisher’s information measure in free probability
-theory, V: Noncommutative Hilbert transforms. Inventiones Mathematicae, 132:189–227, 1998.
-
-24

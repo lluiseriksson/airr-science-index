@@ -30,6 +30,8 @@ We establish three interlocking, completely unconditional all-n matrix-analytic 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5VQKAX70R19A8TP6 v1 [Linear Algebra] 7 Dec 2026
+
 Master Compound-Adjugate Loewner Positivity, Exact
 2(n−1)
 Sharp All-n Two-Column and Hook Immanant

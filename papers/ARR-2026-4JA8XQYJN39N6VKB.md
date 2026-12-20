@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Convex Analysis
 - **Keywords:** quantum coherence, maximally incoherent operations, dephasing-covariant incoherent operations, strictly incoherent operations, conference matrices, robustness of coherence, coherence distillation, quantum catalysis, correlated catalysis, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.43/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.07/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264ja8xqyjn39n6vkb.v1](https://n2t.net/ark:/77985/a1arr20264ja8xqyjn39n6vkb.v1)
 
 ## How to Cite

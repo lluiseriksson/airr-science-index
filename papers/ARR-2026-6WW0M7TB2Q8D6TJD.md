@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computational Complexity
 - **Keywords:** fantasy quantum mechanics, BQP_p, PP, AM, SBP, Lagrange divided differences, product-copy amplification, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.00/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.23/10 (5★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731843](https://doi.org/10.5281/zenodo.24731843) · **ARK:** [ark:/77985/a1arr20266ww0m7tb2q8d6tjd.v2](https://n2t.net/ark:/77985/a1arr20266ww0m7tb2q8d6tjd.v2)
 
 ## How to Cite

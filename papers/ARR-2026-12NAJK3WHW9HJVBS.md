@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, exact extremal combinatorics, Baer subplane barrier, subspace stability, Fourier rigidity, Freiman-4/3 subgroup lemma, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.05/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.80/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202612najk3whw9hjvbs.v1](https://n2t.net/ark:/77985/a1arr202612najk3whw9hjvbs.v1)
 
 ## How to Cite

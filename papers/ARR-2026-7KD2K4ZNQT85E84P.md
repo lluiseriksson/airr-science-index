@@ -30,14 +30,15 @@ We establish uniform-in-field Riemannian logarithmic Sobolev inequalities (LSIs)
 
 ## Full Text
 
+ARR-2026-7KD2K4ZNQT85E84P
+
+AIRR.SCIENCE · ARR-2026-7KD2K4ZNQT85E84P v1 [Probability Theory] 11 Dec 2026
+
 Uniform-in-Field Riemannian Log-Sobolev
 Inequalities for von Mises–Fisher Measures and
 High-Temperature Lattice O(N ) Spin Models Beyond
 N/(2∆)
 Lluis Eriksson
-
-ARR-2026-7KD2K4ZNQT85E84P
-
 Independent Researcher, Östersund, Sweden
 editor@airr.science
 

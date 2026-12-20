@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics, Quantum Physics, Mathematics
 - **Keywords:** quantum Markov semigroups, Carlen-Maas entropic Ricci curvature, Bakry-Emery curvature, sub-Riemannian curvature collapse, Krylov subspace obstruction, spin-j sub-Laplacian, Berger sphere, sum of squares, Ando concavity, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.40/10 (6★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 5.96/10 (6★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24827694](https://doi.org/10.5281/zenodo.24827694) · **ARK:** [ark:/77985/a1arr202638jkf29n1z8syscw.v1](https://n2t.net/ark:/77985/a1arr202638jkf29n1z8syscw.v1)
 
 ## How to Cite

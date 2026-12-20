@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** constraint satisfaction metaproblem, group polymorphisms, coset-generating polymorphisms, Burnside involution theorem, Heisenberg group, BCH codes, laminar families, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.10/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.53/10 (6★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731772](https://doi.org/10.5281/zenodo.24731772) · **ARK:** [ark:/77985/a1arr202624vhmm2mdh8js80d.v2](https://n2t.net/ark:/77985/a1arr202624vhmm2mdh8js80d.v2)
 
 ## How to Cite

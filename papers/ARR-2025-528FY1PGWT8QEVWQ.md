@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, open quantum systems, rate inheritance principle, decoherence rates, Feshbach-Schur resolvent, Quantum Zeno effect, relative entropy of coherence, modified logarithmic Sobolev inequality, non-Markovian dynamics, decoherence-free subspace, CPMG dynamical decoupling, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.80/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.80/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2025528fy1pgwt8qevwq.v2](https://n2t.net/ark:/77985/a1arr2025528fy1pgwt8qevwq.v2)
 
 ## How to Cite

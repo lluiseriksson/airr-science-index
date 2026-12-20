@@ -30,6 +30,8 @@ We determine the asymptotic clique-number scaling, non-abelian gauge-dimension d
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4AKG7AEZ299FAR0J v1 [math.CO] 13 Dec 2026
+
 Exact Non-Abelian Gauge Collapse, Sharp Θ(1/r)
 Half-Power Arc-Cosine and Exponential
 Motzkin–Straus Bounds for All r, and Cycle-Power

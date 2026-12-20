@@ -30,6 +30,8 @@ Sixty years after Elliott Lieb's proof of the permanental block dominance inequa
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2QFNHA1BMR8MTBCX v1 [Mathematics] 13 Dec 2026
+
 An Exact Real-versus-Complex Exponential Phase
 Transition in Lieb’s Permanent Inequality and
 Quantitative Marcus Stability on the Elliptope

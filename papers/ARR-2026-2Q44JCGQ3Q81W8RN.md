@@ -30,6 +30,8 @@ We establish the exact spectral, tree-level perturbative, and non-perturbative t
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2Q44JCGQ3Q81W8RN v1 [Mathematical physics] 13 Dec 2026
+
 Exact All-Momentum Tree-Level Duality, K4
 Hodge-Complement Spectral Radius, O(a2)-Isotropic
 Improvement, and Z2 False-Vacuum Phase Boundary

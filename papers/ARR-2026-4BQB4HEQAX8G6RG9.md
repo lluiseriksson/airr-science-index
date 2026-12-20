@@ -31,6 +31,8 @@ How flat can a decomposable unit bivector u ^ v in Gr(2, R^m) or an exterior-squ
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4BQB4HEQAX8G6RG9 v1 [Mathematics] 9 Dec 2026
+
 Exact Plücker–Grassmannian ℓ4 and ℓ1 Extremal Laws,
 Universal Λ2(O(m)) Non-Hadamard Ceilings,
 Hierarchy Inversion on Ad(SU(4)) = Λ2(SO(6)),

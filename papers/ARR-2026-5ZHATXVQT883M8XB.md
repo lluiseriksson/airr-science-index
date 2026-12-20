@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** tensor-stable positive maps, generalized Choi maps, partial-transpose indecomposability, directed torus DAG, Eisenstein Hermitian LDL*, NPT bound entanglement, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 7.00/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.18/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265zhatxvqt883m8xb.v2](https://n2t.net/ark:/77985/a1arr20265zhatxvqt883m8xb.v2)
 
 ## How to Cite

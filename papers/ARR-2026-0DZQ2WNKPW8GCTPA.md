@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Born rule, POVM, complex projective harmonics, Jacobi polynomials, measurement design, Gleason theorem, inverse stability, positivity repair, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.65/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.53/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260dzq2wnkpw8gctpa.v2](https://n2t.net/ark:/77985/a1arr20260dzq2wnkpw8gctpa.v2)
 
 ## How to Cite

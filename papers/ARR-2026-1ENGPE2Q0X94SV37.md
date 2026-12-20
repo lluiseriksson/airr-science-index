@@ -30,6 +30,8 @@ We uncover two elementary local Galois mechanisms resolving longstanding obstruc
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1ENGPE2Q0X94SV37 v1 [math.NT] 13 Dec 2026
+
 The (−1)-Twist Level-100 Collapse and 5-Adic
 Frobenius–Inertia Separation for Generalized
 Fermat–Beal Equations of Signature (5, 5, p):

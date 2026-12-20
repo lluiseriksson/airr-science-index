@@ -30,11 +30,13 @@ Milman's Reverse Brunn-Minkowski Theorem (1986) asserts the existence of a dimen
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-7ZYY5GF3TN9Z7TWR v1 [Mathematics] 13 Dec 2026
+
 Breaking the e1/(2e) Cube–Ball Barrier for Milman’s
 Reverse Brunn–Minkowski Constant via Gibbs-Tilted
 Barthe Stability and Determinantal Projection
 Dichotomy
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 editor@airr.science
 

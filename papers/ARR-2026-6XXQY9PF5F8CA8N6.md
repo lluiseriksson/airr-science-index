@@ -30,13 +30,13 @@ We establish the exact one-loop non-Abelian background-field gauge (BFG) Hessian
 
 ## Full Text
 
-AIRR.SCIENCE · ARR-2026-6XXQY9PF5F8CA8N6 v1 [Mathematical Physics] 6 Dec 2026
+AIRR.SCIENCE · ARR-2026-6XXQY9PF5F8CA8N6 v1 [Mathematical physics] 6 Dec 2026
 
 Exact All-SU(N ) Non-Abelian Background-Field Magnetic
 Plaquette Zeeman Factorization, Exact Rational Wilson
 Cosine-Softening, Savvidy Tachyon Dispersion, and One-Loop
 Asymptotic-Freedom Flow on 4D D̃4 vs. Z4
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 6, 2026
 
 Abstract
@@ -111,11 +111,11 @@ log-determinants on the M = 6 magnetic strip for m2 ∈ {8, 6, 5, 4}.
 Introduction
 
 In Bałaban’s constructive renormalization group (RG) program for four-dimensional SU(N ) Yang–
-Mills theory [1, 2, 9], every ultraviolet blocking step shifts the effective inverse squared coupling by the
+Mills theory [?, ?, ?], every ultraviolet blocking step shifts the effective inverse squared coupling by the
 universal one-loop beta-function coefficient b0 (N ) ln L plus a lattice-dependent finite renormalization
 constant, classically accessed via the background-field method around a constant chromomagnetic
-flux [13, 12, 7, 4, 10]. While Z4 has a single square plaquette per coordinate plane and 4 links
-per site, the 4D D4 root lattice D̃4 = 2−1/4 D4 (body-centered hypercubic lattice [3]) possesses 12
+flux [?, ?, ?, ?, ?]. While Z4 has a single square plaquette per coordinate plane and 4 links per
+site, the 4D D4 root lattice D̃4 = 2−1/4 D4 (body-centered hypercubic lattice [?]) possesses 12
 ∗
 
 Independent
@@ -137,7 +137,7 @@ record
 
 positive root links and 32 triangular plaquettes per site, W (F4 ) isotropy through order O(p4 ), and
 strictly sharper single-step Bałaban fluctuation-covariance and Landau-gauge saddle-point regularity
-constants [5, 6].
+constants [?, ?].
 Constructing the exact non-Abelian background-field Hessian around a finite constant chromomagnetic field B on D̃4 poses three mathematical questions that have not previously been resolved
 in closed form or certified without floating-point arithmetic:
 1. How does the exact second variation of the SU(N ) Wilson triangular plaquette action (m = 3)
@@ -148,7 +148,7 @@ cos (N )
 4
 Z
 2
-versus Dashen–Gross’s χcos (N ) = −(N − 1)/(8N ) [4]?
+versus Dashen–Gross’s χcos (N ) = −(N − 1)/(8N ) [?]?
 2. Does the continuum-matched D̃4 magnetic BFG operator preserve exact non-perturbative
 D̃4
 gauge invariance HW
@@ -702,7 +702,7 @@ D̃4
 Z4
 4
 (HBFG,phys
-(k) has optical gap ≥ 2 2 [5]), which enhances χD̃
+(k) has optical gap ≥ 2 2 [?]), which enhances χD̃
 cos /χcos monotonically above 1.375 as
 m2 grows (Table 1, Rows 5–8).
 
@@ -816,7 +816,7 @@ n=0 HBFG,phys (M, k1 = 2πn/M ) (full size 4M × 4M on Z —splitting orthogonal
 
 2M × 2M (0, 1)-plane block H01 plus two M × M transverse copies of −∆ZFP,phys —and full
 size 12M × 12M on D̃4 ). For Z4 at k1√= 0, the lowest ghost Hofstadter
-eigenvalues [8] are
+eigenvalues [?] are
 √
 4
 4
@@ -1018,7 +1018,7 @@ Sav |, the universal logarithmic ultraviolet
 Λ
 divergence of the one-loop background-field effective action ΓΛ
 1-loop (B) − Γ1-loop (0) is controlled by
-the gyromagnetic ratio g of the charged vector boson [11]. On the lattice, (3) splits the spin coupling
+the gyromagnetic ratio g of the charged vector boson [?]. On the lattice, (3) splits the spin coupling
 directly into its minimal covariant piece and its Wilson skew-Toeplitz piece.
 Theorem 4.1 (Three-Channel +1 − 3 − 9 = −11 Beta-Function Decomposition and Certified
 Negative Strip Flow). Let N ≥ 2 and let H ∈ su(N ) satisfy Tr(H 2 ) = 12 so that the classical
@@ -1574,12 +1574,12 @@ algebraic identities (not formalizing Lie algebras or spectral operators):
 Outlook
 
 The exact background-field machinery established here supplies the exact one-loop coupling-flow
-and finite-flux Hessian counterpart to the single-step Bałaban fluctuation-covariance [5] and Landaugauge saddle-point regularity [6] theorems on D̃4 . Three natural next steps are: (i) evaluating the
+and finite-flux Hessian counterpart to the single-step Bałaban fluctuation-covariance [?] and Landaugauge saddle-point regularity [?] theorems on D̃4 . Three natural next steps are: (i) evaluating the
 4
 Z4
 4
 exact finite O(1) continuum-matching constant ∆cD̃
-lat − ∆clat (the D̃4 /Z Λ-parameter ratio [3, 4])
+lat − ∆clat (the D̃4 /Z Λ-parameter ratio [?, ?])
 in zero-float interval arithmetic by combining Theorem 2.1’s exact rational cosine-softening shift
 2 −1)
 − 3(N
@@ -1588,35 +1588,5 @@ with the finite B → 0 continuum-subtracted log-determinant difference; (ii) co
 the exact m-gon Zeeman kernel M3 (θ) to non-Abelian covariant Bałaban blocking operators on
 D̃4 /2D̃4 ; and (iii) analyzing the nonlinear Savvidy-mode stabilization on finite magnetic tori within
 Bałaban’s small-field domain.
-
-References
-[1] T. Bałaban. Renormalization group approach to lattice gauge field theories. I. Generation of
-effective actions in a small field approximation and a coupling constant renormalization in four
-dimensions. Commun. Math. Phys., 109:249–301, 1987.
-[2] T. Bałaban. Convergent renormalization expansions for lattice gauge theories. Commun. Math.
-Phys., 119:243–285, 1988.
-[3] W. Celmaster. Gauge theories on the body-centered hypercubic lattice. Phys. Rev. D, 26:2955–
-2960, 1982.
-[4] R. Dashen and D. J. Gross. Relationship between lattice and continuum definitions of the
-gauge-theory coupling. Phys. Rev. D, 23:2340–2348, 1981.
-[5] L. Eriksson. Exact all-SU(N ) Balaban single-step (b = 2) fluctuation-covariance spectrum, 4D
-Hubbard–Stratonovich heat-kernel collapse, and block-commuting Combes–Thomas decay on
-4D D̃4 vs. Z4 . AIRR Preprint ARR-2026-49D4VSMGP3803T2B, 2026.
-[6] L. Eriksson. Exact all-SU(N ) constructive Newton–Kantorovich existence, uniqueness, and
-quantitative Fréchet regularity of the Balaban Landau-gauge classical saddle-point minimizer
-on 4D D̃4 /2D̃4 vs. Z4 /2Z4 . AIRR Preprint ARR-2026-2ZAG430E1A932R35, 2026.
-[7] A. Hasenfratz and P. Hasenfratz. The connection between the Λ parameters of lattice and
-continuum QCD. Phys. Lett. B, 93:165–169, 1980.
-[8] D. R. Hofstadter. Energy levels and wave functions of Bloch electrons in rational and irrational
-magnetic fields. Phys. Rev. B, 14:2239–2249, 1976.
-[9] A. Jaffe and E. Witten. Quantum Yang–Mills theory. The Millennium Prize Problems, Clay
-Math. Inst., pages 129–152, 2006.
-[10] M. Lüscher and P. Weisz. Computation of the relation between the bare lattice coupling and
-the MS coupling in SU(N ) gauge theories to two loops. Nucl. Phys. B, 452:234–260, 1995.
-[11] N. K. Nielsen. Asymptotic freedom as a spin effect. Am. J. Phys., 49:1171–1178, 1981.
-[12] N. K. Nielsen and P. Olesen. An unstable Yang–Mills field mode. Nucl. Phys. B, 144:376–396,
-1978.
-[13] G. K. Savvidy. Infrared instability of the vacuum state of gauge theories and asymptotic
-freedom. Phys. Lett. B, 71:133–134, 1977.
 
 11

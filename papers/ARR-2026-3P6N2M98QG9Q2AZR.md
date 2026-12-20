@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** complex elliptope, toroidal correlation polytope, complex Grothendieck constant, 2D SIC-POVM, Bloch sphere minimax, PPT^2 conjecture, diagonal orthogonal covariant channels, triplewise completely positive
-- **AIRR-RATING-1.4 Screening:** 6.50/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.77/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263p6n2m98qg9q2azr.v2](https://n2t.net/ark:/77985/a1arr20263p6n2m98qg9q2azr.v2)
 
 ## How to Cite

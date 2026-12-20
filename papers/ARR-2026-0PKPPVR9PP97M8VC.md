@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Mathematics
 - **Keywords:** Tuza's conjecture, maximum average degree, triangle packing, triangle transversal, cluster reducibility, discharging method, formal verification, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.00/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.60/10 (7★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260pkppvr9pp97m8vc.v1](https://n2t.net/ark:/77985/a1arr20260pkppvr9pp97m8vc.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Tuza's Conjecture (1981) asserts that every finite simple graph G satisfies tau(G) <= 2 nu(G), where nu(G) is the maximum number of pairwise edge-disjoint triangles and tau(G) is the minimum size of an edge set meeting all triangles. In 2015, Puleo proved Tuza's Conjecture for all general graphs (with no K_4-free or bounded-maximum-degree restriction) satisfying mad(G) < 7, a threshold that has stood for eleven years because standard discharging stalls at 7-regular graphs. Here we advance this unrestricted threshold strictly beyond 7, proving that every finite simple graph G with mad(G) < 249/35 = 7 + 4/35 (~7.1143) satisfies tau(G) <= 2 nu(G), and recovering Delta(G) <= 7 as an immediate one-line corollary. Our proof combines four ingredients: (1) Arbitrary-Core Cluster Reducibility together with a Cross-Boundary Edge Independence Lemma and a one-line Full-Link Clearing Corollary (|E(H_v)| <= 2 nu(G[N[v]])), eliminating W_4 at d=5 and reducing exact 1-vertex N[v]-irreducible links to {K_5-e, K_5} at d=5, {K_{2,2,2}, K_6-e, K_6} at d=6, and 73 links at d=7 (each containing >= 5 vertices of link-degree >= 4); (2) exhaustive 2-vertex and 3-vertex reductions proving V_5 union V_6 is independent, every d=6 vertex has all 6 neighbors in V_{>=8}, every d=5 vertex has <= 1 neighbor in V_7, and—using only codegrees k in {4,5,6} (2,608 of 2,611 configurations reduce, leaving exactly 3 explicit codegree-4 survivors)—every d=7 vertex has >= c_7 = 4 neighbors in V_{>=8}; (3) a heavy/light codegree split at V_5 showing exhaustively over all 2^15 completions that every heavy neighbor lies in V_{>=9}, every d=8 vertex has n_5(w) <= 2, and—via zero-overhead cores C = {w} union I_heavy—no d=9 vertex can have 4 heavy V_5-neighbors or 3 heavy V_5-neighbors plus any additional neighbor in V_5 union V_6; and (4) a four-rule asymmetric discharging scheme (scaled over denominator 70 to threshold 498) attaining exact LP optimality at 249/35 within its rule family. General lemmas, Halmos-Vaughan Hall expansion, choice-free discharging, Delta <= 7 corollary, and validity of 584 individual cluster witnesses are certified in Lean 4.36.0 (-DwarningAsError=true, 0 sorry, 0 native_decide); enumeration completeness and all 4,540 cluster witnesses plus 1,121 isolated/star witnesses are verified by an AST-audited pure-stdlib zero-float Python engine (C01-C08, 12/12 pytest), with soundness depending strictly on positive witnesses, never solver UNSAT claims.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-0PKPPVR9PP97M8VC v1 [Combinatorics] 9 Dec 2026
 
 Breaking the mad(G) < 7 Barrier for Tuza’s Conjecture:
 mad(G) < 249/35 for General Graphs via Arbitrary-Core

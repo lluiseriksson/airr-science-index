@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Complex Analysis, Operator Theory, Harmonic Analysis
 - **Keywords:** Bohr radius, bidisk, Schur functions, Caratheodory functions, rational inner functions, Agler realization, coupled rigidity, affine arithmetic, Gaussian-rational interpolation, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.90/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202669acxmx1qf8vvb5t.v1](https://n2t.net/ark:/77985/a1arr202669acxmx1qf8vvb5t.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Harald Bohr's classical 1914 theorem establishes that the Bohr radius of the unit disk is K_1 = 1/3, whereas the exact Bohr radius K_2 of the bidisk D^2 has remained open since Boas and Khavinson (1997). Prior lower bounds -- culminating in Knese's K_2 > 0.3006 (2025), Patel's K_2 > 0.30158758 (2026), and Tomar's K_2 > 0.301665 (2026) -- rely on bounding homogeneous degrees separately via Sidon constants S_k, a strategy that encounters a structural ceiling near 0.3017. We break this ceiling via coupled Schur-Blaschke rigidity: along every radial slice t -> (t, tw), the Schur iterate forces the degree-2, degree-3, and degree-4 Caratheodory polynomials u_2, u_3, u_4 to lock rigidly onto a rational inner curve whenever ||u_2||_1 approaches sqrt(2). Combining exact Caratheodory reduction, a 4-line elementary proof of S_k <= sqrt(k) together with S_3 = 5/3 (requiring none of the higher-degree Sidon certificates S_5, S_6, S_7), exact Gaussian-rational interpolation of the combined degree-<=4 polynomial Q_4 = 2 h_0 h_2 + h_3 on the Pythagorean 5-node set W_5^{Q[i]} = {1, (7 +- 24i)/25, (-4 +- 3i)/5}, square-root-free Weierstrass polar coordinates, and first-order affine arithmetic with conjugate-pair defect cancellation, we prove three main results: (1) Theorem 1 (New World-Record Lower Bound): K_2 > 3021/10000 = 0.302100, improving the standing bound 0.301665 by +0.000435 (closing 37.5% of the remaining gap [0.301665, 0.30282528]), verified over all 1,285,413 dyadic leaves (FAILURES=0) by a zero-float, zero-libm pure __int128 fixed-point C checker (B = 2^44); (2) Theorem 2 (Bidegree-(1,1) Rational Inner Extremizer and Pure-Kernel Upper Bounds): the explicit family h_lambda(z_1, z_2) = ((z_1+z_2)/2 - lambda z_1 z_2) / (1 - lambda (z_1+z_2)/2) (|lambda|=1) satisfies ||h_lambda||_infty = 1 via a 1-line algebraic Schur identity and an explicit U(3) Agler unitary realization, and Gaussian-rational Pythagorean phases (20,99,101) and (245,1188,1213) yield K_2 < 3028255/10^7 and K_2 < 302825285/10^9, cutting total two-sided uncertainty on K_2 to < 7.26 x 10^{-4}; (3) Theorem 3 (Exact Boundary Rigidity on a+b=1): every bidisk Caratheodory function with ||u_1||_1 = a+b = 1 admits a closed-form fractional Schur representation whose coefficients g_k(w) satisfy deg g_k <= k and |g_k(w)| <= 1 - |lambda|^2, and on the symmetric edge a = b = 1/2 coupling through degree 5 with elementary Parseval-Cauchy-Schwarz remainder bounds yields K_2|_{a=b=1/2} > 3025/10000 = 0.302500 certified in 75 exact-integer 2D boxes. All results are independently verified across a triad of zero-float C (__int128), AST-audited zero-float Python (6/6 pytest), and standalone Init-only Lean 4.36.0 (15/15 theorems, 0 sorryAx, 0 Lean.ofReduceBool).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-69ACXMX1QF8VVB5T v1 [Mathematics] 10 Dec 2026
 
 Coupled Schur–Blaschke Rigidity and Sharp Two-Sided
 Bounds on Harald Bohr’s Bidisk Radius K2

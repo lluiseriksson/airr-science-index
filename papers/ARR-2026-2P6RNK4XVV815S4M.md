@@ -30,6 +30,8 @@ One century after B. L. van der Waerden's 1926 permanent conjecture (resolved qu
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2P6RNK4XVV815S4M v1 [Mathematics] 13 Dec 2026
+
 Centennial Quantitative Stability of van der Waerden’s
 Permanent Theorem,
 Sharp Gurvits–Bethe Simplex Inequalities,

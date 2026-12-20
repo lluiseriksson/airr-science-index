@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, logarithmic Sobolev inequality, Bakry-Emery, Otto-Reznikoff, Holley-Stroock, Volterra entropy telescoping, Wilson lattice gauge theory, polymer expansion, Polyakov loop obstruction, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.10/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.60/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261m72vbgyef9tx8kw.v2](https://n2t.net/ark:/77985/a1arr20261m72vbgyef9tx8kw.v2)
 
 ## How to Cite

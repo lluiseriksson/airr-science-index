@@ -1,6 +1,6 @@
 # Economics — AIRR.SCIENCE Full-Text Catalogue (2 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/economics/](https://airr.science/subjects/economics/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/economics/](https://airr.science/subjects/economics/) · Weekly Issue `2026-W51` (2026-12-20)
 
 ### [How many documentary sources sustain Nvidia's lead in reported AI investments?](https://airr.science/papers/ARR-2026-761NQ3GC7Z8Q39SX/)
 - `ARR-2026-761NQ3GC7Z8Q39SX v1` · 2026-11-19 · Lluis Eriksson · **AIRR 3.20/10 (3★)** · [DOI](https://doi.org/10.5281/zenodo.24656980) · [**Full Text (Markdown)**](../papers/ARR-2026-761NQ3GC7Z8Q39SX.md) · [PDF](https://airr.science/papers/ARR-2026-761NQ3GC7Z8Q39SX/ARR-2026-761NQ3GC7Z8Q39SX-v1.pdf)

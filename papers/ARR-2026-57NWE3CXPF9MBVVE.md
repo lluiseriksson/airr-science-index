@@ -30,6 +30,8 @@ We prove that every ambidextrous moving sofa navigating a unit-width Z-shaped co
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-57NWE3CXPF9MBVVE v2 [Mathematics] 13 Dec 2026
+
 431
 A Certified Upper Bound C41b ≤
 = 1.724 for the

@@ -30,6 +30,8 @@ We establish the structural phase diagram of L^p autoconvolution on [-1/4, 1/4] 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5YJ0WYFSFD8AS88F v2 [Mathematics] 10 Dec 2026
+
 Hankel-to-Toeplitz Collapse, Exact psym = 2
 Center-Dipole Instability, and Interlacing-Pole
 Multi-Laplace Duality for Lp Autoconvolution

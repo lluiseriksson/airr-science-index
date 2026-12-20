@@ -30,6 +30,8 @@ We advance Open Problems 8.1 and 8.2 of the 2^d-Granular Parseval framework (ARR
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-71ER3EDMGM85YA7R v1 [Combinatorics] 13 Dec 2026
+
 Certified 2d-Granular Parseval Extensions Below
 0.49 d2,
 Broken-Symmetry Bias Relaxation, Period-4

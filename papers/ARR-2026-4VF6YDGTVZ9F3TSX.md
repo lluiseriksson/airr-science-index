@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** matrix multiplication exponent, omega equals nine fourths, arithmetic circuit lower bounds, Lean 4 formal verification, asymptotic spectrum of tensors, dual-number bilinearization, Strassen tight tensors, tripod harmonic rigidity
-- **AIRR-RATING-1.4 Screening:** 6.80/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.57/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264vf6ydgtvz9f3tsx.v2](https://n2t.net/ark:/77985/a1arr20264vf6ydgtvz9f3tsx.v2)
 
 ## How to Cite

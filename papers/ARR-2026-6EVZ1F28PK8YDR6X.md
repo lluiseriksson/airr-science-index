@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** algebraic quantum field theory, type III factors, graded CAR algebras, quantum Markov semigroups, Araki relative entropy, support leakage, Davies weak-coupling limit, locally covariant Dirac fields, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 4.47/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.42/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266evz1f28pk8ydr6x.v2](https://n2t.net/ark:/77985/a1arr20266evz1f28pk8ydr6x.v2)
 
 ## How to Cite

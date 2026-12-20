@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Information theory, Combinatorics, Cryptography and Security
 - **Keywords:** secret sharing, matroid ports, information ratio, non-Shannon information inequalities, Copy Lemma, multi-block projection, Lean 4, zero-float certificate
-- **AIRR-RATING-1.4 Screening:** 8.90/10 (9★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 8.10/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266ygbrbbxc194fr8y.v1](https://n2t.net/ark:/77985/a1arr20266ygbrbbxc194fr8y.v1)
 
 ## How to Cite

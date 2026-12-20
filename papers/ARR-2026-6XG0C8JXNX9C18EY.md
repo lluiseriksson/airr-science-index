@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, affine-line closure rigidity, spectral gap, exact extremal combinatorics, conic Freiman-Kneser theorem, punctured projective line, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.88/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.72/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266xg0c8jxnx9c18ey.v1](https://n2t.net/ark:/77985/a1arr20266xg0c8jxnx9c18ey.v1)
 
 ## How to Cite

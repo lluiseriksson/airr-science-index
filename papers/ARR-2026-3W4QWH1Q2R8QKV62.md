@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Smith Normal Form, twin modules, modular decomposition, critical group, tree blow-up, generalized windmill, split graphs, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.76/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.95/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263w4qwh1q2r8qkv62.v1](https://n2t.net/ark:/77985/a1arr20263w4qwh1q2r8qkv62.v1)
 
 ## How to Cite

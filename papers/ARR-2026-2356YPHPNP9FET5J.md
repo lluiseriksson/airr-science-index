@@ -30,6 +30,8 @@ We resolve the continuous anisotropic two-qubit XXZ Quantum Max-Cut extremal pro
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2356YPHPNP9FET5J v1 [Quantum Information] 13 Dec 2026
+
 Exact Three-Branch Marginal-Preserving Extremal States, All-m
 Star/Triangle Monogamy, and Certified Approximation Ratios
 for the Continuous Anisotropic XXZ Quantum Max-Cut Family

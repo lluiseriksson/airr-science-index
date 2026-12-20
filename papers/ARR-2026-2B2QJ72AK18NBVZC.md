@@ -31,6 +31,8 @@ We establish an exact fourth-moment duality uniting Gross-Veitch discrete Wigner
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2B2QJ72AK18NBVZC v1 [Quantum Information] 8 Dec 2026
+
 Exact Wigner–Weyl ℓ4-Duality, Universal
 Hermite–Zauner
 Mana Ceilings, Prime Uniqueness of Qutrit Saturation,

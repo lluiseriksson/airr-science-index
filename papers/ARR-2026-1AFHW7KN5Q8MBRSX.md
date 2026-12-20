@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory
 - **Keywords:** Bondage number, Teschner conjecture, Fano biplane, Heawood graph, Domination number, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.80/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261afhw7kn5q8mbrsx.v1](https://n2t.net/ark:/77985/a1arr20261afhw7kn5q8mbrsx.v1)
 
 ## How to Cite

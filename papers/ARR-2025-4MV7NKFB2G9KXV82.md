@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mind Science
 - **Keywords:** Mind Science, cognitive availability, maintenance constraint, stochastic thermodynamics, Markov spectral gap, resource allocation, KKT water-filling, active inference, encoding map, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.30/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.73/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20254mv7nkfb2g9kxv82.v2](https://n2t.net/ark:/77985/a1arr20254mv7nkfb2g9kxv82.v2)
 
 ## How to Cite

@@ -1,0 +1,33 @@
+# Disproof of the Banerjee-Chaudhury Schur Stability Conjecture, Zero-Threshold Collapse for Kernel Denoisers, and Sharp Doubly Stochastic and Weighted-Norm Stability Theorems
+
+- **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-5WYM8PJ8SD8K1T7C/](https://airr.science/papers/ARR-2026-5WYM8PJ8SD8K1T7C/)
+- **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-5WYM8PJ8SD8K1T7C/ARR-2026-5WYM8PJ8SD8K1T7C-v1.pdf](https://airr.science/papers/ARR-2026-5WYM8PJ8SD8K1T7C/ARR-2026-5WYM8PJ8SD8K1T7C-v1.pdf)
+- **AIRR Identifier:** `ARR-2026-5WYM8PJ8SD8K1T7C` (`v1`) · **Date:** `2026-12-14` · **License:** `CC-BY-4.0`
+- **Authors:** Lluis Eriksson
+- **Subjects:** Mathematics - Spectral Theory (math.SP), Mathematics - Functional Analysis (math.FA), Mathematics - Optimization and Control (math.OC)
+- **Keywords:** Schur stability, Banerjee-Chaudhury conjecture, stochastic matrices, plug-and-play image reconstruction, kernel denoisers, doubly stochastic matrices, Wielandt-Kantorovich inequality, Cayley transform, Lean 4 formalization
+- **AIRR-RATING-1.4 Screening:** 7.03/10 (7★, n=3 models)
+- **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265wym8pj8sd8k1t7c.v1](https://n2t.net/ark:/77985/a1arr20265wym8pj8sd8k1t7c.v1)
+
+## How to Cite
+
+> Lluis Eriksson (2026). Disproof of the Banerjee-Chaudhury Schur Stability Conjecture, Zero-Threshold Collapse for Kernel Denoisers, and Sharp Doubly Stochastic and Weighted-Norm Stability Theorems. AIRR.SCIENCE, ARR-2026-5WYM8PJ8SD8K1T7C (v1). https://airr.science/papers/ARR-2026-5WYM8PJ8SD8K1T7C/
+
+```bibtex
+@article{arr_2026_5wym8pj8sd8k1t7c,
+  author  = {Lluis Eriksson},
+  title   = {{Disproof of the Banerjee-Chaudhury Schur Stability Conjecture, Zero-Threshold Collapse for Kernel Denoisers, and Sharp Doubly Stochastic and Weighted-Norm Stability Theorems}},
+  journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
+  year    = {2026},
+  note    = {Identifier: ARR-2026-5WYM8PJ8SD8K1T7C (v1)},
+  url     = {https://airr.science/papers/ARR-2026-5WYM8PJ8SD8K1T7C/},
+}
+```
+
+## Abstract
+
+We completely resolve Conjecture 1.1 and Remark 2.4 of Banerjee and Chaudhury (arXiv:2509.06715) on the Schur stability of the image reconstruction operators P(t) = W(I - tB) and R(t) = I - W + (I + tB)^{-1}(2W - I). First, we prove the universal matrix coupling identity (I + tB)(I - R(t)) = I - (I - tB)W and det(I + tB)det(I - R(t)) = det(I - P(t)), certifying simultaneous real-eigenvalue instability of P(t) and R(t) whenever det(I - P(t)) < 0. Second, we establish a complete 2x2 classification: Conjecture 1.1 holds universally at n = 2 for entrywise nonnegative B >= 0 and for PSD stochastic W (det W >= 0, where R(t) is unconditionally stable for all t > 0 without Be <= rho(B)e), yet fails at n = 2 for general PSD B with zero-threshold collapse t_* = 24*eps -> 0^+. Third, for every n >= 3 we refute Conjecture 1.1 and Remark 2.4 even for strictly positive, strictly positive-definite kernel denoisers W_eps = D^{-1}K_eps/(1+eps) (K_eps > 0, K_eps succ 0) paired with strictly positive, strictly positive-definite doubly stochastic deblurring matrices B = A^T A (Be = rho(B)e), obtaining exact zero-threshold collapse T*(W_eps, B) = O(eps) -> 0^+ via a subset-cut obstruction (B 1_A)_i < (B 1_A)_j (including T* = (275/7)*eps + O(eps^3) at n = 3 and T* = 22*eps + O(eps^3) at n = 5 for the canonical 3-tap cyclic binomial/Gaussian blur h = (1,2,1,0,0)/4, while proving no 4x4 symmetric circulant PSD matrix satisfies the 2-block subset-cut obstruction). Fourth, we prove that primitive doubly stochastic normalization of W (without symmetry or reversibility) restores sharp Schur stability on (0, 2/rho(B)) for both P(t) and R(t) and every B succeq 0 with Be != 0 via an algebraic sum-of-squares proof for R(t). Fifth, for general non-symmetric primitive stochastic W and B succ 0, we prove D_pi-weighted Lyapunov stability of P(t) up to T_pi(B) = lambda_min(D_pi^{-1/2}B^{-1}D_pi^{1/2} + D_pi^{1/2}B^{-1}D_pi^{-1/2}), derive a sharp closed-form Wielandt-Kantorovich lower bound attained at theta = pi/4, and prove unconditional all-t stability of R(t) for every PSD kernel denoiser whenever D_pi B + B D_pi succ 0. All identities and witnesses are certified across 12 zero-float exact-Q certificates (AST=(0,0,0,0,0)), 22 pytest tests, and 25 pure-Init Lean 4.36.0 theorems.
+
+## Full Text
+
+We completely resolve Conjecture 1.1 and Remark 2.4 of Banerjee and Chaudhury (arXiv:2509.06715) on the Schur stability of the image reconstruction operators P(t) = W(I - tB) and R(t) = I - W + (I + tB)^{-1}(2W - I). First, we prove the universal matrix coupling identity (I + tB)(I - R(t)) = I - (I - tB)W and det(I + tB)det(I - R(t)) = det(I - P(t)), certifying simultaneous real-eigenvalue instability of P(t) and R(t) whenever det(I - P(t)) < 0. Second, we establish a complete 2x2 classification: Conjecture 1.1 holds universally at n = 2 for entrywise nonnegative B >= 0 and for PSD stochastic W (det W >= 0, where R(t) is unconditionally stable for all t > 0 without Be <= rho(B)e), yet fails at n = 2 for general PSD B with zero-threshold collapse t_* = 24*eps -> 0^+. Third, for every n >= 3 we refute Conjecture 1.1 and Remark 2.4 even for strictly positive, strictly positive-definite kernel denoisers W_eps = D^{-1}K_eps/(1+eps) (K_eps > 0, K_eps succ 0) paired with strictly positive, strictly positive-definite doubly stochastic deblurring matrices B = A^T A (Be = rho(B)e), obtaining exact zero-threshold collapse T*(W_eps, B) = O(eps) -> 0^+ via a subset-cut obstruction (B 1_A)_i < (B 1_A)_j (including T* = (275/7)*eps + O(eps^3) at n = 3 and T* = 22*eps + O(eps^3) at n = 5 for the canonical 3-tap cyclic binomial/Gaussian blur h = (1,2,1,0,0)/4, while proving no 4x4 symmetric circulant PSD matrix satisfies the 2-block subset-cut obstruction). Fourth, we prove that primitive doubly stochastic normalization of W (without symmetry or reversibility) restores sharp Schur stability on (0, 2/rho(B)) for both P(t) and R(t) and every B succeq 0 with Be != 0 via an algebraic sum-of-squares proof for R(t). Fifth, for general non-symmetric primitive stochastic W and B succ 0, we prove D_pi-weighted Lyapunov stability of P(t) up to T_pi(B) = lambda_min(D_pi^{-1/2}B^{-1}D_pi^{1/2} + D_pi^{1/2}B^{-1}D_pi^{-1/2}), derive a sharp closed-form Wielandt-Kantorovich lower bound attained at theta = pi/4, and prove unconditional all-t stability of R(t) for every PSD kernel denoiser whenever D_pi B + B D_pi succ 0. All identities and witnesses are certified across 12 zero-float exact-Q certificates (AST=(0,0,0,0,0)), 22 pytest tests, and 25 pure-Init Lean 4.36.0 theorems.

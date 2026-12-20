@@ -30,10 +30,12 @@ We consider the extremal autoconvolution constant C_{1a}:= inf { ||f * f||_infty
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0EFV3HXW6V8WFVWA v1 [math.CA] 13 Dec 2026
+
 Surpassing the Zero-Dimensional Fourier Plateau for
 Autoconvolutions:
 C1a ≥ 263/200 via Hybrid Moment-Conditioned Duality
-Lluís Eriksson
+Lluis Eriksson
 December 2026
 Abstract
 We consider the extremal autoconvolution constant

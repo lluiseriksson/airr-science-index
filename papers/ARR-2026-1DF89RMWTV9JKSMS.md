@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** hypercube statistics, affine subspace statistics, Alon-Axenovich-Goldwasser open question, fiber-thinned syndrome codes, translation-pair bisection, extremal combinatorics, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.15/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.53/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261df89rmwtv9jksms.v1](https://n2t.net/ark:/77985/a1arr20261df89rmwtv9jksms.v1)
 
 ## How to Cite

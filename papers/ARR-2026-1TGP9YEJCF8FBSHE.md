@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** online learning, Hedge algorithm, Optimistic Mirror Descent, zero-sum matrix games, Exp3-IX adversarial bandits, Blackwell approachability
-- **AIRR-RATING-1.4 Screening:** 6.60/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.75/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261tgp9yejcf8fbshe.v2](https://n2t.net/ark:/77985/a1arr20261tgp9yejcf8fbshe.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Classical Analysis and ODEs, Functional Analysis
 - **Keywords:** Bennett-Grosse-Erdmann conjecture, Hardy's inequality, Copson's inequality, weighted tail sums, sharp constants, Bellman function, Laguerre's rule of signs, zero-float verification, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.30/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 5.66/10 (6★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262dxn7cck8b9r2avm.v1](https://n2t.net/ark:/77985/a1arr20262dxn7cck8b9r2avm.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 For p >= 1, non-negative weights (lambda_n) with lambda_1 > 0, Lambda_n = lambda_1 +... + lambda_n, and x_n >= 0, Bennett and Grosse-Erdmann (2005) proved sum_n lambda_n (sum_{k>=n} Lambda_k^alpha x_k)^p <= (alpha p + 1)^p sum_n lambda_n Lambda_n^{alpha p} (sum_{k>=n} x_k)^p for alpha >= 1 and conjectured that it remains true, with the same best constant, for 0 < alpha < 1, and that the reverse inequality holds for -1/p < alpha < 0. Gao (2013) proved the case alpha >= 1 - 1/(2p) via a reduction to a factorable-matrix inequality. We prove the conjecture in full: both inequalities hold for every p >= 1, with best constant (alpha p + 1)^p uniformly over all weights, while for alpha <= -1/p no reverse inequality holds with any positive constant. The proof embeds the discrete sums into a single step function and applies Minkowski's inequality and the dual Hardy inequality. We also determine the best constant D(p, alpha), uniform over all weights, in the reduction used by Bennett-Grosse-Erdmann and Gao: for p = 2 we prove unconditionally that D(2, alpha) = 1/(1 - alpha^2) for alpha <= 1/sqrt(2) and D(2, alpha) = 4 alpha^2 for alpha >= 1/sqrt(2). For every p > 1 we prove unconditionally that D(p, alpha) >= D*(p, alpha) = (1 - gamma)^{1-p} below an explicit threshold alpha*(p) (where gamma solves gamma(1 - gamma^{p-1}) = (p-1)(1 - gamma) alpha^{p/(p-1)}), so the reduction with constant (alpha p)^p fails for every alpha < alpha*(p). For general p, equality D = D* follows from a scale-invariant Bellman criterion together with one explicit one-variable inequality H_p, proved here for p = 2 by Laguerre's rule of signs, proved on [x_0, 1) for all p, verified to 50 digits, and certified in exact rational arithmetic at 21 points with p in {4/3, 3/2, 2, 3, 5} to relative width 10^{-5}. We also identify a p <-> p' slip in the dual form of the literature: for 1 < p < 1.8605 the intermediate inequality is false on part of the claimed range, although the final inequality holds unconditionally by Theorem 1.1.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-2DXN7CCK8B9R2AVM v1 [Mathematics] 12 Dec 2026
 
 The Bennett–Grosse-Erdmann conjecture on tail sums is true,
 and the reduction proposed for it holds exactly for α ≥ α∗(p)

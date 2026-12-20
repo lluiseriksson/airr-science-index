@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, Markov semigroups, Davies generators, decoherence-free subalgebras, fixed-point algebra, conditional expectation, modified logarithmic Sobolev inequality, conditional mutual information, Fawzi-Renner recovery, two-projection spectral gap, Ising heat-bath dynamics, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.23/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261hr3denyaz9s8vcr.v2](https://n2t.net/ark:/77985/a1arr20261hr3denyaz9s8vcr.v2)
 
 ## How to Cite

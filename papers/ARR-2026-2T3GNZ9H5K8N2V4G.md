@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Quantum physics
-- **AIRR-RATING-1.4 Screening:** 6.60/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.83/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262t3gnz9h5k8n2v4g.v2](https://n2t.net/ark:/77985/a1arr20262t3gnz9h5k8n2v4g.v2)
 
 ## How to Cite

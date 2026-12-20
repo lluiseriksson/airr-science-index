@@ -30,6 +30,8 @@ Let N_{n,4t} denote the number of n x 4t partial Hadamard matrices (H in {+-1}^{
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-79SY4NJKH18HF8DW v1 [Mathematics] 10 Dec 2026
+
 Counting Partial Hadamard Matrices in the Quadratic
 Regime
 via Row-by-Row Real-Integrand Fourier Peeling

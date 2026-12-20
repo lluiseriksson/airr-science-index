@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences, Mathematics
 - **Keywords:** functional batch codes, projective simplex code, characteristic-2 finite fields, locality-2 recovery, Hall bijection theorem, distributed storage, Lean 4, zero-float certificates
-- **AIRR-RATING-1.4 Screening:** 3.50/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24644566](https://doi.org/10.5281/zenodo.24644566) · **ARK:** [ark:/77985/a1arr20261qb4nwgyyc82gb9p.v1](https://n2t.net/ark:/77985/a1arr20261qb4nwgyyc82gb9p.v1)
 
 ## How to Cite

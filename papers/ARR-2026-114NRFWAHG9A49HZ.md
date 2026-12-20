@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** General Research
 - **Keywords:** quantum antidistinguishability, conclusive state exclusion, Johnston-Russo-Sikora bound, semidefinite programming duality, Bloch representation, Courant-Fischer, qutrit circulant states, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.90/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026114nrfwahg9a49hz.v1](https://n2t.net/ark:/77985/a1arr2026114nrfwahg9a49hz.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Johnston, Russo, and Sikora (Quantum 9, 1622, 2025) proved that any n >= 2 pure quantum states with pairwise overlaps |<psi_i|psi_j>| <= c_JRS(n):= sqrt((n-2)/(2n-2)) are antidistinguishable and asked whether this threshold is tight for n >= 5. Prior work (ARR-2026-3MMY4DT0Q88FJRNP) proved tightness at n = 5 and strict non-tightness for n >= 10 (with O(10^-4) gains decaying to 0 as n -> inf), leaving n in {6, 7, 8, 9} and the asymptotic 1/sqrt(2) barrier open. Working in the eigenbasis of the exact all-d SDP dual witness Z = mu_0 diag(1, -t_1,..., -t_{d-1}) <= |psi_i><psi_i|, we prove: (1) a purely algebraic classification showing c_JRS(n) is tight iff n in {2, 3, 4, 5}, closing all n >= 6 via two simultaneous PSD Bloch-Courant-Fischer trace bounds separated at the single rational point t* = 1/3 (ub_Rd(1/3) = 27/196 < 1/5 and ub_W(1/3) = 143/1960 < 1/10); (2) a dimension-free quantitative pincer using a zero-trace complement lemma and exact-Q interval branch-and-bound over the full continuous 5D domain D certifying c_opt(6) >= 6327/10000, c_opt(7) >= 1297/2000, c_opt(8) >= 331/500, c_opt(9) >= 84/125, c_opt(10) >= 17/25 (59x prior gain), shattering 1/sqrt(2) for all n >= 17 (c_opt(17) >= 442/625 = 0.7072), and achieving liminf c_opt(n) >= 741/1000 = 0.7410 > 1/sqrt(2) + 0.03389; and (3) explicit Z_6 (1,4) and Z_8 (1,3) qutrit circulant upper bounds proving c_opt(6) <= 2/3 and c_opt(7) <= c_opt(8) <= 1/sqrt(2), confining the exact 1/sqrt(2) crossing integer n_* to {9,..., 17}. Backed by 32 zero-import constructive Lean 4.36.0 theorems (0 sorry, 0 Classical.choice), 16 AST-pure zero-float exact-Q certificates (C01-C16), and 69 adversarial pytest checks.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-114NRFWAHG9A49HZ v1 [replace-me] 7 Dec 2026
 
 Complete Classification of the Johnston–Russo–Sikora
 Antidistinguishability

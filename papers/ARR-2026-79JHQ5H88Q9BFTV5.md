@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Combinatorics
 - **Keywords:** covariant quantum error correction, Eastin-Knill theorem, approximate quantum error correction, Knill-Laflamme conditions, Petz recovery map, Barnum-Knill bound, Catalan numbers, Dicke states, amplitude damping code, quantum reference frames, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.40/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.08/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202679jhq5h88q9bftv5.v1](https://n2t.net/ark:/77985/a1arr202679jhq5h88q9bftv5.v1)
 
 ## How to Cite

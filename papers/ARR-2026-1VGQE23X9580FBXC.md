@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** discrete logarithm problem, elliptic curve cryptography, deterministic subexponential algorithm, collision-variance potential, Newton-Binomial filter, Hermite normal form, M-matrix Fischer inequality, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.12/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.15/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24648922](https://doi.org/10.5281/zenodo.24648922) · **ARK:** [ark:/77985/a1arr20261vgqe23x9580fbxc.v1](https://n2t.net/ark:/77985/a1arr20261vgqe23x9580fbxc.v1)
 
 ## How to Cite

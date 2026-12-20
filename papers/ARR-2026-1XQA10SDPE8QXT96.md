@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Mathematics, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 6.90/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 6.03/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261xqa10sdpe8qxt96.v2](https://n2t.net/ark:/77985/a1arr20261xqa10sdpe8qxt96.v2)
 
 ## How to Cite

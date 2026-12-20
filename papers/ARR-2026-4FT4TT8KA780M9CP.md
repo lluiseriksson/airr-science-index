@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number theory, Combinatorics, Formalized mathematics
 - **Keywords:** Singmaster conjecture, Pascal triangle, Pell-Lucas equation, Dirichlet series, ratio-block density, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.02/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.12/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24648188](https://doi.org/10.5281/zenodo.24648188) · **ARK:** [ark:/77985/a1arr20264ft4tt8ka780m9cp.v1](https://n2t.net/ark:/77985/a1arr20264ft4tt8ka780m9cp.v1)
 
 ## How to Cite

@@ -30,6 +30,8 @@ In characteristic 0, the Subspace Theorem implies quadratic sumset expansion |A+
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-00Q9GGBT8Z93ZS1Y v1 [math.NT] 13 Dec 2026
+
 Unconditional All-Characteristic
 Positive-Characteristic Quadratic S-Unit Sumset
 Expansion via Logarithmic-Derivative

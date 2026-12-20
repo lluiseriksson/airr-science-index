@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Functional analysis, Mathematical physics
 - **Keywords:** logarithmic uncertainty principle, Beckner inequality, discrete Laplacian, integer lattice, Hilbert inequality, endpoint Hardy-Littlewood-Sobolev, fractional Hardy inequality, spanning-tree entropy, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.40/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 7.05/10 (7★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267hr3gaykxs9s2v76.v1](https://n2t.net/ark:/77985/a1arr20267hr3gaykxs9s2v76.v1)
 
 ## How to Cite

@@ -30,13 +30,13 @@ We establish an exact, zero-float computer-assisted framework for one-loop backg
 
 ## Full Text
 
-AIRR.SCIENCE · ARR-2026-4T0VQ1KQ4H8SP9QR v1 [Mathematical Physics] 6 Dec 2026
+AIRR.SCIENCE · ARR-2026-4T0VQ1KQ4H8SP9QR v1 [Mathematical physics] 6 Dec 2026
 
 Exact All-SU(N ) One-Loop Continuum-Matching
 Constants via 1D Modified-Bessel Reduction on Z4,
 12 × 12 Magnetic Weyl-Symbol Moyal Expansion on 4D
 D̃4, and ΛD̃4 (N )/ΛZ4 (N ) Scaling
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 6, 2026
 
 Abstract
@@ -91,11 +91,10 @@ and a numerical continuum benchmark (dD̃
 
 Introduction
 
-2 (µ) at one loop fixes
+2 (µ) at one loop
 Matching bare lattice gauge couplings g02 (a) to the continuum MS coupling gMS
-the exact conversion factor ΛMS /ΛΛ (N ) between the lattice and continuum renormalization-group
-scales [10, 4, 3, 12], and controls the finite O(1) coupling shift per blocking step in Bałaban’s
-constructive RG program [1, 2, 11]. On the hypercubic lattice Z4 , Hasenfratz–Hasenfratz [10],
+fixes the exact conversion factor ΛMS /ΛΛ (N ) between the lattice and continuum renormalizationgroup scales [?, ?, ?, ?], and controls the finite O(1) coupling shift per blocking step in Bałaban’s
+constructive RG program [?, ?, ?]. On the hypercubic lattice Z4 , Hasenfratz–Hasenfratz [?],
 ∗
 
 Independent Researcher, Östersund, Sweden. Record ARR-2026-4T0VQ1KQ4H8SP9QR (airr.science).
@@ -103,7 +102,7 @@ Independent Researcher, Östersund, Sweden. Record ARR-2026-4T0VQ1KQ4H8SP9QR (ai
 1
 
 
-Dashen–Gross [4], and Lüscher–Weisz [12] established the celebrated all-SU(N ) matching relation
+Dashen–Gross [?], and Lüscher–Weisz [?] established the celebrated all-SU(N ) matching relation
 1
 1
 1
@@ -134,8 +133,8 @@ b0 (N ) =
 1
 with dZ1 (N ) = N dZ1,1 − 8N
 and dZ1,1 ≈ 0.16995599. On the 4D body-centered hypercubic (D4 root)
-lattice D̃4 = 2−1/4 D4 [3], where single-step Bałaban fluctuation-covariance [5], Newton–Kantorovich
-saddle-point regularity [6], and background-field Zeeman/cosine-softening structures [7] exhibit
+lattice D̃4 = 2−1/4 D4 [?], where single-step Bałaban fluctuation-covariance [?], Newton–Kantorovich
+saddle-point regularity [?], and background-field Zeeman/cosine-softening structures [?] exhibit
 exact W (F4 ) isotropy through O(p4 ), three open problems remained:
 4
 
@@ -144,10 +143,10 @@ from a single exact 1D modified-Bessel integral and certified unconditionally in
 outward-rounded interval arithmetic using only elementary calculus?
 D̃4
 2. Does the 12 × 12 non-Abelian magnetic BFG Hessian HBFG,phys
-(B) constructed in [7] admit
+(B) constructed in [?] admit
 an exact, finite, translation-invariant Weyl symbol and an exact multi-band Fukuyama–Roth–
 2
-Moyal [8, 13] O(Bphys
+Moyal [?, ?] O(Bphys
 ) formula free of both finite-B Savvidy tachyons and magnetic unit
 cells?
 4
@@ -157,7 +156,7 @@ Z
 3. What is the exact N -dependence of dD̃
 1 (N ) − d1 (N ) and ΛD̃4 (N )/ΛZ4 (N ) across all SU(N )
 (N ≥ 2), and how much of the lattice-to-lattice shift originates from the exact 8-optical-mode
-Wilson cosine-softening excess −3(N 2 − 1)/(64N ) proved in [7]?
+Wilson cosine-softening excess −3(N 2 − 1)/(64N ) proved in [?]?
 
 Scope. This paper establishes exact one-loop perturbative background-field continuum-matching
 identities, unconditional zero-float interval certifications of the Z4 1D Bessel constants, the finitetorus D̃4 multi-band Moyal derivatives, and the all-SU(N ) Λ-ratio scaling factors, together with a
@@ -182,7 +181,7 @@ Cartan generator H ∈ su(N ) (Tr H 2 = 12 ), consider the 2 × 2 (0, 1)-plane c
 Z (B) = H
 ∗
 H01
-W (B) + G01 (B)G01 (B) (qα = 1, Bcoord = Bphys = B) [7]. Because the two transverse
+W (B) + G01 (B)G01 (B) (qα = 1, Bcoord = Bphys = B) [?]. Because the two transverse
 (2, 3) gauge blocks cancel identically against the two Faddeev–Popov ghost determinants on Z4 , the
 charged-root one-loop susceptibility at IR regulator m2 > 0 (normalized to classical action density
 1 2
@@ -335,7 +334,7 @@ t ive(0, 2t) + ive(1, 2t)
 
 (5)
 
-ive(0, 2t)4 dt is the 4D Watson integral [14] and γE is the Euler–Mascheroni
+ive(0, 2t)4 dt is the 4D Watson integral [?] and γE is the Euler–Mascheroni
 
 3. Unconditional zero-float interval certification. Using wrap-free interval Bessel enclosures
 and degree-2 automatic-differentiation midpoint integration on [0, 60] with elementary Gaussianmoment tail bounds on [60, ∞), all 8 rows of Table 1 hold unconditionally, including W4 ∈
@@ -666,7 +665,7 @@ site, physical magnetic field Bphys = 2 Bcoord ), the continuum-matched magnetic
 4
 
 
-operators in the qα = 1 charged root sector are [7]
+operators in the qα = 1 charged root sector are [?]
 √
 1
 D̃4
@@ -964,9 +963,9 @@ Decomposition
 Combining Theorem 2.1, Theorem 3.1, and the exact all-SU(N ) Wilson cosine-softening theorem
 Z4
 4
-of [7] fixes the exact N -dependence of the continuum-matching difference dD̃
-1 (N ) − d1 (N ) for every
-SU(N ) gauge group.
+of [?] fixes the exact N -dependence of the continuum-matching difference dD̃
+1 (N ) − d1 (N ) for
+every SU(N ) gauge group.
 
 6
 
@@ -1010,7 +1009,7 @@ where ∆d1,1 = dD̃
 −1)
 arises solely from the 8-optical-mode Wilson cosine-softening excess ∆χcos (N ) = − 3(N
 64N
-of [7].
+of [?].
 
 2. Exact parameter-free all-SU(N ) Λ-ratio scaling law. Independently of the value of ∆d1,1 ,
 
@@ -1064,7 +1063,7 @@ P
 2
 non-cosine charged-root loops therefore scales strictly linearly with 2 α∈Φ+ qα = Trad (H 2 ) = N (a
 single pure constant N · κΛ
-pol ). By Theorem 2.1 of [7], summing the Wilson cosine-softening over all
+pol ). By Theorem 2.1 of [?], summing the Wilson cosine-softening over all
 2
 
 11(N −1)
@@ -1277,7 +1276,7 @@ Evaluating at ∆χcharged (0.08) ≈ −0.07853 gives the numerical continuum b
 1,1 ≈ 0.2327, and unit-volume scale ratios ΛD̃4 (∞)/ΛZ4 (∞) ≈ 0.259, ΛD̃4 (3)/ΛZ4 (3) ≈
 0.290, and ΛD̃4 (2)/ΛZ4 (2) ≈ 0.334. In unit-link-length normalization (alink = 21/4 aphys ), the SU(2)
 ratio becomes 2−1/4 · 0.334 ≈ 0.281 (trending toward the body-centered hypercubic benchmark
-ΛBCH /ΛH ≈ 0.29 of Di Giacomo–Maggiore–Panagopoulos [9] alongside Celmaster [3] as m20 → 0+ ).
+ΛBCH /ΛH ≈ 0.29 of Di Giacomo–Maggiore–Panagopoulos [?] alongside Celmaster [?] as m20 → 0+ ).
 3
 Writing ∆d1,1 = + 64
 − ∆κpol gives ∆κpol ≈ −0.0158: the exact rational 8-optical-mode cosine3
@@ -1408,8 +1407,8 @@ operators):
 Outlook
 
 The zero-float Bessel certification on Z4 and the exact 12 × 12 translation-invariant Weyl-symbol
-Moyal machinery on D̃4 complete the one-loop background-field matching infrastructure alongside [5,
-6, 7]. Natural next targets are: (i) upgrading Remark 4.2’s numerical continuum benchmark
+Moyal machinery on D̃4 complete the one-loop background-field matching infrastructure alongside [?,
+?, ?]. Natural next targets are: (i) upgrading Remark 4.2’s numerical continuum benchmark
 2
 +
 4
@@ -1419,43 +1418,7 @@ subtraction in 4D spherical coordinates around the two D4∗ zeros; (ii) computi
 b = 2 Bałaban effective-action coupling shift ∆(g0−2 ) = b0 (N ) ln 2 + cΛ
 RG (N ) by applying (8) to
 (1)
-the fluctuation covariance CΛ (B) of [5]; and (iii) extending the multi-band Moyal formalism to
-two-loop background-field matching [12] on D̃4 .
+the fluctuation covariance CΛ (B) of [?]; and (iii) extending the multi-band Moyal formalism to
+two-loop background-field matching [?] on D̃4 .
 
 9
-
-
-References
-[1] T. Bałaban. Renormalization group approach to lattice gauge field theories. I. Generation of
-effective actions in a small field approximation and a coupling constant renormalization in four
-dimensions. Commun. Math. Phys., 109:249–301, 1987.
-[2] T. Bałaban. Convergent renormalization expansions for lattice gauge theories. Commun. Math.
-Phys., 119:243–285, 1988.
-[3] W. Celmaster. Gauge theories on the body-centered hypercubic lattice. Phys. Rev. D, 26:2955–
-2960, 1982.
-[4] R. Dashen and D. J. Gross. Relationship between lattice and continuum definitions of the
-gauge-theory coupling. Phys. Rev. D, 23:2340–2348, 1981.
-[5] L. Eriksson. Exact all-SU(N ) Balaban single-step (b = 2) fluctuation-covariance spectrum, 4D
-Hubbard–Stratonovich heat-kernel collapse, and block-commuting Combes–Thomas decay on
-4D D̃4 vs. Z4 . AIRR Preprint ARR-2026-49D4VSMGP3803T2B, 2026.
-[6] L. Eriksson. Exact all-SU(N ) constructive Newton–Kantorovich existence, uniqueness, and
-quantitative Fréchet regularity of the Balaban Landau-gauge classical saddle-point minimizer
-on 4D D̃4 /2D̃4 vs. Z4 /2Z4 . AIRR Preprint ARR-2026-2ZAG430E1A932R35, 2026.
-[7] L. Eriksson. Exact all-SU(N ) non-abelian background-field magnetic plaquette Zeeman factorization, exact rational Wilson cosine-softening, Savvidy tachyon dispersion, and one-loop
-asymptotic-freedom flow on 4D D̃4 vs. Z4 . AIRR Preprint ARR-2026-6XXQY9PF5F8CA8N6,
-2026.
-[8] H. Fukuyama. Theory of orbital magnetism of Bloch electrons: Coulomb interactions. Prog.
-Theor. Phys., 45:704–729, 1971.
-[9] A. Di Giacomo, M. Maggiore, and H. Panagopoulos. The Λ parameter of lattice gauge theories
-on the body-centered hypercubic lattice. Phys. Rev. D, 36:2563–2566, 1987.
-[10] A. Hasenfratz and P. Hasenfratz. The connection between the Λ parameters of lattice and
-continuum QCD. Phys. Lett. B, 93:165–169, 1980.
-[11] A. Jaffe and E. Witten. Quantum Yang–Mills theory. The Millennium Prize Problems, Clay
-Math. Inst., pages 129–152, 2006.
-[12] M. Lüscher and P. Weisz. Computation of the relation between the bare lattice coupling and
-the MS coupling in SU(N ) gauge theories to two loops. Nucl. Phys. B, 452:234–260, 1995.
-[13] L. M. Roth. Theory of Bloch electrons in a magnetic field. J. Phys. Chem. Solids, 23:433–446,
-1962.
-[14] G. N. Watson. Three triple integrals. Q. J. Math., 10:266–276, 1939.
-
-10

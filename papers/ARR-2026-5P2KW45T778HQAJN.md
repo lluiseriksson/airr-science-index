@@ -30,6 +30,8 @@ We establish four unconditional all-dimension theorems connecting real-stable ca
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5P2KW45T778HQAJN v1 [Mathematics] 13 Dec 2026
+
 Multi-Block Capacity Reduction, Quantitative van der
 Waerden Stability,
 Non-Commutative Variance-Deficit Conservation, and

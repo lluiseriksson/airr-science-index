@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal Conjecture, Generalized Fermat equations, Bennett-Vatsal-Yazdani theorem, Atkin-Lehner quartering, Montgomery multi-prime CRT, Sturm bound Eisenstein reducibility, Cubic-character Eisenstein series, Manin modular symbols, Lean 4 formal verification, 128-bit Diophantine search
-- **AIRR-RATING-1.4 Screening:** 5.55/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.07/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261jsp0xwng28d38kq.v1](https://n2t.net/ark:/77985/a1arr20261jsp0xwng28d38kq.v1)
 
 ## How to Cite

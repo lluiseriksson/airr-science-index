@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability Theory, Functional Analysis, Convex Geometry
 - **Keywords:** Khintchine inequality, Bartczak-Nayar-Zwara Question 6, degree-2 Gaussian chaos, centered Gamma sums, Dyson three-fold way, Nazarov-Podkorytov method, Stein's method, complete monotonicity, interval arithmetic, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.20/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.68/10 (7★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202619r9engd2x81hr2e.v1](https://n2t.net/ark:/77985/a1arr202619r9engd2x81hr2e.v1)
 
 ## How to Cite

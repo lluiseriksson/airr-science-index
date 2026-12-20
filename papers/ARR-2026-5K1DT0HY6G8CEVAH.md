@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** theta-vacuum, topological susceptibility, Dashen transition, Vafa-Witten theorem, Witten-Veneziano scaling, clover topological charge, Bakry-Emery curvature, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.78/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24662181](https://doi.org/10.5281/zenodo.24662181) · **ARK:** [ark:/77985/a1arr20265k1dt0hy6g8cevah.v1](https://n2t.net/ark:/77985/a1arr20265k1dt0hy6g8cevah.v1)
 
 ## How to Cite

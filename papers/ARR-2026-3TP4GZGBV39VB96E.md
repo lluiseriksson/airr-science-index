@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** lattice Yang-Mills, D_4 root lattice, O(a^4) Symanzik improvement, Dobrushin-Shlosman uniqueness, exponential decay, SU(2) and SU(3), Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.60/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.77/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263tp4gzgbv39vb96e.v1](https://n2t.net/ark:/77985/a1arr20263tp4gzgbv39vb96e.v1)
 
 ## How to Cite

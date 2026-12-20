@@ -31,6 +31,8 @@ A collection of n pure quantum states {|psi_i>}_{i=1}^n subset C^d is k-antidist
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-1K20N0WC7W89YSCZ v1 [replace-me] 7 Dec 2026
+
 Exact Quantum k-Antidistinguishability (k-State
 Exclusion):
 Cauchy–Binet Hypersimplex Criterion, Full-Spark

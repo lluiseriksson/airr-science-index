@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, sub-unit translation spectral gap, additive energy, coset balance stability, exact extremal combinatorics, Bose-Burton theorem, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.82/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.95/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202615rdbs4nmr8xe9m1.v1](https://n2t.net/ark:/77985/a1arr202615rdbs4nmr8xe9m1.v1)
 
 ## How to Cite

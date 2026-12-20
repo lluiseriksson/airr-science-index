@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Davies generator, KMS Dirichlet form, quantum detailed balance, BKM inner product, transverse-field Ising model, coherence maintenance, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.18/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.92/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202679jr2rmhhp93rvad.v2](https://n2t.net/ark:/77985/a1arr202679jr2rmhhp93rvad.v2)
 
 ## How to Cite

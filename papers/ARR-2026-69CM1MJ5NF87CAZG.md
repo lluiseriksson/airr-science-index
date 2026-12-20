@@ -30,10 +30,12 @@ Two prominent open cases in the inducibility classification of 6-vertex graphs a
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-69CM1MJ5NF87CAZG v1 [Mathematics] 13 Dec 2026
+
 An Exact-Rational Dual Barrier for Order-8 Flag
 Algebras
 on the Petersen Inducibility Conjectures
-Lluís Eriksson∗
+Lluis Eriksson∗
 December 2026
 
 Abstract

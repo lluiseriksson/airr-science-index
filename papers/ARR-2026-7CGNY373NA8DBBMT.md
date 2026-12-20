@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** Euclidean diameter, dynamic streaming, Lean 4, exact rational certificates, submodular diagonal inequality, variance hull
-- **AIRR-RATING-1.4 Screening:** 2.50/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 2.68/10 (3★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24645663](https://doi.org/10.5281/zenodo.24645663) · **ARK:** [ark:/77985/a1arr20267cgny373na8dbbmt.v1](https://n2t.net/ark:/77985/a1arr20267cgny373na8dbbmt.v1)
 
 ## How to Cite

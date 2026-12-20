@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, exact determination, K-coset transverse pair-hit, Hesse configuration non-embeddability, projective tangent-collision slice, 2-parallel-plane dichotomy, Bose-Burton theorem, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.83/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.58/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263b4wpvv1xe93a81s.v1](https://n2t.net/ark:/77985/a1arr20263b4wpvv1xe93a81s.v1)
 
 ## How to Cite

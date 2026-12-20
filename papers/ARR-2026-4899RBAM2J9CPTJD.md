@@ -30,6 +30,8 @@ Classical constant-sum unicyclic stochastic molecular motors walking against an 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4899RBAM2J9CPTJD v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Molecular Motors:
 Load-Assisted Acceleration, Sub-to-Super-Poissonian
 Bunching Transitions, and Dephasing-Widened

@@ -34,7 +34,7 @@ Area-Law Confinement and Absence of
 High-Temperature Deconfinement at Arbitrarily Large
 Fundamental Coupling in 4D SU(N ) Anti-Adjoint
 Lattice Gauge Theory on Z4 and D4
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 AIRR.SCIENCE Archive Record ARR-2026-3SGM2WTF428FR9F1 (v1)
 
@@ -121,17 +121,16 @@ Introduction and Main Results
 
 Motivation and Context
 
-Establishing quark confinement—an area-law decay of Wilson loop expectations in the thermodynamic limit—in four-dimensional non-Abelian SU(N ) lattice gauge theory [13, 9, 10, 6] remains
+Establishing quark confinement—an area-law decay of Wilson loop expectations in the thermodynamic limit—in four-dimensional non-Abelian SU(N ) lattice gauge theory [?, ?, ?, ?] remains
 one of the central open challenges of mathematical physics. For the standard Wilson action
 P
-SW (U ) = βF P Re( N1 Tr VP ), Osterwalder and Seiler [9] proved a strict area law via strongcoupling cluster expansions for sufficiently small βF < β0 (N ), while Borgs and Seiler [4] proved that
+SW (U ) = βF P Re( N1 Tr VP ), Osterwalder and Seiler [?] proved a strict area law via strongcoupling cluster expansions for sufficiently small βF < β0 (N ), while Borgs and Seiler [?] proved that
 at nonzero temperature (fixed temporal extent Lt ) the theory undergoes deconfinement (spontaneous breaking of ZN center symmetry) once βF is sufficiently large. Whether confinement persists
 in four dimensions at arbitrarily large fundamental coupling βF → +∞ for the pure Wilson action
 (γ = 0) is intimately tied to the continuum Yang–Mills mass gap problem.
-A natural question, first explored in the early lattice gauge literature on variant actions [2,
-1, 8, 11, 12], is how the confinement mechanism responds when the fundamental Wilson action
-is deformed by an adjoint plaquette term. In the Bhanot–Creutz mixed fundamental–adjoint
-action [2],
+A natural question, first explored in the early lattice gauge literature on variant actions [?, ?, ?,
+?, ?], is how the confinement mechanism responds when the fundamental Wilson action is deformed
+by an adjoint plaquette term. In the Bhanot–Creutz mixed fundamental–adjoint action [?],
 SβF ,−γ (U ) =
 
 X
@@ -170,7 +169,7 @@ the codimension-2 traceless locus Tr VP = 0, where the fundamental coupling βF 
 becomes weak even when βF ≫ 1 is arbitrarily large.
 Turning this heuristic intuition into a rigorous, volume-uniform confinement proof for all N ≥ 2
 at arbitrarily large βF → +∞ faces two serious mathematical obstacles:
-• Entropy blowup in standard chessboard estimates. Controlling the probability of nontraceless ("bad") plaquettes |uP | > ε/βF requires Fröhlich–Israel–Lieb–Simon (FILS) reflectionpositivity chessboard estimation [7, 3]. However, at large γ, the partition function ZΛL carries
+• Entropy blowup in standard chessboard estimates. Controlling the probability of nontraceless ("bad") plaquettes |uP | > ε/βF requires Fröhlich–Israel–Lieb–Simon (FILS) reflectionpositivity chessboard estimation [?, ?]. However, at large γ, the partition function ZΛL carries
 1
 2
 a Gaussian localization penalty ∼ γ − 2 (N −1)|E| around the traceless manifold. In a naive
@@ -185,7 +184,7 @@ geometries. To obtain a uniform partition-function lower bound without boundary 
 must construct an exact periodic gauge configuration U (0) ∈ SU(N )E on the finite 4D torus
 for which every plaquette simultaneously satisfies Tr VP (U (0) ) = 0, while also keeping the
 torus geometry compatible with reflection positivity and exact Z/N Z minimal-area homology.
-This is especially subtle on Celmaster’s body-centered hypercubic root lattice D4 [5], where
+This is especially subtle on Celmaster’s body-centered hypercubic root lattice D4 [?], where
 plaquettes are equilateral triangles rather than squares.
 2
 
@@ -1804,7 +1803,7 @@ L , yielding the Cauchy–
 Schwarz reflection-doubling inequality ⟨G+ Θµ,c (G− )⟩ ≤ ⟨G+ Θµ,c (G+ )⟩1/2 ⟨G− Θµ,c (G− )⟩1/2 for
 every splitting across a pair of antipodal reflecting hyperplanes separating the even ring Z/(2Md )Z
 into two Md -element halves. By the standard Fröhlich–Israel–Lieb–Simon finite-ring chessboard
-iteration [7, 3] applied sequentially along each of the four even-length grid axes d = 0, 1, 2, 3 (using
+iteration [?, ?] applied sequentially along each of the four even-length grid axes d = 0, 1, 2, 3 (using
 the maximizer-dissemination step over all Md reflection splits of Z/(2Md )Z),
 *
 
@@ -2859,35 +2858,4 @@ xT Br modulo 2LZ4 . Does there exist a 4-periodic (possibly non-Abelian) global 
 of DN
 configuration on D4 /(4Z4 ) for all N ≥ 2 that eliminates the N | L condition on D4,L as well?
 
-References
-[1] Gyan Bhanot. SU(3) lattice gauge theory in 4 dimensions with a modified Wilson action.
-Physics Letters B, 108(4–5):337–340, 1982.
-[2] Gyan Bhanot and Michael Creutz. Variant actions and phase structure in lattice gauge theory.
-Physical Review D, 24(12):3212–3217, 1981.
-[3] Marek Biskup. Reflection positivity and phase transitions in lattice spin models. Methods of
-Contemporary Mathematical Statistical Physics, 1970:1–86, 2009.
-[4] Christian Borgs and Erhard Seiler. Lattice Yang–Mills theory at nonzero temperature and the
-confinement problem. Communications in Mathematical Physics, 91(3):329–380, 1983.
-[5] William Celmaster. Gauge theories on the body-centered hypercubic lattice. Physical Review
-D, 26(10):2955–2958, 1982.
-[6] Sourav Chatterjee. Yang–Mills for probabilists. Probability and Analysis in Interacting Physical
-Systems, 283:1–16, 2019.
-[7] Jürg Fröhlich, Robert Israel, Elliott H. Lieb, and Barry Simon. Phase transitions and reflection
-positivity. I. General theory and long range lattice models. Communications in Mathematical
-Physics, 62(1):1–34, 1978.
-[8] I. G. Halliday and A. Schwimmer. The phase structure of SU(n)/Zn lattice gauge theories.
-Physics Letters B, 101(5):327–331, 1981.
-[9] Konrad Osterwalder and Erhard Seiler. Gauge field theories on a lattice. Annals of Physics,
-110(2):440–471, 1978.
-[10] Erhard Seiler. Gauge Theories as a Problem of Constructive Quantum Field Theory and
-Statistical Mechanics, volume 159 of Lecture Notes in Physics. Springer-Verlag, Berlin, 1982.
-[11] E. T. Tomboulis. Permanent confinement in four-dimensional non-Abelian lattice gauge theory.
-Physical Review Letters, 50(12):885–888, 1983.
 21
-
-
-[12] E. T. Tomboulis. Long-range order in gauge theories. Modern Physics Letters A, 24(34):2717–
-2730, 2009.
-[13] Kenneth G. Wilson. Confinement of quarks. Physical Review D, 10(8):2445–2459, 1974.
-
-22

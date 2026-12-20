@@ -30,6 +30,8 @@ Let A in C^{N x N} be a Hermitian shifted Seidel matrix with diagonal +1 and off
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6FHAKWWEM2888RGH v1 [Mathematics] 13 Dec 2026
+
 Newton Polygons, Exact p-Adic Trace Towers, and
 Multiplicities
 of Real and Complex Seidel Matrices

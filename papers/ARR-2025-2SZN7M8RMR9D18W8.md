@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, heat kernel, Seeley-DeWitt coefficients, induced gravity, Lichnerowicz identity, Hodge decomposition, R_xi gauge, Pauli-Villars regularization, Euler-Maclaurin, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.88/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.38/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20252szn7m8rmr9d18w8.v2](https://n2t.net/ark:/77985/a1arr20252szn7m8rmr9d18w8.v2)
 
 ## How to Cite

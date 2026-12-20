@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, lattice gauge theory, block-spin renormalization, discrete Hodge Laplacian, Weitzenbock identity, Brillouin-zone diagonalization, uniform coercivity, Combes-Thomas localization, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.15/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.03/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026627pf1b4kk9vtryt.v2](https://n2t.net/ark:/77985/a1arr2026627pf1b4kk9vtryt.v2)
 
 ## How to Cite

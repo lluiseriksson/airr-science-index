@@ -30,6 +30,8 @@ We generalize Qiu's (2026) planar-rotation infrared bound from the three-dimensi
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0G9FW07FZS93HBET v1 [Mathematical physics] 10 Dec 2026
+
 Universal Simplex-Rotation Infrared Bounds,
 Non-Asymptotic O(log q) Potts Scaling, and
 Machine-Checked Critical-Point Enclosures for

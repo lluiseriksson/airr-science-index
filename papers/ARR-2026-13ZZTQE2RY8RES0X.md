@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Classical Analysis and ODEs, Functional Analysis
 - **Keywords:** Copson's inequality, Hardy-type inequalities, sharp constants, Bellman function, phase transition, Leindler's inequality, dual Copson inequality, zero-float verification, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.80/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 5.34/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202613zztqe2ry8res0x.v1](https://n2t.net/ark:/77985/a1arr202613zztqe2ry8res0x.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Let p > 1, c > 1, let (lambda_n) be nonnegative with lambda_1 > 0, Lambda_n = lambda_1 +... + lambda_n, and let B(p, c) be the best constant in Copson's inequality sum_n lambda_n Lambda_n^{-c} (sum_{k <= n} lambda_k x_k)^p <= B sum_n lambda_n Lambda_n^{p-c} x_n^p, uniformly over all weights. Copson (1928) proved B = (p/(c-1))^p for 1 < c <= p. Gao (2013) extended this to p < c <= c*(p) and asked whether it persists for larger c. We show that Gao's range is optimal and determine B(p, c) for every c > p. With u_0 in (0, 1) the unique root of u^{1-p} = 1 + u and c*(p) = 1 + p u_0, B(p, c) = (p/(c-1))^p for 1 < c <= c*(p), and B(p, c) = 1/(1 - gamma^{p-1}) for c >= c*(p), where gamma in (0, u_0] solves gamma^{1-p} + (p-1) gamma = c. Equivalently, B(p, c) = sup_{0 < gamma < (c-1)/p} (c - p gamma)/(c - 1 - p gamma + gamma^p) for all c > 1. Thus Copson's inequality with (p/(c-1))^p fails for every c > c*(p). Explicit examples include c*(2) = sqrt(5), c*(3) = 1 + 3/psi with psi the plastic number, and B(2, c) = (1 + sqrt((c+2)/(c-2)))/2 for c >= sqrt(5). The function c -> B(p, c) is C^1 at c*(p) with slope -(1+u_0)/u_0^2, and numerically its second derivative jumps there. By duality and index reversal with tail-lumping, we obtain the same sharp statements for the dual Copson inequality (c < 0) and for Leindler's inequalities, showing that Gao's c_0 range is optimal as well. The upper bound comes from a scale-invariant Bellman function reducing the inequality to the one-variable inequality (1 + beta y)^{-s} - gamma y >= (1 - y)^{beta s + gamma} proved by counting sign changes of g''. The lower bound is attained in the limit by an explicit closed-form geometric-atom family. All proofs are analytic; rational witnesses, Lemma 4.1 sample points, and exact rational counterexamples are independently verified by an AST-audited zero-float verifier (AST=(0,0,0), ALL_PASS), 50-digit mpmath cross-checks (HP_ALL_PASS), 64/64 pytest -W error tests, and an Init-only Lean 4.36.0 formalization (-DwarningAsError=true, no sorryAx).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-13ZZTQE2RY8RES0X v1 [Mathematics] 12 Dec 2026
 
 COPSON’S INEQUALITY BEYOND c = p:
 GAO’S RANGE IS OPTIMAL, AND THE SHARP CONSTANT OVER ALL

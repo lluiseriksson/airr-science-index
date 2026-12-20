@@ -30,6 +30,8 @@ Kislitsyn's 1968 1/3-2/3 Conjecture asserts that every finite non-chain poset P 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4FQQYZNT938TNSXG v1 [Combinatorics] 13 Dec 2026
+
 Breaking the 3/10 Barrier for Kislitsyn’s 1/3–2/3
 Conjecture in Width 3
 via Infinite-Chain MTP2 Geometric Decay and

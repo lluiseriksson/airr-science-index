@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Functional Analysis
 - **Keywords:** q-Sobolev inequality, quartic Sobolev inequality, cubic Sobolev inequality, discrete Onofri inequality, finite cycles, quantitative stability, Chebyshev polynomials, sum of squares, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.04/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.56/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264fajz921ek97mrqt.v1](https://n2t.net/ark:/77985/a1arr20264fajz921ek97mrqt.v1)
 
 ## How to Cite

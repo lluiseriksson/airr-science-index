@@ -30,6 +30,8 @@ We resolve two foundational open problems in the geometry of identical-particle 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4METGHCAN181BB28 v1 [Mathematics] 10 Dec 2026
+
 The Full-Space Bosonic and Fermionic Gurvits–Barnum
 Theorems: Exact Inscribed PPT Balls in D(Sym2(Cd)) via
 a Universal Cubic Law, and Universal Antiunitary

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Approximation Theory, Classical Analysis
 - **Keywords:** Markov brothers inequality, Duffin-Schaeffer inequality, Chebyshev-Lobatto nodes, Nikolskii-Markov inequality, Schmidt L2 Markov constant, Green matrix tridiagonal inverse, Legendre polynomials, Chebyshev polynomials, Gegenbauer polynomials, Turan determinant, approximation theory, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.03/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.48/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265r5pwz7k2y8ataft.v1](https://n2t.net/ark:/77985/a1arr20265r5pwz7k2y8ataft.v1)
 
 ## How to Cite

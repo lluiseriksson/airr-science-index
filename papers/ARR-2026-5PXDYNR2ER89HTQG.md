@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, modified Bessel functions, Amos-Segura bounds, Riccati barrier, Turan inequality, lattice gauge theory, Feynman-Hellmann identity, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.50/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.03/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265pxdynr2er89htqg.v2](https://n2t.net/ark:/77985/a1arr20265pxdynr2er89htqg.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** finite-temperature Yang-Mills, Polyakov loop, Svetitsky-Yaffe effective action, Dobrushin uniqueness, confinement, Bakry-Emery curvature, Herbst concentration, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.40/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.63/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24662792](https://doi.org/10.5281/zenodo.24662792) · **ARK:** [ark:/77985/a1arr20267gqc2s7hej8bev94.v1](https://n2t.net/ark:/77985/a1arr20267gqc2s7hej8bev94.v1)
 
 ## How to Cite

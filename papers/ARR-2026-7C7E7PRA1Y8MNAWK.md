@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, SU(2), Makeenko-Migdal equation, trace-skein closure, Pauli-Fierz identity, two-dimensional Yang-Mills, Wilson loop, Chebyshev polynomials, Clebsch-Gordan, Fricke-Vogt trace algebra, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.33/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.68/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267c7e7pra1y8mnawk.v2](https://n2t.net/ark:/77985/a1arr20267c7e7pra1y8mnawk.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Computer and information sciences
 - **Keywords:** Mathematics, Computer and information sciences
-- **AIRR-RATING-1.4 Screening:** 3.90/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.87/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24644545](https://doi.org/10.5281/zenodo.24644545) · **ARK:** [ark:/77985/a1arr20266n6c96a4gv96zrcb.v1](https://n2t.net/ark:/77985/a1arr20266n6c96a4gv96zrcb.v1)
 
 ## How to Cite

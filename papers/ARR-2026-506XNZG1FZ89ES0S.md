@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Spectral Graph Theory, Mathematical Physics
 - **Keywords:** algebraic graph theory, matching polynomials, real-rooted polynomials, compact Lie groups, Berezin-Grassmann integration, baryonic Sachs expansion, symplectic groups, Andreief identity, spherical 5-design, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.03/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.82/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026506xnzg1fz89es0s.v1](https://n2t.net/ark:/77985/a1arr2026506xnzg1fz89es0s.v1)
 
 ## How to Cite

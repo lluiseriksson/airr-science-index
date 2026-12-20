@@ -30,6 +30,8 @@ We introduce Non-Commutative Quantum Bioenergetics, a rigorous open-quantum-syst
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0V0Y45FMAR8RJS0G v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Bioenergetics and
 Chemiosmosis: Exact Jeffreys Coherence Friction,
 ENAQT Phase Transitions, Super-Classical Enzymatic

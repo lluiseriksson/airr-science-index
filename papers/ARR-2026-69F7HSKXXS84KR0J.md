@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** stout link smearing, Morningstar-Peardon smearing, lattice QCD, global diffeomorphism, Duhamel formula, single-plaquette dynamics, Bakry-Emery curvature, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.58/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.75/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24665771](https://doi.org/10.5281/zenodo.24665771) · **ARK:** [ark:/77985/a1arr202669f7hskxxs84kr0j.v1](https://n2t.net/ark:/77985/a1arr202669f7hskxxs84kr0j.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** symbolic powers, Stepanov method, Cartier-Hasse Wronskian, Brownawell-Masser, S-unit equations, quadratic sumset expansion, harmonic cross-ratio, Frey curves
-- **AIRR-RATING-1.4 Screening:** 6.38/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.53/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026177zk6pjkz95xs1t.v2](https://n2t.net/ark:/77985/a1arr2026177zk6pjkz95xs1t.v2)
 
 ## How to Cite

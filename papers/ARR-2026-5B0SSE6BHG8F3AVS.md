@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Functional Analysis, Operator Algebras, Representation Theory, Quantum Information
 - **Keywords:** nonlinear completely positive maps, Ando-Choi theorem, k-positivity threshold, Schur-Weyl duality, projective unitary d-designs, Heisenberg-Weyl basis, Littlewood-Richardson projection, algebraic Riemann curvature tensor, Schur multipliers, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.20/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.98/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265b0sse6bhg8f3avs.v1](https://n2t.net/ark:/77985/a1arr20265b0sse6bhg8f3avs.v1)
 
 ## How to Cite

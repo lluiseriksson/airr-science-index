@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Number Theory, Algebraic Geometry
 - **Keywords:** Beal Conjecture, Generalized Fermat Equations, Bennett-Vatsal-Yazdani, Manin Modular Symbols, Primary Hecke Decomposition, Ribet Level Lowering, Lean 4 Formal Verification, Zero-Float Arithmetic
-- **AIRR-RATING-1.4 Screening:** 5.06/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.73/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202679g8sgdnna8fabfc.v1](https://n2t.net/ark:/77985/a1arr202679g8sgdnna8fabfc.v1)
 
 ## How to Cite

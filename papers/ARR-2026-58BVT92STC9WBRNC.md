@@ -30,6 +30,8 @@ Let P be a finite partially ordered set that is not a chain, and let delta(P) = 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-58BVT92STC9WBRNC v1 [Combinatorics] 13 Dec 2026
+
 Breaking the 8/25 = 0.32 Barrier for Kislitsyn’s 1/3–2/3
 Conjecture in Width 3 via Grothendieck Ratio
 Coordinates, the (c1, a∗1 ) Annihilator, Bmax Duality, and

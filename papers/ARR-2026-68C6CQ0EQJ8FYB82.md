@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Polyakov loops, higher representations, Casimir scaling, 2D SU(2) Wilson gauge theory, Riccati differential inequality, Dynkin index, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.73/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.87/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24669116](https://doi.org/10.5281/zenodo.24669116) · **ARK:** [ark:/77985/a1arr202668c6cq0eqj8fyb82.v1](https://n2t.net/ark:/77985/a1arr202668c6cq0eqj8fyb82.v1)
 
 ## How to Cite

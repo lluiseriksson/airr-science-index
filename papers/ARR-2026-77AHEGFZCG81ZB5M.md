@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, exact extremal combinatorics, Kneser theorem, Freiman-3/2 subgroup lemma, Fourier rigidity, parallel s-coset stability, Cauchy-Schwarz tail bound, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.55/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.47/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202677ahegfzcg81zb5m.v1](https://n2t.net/ark:/77985/a1arr202677ahegfzcg81zb5m.v1)
 
 ## How to Cite

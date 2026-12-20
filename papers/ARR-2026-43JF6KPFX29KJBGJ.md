@@ -30,11 +30,13 @@ We completely resolve all three standing conjectures of Ionel Popescu (Adv. Math
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-43JF6KPFX29KJBGJ v1 [Mathematical physics] 13 Dec 2026
+
 Complete Resolution of Popescu’s Free Circular T (1/2),
 LSI(1/2), and HWI(1/2) Conjectures, Exact Determinant
 Disintegration for U(N ), and Spectral-Gap Separation
 on Classical Compact Lie Groups
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 
 December 9, 2026

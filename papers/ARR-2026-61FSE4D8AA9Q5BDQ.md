@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** generalized Paley graphs, optimal eigenfunctions, semiprimitive Gauss sums, Parseval identity, multiplicative Fourier bases, strongly regular graphs, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.85/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.85/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24731602](https://doi.org/10.5281/zenodo.24731602) · **ARK:** [ark:/77985/a1arr202661fse4d8aa9q5bdq.v1](https://n2t.net/ark:/77985/a1arr202661fse4d8aa9q5bdq.v1)
 
 ## How to Cite

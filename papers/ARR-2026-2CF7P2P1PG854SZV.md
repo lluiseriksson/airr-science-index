@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Metric Geometry, Euclidean Geometry
 - **Keywords:** Blundon fundamental inequality, Gerretsen inequality, Kooi inequality, Euler-Chapple inequality, Neuberg-Pedoe inequality, Weitzenbock inequality, Brahmagupta formula, Bretschneider formula, Parameshvara circumradius, Ptolemy inequality, Cayley-Menger determinant, disphenoid isoperimetric inequality
-- **AIRR-RATING-1.4 Screening:** 5.97/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.08/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262cf7p2p1pg854szv.v1](https://n2t.net/ark:/77985/a1arr20262cf7p2p1pg854szv.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics, Linear Algebra
 - **Keywords:** permanents, permanent minors, Lieb permanental dominance conjecture, Lavi quadratic permanent inequality, Young subgroups, wreath products, Johnson scheme, Eberlein polynomials, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.87/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.10/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264prjvrcbfa99bvr0.v1](https://n2t.net/ark:/77985/a1arr20264prjvrcbfa99bvr0.v1)
 
 ## How to Cite

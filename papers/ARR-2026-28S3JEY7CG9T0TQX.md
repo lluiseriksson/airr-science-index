@@ -30,6 +30,8 @@ For a finite simple graph G of order n, let n^+(G), n^0(G), and n^-(G) denote th
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-28S3JEY7CG9T0TQX v1 [Mathematics] 13 Dec 2026
+
 Surpassing the 7/3 Exponent in Mohar’s Non-Positive
 Inertia Problem:
 Non-Singular Ω(k 5/2) NEPS Graphs, Clique-Splitting

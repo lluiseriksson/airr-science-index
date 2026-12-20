@@ -30,11 +30,13 @@ We resolve Open Conjecture 5.3 of Campbell, Morales, and Perales (SIGMA 21, 2025
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5PE27FMFNK991A0V v1 [Mathematics] 9 Dec 2026
+
 Universal Heilmann–Lieb Matching Factorization,
 Orthogonal–Unitary Euler–Rolle Interlacing, and
 Complete Resolution of Finite Free Commutator
 Real-Rootedness up to Dimension Six
-Lluís Eriksson
+Lluis Eriksson
 Independent Research Laboratory (airr.science)
 editor@airr.science
 

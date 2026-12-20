@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Physics
 - **Keywords:** Bakry-Emery Ricci curvature, Lin-Lu-Yau Ollivier-Ricci curvature, Carlen-Maas complete entropic curvature, finite Heisenberg groups, Pillai gcd-sum function, complete curvature stabilization, quantum entanglement witnesses, Peres-Horodecki partial transpose, Miller-Blichfeldt-Dickson SU(3) finite subgroups, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 6.13/10 (6★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 5.44/10 (5★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24827674](https://doi.org/10.5281/zenodo.24827674) · **ARK:** [ark:/77985/a1arr20266sjdzxk0nv96mvz6.v1](https://n2t.net/ark:/77985/a1arr20266sjdzxk0nv96mvz6.v1)
 
 ## How to Cite

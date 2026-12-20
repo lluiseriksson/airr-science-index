@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Information, Mathematical Physics, Convex Analysis
 - **Keywords:** entanglement catalysis, trumping, majorization, probabilistic LOCC, Vidal probability, Renyi entropy, multi-copy entanglement, correlated catalysis, quantum resource theories, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.49/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.06/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264a23vh6qa99kdsmf.v1](https://n2t.net/ark:/77985/a1arr20264a23vh6qa99kdsmf.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics, Quantum Physics
 - **Keywords:** Mathematical Physics, Quantum Physics, Hermitian commutator, self-commutator, Horn inequalities, Littlewood-Richardson coefficients, Lidskii-Wielandt inequalities, Hilbert-Schmidt norm, quantum control, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.20/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.23/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202637b8r0qta894gtff.v2](https://n2t.net/ark:/77985/a1arr202637b8r0qta894gtff.v2)
 
 ## How to Cite

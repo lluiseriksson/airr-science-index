@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Seymour's Second Neighborhood Conjecture, oriented digraphs, second out-neighborhood, weighted out-degree minimizer, Positivstellensatz, exact rational LDL^T, Gershgorin diagonal dominance, Behzad-Chartrand-Wall conjecture, Lean 4 verification, zero-float certificate
-- **AIRR-RATING-1.4 Screening:** 7.00/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.58/10 (6★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267kgsv4ak0k9fwt25.v1](https://n2t.net/ark:/77985/a1arr20267kgsv4ak0k9fwt25.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Seymour's Second Neighborhood Conjecture (1990) asserts that every finite oriented digraph D contains a vertex u satisfying |N^{++}(u)| >= |N^+(u)|. After Chen, Shen, and Yuster (2003) established lambda ~ 0.657298, Huang and Peng (December 2024) improved the proven bound to gamma ~ 0.715538 via a two-vertex weighted out-degree minimizer chain and remarked numerically via Gurobi that a three-vertex constraint system appeared infeasible at 0.74530, leaving a self-contained proof open. We prove unconditionally that every finite oriented digraph D contains a vertex u with |N^{++}(u)| >= (1491/2000)|N^+(u)| = 0.7455|N^+(u)|, raising the proven constant by +0.029962 and strictly surpassing even the unproved 0.74530 numerical estimate. Our proof combines three mechanisms: (1) Exact Multi-Root Shell Expansion, applying Seacrest's subset expansion lemma to S = L_1(I) across all 7 non-empty subsets I of {u, v, v_2} via exact set identities N^+(L_1(I)) = L_2(I) and N^+(L_2(I)) \ L_1(I) = L_3(I) to obtain 10 homogeneous expansion inequalities with zero additive O(1) root-vertex error and no blow-up reduction; (2) Continuous Weighted Double-Counting across all three minimizer levels over 37 active positive-distance cells with symmetric no-digon domination M >= arc * C; and (3) Exact-Q Two-Dimensional Positivstellensatz Partitioning, tiling the feasible ratio triangle {(r_1, r_2) in [0, 1] x [0, 1491/2000]: r_1 + r_2 >= 1} with 11 exact rational rectangles under w_1 = 33/25 and a = (11/5, 1, 1, 1) and certifying strict positive definiteness of every residual Q_m via exact rational LDL^T factorizations (407/407 strictly positive exact-Q pivots, global minimum pivot D_min >= 4077/10^6, 9,672 integer nonzeros). Twenty standalone structural, set-identity, cell-count, 11-box exhaustion, pair-domination, and SOS/Gershgorin theorems are kernel-verified in pure Init-only Lean 4.36.0 (0 Mathlib, 0 sorryAx, 0 native_decide), and all 11 explicit 37x37 certificates (SHA-256 f5870d719c08f984a30547e10dee1304978d9d2212dc91235d58c50facde6c68) are independently verified in pure fractions.Fraction by a self-AST-audited zero-float verifier (plus an independent exact Gershgorin-Cholesky audit and 10/10 adversarial pytest checks). As an immediate corollary, the SNC-derived Behzad-Chartrand-Wall threshold improves from 0.36825 to 2000/5491 ~ 0.364232.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-7KGSV4AK0K9FWT25 v1 [Mathematics] 13 Dec 2026
 
 1491
 An Unconditional 2000

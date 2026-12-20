@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Gaussian states, conditional reattachment, Petz recovery map, Bures metric, Combes-Thomas clustering, lattice Klein-Gordon field, symplectic gap, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.85/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.60/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20257gxft1vqv98jna6q.v2](https://n2t.net/ark:/77985/a1arr20257gxft1vqv98jna6q.v2)
 
 ## How to Cite

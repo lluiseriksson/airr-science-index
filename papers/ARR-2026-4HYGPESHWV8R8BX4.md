@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory
 - **Keywords:** Bondage number, Teschner conjecture, Projective geometry PG(3,2), Domination number, Vertex-critical graphs, DRAT/LRAT proof certification, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.73/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.73/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264hygpeshwv8r8bx4.v1](https://n2t.net/ark:/77985/a1arr20264hygpeshwv8r8bx4.v1)
 
 ## How to Cite

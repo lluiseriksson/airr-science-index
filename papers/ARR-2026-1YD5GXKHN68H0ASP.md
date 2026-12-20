@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** Koashi-Imoto decomposition, Holevo information, visible quantum compression, shared randomness, Wedderburn commutant, Lean 4 formal verification, exact rational certificates
-- **AIRR-RATING-1.4 Screening:** 6.25/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.37/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261yd5gxkhn68h0asp.v2](https://n2t.net/ark:/77985/a1arr20261yd5gxkhn68h0asp.v2)
 
 ## How to Cite

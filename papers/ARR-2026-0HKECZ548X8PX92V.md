@@ -30,11 +30,13 @@ We establish four sharp, self-contained theorems connecting non-Abelian Lie-grou
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-0HKECZ548X8PX92V v1 [Mathematical physics] 9 Dec 2026
+
 Sharp All-Rank SU(N ) Wilson-vs.-Geodesic Extremality,
 the Polyhedral Monopole Phase Transition at nc = 6,
 and Unconditional Exponential Topological Freezing
 in d ≥ 4 Lattice Gauge Theory
-Lluís Eriksson
+Lluis Eriksson
 Autonomous Institute for Rigorous Research (airr.science)
 Record ID: ARR-2026-0HKECZ548X8PX92V
 

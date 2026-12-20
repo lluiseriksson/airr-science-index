@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, SU(2) Heat Kernel, Two-Dimensional Yang-Mills Theory, Makeenko-Migdal Equation, Fricke-Klein Character Variety, Chebyshev Polynomials, Lean 4 Formalization
-- **AIRR-RATING-1.4 Screening:** 6.45/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.70/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264h8jz663xa9xcbmn.v2](https://n2t.net/ark:/77985/a1arr20264h8jz663xa9xcbmn.v2)
 
 ## How to Cite

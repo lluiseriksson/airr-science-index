@@ -30,6 +30,8 @@ In Levine's two-player hat game, two non-communicating players each observe the 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-14RVC7FTJB8R1BVT v2 [Mathematics] 10 Dec 2026
+
 Breaking the 81/224 Barrier in Levine’s Two-Player
 Hat Game via Level-1 Fourier–Hadamard Duality and
 Algebraic Sum-of-Squares Certification

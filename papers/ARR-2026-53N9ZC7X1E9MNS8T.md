@@ -3,19 +3,19 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-53N9ZC7X1E9MNS8T/](https://airr.science/papers/ARR-2026-53N9ZC7X1E9MNS8T/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-53N9ZC7X1E9MNS8T/ARR-2026-53N9ZC7X1E9MNS8T-v1.pdf](https://airr.science/papers/ARR-2026-53N9ZC7X1E9MNS8T/ARR-2026-53N9ZC7X1E9MNS8T-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-53N9ZC7X1E9MNS8T` (`v1`) · **Date:** `2026-12-11` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Spectral Theory (math.SP), Analysis of PDEs (math.AP), Functional Analysis (math.FA)
 - **Keywords:** Berezin-Li-Yau inequality, Levine-Protter inequality, Polya conjecture, polyharmonic clamped plate, polyanalytic Bergman space, Berger-Shaw theorem, hyponormal self-commutator, coupled Fourier projection, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.80/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.38/10 (6★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202653n9zc7x1e9mns8t.v1](https://n2t.net/ark:/77985/a1arr202653n9zc7x1e9mns8t.v1)
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Polyanalytic Berger-Shaw Traces, All-Dimension Complex-Structure Hyponormality, and Improved Individual Berezin-Li-Yau Constants for Polyharmonic and Dirichlet Laplacians. AIRR.SCIENCE, ARR-2026-53N9ZC7X1E9MNS8T (v1). https://airr.science/papers/ARR-2026-53N9ZC7X1E9MNS8T/
+> Lluis Eriksson (2026). Polyanalytic Berger-Shaw Traces, All-Dimension Complex-Structure Hyponormality, and Improved Individual Berezin-Li-Yau Constants for Polyharmonic and Dirichlet Laplacians. AIRR.SCIENCE, ARR-2026-53N9ZC7X1E9MNS8T (v1). https://airr.science/papers/ARR-2026-53N9ZC7X1E9MNS8T/
 
 ```bibtex
 @article{arr_2026_53n9zc7x1e9mns8t,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Polyanalytic Berger-Shaw Traces, All-Dimension Complex-Structure Hyponormality, and Improved Individual Berezin-Li-Yau Constants for Polyharmonic and Dirichlet Laplacians}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -29,6 +29,8 @@
 We establish four interconnected improvements to universal individual lower bounds for Dirichlet eigenvalues of polyharmonic operators (-Delta)^m (m >= 1) and the classical Dirichlet Laplacian (m = 1) on arbitrary open sets Omega subset R^n (n >= 2) of finite positive measure, with no boundary regularity, convexity, or connectedness hypotheses. First, for every planar finite-measure open set Omega subset R^2 and every polyharmonic order m >= 2, we intertwine the coordinate multiplication operator Mu = zu on the clamped-plate energy space H_m(Omega) = H_0^m(Omega) with multiplication on the orthogonal complement of the conjugate m-polyanalytic Bergman space V_m(Omega) = {f in L^2(Omega): d_z^m f = 0}. Using a self-contained Cauchy-Pompeiu duality proof of rational m-multicyclicity on smooth inner exhaustions together with the Berger-Shaw theorem, we obtain the sharp self-commutator trace bound Tr_{H_m}[M*, M] <= m|Omega|/pi (exact on disks and annuli, with explicit Hilbert-space shift norms ||B_L||_F^2 = m(L+m)/(L+2m) on the unit disk). Coupled with the exact double-commutator identity sum_l d_{jl} = 2m^2 <(-Delta)^{m-1} u_j, u_j> and the radial energy-orthogonality bathtub principle, this yields the closed-form universal bound lambda_k^{(m)}(Omega) >= c_{2,m}^{PB} (4 pi k / |Omega|)^m with c_{2,m}^{PB} = (1 + (1 - exp(-(1 - 1/m)))/(m - 1))^{-m} > 1/2, improving both the classical Levine-Protter (1985) constant 1/(m+1) and the best possible min-max power-lifting (C_2)^m from m = 1 across every m >= 2: for the planar clamped plate (m = 2), c_{2,2}^{PB} = (2 - exp(-1/2))^{-2} > 0.514997 improves 1/3 by +54.50% and surpasses (37/54)^2 ~ 0.4695 by +9.70%; for m = 3, c_{2,3}^{PB} > 0.520332 improves 1/4 by +108.13% and (37/54)^3 by +61.75%; and whereas both 1/(m+1) and (C_2)^m vanish as m -> infinity, we prove via an elementary five-line argument that c_{2,m}^{PB} is strictly increasing in m > 1 and converges to exp(exp(-1) - 1) = 0.5314636.... Second, for all dimensions n >= 2 and all integer polyharmonic orders m >= 1, the single-index energy-orthogonality envelope c^{env}(n/(2m)) strictly beats n/(n+2m) everywhere, exhibits a rigorously certified non-monotonic dip (c^{env}(1/6) < 0.3445 < 0.349245 < c^{env}(1/10)), and converges as q = n/(2m) -> 0+ to e^{-1} = 0.3678794..., overtaking power-lifting (C_n^{(3)})^m for all m >= 4 in dimensions n = 3, 4. Third, for every n >= 2 and every m >= 1, an exact binomial Plancherel decomposition proves that the n(n-1)/2 complex coordinate operators M_{alpha beta} u = (x_alpha + i x_beta) u are hyponormal on H_0^m(Omega), yielding a_j^{(m)} >= 0 for all j >= 1 (with sharp threshold n >= 2, witnessed by a_2^{(1)} = -1/2 < 0 on (0, pi)). Fourth, for the classical Dirichlet Laplacian (m = 1), retaining the exact spectral energy density tau(eta) alongside the coupled scalar-vector Fourier projection reduces the three-density dual problem via an exact completing-the-square lemma to a one-variable piecewise-analytic problem, strictly beating the Wang-Xie (arXiv:2611.01741) constants in every dimension n = 2,...,10 under rigorous zero-float interval arithmetic; in dimension n = 2, unifying Speciel's trace bound (arXiv:2610.05636) with the three-density Fourier bound through the spectral average ratio rho = m_k / lambda_k at the exact rational threshold rho_0 = 37/40 establishes the certified planar Dirichlet lower bound lambda_k(Omega) >= (37/54)(4 pi k / |Omega|) = 0.685185... (4 pi k / |Omega|), strictly surpassing both Speciel (2/3) and Wang-Xie (0.681188). All numerical certificates are verified by an AST-audited zero-float mpmath.iv + Fraction suite (AST_AUDIT=(0,0,0)), 8/8 adversarial pytest tests, and 61 standalone Init-only Lean 4.36.0 theorems formalizing the algebraic engines and rational headline bounds.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-53N9ZC7X1E9MNS8T v1 [Spectral Theory (ma...] 11 Dec 2026
 
 Polyanalytic Berger–Shaw Traces, All-Dimension
 Complex-Structure Hyponormality, and Improved

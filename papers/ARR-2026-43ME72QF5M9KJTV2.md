@@ -30,11 +30,13 @@ We develop a unified, self-contained mod-l arithmetic theory for anemic weight-2
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-43ME72QF5M9KJTV2 v1 [math.NT] 13 Dec 2026
+
 Exact Anemic Eisenstein Socle Equality at Arbitrary
 Level and Character Order, Sturm-Free Elimination,
 Mirror Non-Gorenstein Duality, and Explicit
 Generalized Fermat Closures
-Lluís Eriksson
+Lluis Eriksson
 December 2026
 
 Abstract

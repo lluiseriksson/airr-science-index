@@ -30,6 +30,8 @@ We establish an unconditional polynomial-time approximation ratio strictly excee
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3WBG0NNYEG9FT9TJ v2 [Mathematics] 10 Dec 2026
+
 Breaking the 0.621 Barrier for Quantum Max-Cut
 Without Matchings:
 Oblate 3D Gaussian Rounding, Antipodally-Conjugate

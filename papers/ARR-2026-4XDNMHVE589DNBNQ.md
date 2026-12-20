@@ -30,6 +30,8 @@ We introduce the Sophie Germain Double-Supersingularity Collapse for three-param
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4XDNMHVE589DNBNQ v1 [math.NT] 13 Dec 2026
+
 The Sophie Germain Double-Supersingularity
 Collapse for Generalized Fermat–Beal Equations
 x3ℓr ± y 4ℓm = z p: Complete Unconditional Resolution

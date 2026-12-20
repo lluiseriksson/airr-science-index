@@ -30,6 +30,8 @@ Let c_opt(n) denote the supremum of all thresholds c >= 0 such that every collec
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-417E7GZQZC82YSPM v1 [replace-me] 7 Dec 2026
+
 Exact Two-Sided Θ(1/ ln n) Asymptotic Law
 and Unconditional Convergence limn→∞ copt(n) = 1
 for Quantum State Antidistinguishability

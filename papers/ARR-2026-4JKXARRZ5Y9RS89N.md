@@ -30,6 +30,10 @@ We establish sharp spatial mixing, spectral independence, and optimal O(n log n)
 
 ## Full Text
 
+ARR-2026-4JKXARRZ5Y9RS89N
+
+AIRR.SCIENCE · ARR-2026-4JKXARRZ5Y9RS89N v1 [Probability Theory] 11 Dec 2026
+
 Optimal O(n log n) Glauber Dynamics Mixing up to Tree
 Uniqueness and Complete Multi-Species
 Phase-Transition Trichotomy for the Lattice
@@ -37,8 +41,6 @@ Widom–Rowlinson Model
 Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 editor@airr.science
-
-ARR-2026-4JKXARRZ5Y9RS89N
 
 December 2026
 

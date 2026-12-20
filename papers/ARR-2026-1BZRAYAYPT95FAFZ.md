@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** constructive Yang-Mills theory, Balaban renormalization group, orthogonal tree-transport frames, unfrozen determinant Hessian, cluster-by-cluster Cauchy bound, Kotecky-Preiss expansion, Cover-Root Scaling, finite-range Schur complement, D4 lattice
-- **AIRR-RATING-1.4 Screening:** 5.47/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.53/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261bzrayaypt95fafz.v1](https://n2t.net/ark:/77985/a1arr20261bzrayaypt95fafz.v1)
 
 ## How to Cite

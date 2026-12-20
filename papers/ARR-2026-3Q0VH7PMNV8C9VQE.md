@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, lattice Yang-Mills, Balaban renormalization group, discrete Hodge Laplacian, block-Poincare inequality, discrete Bochner-Weitzenbock identity, Combes-Thomas exponential decay, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.90/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.40/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263q0vh7pmnv8c9vqe.v2](https://n2t.net/ark:/77985/a1arr20263q0vh7pmnv8c9vqe.v2)
 
 ## How to Cite

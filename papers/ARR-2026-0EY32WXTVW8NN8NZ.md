@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, hypercube statistics, parity-sum obstruction, self-convolution, Gowers U2 norm, Sturm polynomial certificates, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 5.35/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.13/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260ey32wxtvw8nn8nz.v1](https://n2t.net/ark:/77985/a1arr20260ey32wxtvw8nn8nz.v1)
 
 ## How to Cite

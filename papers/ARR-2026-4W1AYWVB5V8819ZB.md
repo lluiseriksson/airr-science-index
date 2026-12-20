@@ -30,6 +30,8 @@ We sharpen the universal two-set sum-difference inequality in arbitrary abelian 
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4W1AYWVB5V8819ZB v1 [Mathematics] 9 Dec 2026
+
 Exact Minimax Duality and Sharp World Records for
 the Two-Copy Matúš–Csirmaz Sum–Difference
 Hierarchy

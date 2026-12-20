@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Operator Theory
 - **Keywords:** Araki-Lieb-Thirring inequality, Golden-Thompson inequality, Kantorovich constant, Halmos two-subspace theorem, Heinz means, logarithmic mean, Lazarevic inequality, Weyl log-majorization, matrix Young inequality, Kubo-Ando operator means, Loewner partial order, Carlson inequality
-- **AIRR-RATING-1.4 Screening:** 5.29/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.91/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265geasvf4f98qs8d2.v1](https://n2t.net/ark:/77985/a1arr20265geasvf4f98qs8d2.v1)
 
 ## How to Cite

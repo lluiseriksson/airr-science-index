@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** static hybrid potentials, gluonic excitations, Sigma_g+ and Pi_u channels, Osterwalder-Seiler reflection positivity, SU(2) closed-tube hybrid gap, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.82/10 (4★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731220](https://doi.org/10.5281/zenodo.24731220) · **ARK:** [ark:/77985/a1arr202663abhmd3va9ypsz4.v1](https://n2t.net/ark:/77985/a1arr202663abhmd3va9ypsz4.v1)
 
 ## How to Cite

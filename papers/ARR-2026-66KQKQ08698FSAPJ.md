@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** transfer matrix positivity, effective mass monotonicity, Lepage-Parisi signal-to-noise problem, glueball correlators, Clebsch-Gordan character expansion, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24670968](https://doi.org/10.5281/zenodo.24670968) · **ARK:** [ark:/77985/a1arr202666kqkq08698fsapj.v1](https://n2t.net/ark:/77985/a1arr202666kqkq08698fsapj.v1)
 
 ## How to Cite

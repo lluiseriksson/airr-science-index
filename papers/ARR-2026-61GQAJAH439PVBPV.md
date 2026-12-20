@@ -30,10 +30,12 @@ We establish polynomial-time semidefinite programming (SDP) approximation algori
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-61GQAJAH439PVBPV v1 [Quantum Information] 13 Dec 2026
+
 Breaking the 1/d3 and 1/d2 Barriers for 2-Local Qudit
 Hamiltonians via Isserlis–SWAP Born-Squared Gaussian
 Rounding
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 editor@airr.science
 

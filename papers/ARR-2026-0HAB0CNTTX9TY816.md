@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Balaban renormalization group, Schur-Woodbury telescoping, asymptotic freedom, 4D D4 lattice, anisotropic speed of light, 3D FCC octahedral anisotropy, rotational isotropy, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.08/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.17/10 (3★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260hab0cnttx9ty816.v1](https://n2t.net/ark:/77985/a1arr20260hab0cnttx9ty816.v1)
 
 ## How to Cite

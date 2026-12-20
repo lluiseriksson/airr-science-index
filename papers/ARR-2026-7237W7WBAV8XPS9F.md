@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Quantum Information, Combinatorics, Spectral Graph Theory
 - **Keywords:** Quantum Max-Cut, gauge-twisted Heisenberg model, loop-gas representation, Temperley-Lieb algebra, diamagnetic inequality, bipartite rigidity, chiral flux phase, Perron-Frobenius theory, Schur-Weyl duality, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.60/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.50/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20267237w7wbav8xps9f.v1](https://n2t.net/ark:/77985/a1arr20267237w7wbav8xps9f.v1)
 
 ## How to Cite

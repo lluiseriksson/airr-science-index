@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Classical Analysis and ODEs, Functional Analysis
 - **Keywords:** Polya-Knopp inequality, Carleman's inequality, weighted geometric mean, sharp constants, Bellman recursion, second-order phase transition, geometric weights, zero-float interval arithmetic, Lean 4
-- **AIRR-RATING-1.4 Screening:** 8.30/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 6.63/10 (7★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260s8qj7xms38cmtza.v1](https://n2t.net/ark:/77985/a1arr20260s8qj7xms38cmtza.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 For nonnegative weights lambda_n with lambda_1 > 0, partial sums Lambda_n and weighted geometric means G_n = prod_{k <= n} x_k^{lambda_k / Lambda_n}, Polya proved sum_n lambda_n G_n < e sum_n lambda_n x_n, with e best possible. We determine, for every real beta, the best constant K(beta) in sum_{n >= 1} lambda_n Lambda_n^{-beta} G_n <= K sum_{n >= 1} lambda_n Lambda_n^{-beta} x_n uniformly over all weights. We prove that K(beta) = e^{1 - beta} if and only if beta <= beta* = 1 - log 2, and that K(beta) = 1 + 1/u for beta >= beta*, where u >= 1 solves u - log(1 + u) = beta. Equivalently, K(beta) = sup_{s > 1 - beta} (s + beta)/(s + beta - 1 + e^{-s}) for every real beta. The function K is strictly decreasing, convex, and continuously differentiable, and its second derivative jumps from 2 to 10 at beta* (equaling e^{1 - beta} below beta* and (1 + u)(2u + 3)/u^5 above beta*): the extremal mechanism changes from sequences spread over all scales to sequences concentrated on the first atom. For geometric weights Lambda_n = rho^{n - 1} (rho > 1) we determine the best constant in closed form, showing K_lambda(beta) = rho^{(1 - beta)/(rho - 1)} if and only if beta <= beta_c(rho) = 1 - ((rho - 1) log(1 + 1/rho))/log rho, and otherwise the unique root K > 1 of rho^{-beta}(1 - 1/(rho K))^rho = 1 - 1/K; for beta = 0 this yields rho^{1/(rho - 1)}, for instance (1 + 1/m)^m when rho = 1 + 1/m, and for rho = 2, beta = 1 it yields (1 + sqrt(2))/2. For Carleman's weights lambda_n = 1 we prove, by a certified exact rational interval computation at resolution 2^{-200}, that e^{1 - beta} remains the best constant in sum n^{-beta}(x_1... x_n)^{1/n} <= K sum n^{-beta} x_n exactly up to a threshold beta_1 in [0.415070, 0.415075], strictly beyond beta* and certifiably distinct from beta_c(2) = 2 - log_2 3. All proofs rest on one scale-invariant Bellman recursion. Every numerical statement is independently re-verified in AST-audited zero-float rational interval arithmetic (AST=(0,0,0), ALL_PASS), at 50-digit mpmath precision (HP_ALL_PASS), by a 49-test pytest -W error suite, and by Init-only Lean 4.36.0 kernel proofs (-DwarningAsError=true, axioms <= {propext, Quot.sound}, zero sorry).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-0S8QJ7XMS38CMTZA v1 [Mathematics] 12 Dec 2026
 
 THE WEIGHTED INEQUALITY OF PÓLYA AND KNOPP
 WITH WEIGHTS Λ−β

@@ -30,6 +30,8 @@ The celebrated Bottcher-Wenzel inequality (||[A,B]||_F <= sqrt(2)||A||_F||B||_F)
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-494RQVTAJ09M8VPW v1 [Linear Algebra] 13 Dec 2026
+
 Exact Iterated Böttcher–Wenzel Inequalities in
 Schatten-p Norms: Universal Hermitian Lie-Tree Laws,
 Henrici Odd–Even Rational Staircases, Minkowski sl2(R)

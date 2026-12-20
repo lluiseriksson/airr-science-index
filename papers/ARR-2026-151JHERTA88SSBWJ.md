@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, lattice gauge theory, Balaban renormalization group, CMP116 fluctuation reduction, block constraint elimination, discrete Hodge identity, Sylvester determinant identity, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.70/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.27/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026151jherta88ssbwj.v2](https://n2t.net/ark:/77985/a1arr2026151jherta88ssbwj.v2)
 
 ## How to Cite

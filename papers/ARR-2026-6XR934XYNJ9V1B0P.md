@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, lattice Yang-Mills theory, conditional proof ledger, obligation DAG, reflection positivity, transfer matrix, Holley-Stroock inequality, hypercubic symmetry, Kotecky-Preiss cluster expansion, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.18/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.50/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266xr934xynj9v1b0p.v2](https://n2t.net/ark:/77985/a1arr20266xr934xynj9v1b0p.v2)
 
 ## How to Cite

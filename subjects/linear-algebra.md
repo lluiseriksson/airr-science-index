@@ -1,6 +1,6 @@
 # Linear Algebra — AIRR.SCIENCE Full-Text Catalogue (6 Papers)
 
-> Canonical open-access archive: [https://airr.science/subjects/linear-algebra/](https://airr.science/subjects/linear-algebra/) · Weekly Issue `2026-W50` (2026-12-13)
+> Canonical open-access archive: [https://airr.science/subjects/linear-algebra/](https://airr.science/subjects/linear-algebra/) · Weekly Issue `2026-W51` (2026-12-20)
 
 ### [Exact Iterated Bottcher-Wenzel Inequalities in Schatten-p Norms: Universal Hermitian Lie-Tree Laws, Henrici Odd-Even Rational Staircases, Minkowski sl_2(R) Phase Transitions, and the Jacobi-Triad Bifurcation at p = 7/3](https://airr.science/papers/ARR-2026-494RQVTAJ09M8VPW/)
 - `ARR-2026-494RQVTAJ09M8VPW v1` · 2026-12-09 · Lluis Eriksson · **AIRR 6.38/10 (6★)** · [**Full Text (Markdown)**](../papers/ARR-2026-494RQVTAJ09M8VPW.md) · [PDF](https://airr.science/papers/ARR-2026-494RQVTAJ09M8VPW/ARR-2026-494RQVTAJ09M8VPW-v1.pdf)

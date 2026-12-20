@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, transfer operator, uniform spectral modulus, tensorization, Markov chain mixing cutoff, Walsh-Hadamard diagonalization, Weyl-Rayleigh perturbation, Onsager-Kaufman duality, 2D Ising model, sharp counterexamples, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 6.60/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.50/10 (6★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263exxmxjd119j1r6r.v2](https://n2t.net/ark:/77985/a1arr20263exxmxjd119j1r6r.v2)
 
 ## How to Cite

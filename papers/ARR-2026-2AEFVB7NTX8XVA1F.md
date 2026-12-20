@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Yang-Mills, SU(N) lattice gauge theory, 't Hooft vortex, electric-magnetic duality, Tomboulis-Yaffe confinement, center vortices, D4 root lattice, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.85/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.93/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20262aefvb7ntx8xva1f.v1](https://n2t.net/ark:/77985/a1arr20262aefvb7ntx8xva1f.v1)
 
 ## How to Cite

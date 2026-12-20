@@ -30,6 +30,8 @@ We establish unconditional polynomial-time approximation algorithms for the Quan
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4367SFRYCS9TP9SF v1 [Quantum Information] 10 Dec 2026
+
 Breaking the 1/2 Barrier for Quantum Max-d-Cut for
 All d ≥ 3
 via Jucys–Murphy Star Monogamy and SU (d)-Invariant

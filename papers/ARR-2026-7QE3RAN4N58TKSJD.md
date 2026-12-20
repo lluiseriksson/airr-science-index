@@ -30,6 +30,8 @@ We determine the exact quantitative hierarchy separating pairwise doubly nonnega
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-7QE3RAN4N58TKSJD v1 [Combinatorics] 13 Dec 2026
+
 Symmetry-Reduced Parrilo Level-1 Semidefinite
 Barriers for the
 Bipartite Crossing Number of Km,n

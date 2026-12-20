@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, transverse-field Ising model, Majorana covariance, GKLS master equation, Davies dynamics, KMS Dirichlet form, small-sample model selection, AICc, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.78/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.42/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026483tabvbkh939v3q.v2](https://n2t.net/ark:/77985/a1arr2026483tabvbkh939v3q.v2)
 
 ## How to Cite

@@ -30,6 +30,8 @@ Classical cellular chemoreception suffers catastrophic sensitivity collapse in l
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-013SZCYP3H84WADN v1 [airr-non-commutativ...] 13 Dec 2026
+
 Non-Commutative Quantum Cellular Chemotaxis:
 Saturation-Invariant Quantum Sensing, Irreducible
 Classical-Reset Breaking, and Dephasing-Induced

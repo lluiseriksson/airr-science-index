@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Probability Theory, Mathematical Physics, Statistical Mechanics, Differential Geometry
 - **Keywords:** logarithmic Sobolev inequality, classical compact Lie groups, Stiefel manifolds, Riemannian submersion, lattice Yang-Mills theory, Otto-Reznikoff criterion, strong-coupling uniqueness, mass gap, Schwinger-Dyson identity, Lean 4
-- **AIRR-RATING-1.4 Screening:** 5.70/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.40/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264d8yxhrcym8txbw4.v1](https://n2t.net/ark:/77985/a1arr20264d8yxhrcym8txbw4.v1)
 
 ## How to Cite
@@ -30,14 +30,16 @@ We introduce a dimension-weighted Schur-averaged Riemannian fibration principle 
 
 ## Full Text
 
+ARR-2026-4D8YXHRCYM8TXBW4
+
+AIRR.SCIENCE · ARR-2026-4D8YXHRCYM8TXBW4 v1 [Probability Theory] 11 Dec 2026
+
 Schur-Averaged Fibration Log-Sobolev Inequalities for
 Classical Compact Lie Groups, Stiefel Manifolds, and
 Strong-Coupling Lattice Yang–Mills Theory
 Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 editor@airr.science
-
-ARR-2026-4D8YXHRCYM8TXBW4
 
 December 11, 2026
 Abstract

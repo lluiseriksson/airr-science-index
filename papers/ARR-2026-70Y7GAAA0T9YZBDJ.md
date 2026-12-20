@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Graph Theory
 - **Keywords:** Bondage number, Teschner conjecture, Hadamard designs, Hall (15,7,3) designs, Projective geometry PG(3,2), DRAT/LRAT proof certification, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 3.53/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.42/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202670y7gaaa0t9yzbdj.v1](https://n2t.net/ark:/77985/a1arr202670y7gaaa0t9yzbdj.v1)
 
 ## How to Cite

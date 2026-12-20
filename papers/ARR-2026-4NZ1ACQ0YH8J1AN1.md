@@ -30,6 +30,8 @@ Let M(n) denote the minimum over all equal partitions A u B = {1,..., 2n} (|A| =
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-4NZ1ACQ0YH8J1AN1 v1 [Mathematics] 13 Dec 2026
+
 Breaking the 0.3805 Barrier on Erdős’s Minimum
 Overlap Problem via Two-Certificate Continuous
 Fourier–Variance SOCP Duality

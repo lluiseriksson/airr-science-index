@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** staggered kinetic-hopping correlator, chiral-difference sum rule, chiral symmetry breaking, 1D SU(2) flavor-ordering reversal, Kogut-Susskind staggered fermions, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.70/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.83/10 (4★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731246](https://doi.org/10.5281/zenodo.24731246) · **ARK:** [ark:/77985/a1arr2026153qcqegm68tzth5.v1](https://n2t.net/ark:/77985/a1arr2026153qcqegm68tzth5.v1)
 
 ## How to Cite

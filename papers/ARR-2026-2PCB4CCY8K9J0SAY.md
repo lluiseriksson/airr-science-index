@@ -30,6 +30,8 @@ We advance the approximation and spectral theory of the Quantum Max-d-Cut proble
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2PCB4CCY8K9J0SAY v1 [Quantum Information] 10 Dec 2026
+
 Breaking 2/3 for Quantum Max-3-Cut, Exact SU (d)
 Complete Bipartite Spectra, and the Local-Block
 Barrier for lim inf d→∞ αd > 1/2

@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-7Y3YQXQ26J89QBAM/](https://airr.science/papers/ARR-2026-7Y3YQXQ26J89QBAM/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-7Y3YQXQ26J89QBAM/ARR-2026-7Y3YQXQ26J89QBAM-v1.pdf](https://airr.science/papers/ARR-2026-7Y3YQXQ26J89QBAM/ARR-2026-7Y3YQXQ26J89QBAM-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-7Y3YQXQ26J89QBAM` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Quantum Physics, Metric Geometry, Harmonic Analysis
 - **Keywords:** Bures-Wasserstein distance, Schoenberg snowflaking, Negative type, Compact rank-one symmetric spaces, Division algebras, Qubit Bloch ball, Ptolemy constant, Trace distance, Quantum information geometry, Lean 4
 - **AIRR-RATING-1.4 Screening:** Open Access
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Exact Schoenberg Snowflaking Classification Across Division-Algebra Projective Spaces, the Full Qubit Bloch Ball, and Sharp Quantum Ptolemy Constants. AIRR.SCIENCE, ARR-2026-7Y3YQXQ26J89QBAM (v1). https://airr.science/papers/ARR-2026-7Y3YQXQ26J89QBAM/
+> Lluis Eriksson (2026). Exact Schoenberg Snowflaking Classification Across Division-Algebra Projective Spaces, the Full Qubit Bloch Ball, and Sharp Quantum Ptolemy Constants. AIRR.SCIENCE, ARR-2026-7Y3YQXQ26J89QBAM (v1). https://airr.science/papers/ARR-2026-7Y3YQXQ26J89QBAM/
 
 ```bibtex
 @article{arr_2026_7y3yqxq26j89qbam,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Exact Schoenberg Snowflaking Classification Across Division-Algebra Projective Spaces, the Full Qubit Bloch Ball, and Sharp Quantum Ptolemy Constants}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -29,6 +29,8 @@
 We establish the exact critical Schoenberg snowflaking exponents (thresholds for isometric Hilbert-space embeddability and positive-definite radial kernels exp(-t d^p)) and sharp four-point Ptolemy constants for the Bures-Wasserstein, Bures geodesic angle, and trace distances across mixed and pure quantum state spaces, completely resolving Open Problems 8.2 and 8.3 of ARR-2026-4RWY43W6XM9Z9BNP. First, via an isometric lift of the full mixed qubit Bloch ball (D_2, d_BW) onto the closed upper hemisphere (S^3_+, 2 sin(theta/4)) and a Cauchy double-branch-cut identity on the infinite-dimensional Hilbert sphere S^infty, we prove p_*(D_2, d_BW) = p_*(S^n, 2 sin(theta/4)) = p_*(S^infty, 2 sin(theta/4)) = 1 (attained), together with an explicit closed-form negative S^3 Gegenbauer spectrum. Second, across all compact rank-one symmetric spaces FP^{d-1} over the four normed division algebras F in {R, C, H, O} (kappa = dim_R F in {1, 2, 4, 8}), we prove the complete classification p_*(FP^{d-1}, d_BW) = max(0, 1 - kappa*(d-2)/2): 1 (attained) for d=2, 1/2 (attained, certified by an exact rational lemniscate constant bound) for real pure qutrits RP^2, and total collapse 0 whenever kappa*(d-2) >= 2 (in particular p_*(CP^{d-1}, d_BW) = p_*(D_d, d_BW) = 0 for all d >= 3, contrasting sharply with Assouad's bi-Lipschitz snowflaking theorem). By a Sturm-Liouville integration-by-parts argument, the same total collapse p_*(CP^{d-1}, d_phi) = 0 (d >= 3) holds for every fidelity metric phi(s) = (1-s)^{1/2} h(s) with h in C^6([0,1]), h > 0 on [0,1], and phi'(0) < 0, including the Bures geodesic angle d_A = arccos F. Third, we complete the exact trace-distance Ptolemy ladder Pi(D_d, d_1) in {1, 4/3, 2} for d = 2, 3, >= 4 via a four-line sharp Schatten-Hilbert-Schmidt equivalence on traceless 3x3 Hermitian matrices. Fourth, we prove a purely algebraic universal inequality over Q(sqrt(2)) showing that every Ptolemaic metric space (X, e) with diam(X, e) <= 2 satisfies Pi(X, sqrt(2 - sqrt(4 - e^2))) <= 1 + 1/sqrt(2), establishing Pi(D_2, d_BW) = Pi(FP^{d-1}, d_BW) = Pi(S^infty, 2 sin(theta/4)) = 1 + 1/sqrt(2) for all d >= 2, in sharp contrast to Pi(D_2, d_A) = 2. All algebraic identities, exact Q(sqrt(2)) inequalities, and finite-horizon rational certificates are verified by an AST-audited zero-float Python suite and formalized in 27 standalone Init-only Lean 4.36.0 theorems (0 sorryAx, 0 native_decide).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-7Y3YQXQ26J89QBAM v1 [Mathematics] 13 Dec 2026
 
 Exact Schoenberg Snowflaking Classification Across
 Division-Algebra Projective Spaces, the Full Qubit

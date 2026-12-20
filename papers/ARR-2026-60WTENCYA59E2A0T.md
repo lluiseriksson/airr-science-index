@@ -30,6 +30,8 @@ We resolve the Komlos conjecture for q-th root-of-unity discrepancy Udisc_q(C) a
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-60WTENCYA59E2A0T v1 [Combinatorics] 13 Dec 2026
+
 Uniform Dimension-Free Root-of-Unity Komlós
 Bounds
 and Sharp All-Block-Dimension Euclidean

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics
 - **Keywords:** affine subspace statistics, finite fields, conic doubling, de Bruijn-Erdos theorem, affine-line closure rigidity, non-square hyperplane cliff, exact extremal combinatorics, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 4.43/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.32/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202627njfp2fzx8mtagp.v1](https://n2t.net/ark:/77985/a1arr202627njfp2fzx8mtagp.v1)
 
 ## How to Cite

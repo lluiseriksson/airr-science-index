@@ -30,12 +30,14 @@ We determine the exact critical negative-type (snowflaking) exponents and Ptolem
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2WHFM41D5K9HFSK2 v1 [Mathematics] 13 Dec 2026
+
 Exact Bures–Wasserstein Snowflaking Collapse,
 Hilbert-Sphere Negative Type,
 Exact Quantum Ptolemaic Constants, and the 4-Point
 Resolvent–Integral
 Separation for Quantum Jensen–Shannon Divergence
-Lluís Eriksson
+Lluis Eriksson
 Independent Researcher, Östersund, Sweden
 Companion Repository: https://github.com/lluiseriksson/quantum-bw-jsd-ptolemy
 

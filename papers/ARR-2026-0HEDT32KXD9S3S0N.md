@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Computer and information sciences
 - **Keywords:** border rank, tensor rank, spin-factor Jordan algebras, matrix Jordan algebras, Koszul flattenings, Strassen commutator equations, classical Lie algebras, Lean 4 formal verification
-- **AIRR-RATING-1.4 Screening:** 3.40/10 (3★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 4.00/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24642011](https://doi.org/10.5281/zenodo.24642011) · **ARK:** [ark:/77985/a1arr20260hedt32kxd9s3s0n.v1](https://n2t.net/ark:/77985/a1arr20260hedt32kxd9s3s0n.v1)
 
 ## How to Cite

@@ -30,11 +30,13 @@ We establish three non-perturbative, O(1)-coupling, all-rank (N >= 2) theorems f
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3CCKMJ43D99DATBP v1 [Mathematical physics] 13 Dec 2026
+
 Exact Adjoint-Curvature Rigidity, Physical-Space
 Reflection-Positivity Dichotomy, and Non-Perturbative
 Bulk Transition Brackets for 4D SU(N ) Bhanot–Creutz
 Lattice Gauge Theory on D4 and Z4
-Lluís Eriksson
+Lluis Eriksson
 December 2026
 Abstract
 We establish three non-perturbative, O(1)-coupling, all-rank (N ≥ 2) theorems for fourdimensional SU(N ) lattice gauge theory with the mixed fundamental–adjoint Bhanot–Creutz
@@ -113,7 +115,7 @@ are certified by an AST-audited zero-float interval certifier.
 
 Introduction
 
-The mixed fundamental–adjoint lattice gauge action introduced by Bhanot and Creutz [4, 3],
+The mixed fundamental–adjoint lattice gauge action introduced by Bhanot and Creutz [?, ?],
 SFA (U ) =
 
 X
@@ -130,18 +132,18 @@ N2
 
 (1)
 
-is a canonical laboratory for non-perturbative four-dimensional SU(N ) Yang–Mills theory [21,
-15, 16]. Its phase diagram interpolates between the standard Wilson theory (βA = 0) and the
-pure center-blind PSU(N ) = SU(N )/ZN adjoint theory (βF = 0) [13, 14], exhibits a famous bulk
-phase transition at large positive βA , and has been widely used in negative-βA attempts to smooth
-lattice artifacts or test universality [4, 19].
+is a canonical laboratory for non-perturbative four-dimensional SU(N ) Yang–Mills theory [?, ?, ?].
+Its phase diagram interpolates between the standard Wilson theory (βA = 0) and the pure
+center-blind PSU(N ) = SU(N )/ZN adjoint theory (βF = 0) [?, ?], exhibits a famous bulk phase
+transition at large positive βA , and has been widely used in negative-βA attempts to smooth
+lattice artifacts or test universality [?, ?].
 Despite four decades of Monte Carlo and mean-field studies, three fundamental mathematical
 questions about (1) across all N ≥ 2 and on non-hypercubic 4D geometries such as Celmaster’s
-body-centered hypercubic (D4 ) root lattice [6] have remained unaddressed rigorously:
+body-centered hypercubic (D4 ) root lattice [?] have remained unaddressed rigorously:
 • Bakry–Émery curvature rectification across rank N and plaquette perimeter m: Bakry–Émery
 curvature-dimension criteria and logarithmic Sobolev inequalities (LSI) have been used to
 establish volume-uniform ergodicity, Langevin spectral gaps, and large-N factorization for
-high-temperature lattice Yang–Mills models [1, 22, 12, 2, 7, 18]. Can a mixed adjoint term
+high-temperature lattice Yang–Mills models [?, ?, ?, ?, ?, ?]. Can a mixed adjoint term
 βA =
 ̸ 0 improve this sufficient pointwise Bakry–Émery curvature floor over pure Wilson
 P
@@ -189,7 +191,7 @@ rigorously bracket the non-analyticity of the large-N scaled free energy inside 
 11
 and c∗D4 ∈ [ 11
 32 , 1.1976] (and inside [ 2 , 0.9420] and [ 32 , 0.7122] when invoking the large-N
-Gross–Witten–Wadia rate function [11, 20]).
+Gross–Witten–Wadia rate function [?, ?]).
 The proofs of all theorems are completely self-contained within this paper. Every combinatorial, algebraic, and universal N ≥ 4 lemma is additionally checked in Mathlib-free Lean 4.36.0
 (lean/Core.lean, 11/11 theorems, 0 sorryAx, 0 Classical.choice), and all numerical intervals in Tables 1–3 are independently certified by an AST-audited zero-float mpmath.iv script
 (src/certify_ym246.py) and verified against live matrix tests (tests/test_ym246.py).
@@ -1025,10 +1027,10 @@ e∈P ∥Xe ∥F over all P ∈ P(Λ) counts each
 N λ̃min (N, m; r)
 link npl times. By (4), npl m = 24 on both Z4 and D4 ; adding RicSU(N ) = N2 I from (3) yields (25).
 The LSI, Poincaré, T2 , and concentration inequalities follow directly from the Bakry–Émery
-criterion [1, 2].
+criterion [?, ?].
 Remark 3.3 (Scope of Bakry–Émery rectification). Corollary 3.2 optimizes the sufficient pointwise
 Bakry–Émery Ricci–Hessian lower bound (25) (the standard mechanism yielding volume-uniform
-LSI and Langevin ergodicity in lattice Yang–Mills theory [22, 12, 7, 18]), rather than an intrinsic
+LSI and Langevin ergodicity in lattice Yang–Mills theory [?, ?, ?, ?]), rather than an intrinsic
 phase boundary of the Gibbs measure. Theorem 3.1 shows that this pointwise curvature bound
 admits strict adjoint rectification if and only if N ∈ {2, 3}.
 
@@ -1372,13 +1374,14 @@ r ∈ Φ(D4 ) has coordinates in {−1, 0, 1}, and every elementary triangle (0,
 satisfies |r1,µ − r2,µ | ≤ 1, so it cannot have both r1,µ = +1 and r2,µ = −1. Thus 0/96 triangles
 at the origin cross xk = 0 (whereas 8/96 cross x0 = x1 , e.g. r1 = (1, 0, 1, 0) and r2 = (0, 1, 1, 0)).
 Because no triangle crosses any site hyperplane Hk,m = {xk = m}, for any real class function
-f (V ) = f (V ∗ ) the Boltzmann weight factors as eS+ eS− with Θk,m (S+ ) = S− , immediately
-giving site-RP ⟨Θk,m (F )F ⟩ ≥ 0 and T2 = T ∗ T ⪰ 0 on Hphys [15, 10]. Under the four sitereflection families Θk,m , an elementary triangle T0 spanning unit intervals in three coordinates
-(say x0 , x1 , x2 ∈ [0, 1]) and fixed at an even fourth coordinate (x3 = 0) maps to distinct translates
-spanning every unit cube [m0 , m0 + 1] × [m1 , m1 + 1] × [m2 , m2 + 1] (mj ∈ Z/2LZ) on every
-even x3 -slice (L slices), generating an orbit Orbsite (T0 ) of size (2L)3 L = 8L4 = |V (D4 /(2LZ4 ))|.
-Applying the Fröhlich–Israel–Lieb–Simon (FILS) chessboard inequality [10] iteratively across the
-four orthogonal site-reflection families yields, for any single-triangle observable A(VT0 ) ≥ 0,
+f (V ) = f (V ∗ ) the Boltzmann weight factors as eS+ eS− with Θk,m (S+ ) = S− , immediately giving
+site-RP ⟨Θk,m (F )F ⟩ ≥ 0 and T2 = T ∗ T ⪰ 0 on Hphys [?, ?]. Under the four site-reflection families
+Θk,m , an elementary triangle T0 spanning unit intervals in three coordinates (say x0 , x1 , x2 ∈ [0, 1])
+and fixed at an even fourth coordinate (x3 = 0) maps to distinct translates spanning every
+unit cube [m0 , m0 + 1] × [m1 , m1 + 1] × [m2 , m2 + 1] (mj ∈ Z/2LZ) on every even x3 -slice (L
+slices), generating an orbit Orbsite (T0 ) of size (2L)3 L = 8L4 = |V (D4 /(2LZ4 ))|. Applying the
+Fröhlich–Israel–Lieb–Simon (FILS) chessboard inequality [?] iteratively across the four orthogonal
+site-reflection families yields, for any single-triangle observable A(VT0 ) ≥ 0,
 DY
 T ∈S
 
@@ -1669,7 +1672,7 @@ U(N )
 By Schur–Weyl duality on (CN )⊗k , the character (Tr V )k decomposes into irreducible U(N )
 P
 characters as (Tr V )k = λ⊢k, ℓ(λ)≤N f λ sλ (V ), where f λ is the dimension of the Sk -irrep indexed
-by λ [8]. By Schur orthogonality of sλ on U(N ) and the Robinson–Schensted–Knuth (RSK)
+by λ [?]. By Schur orthogonality of sλ on U(N ) and the Robinson–Schensted–Knuth (RSK)
 P
 identity λ⊢k (f λ )2 = k!,
 Z
@@ -1762,7 +1765,7 @@ dt1 · · · dtN .
 θ|t −t |
 
 Since j2 k ∈ [0, θ] and u 7→ sinu u is decreasing on (0, π], we have 2 sin j2 k ≥ (sin θ)|tj − tk |
-pointwise on [−1, 1]N . Evaluating the remaining integral by Selberg’s exact formula [17, 9],
+pointwise on [−1, 1]N . Evaluating the remaining integral by Selberg’s exact formula [?, ?],
 Z
 
 Y
@@ -1915,7 +1918,7 @@ Invoking the established large-N Gross–Witten–Wadia single-link rate functio
 1
 1
 1
-4 − 2 ln(2(1 − m)) (m ∈ [ 2 , 1)) [11, 20] inside axial-gauge Jensen’s inequality sharpens the
+4 − 2 ln(2(1 − m)) (m ∈ [ 2 , 1)) [?, ?] inside axial-gauge Jensen’s inequality sharpens the
 upper endpoints to c∗Z4 ∈ [ 12 , 0.941911] and c∗D4 ∈ [ 11
 32 , 0.712161].
 15
@@ -2219,7 +2222,7 @@ in axial gauge on Z4 and with 12 independent links per site on D4 . Fixing a sin
 (namely h = 2(1−m
 with m∗ = 0.9363 on Z4 and 0.9403 on D4 ) and letting N → ∞, the
 ∗)
-Gross–Witten–Wadia theorem [11, 20] gives limN →∞ N −2 ln Z1 (h, N ) = h − 34 − 12 ln h (convex
+Gross–Witten–Wadia theorem [?, ?] gives limN →∞ N −2 ln Z1 (h, N ) = h − 34 − 12 ln h (convex
 1
 and differentiable on (1, ∞)), so by Griffiths’s lemma limN →∞ mN (h) = 1 − 2h
 = m∗ and
@@ -2266,59 +2269,6 @@ minimum of 3MC (V ) on SU(3) at rSU(3)
 center-invariant terms such as Re Tr(V 2 ) break the N ≥ 4 Bakry–Émery rigidity barrier of
 Theorem 3.1(3) (note that V42 = I4 removes the Tr V4 = 0 vanishing). (3) Upgrade the nonanalyticity proof of Theorem 5.3(3) to a rigorous proof of first-order latent heat discontinuity
 ∆⟨N −2 | Tr VP |2 ⟩ > 0 at c∗Z4 and c∗D4 for sufficiently large N by combining the K4 strictly-balanced
-subgraph deficit 2 rank(S) > |S| with Biskup–Chayes chessboard estimates [5] beyond independentplaquette peeling.
-
-References
-[1] Dominique Bakry and Michel Émery. Diffusions hypercontractives. In Séminaire de Probabilités XIX 1983/84, volume 1123 of Lecture Notes in Mathematics, pages 177–206. Springer,
-1985.
-[2] Dominique Bakry, Ivan Gentil, and Michel Ledoux. Analysis and Geometry of Markov
-Diffusion Operators, volume 348 of Grundlehren der mathematischen Wissenschaften. Springer,
-2014.
-[3] Gyan Bhanot. SU(3) lattice gauge theory in 4 dimensions with a modified Wilson action.
-Physics Letters B, 108(4–5):337–340, 1982.
-[4] Gyan Bhanot and Michael Creutz. Variant actions and phase structure in lattice gauge theory.
-Physical Review D, 24(12):3212–3217, 1981.
-[5] Marek Biskup and Lincoln Chayes. Rigorous analysis of discontinuous phase transitions via
-mean-field bounds. Communications in Mathematical Physics, 238(1–2):53–93, 2003.
-[6] William Celmaster. Gauge theories on the body-centered hypercubic lattice. Physical Review
-D, 26(10):2955–2963, 1982.
+subgraph deficit 2 rank(S) > |S| with Biskup–Chayes chessboard estimates [?] beyond independentplaquette peeling.
 
 18
-
-
-[7] Sourav Chatterjee. Yang–Mills for probabilists. In Probability and Analysis in Interacting
-Physical Systems, volume 283 of Springer Proceedings in Mathematics & Statistics, pages
-1–16. Springer, 2019.
-[8] Persi Diaconis and Mehrdad Shahshahani. On the eigenvalues of random matrices. Journal
-of Applied Probability, 31A:49–62, 1994.
-[9] Peter J. Forrester and S. Ole Warnaar. The importance of the Selberg integral. Bulletin of
-the American Mathematical Society, 45(4):489–534, 2008.
-[10] Jürg Fröhlich, Robert Israel, Elliott H. Lieb, and Barry Simon. Phase transitions and reflection
-positivity. I. General theory and long range lattice models. Communications in Mathematical
-Physics, 62(1):1–34, 1978.
-[11] David J. Gross and Edward Witten. Possible third-order phase transition in the large-N
-lattice gauge theory. Physical Review D, 21(2):446–453, 1980.
-[12] Alice Guionnet and Bogusław Zegarliński. Lectures on logarithmic Sobolev inequalities. In
-Séminaire de Probabilités XXXVI, volume 1801 of Lecture Notes in Mathematics, pages 1–134.
-Springer, 2003.
-[13] Ian G. Halliday and Adam Schwimmer. The phase structure of SU(n)/Zn lattice gauge
-theories. Physics Letters B, 101(5):327–331, 1981.
-[14] Yuri M. Makeenko and Mikhail I. Polikarpov. Phase diagram of mixed lattice gauge theory
-from the viewpoint of large N . Nuclear Physics B, 205(3):386–400, 1982.
-[15] Konrad Osterwalder and Erhard Seiler. Gauge field theories on a lattice. Annals of Physics,
-110(2):440–471, 1978.
-[16] Erhard Seiler. Gauge Theories as a Problem of Constructive Quantum Field Theory and
-Statistical Mechanics, volume 159 of Lecture Notes in Physics. Springer, Berlin, 1982.
-[17] Atle Selberg. Bemerkninger om et multipelt integral. Norsk Matematisk Tidsskrift, 26:71–78,
-1944.
-[18] Hao Shen, Rongchan Zhu, and Xiangchan Zhu. Large N factorization for Yang–Mills measures
-on the lattice. Communications in Mathematical Physics, 394:953–1009, 2022.
-[19] E. T. Tomboulis. Permanent confinement in four-dimensional non-Abelian lattice gauge
-theory. Physical Review Letters, 50(12):885–888, 1983.
-[20] Spenta R. Wadia. N = ∞ phase transition in a class of exactly soluble model lattice gauge
-theories. Physics Letters B, 93(4):403–410, 1980.
-[21] Kenneth G. Wilson. Confinement of quarks. Physical Review D, 10(8):2445–2459, 1974.
-[22] Bogusław Zegarliński. Dobrushin uniqueness theorem and logarithmic Sobolev inequalities.
-Journal of Functional Analysis, 105(1):77–111, 1992.
-
-19

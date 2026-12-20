@@ -30,6 +30,8 @@ For integers n > k >= 1 and F in {R, C}, let c_opt^F(n, k) denote the supremum o
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6VVM0R0WY28ZTAYF v1 [Quantum Information] 7 Dec 2026
+
 Polynomial Subcritical Confinement, Sharp Linear
 k-Secant Pivot Geometry,
 Probabilistic k-Sum Sphere Lifting, and Exact

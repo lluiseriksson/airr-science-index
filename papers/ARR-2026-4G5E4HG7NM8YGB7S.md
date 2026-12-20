@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, typed contract calculus, quantum conditional mutual information, Fawzi-Renner recoverability, Petz recovery map, coherence-loss envelopes, Lindblad semigroups, operator logarithm stability, thermodynamic maintenance power, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.20/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.03/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264g5e4hg7nm8ygb7s.v2](https://n2t.net/ark:/77985/a1arr20264g5e4hg7nm8ygb7s.v2)
 
 ## How to Cite

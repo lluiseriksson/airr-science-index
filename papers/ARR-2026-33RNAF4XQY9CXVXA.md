@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Combinatorics
 - **Keywords:** tropical algebra, max-plus eigenvalue, Kleene star, Hilbert projective metric, Maslov dequantization, Perron-Frobenius, Newton identities, critical-edge thresholds, assignment-cycle duality, Lean 4, zero-float verification
-- **AIRR-RATING-1.4 Screening:** 5.85/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.03/10 (5★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24653427](https://doi.org/10.5281/zenodo.24653427) · **ARK:** [ark:/77985/a1arr202633rnaf4xqy9cxvxa.v2](https://n2t.net/ark:/77985/a1arr202633rnaf4xqy9cxvxa.v2)
 
 ## How to Cite

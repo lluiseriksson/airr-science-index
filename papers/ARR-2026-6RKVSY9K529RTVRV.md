@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Poincare inequality, multiscale martingale decomposition, law of total variance, spectral gap trichotomy, hierarchical block-spin model, Kesten-Stigum threshold, lattice gauge theory, metastability obstructions, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 5.40/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.73/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20266rkvsy9k529rtvrv.v2](https://n2t.net/ark:/77985/a1arr20266rkvsy9k529rtvrv.v2)
 
 ## How to Cite

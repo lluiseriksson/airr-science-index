@@ -30,6 +30,8 @@ Let M(n) denote the minimum over all equal partitions A u B = {1,..., 2n} (|A| =
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3D19A5NXDF8BGVRP v1 [Mathematics] 13 Dec 2026
+
 Surpassing the Pure-Fourier Ceiling on Erdős’s
 Minimum Overlap Problem via Exact-Q Fiber-Slicing
 Box-Diagonal SDP Duality

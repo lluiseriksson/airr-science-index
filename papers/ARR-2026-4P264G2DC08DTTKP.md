@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Z2 lattice gauge theory, Petz recovery map, conditional mutual information, Kramers-Wannier duality, superselection center, Wilson loops, Creutz ratio, Lean 4 verification, zero-float verification
-- **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.23/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20264p264g2dc08dttkp.v2](https://n2t.net/ark:/77985/a1arr20264p264g2dc08dttkp.v2)
 
 ## How to Cite

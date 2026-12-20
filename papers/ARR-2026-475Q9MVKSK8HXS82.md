@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Combinatorics, Information theory, Number theory
 - **Keywords:** Katz-Tao sum-difference, C_3b, additive combinatorics, Shannon entropy, non-Shannon information inequalities, Matus inequalities, Lean 4, zero-float certificate
-- **AIRR-RATING-1.4 Screening:** 8.00/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 4.45/10 (4★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026475q9mvksk8hxs82.v1](https://n2t.net/ark:/77985/a1arr2026475q9mvksk8hxs82.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 We establish a new upper bound for the Katz-Tao sum-difference exponent C_3b = SD({0,1,infinity}; -1) and its universal abelian-group counterpart C_all, valid in every discrete abelian group G without any 2-torsion hypothesis. Specifically, for every finitely supported pair (X, Y) in G^2, 550576 H(X - Y) <= 377990 H(X) + 377990 H(Y) + 246559 H(X + Y), yielding C_3b <= C_all <= 1002539/550576 = 1.820891212112406... < 122/67 = 1.820895522388060..., strictly improving Iqbal's seven-vertex pure-Shannon bound 122/67 (PR #663, Dec. 10, 2026) by the exact rational gap 159/36888592 (~4.3103e-6) and improving Farnamfar's 2-torsion-free and universal bounds by more than 0.00545. Our proof uses the same compact seven-vertex, three-step conditional-copy coupling Q_{7A} (five group variables) and requires only 38 integer-weighted rows in total: 1 monotonicity, 29 submodularities, 3 conditional-independence equalities, 3 support bounds, and only two standard four-variable Matus non-Shannon inequalities (M_3 and M_47, Matus 2007 Theorem 1), with exact zero-residual cancellation of every intermediate non-empty orbit. We also report computational observations on Q_{7A}, noting that pure-Shannon LP relaxations remain at 122/67 across full closure and 30 tested four-step extensions, while linear-rank Ingleton relaxations reach 2416/1329 (~1.8179) on the 16-form core and 9/5 = 1.8000 on the 50-form lattice. Every flat closure, bijective equal-law orbit witness, row validity check, exact zero-residual integer cancellation, symmetrization, and rational comparison is independently verified with zero floating-point arithmetic by an AST-audited pure-stdlib Python verifier (AST=(0,0,0,0), 12/12 adversarial negative controls rejected) and a standalone pure-Init Lean 4.36.0 formalization (-DwarningAsError=true, 0 sorryAx, 0 native_decide).
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-475Q9MVKSK8HXS82 v1 [Combinatorics] 12 Dec 2026
 
 Breaking the Pure-Shannon Barrier for the Katz–Tao
 Sum–Difference Exponent C3b via Two Matúš Cuts on

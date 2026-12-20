@@ -30,6 +30,8 @@ In the Decompose-Lift-Reduce (DLR) framework of Abdi, Cornuejols, and Zlatin (SI
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6ZHQCDBY409NXRZ7 v1 [Discrete Mathematics] 13 Dec 2026
+
 Breaking the Binary and ρ = 2 SBO Barriers for Woodall’s
 Conjecture: A Non-Binary Twisted-Cover Witness at (3, 5),
 an Infinite 2-Hub Family for All τ ≥ 6, ρ ≥ 2, and Universal

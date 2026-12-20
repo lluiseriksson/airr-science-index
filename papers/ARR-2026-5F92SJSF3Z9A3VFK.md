@@ -30,6 +30,8 @@ A distinct covering system of Z is a finite collection of congruence classes {a_
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5F92SJSF3Z9A3VFK v1 [Mathematics] 10 Dec 2026
+
 Sharp Upper Bounds for Pairwise Disjoint Covering
 Systems:
 N ≤ 6, m1-Stratified Thresholds, Odd and Squarefree

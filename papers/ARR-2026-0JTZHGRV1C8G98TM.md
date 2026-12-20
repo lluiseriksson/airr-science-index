@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, SU(2), extended gauge invariance, Makeenko-Migdal equation, two-dimensional Yang-Mills, Wilson holonomy, Haar measure, spherical 5-design, Peter-Weyl, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.43/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.18/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260jtzhgrv1c8g98tm.v2](https://n2t.net/ark:/77985/a1arr20260jtzhgrv1c8g98tm.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Dobrushin uniqueness condition, anisotropic two-dimensional Ising model, transfer matrix spectral gap, exponential decay of correlations, Schur test, Lean 4
-- **AIRR-RATING-1.4 Screening:** 3.42/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.52/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263bq8enxn868skv43.v2](https://n2t.net/ark:/77985/a1arr20263bq8enxn868skv43.v2)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Analysis, Functional Analysis, Discrete Mathematics
 - **Keywords:** discrete Hardy inequality, lattice Laplacian, sharp Hardy constant, Agmon-Allegretto-Piepenbrink, concavity lemma, completely monotone functions, Hardy ground state, exact rational certificates, Lean 4
-- **AIRR-RATING-1.4 Screening:** 7.35/10 (6★, n=1 models)
+- **AIRR-RATING-1.4 Screening:** 5.39/10 (5★, n=2 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20265r0r06w2wn8dk8gr.v1](https://n2t.net/ark:/77985/a1arr20265r0r06w2wn8dk8gr.v1)
 
 ## How to Cite
@@ -29,6 +29,8 @@
 Let lambda_d be the sharp constant in the nearest-neighbour Hardy inequality sum_{edges {x,y}} |f(x)-f(y)|^2 >= lambda_d sum_{x != 0} |f(x)|^2/|x|^2 on Z^d with f(0) = 0. Recent work of Lizama and Alpay shows that lambda_d equals the continuum constant C_d = (d-2)^2/4 exactly for 3 <= d <= 8 and is strictly smaller for d >= 9; for d >= 9 only upper bounds were known (e.g., lambda_9 < 12.2353), no lower bound below C_d was available, and the value of lambda_9 was posed as an open problem. We give the first rigorous two-sided enclosures: 29729/2500 = 11.8916 <= lambda_9 < 2381/200 = 11.905, 72169/5000 = 14.4338 <= lambda_10 < 72343/5000 = 14.4686, 8399/500 = 16.798 <= lambda_11 < 84003/5000 = 16.8006, together with certified enclosures for 12 <= d <= 30 (widths down to 0.0002). Lower bounds arise from explicit positive supersolutions (Agmon-Allegretto-Piepenbrink) glued to a rational power tail (|x|^2 + a)^{-beta}; upper bounds use explicit finitely supported or glued power-tail test functions evaluated by summation by parts. The infinitely many far-field inequalities are reduced to a single one-variable polynomial inequality by a new concavity lemma: for completely monotone radial profiles the per-coordinate contribution to Lg/g is concave in x_j^2, making the coordinate axis extremal from below and the diagonal extremal from above. We also prove that for every d >= 9 the sharp constant is attained by a unique (up to scaling) strictly positive, hyperoctahedrally symmetric ground state in D^{1,2}(Z^d \ {0}). All 29 finite certificates are verified in exact rational arithmetic by an AST-audited zero-float Python verifier (AST_AUDIT=(0,0,0)), independently cross-checked at 60-digit precision with mpmath and 16 pytest -W error tests; orbit enumeration, neighbour structure, polynomial half-line criteria, ground-state identities, headline d=9 far-field polynomials, and two complete finite d=9 certificates (11 <= lambda_9 < 12.2) are additionally kernel-verified in standalone Init-only Lean 4.36.0.
 
 ## Full Text
+
+AIRR.SCIENCE · ARR-2026-5R0R06W2WN8DK8GR v1 [Mathematical Analysis] 12 Dec 2026
 
 Certified two-sided bounds for the sharp lattice Hardy constants
 in dimensions d ≥ 9, and existence of Hardy ground states

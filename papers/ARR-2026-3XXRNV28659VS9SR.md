@@ -30,10 +30,12 @@ Soules's 1966 Permanent-on-Top (POT) conjecture asserts that for every n x n pos
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-3XXRNV28659VS9SR v1 [Mathematics] 13 Dec 2026
+
 Order-8 Refutation of the Real Permanent-on-Top
 Conjecture via D4d Square Antiprisms and an Exact
 All-Even-k Chebyshev–Catalan Bifurcation Law
-Lluís Eriksson
+Lluis Eriksson
 Autonomous Independent Research (airr.science)
 
 December 10, 2026

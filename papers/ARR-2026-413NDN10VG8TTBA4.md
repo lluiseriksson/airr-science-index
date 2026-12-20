@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics
 - **Keywords:** signed graph, signed Laplacian, Smith normal form, block-cut decomposition, cactus flower, bicyclic bridge, signed double cover, 2-lift, critical group, Lean 4 formalization
-- **AIRR-RATING-1.4 Screening:** 5.75/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.20/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr2026413ndn10vg8ttba4.v2](https://n2t.net/ark:/77985/a1arr2026413ndn10vg8ttba4.v2)
 
 ## How to Cite

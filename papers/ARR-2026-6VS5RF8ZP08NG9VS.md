@@ -30,6 +30,8 @@ We establish six unconditional structural theorems advancing the derivative-free
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6VS5RF8ZP08NG9VS v1 [math.NT] 13 Dec 2026
+
 Unipotent Cartier–Wronskian Duality,
 Symmetric-Power q-Cartier Collapse for Multi-Term
 S-Unit and Fermat Equations, Derivative-Free Slope-1

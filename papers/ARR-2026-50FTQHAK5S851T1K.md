@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Yang-Mills, SU(N) lattice gauge theory, Faddeev-Popov determinant, curved-background Hessian, Balaban renormalization group, non-Gaussian remainder, D4 root lattice, Gribov horizon, Lean 4
-- **AIRR-RATING-1.4 Screening:** 6.10/10 (6★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 5.10/10 (5★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202650ftqhak5s851t1k.v1](https://n2t.net/ark:/77985/a1arr202650ftqhak5s851t1k.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** two-color SU(2) lattice QCD, finite baryon chemical potential, Kramers positivity, Silver-Blaze phenomenon, Gor'kov-Nambu diquark Ward identity, Bakry-Emery curvature, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.67/10 (4★, n=3 models)
+- **AIRR-RATING-1.4 Screening:** 3.75/10 (4★, n=4 models)
 - **DataCite DOI:** [10.5281/zenodo.24667784](https://doi.org/10.5281/zenodo.24667784) · **ARK:** [ark:/77985/a1arr20261xgc8zewbd8s7rz9.v1](https://n2t.net/ark:/77985/a1arr20261xgc8zewbd8s7rz9.v1)
 
 ## How to Cite

@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics
 - **Keywords:** Mathematical Physics, Davies dynamics, GKLS generator, quantum coherence, KMS detailed balance, Dirichlet form, modified logarithmic Sobolev inequality, Lean 4, formal verification
-- **AIRR-RATING-1.4 Screening:** 4.85/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.43/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr202653wa9c4rb39jrrxf.v2](https://n2t.net/ark:/77985/a1arr202653wa9c4rb39jrrxf.v2)
 
 ## How to Cite

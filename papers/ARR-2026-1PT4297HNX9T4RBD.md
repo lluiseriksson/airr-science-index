@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Quantum Physics
 - **Keywords:** Quantum Physics, Quantum Zeno Dynamics, Inverse Commutator Norm, Qutrit Control, Tetrahedral Depolarization, Echoed Physical Words, Lean 4 Formalization
-- **AIRR-RATING-1.4 Screening:** 4.53/10 (5★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.48/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20261pt4297hnx9t4rbd.v2](https://n2t.net/ark:/77985/a1arr20261pt4297hnx9t4rbd.v2)
 
 ## How to Cite

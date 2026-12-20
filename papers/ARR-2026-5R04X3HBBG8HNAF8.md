@@ -30,6 +30,8 @@ We resolve the all-order arithmetic, asymptotic design optimality, and division-
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-5R04X3HBBG8HNAF8 v1 [Mathematics] 9 Dec 2026
+
 Smith Normal Form Arithmetic of Exterior Quantum
 Fourier Transforms, Asymptotic 2e1 Design Optimality,
 Universal Dyson β-Trichotomy, and Quaternionic

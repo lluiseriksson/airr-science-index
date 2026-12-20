@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematics, Mathematical Physics, Spectral Theory, Operator Algebras, Linear Algebra
 - **Keywords:** spectral localiser, Clifford pseudospectrum, odd index pairing, Sylvester inertia, Cauchy interlacing, commutator uncertainty inequality, central binomial signature, Hodge duality, Lean 4
-- **AIRR-RATING-1.4 Screening:** 4.40/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 4.40/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20260t8vr98nd49sjv2g.v1](https://n2t.net/ark:/77985/a1arr20260t8vr98nd49sjv2g.v1)
 
 ## How to Cite

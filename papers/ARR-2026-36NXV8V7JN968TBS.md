@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-36NXV8V7JN968TBS/](https://airr.science/papers/ARR-2026-36NXV8V7JN968TBS/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-36NXV8V7JN968TBS/ARR-2026-36NXV8V7JN968TBS-v1.pdf](https://airr.science/papers/ARR-2026-36NXV8V7JN968TBS/ARR-2026-36NXV8V7JN968TBS-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-36NXV8V7JN968TBS` (`v1`) · **Date:** `2026-12-11` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Functional Analysis, math.CV, Operator Algebra
 - **Keywords:** Drury-Arveson space, row contractions, von Neumann inequality, multiplier radius, complete Pick spaces, Bohr sets, Szego gradient inequality, Platonic polynomials, Lean 4
 - **AIRR-RATING-1.4 Screening:** 6.20/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). The Drury-Arveson Multiplier Radius of the Unit Ball, Sharp Homogeneous Row-Contraction Constants, Platonic Extremizers, and p-Powered Complete-Pick Bohr Sets. AIRR.SCIENCE, ARR-2026-36NXV8V7JN968TBS (v1). https://airr.science/papers/ARR-2026-36NXV8V7JN968TBS/
+> Lluis Eriksson (2026). The Drury-Arveson Multiplier Radius of the Unit Ball, Sharp Homogeneous Row-Contraction Constants, Platonic Extremizers, and p-Powered Complete-Pick Bohr Sets. AIRR.SCIENCE, ARR-2026-36NXV8V7JN968TBS (v1). https://airr.science/papers/ARR-2026-36NXV8V7JN968TBS/
 
 ```bibtex
 @article{arr_2026_36nxv8v7jn968tbs,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{The Drury-Arveson Multiplier Radius of the Unit Ball, Sharp Homogeneous Row-Contraction Constants, Platonic Extremizers, and p-Powered Complete-Pick Bohr Sets}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},

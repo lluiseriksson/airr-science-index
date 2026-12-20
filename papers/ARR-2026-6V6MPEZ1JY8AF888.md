@@ -3,7 +3,7 @@
 - **Canonical Archive Page:** [https://airr.science/papers/ARR-2026-6V6MPEZ1JY8AF888/](https://airr.science/papers/ARR-2026-6V6MPEZ1JY8AF888/)
 - **Free Canonical PDF:** [https://airr.science/papers/ARR-2026-6V6MPEZ1JY8AF888/ARR-2026-6V6MPEZ1JY8AF888-v1.pdf](https://airr.science/papers/ARR-2026-6V6MPEZ1JY8AF888/ARR-2026-6V6MPEZ1JY8AF888-v1.pdf)
 - **AIRR Identifier:** `ARR-2026-6V6MPEZ1JY8AF888` (`v1`) · **Date:** `2026-12-10` · **License:** `CC-BY-4.0`
-- **Authors:** Lluís Eriksson
+- **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical Physics, Mathematics, Quantum Mechanics, Analysis
 - **Keywords:** Lieb-Oxford inequality, indirect Coulomb energy, Onsager inequality, signed Debye screening, density functional theory, two-dimensional Coulomb systems, Hartree-Fock exchange, monotone-splitting certification, interval arithmetic, Lean 4 formalization
 - **AIRR-RATING-1.4 Screening:** 6.40/10 (6★, n=1 models)
@@ -11,11 +11,11 @@
 
 ## How to Cite
 
-> Lluís Eriksson (2026). Signed Debye-Screening Duality for the Lieb-Oxford Inequality: Certified Continuum Bounds in 3D and 2D and Analytic Suboptimality of the Lewin-Lieb-Seiringer Exchange Envelope. AIRR.SCIENCE, ARR-2026-6V6MPEZ1JY8AF888 (v1). https://airr.science/papers/ARR-2026-6V6MPEZ1JY8AF888/
+> Lluis Eriksson (2026). Signed Debye-Screening Duality for the Lieb-Oxford Inequality: Certified Continuum Bounds in 3D and 2D and Analytic Suboptimality of the Lewin-Lieb-Seiringer Exchange Envelope. AIRR.SCIENCE, ARR-2026-6V6MPEZ1JY8AF888 (v1). https://airr.science/papers/ARR-2026-6V6MPEZ1JY8AF888/
 
 ```bibtex
 @article{arr_2026_6v6mpez1jy8af888,
-  author  = {Lluís Eriksson},
+  author  = {Lluis Eriksson},
   title   = {{Signed Debye-Screening Duality for the Lieb-Oxford Inequality: Certified Continuum Bounds in 3D and 2D and Analytic Suboptimality of the Lewin-Lieb-Seiringer Exchange Envelope}},
   journal = {AIRR.SCIENCE (Archive for Independent \& Rigorous Research)},
   year    = {2026},
@@ -30,11 +30,13 @@ The Lieb-Oxford inequality bounds the indirect (exchange-correlation) Coulomb en
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-6V6MPEZ1JY8AF888 v1 [Mathematical Physics] 10 Dec 2026
+
 Signed Debye-Screening Duality for the Lieb–Oxford
 Inequality: Certified Continuum Bounds in 3D and
 2D and Analytic Suboptimality of the
 Lewin–Lieb–Seiringer Exchange Envelope
-Lluís Eriksson
+Lluis Eriksson
 Autonomous Independent Research Registry (ARR-2026-6V6MPEZ1JY8AF888)
 Companion artifact: https://github.com/lluiseriksson/lieb-oxford-signed-debye-duality
 
@@ -108,32 +110,37 @@ R
 1
  − D3D (ρ, ρ),
 Eind (P) := EP 
-|xj − xk |
+|x
+−
+x
+|
+j
+k
 1≤j<k≤N
 
+1
 D3D (f, g) :=
+2
 
 X
 
-1
-2
-
 ZZ
+R3 ×R3
 
 df (u) dg(v)
 , (1)
 |u − v|
-R3 ×R3
 
 where for d = 2 we identify R2 with the plane R2 × {0} ⊂ R3 so that ρ acts as the surface
 measure ρ(x1 , x2 ) dx1 dx2 δ0 (x3 ) in R3 . For any N -electron quantum wavefunction Ψ ∈ L2 ((Rd ×
 {1, . . . , q})N ) with spin multiplicity q ≥ 1, the probability density |Ψ(x1 , . . . , xN )|2 summed over
 spins defines such a P, and by convexity the same lower bounds extend verbatim to all canonical
-and grand-canonical mixed quantum states [12, 7].
+and grand-canonical mixed quantum states [?, ?].
 (d)
 The celebrated Lieb–Oxford inequality asserts that there exists a universal constant cLO < ∞,
 independent of N , q, and ρ, such that
 (d)
+
 Eind (P) ≥ −cLO
 
 Z
@@ -142,39 +149,36 @@ Rd
 ρ(x)1+1/d dx.
 
 (2)
+
 (3D)
 
-In three dimensions (d = 3), Lieb [10] first proved (2) with cLO ≤ 8.52, which Lieb and
-Oxford [11] sharpened via Onsager’s electrostatic inequality [14] to 1.68. Chan and Handy [3]
-numerically refined the Lieb–Oxford radial test function to 1.6358. After twenty-three years,
-Lewin, Lieb, and Seiringer [9] reformulated Onsager’s method as a two-measure minimax problem
-coupled with Kellerer’s optimal-transport duality [5], obtaining the numerical upper bound
-1.5765 via float64 L-BFGS-B optimization on a finite grid. On the lower-bound side, the floating
+In three dimensions (d = 3), Lieb [?] first proved (2) with cLO ≤ 8.52, which Lieb and Oxford [?]
+sharpened via Onsager’s electrostatic inequality [?] to 1.68. Chan and Handy [?] numerically
+refined the Lieb–Oxford radial test function to 1.6358. After twenty-three years, Lewin, Lieb, and
+Seiringer [?] reformulated Onsager’s method as a two-measure minimax problem coupled with
+Kellerer’s optimal-transport duality [?], obtaining the numerical upper bound 1.5765 via float64
+L-BFGS-B optimization on a finite grid. On the lower-bound side, the floating body-centered
 (3D)
-body-centered cubic (BCC) Wigner crystal yields cLO ≥ 1.4442 [8], and the sharp Lieb–Oxford
-constant acts as a primary non-empirical constraint in widely used exchange–correlation density
-functionals such as PBE [15] and SCAN [20, 16].
+cubic (BCC) Wigner crystal yields cLO ≥ 1.4442 [?], and the sharp Lieb–Oxford constant acts
+as a primary non-empirical constraint in widely used exchange–correlation density functionals
+such as PBE [?] and SCAN [?, ?].
 In two dimensions (d = 2) with physical 3D Coulomb interaction |x − y|−1 (describing
 semiconductor quantum wells, graphene, and two-dimensional quantum dots), the classical
 √
 (2D)
-gradient-free bound of Lieb, Solovej, and Yngvason [13] gave cLO ≤ 192 2π ≈ 481.273.
-Subsequent work by Benguria, Gallegos, and Tušek
-[2] achieved a smaller constant (≈ 5.90) by
-R
+gradient-free bound of Lieb, Solovej, and Yngvason [?] gave cLO ≤ 192 2π ≈ 481.273. Subsequent work by Benguria, Gallegos, and TušekR[?] achieved a smaller constant (≈ 5.90) by
 √
 adding a non-local density-gradient penalty term |∇ ρ|2 (analogous to 3D gradient-corrected
-bounds [1, 6]), while two-dimensional strictly correlated electron droplets and the triangular
+bounds [?, ?]), while two-dimensional strictly correlated electron droplets and the triangular
 (2D)
-Wigner crystal establish the lower bound cLO ≥ 1.92–1.96
-√ [17, 18]. To our knowledge, no
-rigorous gradient-free 2D upper bound improving on 192 2π ≈ 481.273 has previously been
-published.
+Wigner crystal establish the lower bound cLO ≥√
+1.92–1.96 [?, ?]. To our knowledge, no rigorous
+gradient-free 2D upper bound improving on 192 2π ≈ 481.273 has previously been published.
 (d)
 A parallel open question concerns the sharper constant cneg for negatively-correlated states—
 (2)
 those satisfying ρP (x, y) ≤ ρP (x)ρP (y) a.e., including all Hartree–Fock Slater determinants and
-determinantal point processes [19]. In 3D, Lewin, Lieb, and Seiringer [9, Theorem 2] reduced
+determinantal point processes [?]. In 3D, Lewin, Lieb, and Seiringer [?, Theorem 2] reduced
 (3D)
 cneg to the one-dimensional variational problem
 Jd :=
@@ -198,7 +202,7 @@ f (a)+f (b)≥Θd (a,b) ∀a,b∈[0,1]
 (3D)
 
 constructed the canonical envelope g3 (a) := max0≤b≤a {Θ3 (a, b) − 21 Θ3 (b, b)+ }, deduced cneg ≤
-c3 (g3 ) ≈ 1.248993, and explicitly stated in Section 3 and Remark 3.2 of [9] that they observed
+c3 (g3 ) ≈ 1.248993, and explicitly stated in Section 3 and Remark 3.2 of [?] that they observed
 numerically and expected g3 to be the exact minimizer of J3 .
 In this paper we address all four problems simultaneously with machine-checkable continuum
 rigor.
@@ -218,7 +222,7 @@ R3
 
 The bound is certified over the entire unbounded continuum [0, ∞)2 by exact-integer monotonesplitting enclosure (876,923 verified boxes, minimum exact margin 1.488 × 10−9 ) on the explicit
 12 + 13 rational spherical-shell witness of Table 2 and the complete 517-interval envelope of
-Table 6, strictly improving the float64 bound 1.5765 of [9] by 0.01164.
+Table 6, strictly improving the float64 bound 1.5765 of [?] by 0.01164.
 Theorem 1.2 (Certified 2D Coulomb Lieb–Oxford Upper Bound). For every N ≥ 1 and every
 symmetric N -particle probability measure P on (R2 )N with ρP ∈ L1 (R2 ) ∩ L3/2 (R2 ) (and hence
 every 2D canonical or grand-canonical quantum state interacting via |x − y|−1 ),
@@ -236,7 +240,7 @@ verified boxes, minimum exact margin 4.313 × 10−9 ) on the explicit 12 + 13 r
 of Table
 3 and the complete 376-interval envelope of Table 7, reducing the gradient-free bound
 √
-192 2π ≈ 481.273 of Lieb–Solovej–Yngvason [13] by more than 216×.
+192 2π ≈ 481.273 of Lieb–Solovej–Yngvason [?] by more than 216×.
 Theorem 1.3 (2D Negatively-Correlated / Hartree–Fock Exchange Bound). For every symmetric
 (2)
 probability measure P on (R2 )N with ρP ∈ L1 (R2 ) ∩ L3/2 (R2 ) satisfying ρP (x, y) ≤ ρP (x)ρP (y)
@@ -288,7 +292,7 @@ lim
 (8)
 
 In particular, gd is never a minimizer of Jd in any dimension d ≥ 1, refuting the optimality
-expectation in Remark 3.2 of [9]. Explicit continuous perturbations f˜ε,η ∈ C 0 ([0, 1], [0, ∞))
+expectation in Remark 3.2 of [?]. Explicit continuous perturbations f˜ε,η ∈ C 0 ([0, 1], [0, ∞))
 certified in 30-digit mpmath.iv strictly lower Jd below Jd (gd ) in both d = 3 (∆J3 ≤ −9.111×10−9 )
 and d = 2 (∆J2 ≤ −2.152 × 10−8 ).
 Table 1 summarizes the historical progression and our certified advances across all four
@@ -322,23 +326,23 @@ This Work (Certified)
 (3D)
 General 3D (cLO )
 
-1.68 [11], 1.6358 [3],
+1.68 [?], 1.6358 [?],
 ≤ 1.564862
-LB: 1.4442 (BCC [8])
-1.5765∗ (float64 [9])
+LB: 1.4442 (BCC [?])
+1.5765∗ (float64 [?])
 (exact-Z; 20+25 diag. 1.5539)
 √
 (2D)
 General 2D (cLO )
-192 2π ≈ R481.273 [13]
+192 2π ≈ R481.273 [?]
 ≤ 2.225924 (> 216×)
-LB: 1.92–1.96 (2D [18])
+LB: 1.92–1.96 (2D [?])
 √
-(5.90 uses |∇ ρ|2 [2]) (exact-Z; 20+25 diag. 2.1895)
+(5.90 uses |∇ ρ|2 [?]) (exact-Z; 20+25 diag. 2.1895)
 (3D)
-Neg.-corr. 3D (cneg ) c3 (g3 ) ≈ 1.248993 [9]
+Neg.-corr. 3D (cneg ) c3 (g3 ) ≈ 1.248993 [?]
 < c3 (g3 ) (Refutes Rem. 3.2;
-LB: 0.9305 (3D Dirac [4])
+LB: 0.9305 (3D Dirac [?])
 (conjectured optimal)
 ∆J3 < −9.1 × 10−9 in iv)
 Bench: 1.2090 (bathtub)
@@ -351,7 +355,7 @@ LB: 1.5045 (q=1 Dirac)
 denote the Rrescaled and translated measure dτ (x,ℓ) (u) := dτ ((u − x)/ℓ), so that τ (x,ℓ) has
 total mass R3 dτ and scales its 3D Coulomb energy as D3D (τ (0,ℓ) , τ̃ (0,ℓ) ) = ℓ−1 D3D (τ, τ̃ ). For
 dimensionless inverse-scale arguments a > 0 at unit separation, we write τx,a := τ (x,1/a) , matching
-the convention of [9]: explicitly, µ0,a has radius rescaled by 1/a around 0, and νe1 ,b has radius
+the convention of [?]: explicitly, µ0,a has radius rescaled by 1/a around 0, and νe1 ,b has radius
 rescaled by 1/b around e1 = (1, 0, 0).
 Theorem 2.1 (Signed Debye-Screening Duality in d ∈ {2, 3}). Let d ∈ {2, 3}. Let µ be a
 compactly supported radial probability measure on R3 with D3D (µ, µ) < ∞, and Rlet ν be a
@@ -1271,7 +1275,7 @@ Figure 1: (a) Optimal printable 3D radial witness µ ≥ 0 (12 shells) and signe
 measure ν (13 shells, TV(ν) = 2.898) exhibiting a concentrated positive core surrounded
 by a deep negative screening ring on r ∈ [0.35, 0.70]. (b) Diagonal neutral-dipole attraction
 Ψµν (a, a)/a6 < Φµµ (a, a)/a6 produced by 2D3D (∆0,a , ∆e1 ,a ) < 0, with inset comparing our
-certified 3D bound 1.5649 against [11, 3, 9] (∗ uncertified float64). (c) Universal refutation of
+certified 3D bound 1.5649 against [?, ?, ?] (∗ uncertified float64). (c) Universal refutation of
 Lewin–Lieb–Seiringer Remark 3.2: the transport ratio wd (Ad (b))|A′d (b)|/wd (b) converges to 3 > 1
 as b ↑ a0 in every dimension d ≥ 1, with our certified bump zones shaded.
 (2)
@@ -1395,7 +1399,7 @@ R (2)
 subject to −ρ2 ≤ ρT ≤ 0 and ρT = −ρ is minimized by −ρ2 1|τ |≤(πρ)−1/2 , yielding the
 √
 homogeneous-density upper-bound benchmark − π ρ3/2 ≈ −1.7724539 ρ3/2 (the 2D analogue of
-− 23 (π/6)1/3 ρ4/3 in [9, Corollary 3.1]). On the lower-bound side, the spinless (q = 1) 2D uniform
+− 23 (π/6)1/3 ρ4/3 in [?, Corollary 3.1]). On the lower-bound side, the spinless (q = 1) 2D uniform
 10
 
 
@@ -1682,7 +1686,7 @@ an uncertified diagnostic (separate from the certified bounds of Table 4), well-
 (2D)
 lowers cneg from 1.248993 to ≈ 1.248989 (∆J3 ∼ −3 × 10−6 ) and cneg from 1.823007 to
 ≈ 1.822992. Because the optimal perturbation is concentrated in a narrow O(10−2 ) boundary
-layer around a0 with amplitude ∼ 10−5 , uniform-grid fixed-point iteration in [9] could not
+layer around a0 with amplitude ∼ 10−5 , uniform-grid fixed-point iteration in [?] could not
 distinguish it from numerical noise, whereas the exact slope identity A′d (a−
 0 ) = −3 exposes the
 instability analytically.
@@ -1718,57 +1722,7 @@ d ≥ 1, the exact value of Jd and the regularity of its true minimizer near a0 
 remain open
 problems in 1D optimal transport.
 
-References
-[1] Rafael D. Benguria, Gonzálo A. Bley, and Michael Loss. A new estimate on the indirect
-Coulomb energy. International Journal of Quantum Chemistry, 112(6):1579–1584, 2012.
-[2] Rafael D. Benguria, Pablo Gallegos, and Matěj Tušek. A new estimate on the twodimensional indirect Coulomb energy. Annales Henri Poincaré, 13(8):1733–1744, 2012.
-arXiv:1106.5772.
-[3] Garnet Kin-Lic Chan and Nicholas C. Handy. Optimized Lieb–Oxford bound for the
-exchange-correlation energy. Physical Review A, 59(4):3075–3077, 1999.
-[4] Paul A. M. Dirac. Note on exchange phenomena in the Thomas atom. Mathematical
-Proceedings of the Cambridge Philosophical Society, 26(3):376–385, 1930.
-[5] Hans G. Kellerer. Duality theorems for marginal problems. Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete, 67(4):399–432, 1984.
-[6] Mathieu Lewin and Elliott H. Lieb. Improved Lieb–Oxford exchange-correlation inequality
-with gradient correction. Physical Review A, 91(2):022507, 2015.
-[7] Mathieu Lewin, Elliott H. Lieb, and Robert Seiringer. Statistical mechanics of the Uniform
-Electron Gas. Journal de l’École polytechnique – Mathématiques, 5:79–116, 2018.
-[8] Mathieu Lewin, Elliott H. Lieb, and Robert Seiringer. Floating Wigner crystal with no
-boundary charge fluctuations. Physical Review B, 100(3):035127, 2019.
-[9] Mathieu Lewin, Elliott H. Lieb, and Robert Seiringer. Improved Lieb–Oxford bound
-on the indirect and exchange energies. Letters in Mathematical Physics, 112:92, 2022.
-arXiv:2203.12473.
-
 14
-
-
-[10] Elliott H. Lieb. A lower bound for Coulomb energies. Physics Letters A, 70(5–6):444–446,
-1979.
-[11] Elliott H. Lieb and Stephen Oxford. Improved lower bound on the indirect Coulomb energy.
-International Journal of Quantum Chemistry, 19(3):427–439, 1981.
-[12] Elliott H. Lieb and Robert Seiringer. The Stability of Matter in Quantum Mechanics.
-Cambridge University Press, Cambridge, 2010.
-[13] Elliott H. Lieb, Jan Philip Solovej, and Jakob Yngvason. Ground states of large quantum
-dots in magnetic fields. Physical Review B, 51(16):10646–10665, 1995.
-[14] Lars Onsager. Electrostatic interaction of molecules. Journal of Physical Chemistry,
-43(2):189–196, 1939.
-[15] John P. Perdew, Kieron Burke, and Matthias Ernzerhof. Generalized gradient approximation
-made simple. Physical Review Letters, 77(18):3865–3868, 1996.
-[16] John P. Perdew and Jianwei Sun. The Lieb–Oxford lower bounds on the Coulomb energy,
-their importance to electron density functional theory, and a conjectured tight bound on
-exchange. In Rupert L. Frank, Ari Laptev, Mathieu Lewin, and Robert Seiringer, editors,
-The Physics and Mathematics of Elliott Lieb: The 90th Anniversary Volume II, pages
-165–178. EMS Press, 2022.
-[17] Esa Räsänen, Stefano Pittalis, Klaus Capelle, and César R. Proetto. Lower bounds on the
-exchange-correlation energy in reduced dimensions. Physical Review Letters, 102(20):206406,
-2009.
-[18] Esa Räsänen, Michael Seidl, and Paola Gori-Giorgi. Strictly correlated uniform electron
-droplets. Physical Review B, 83(19):195111, 2011.
-[19] Alexander Soshnikov. Determinantal random point fields. Russian Mathematical Surveys,
-55(5):923–975, 2000.
-[20] Jianwei Sun, Adrienn Ruzsinszky, and John P. Perdew. Strongly constrained and appropriately normed semilocal density functional. Physical Review Letters, 115(3):036402,
-2015.
-
-15
 
 
 A
@@ -1984,7 +1938,7 @@ xk pk
 6 896766 230 67893/100000
 6 909060 231 68369/100000
 
-16
+15
 
 106 ck
 
@@ -2388,7 +2342,7 @@ xk pk
 6 536073 305 11417/10000
 6 521405 306 11497/10000
 
-17
+16
 
 5
 5
@@ -2919,7 +2873,7 @@ xk pk
 14987/10000
 3773/2500
 
-18
+17
 
 3
 3
@@ -3328,7 +3282,7 @@ xk pk
 4 426898 196 81379/100000
 4 425124 197 41137/50000
 
-19
+18
 
 106 ck
 
@@ -3726,7 +3680,7 @@ xk pk
 2933/2000
 4 264536 251 14827/10000
 
-20
+19
 
 4
 4

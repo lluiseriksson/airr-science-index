@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** Wilson loop, Creutz ratio, reflection positivity, string tension, 2D SU(2) and SU(3) Yang-Mills, Bakry-Emery logarithmic Sobolev inequality, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.42/10 (3★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.57/10 (4★, n=3 models)
 - **DataCite DOI:** [10.5281/zenodo.24731457](https://doi.org/10.5281/zenodo.24731457) · **ARK:** [ark:/77985/a1arr20267f4aq1wan58nqbdm.v1](https://n2t.net/ark:/77985/a1arr20267f4aq1wan58nqbdm.v1)
 
 ## How to Cite

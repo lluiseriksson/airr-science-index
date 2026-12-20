@@ -6,7 +6,7 @@
 - **Authors:** Lluis Eriksson
 - **Subjects:** Mathematical physics, Mathematics
 - **Keywords:** SU(2) polar blocking, octahedron bounds, skew-symmetric path-commutator spectrum, cosine-window IMS localization, two-hop star control, 4D D4 lattice, Balaban RG, Lean 4 verification
-- **AIRR-RATING-1.4 Screening:** 3.62/10 (4★, n=2 models)
+- **AIRR-RATING-1.4 Screening:** 3.78/10 (4★, n=3 models)
 - **DataCite DOI:** — · **ARK:** [ark:/77985/a1arr20263xtr1z7xka9tbvzg.v1](https://n2t.net/ark:/77985/a1arr20263xtr1z7xka9tbvzg.v1)
 
 ## How to Cite

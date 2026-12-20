@@ -30,6 +30,8 @@ Let c_opt^F(n, d) (F in {R, C}) denote the supremum of all thresholds c >= 0 suc
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-2MT65J6ERH8PWV8Q v1 [replace-me] 7 Dec 2026
+
 Complex Spherical-Code Lifting, Exact
 Real-vs.-Complex
 Quadratic Separation, and the Fixed-Dimension

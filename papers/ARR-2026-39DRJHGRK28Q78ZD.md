@@ -30,6 +30,8 @@ Let F_h(N) denote the maximum cardinality of a B_h set A subseteq {1,2,...,N} (a
 
 ## Full Text
 
+AIRR.SCIENCE · ARR-2026-39DRJHGRK28Q78ZD v2 [Mathematics] 10 Dec 2026
+
 Zero-Gap Hölder–Bochner Duality, Exact Gaussian
 Asymptotics,
 and Kernel-Checked Upper Bounds for Higher-Order Bh
